@@ -90,7 +90,7 @@ def load_paradise_street_network(repository_root: str | Path) -> dict[str, Any]:
             "from": connector["citywide_hub_id"],
             "to": connector["local_junction_id"],
             "length_km": connector["length_km"],
-            "allowed_modes": connector["modes"],
+            "allowed_modes": connector.get("modes", ["road", "bus", "taxi", "walk"]),
             "one_way": False,
             "road_class": "district_access",
             "link_type": "district_local_access",
