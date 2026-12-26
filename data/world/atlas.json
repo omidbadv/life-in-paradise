@@ -269,7 +269,7 @@
       "id": "village_11",
       "name": "بهارک",
       "en": "Baharak",
-      "parent_city_id": "city_azarکوه",
+      "parent_city_id": "city_azarkuh",
       "x": -28.4,
       "y": 122.2,
       "access": "regional_road"
@@ -278,7 +278,7 @@
       "id": "village_12",
       "name": "دره‌سپید",
       "en": "Dareh Sepid",
-      "parent_city_id": "city_azarکوه",
+      "parent_city_id": "city_azarkuh",
       "x": -46.2,
       "y": 131.3,
       "access": "regional_road"
@@ -287,7 +287,7 @@
       "id": "village_13",
       "name": "آفتاب‌رو",
       "en": "Aftabru",
-      "parent_city_id": "city_azarکوه",
+      "parent_city_id": "city_azarkuh",
       "x": -66,
       "y": 112.6,
       "access": "regional_road"
@@ -296,7 +296,7 @@
       "id": "village_14",
       "name": "کهن‌دژ",
       "en": "Kohne Dezh",
-      "parent_city_id": "city_azarکوه",
+      "parent_city_id": "city_azarkuh",
       "x": -44,
       "y": 99.3,
       "access": "regional_road"
@@ -305,7 +305,7 @@
       "id": "village_15",
       "name": "سیبستان",
       "en": "Sibestan",
-      "parent_city_id": "city_azarکوه",
+      "parent_city_id": "city_azarkuh",
       "x": -24.3,
       "y": 96,
       "access": "regional_road"
