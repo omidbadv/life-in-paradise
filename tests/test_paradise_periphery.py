@@ -53,4 +53,4 @@ def test_regional_network_is_connected_and_routes_have_road_access():
     assert modes.count("regional_bus") == 100
     assert modes.count("rural_minibus") == 100
     assert network["network_summary"]["connected_components"] == 1
-    assert all(route["service_status"] == "planned_not_operational" for route in network["transit_routes"])
+    assert all(route["status"] == "planned_not_operational" for route in network["transit_routes"])
