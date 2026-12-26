@@ -2,7 +2,7 @@ import json
 from pathlib import Path
 import pytest
 
-from life_in_paradise.world import PardisProvinceDataError, load_pardis_province
+from life_in_paradise.world import PardisProvinceDataError, load_pardis_province, load_paradise_metropolitan_periphery
 
 ROOT = Path(__file__).resolve().parents[1]
 ATLAS = ROOT / "data/world/atlas.json"
