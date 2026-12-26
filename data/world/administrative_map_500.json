@@ -1,0 +1,204 @@
+{
+  "schema_version": 1,
+  "id": "national_administrative_map_500",
+  "name": "نقشهٔ کلان کشوری؛ ۵۰۰ ایالت و ۵۰۰ استان",
+  "en": "National Administrative Map — 500 States and 500 Provinces",
+  "status": "procedural_national_scale_map_v1",
+  "counts": {
+    "states": 500,
+    "provinces": 500,
+    "new_provinces": 499,
+    "existing_reused_provinces": 1
+  },
+  "state_province_distribution": {
+    "legacy_capital_states": 10,
+    "direct_state_administration": 100,
+    "one_province_states": 290,
+    "two_province_states": 100
+  },
+  "minimum_metropolitan_cities_per_state": 20,
+  "map_regions": {
+    "legacy_capital_basin": {
+      "bounds_km": {
+        "min_x": -500,
+        "max_x": 500,
+        "min_y": -350,
+        "max_y": 350
+      },
+      "state_count": 10,
+      "geometry": "clipped_voronoi"
+    },
+    "eastern_supercontinent": {
+      "bounds_km": {
+        "min_x": 1900,
+        "max_x": 7900,
+        "min_y": -3000,
+        "max_y": 3000
+      },
+      "state_count": 490,
+      "grid_rows": 20,
+      "row_columns_pattern": [
+        24,
+        25
+      ],
+      "geometry": "variable_area_rectangular_tiling"
+    }
+  },
+  "coordinate_system": {
+    "unit": "km",
+    "projection": "fictional_country_local_cartesian",
+    "x_axis": "east",
+    "y_axis": "north"
+  },
+  "province_pardis_reuse": {
+    "id": "province_pardis",
+    "source_file": "data/world/provinces/pardis_province.json",
+    "city_shard_directory": "data/world/provinces/pardis/cities/",
+    "reuse_without_modification": true,
+    "capital_city_id": "city_paradise"
+  },
+  "ten_legacy_metropolitan_province_capitals": [
+    {
+      "province_id": "province_pardis",
+      "capital_city_id": "city_paradise",
+      "name": "پردیس",
+      "population_target": 17000000
+    },
+    {
+      "province_id": "map_province_002",
+      "capital_city_id": "city_mehrgan",
+      "name": "مهرگان",
+      "population_target": 10800000
+    },
+    {
+      "province_id": "map_province_003",
+      "capital_city_id": "city_azarkuh",
+      "name": "آذرکوه",
+      "population_target": 6400000
+    },
+    {
+      "province_id": "map_province_004",
+      "capital_city_id": "city_nobahar",
+      "name": "نوبهار",
+      "population_target": 13700000
+    },
+    {
+      "province_id": "map_province_005",
+      "capital_city_id": "city_sepidrud",
+      "name": "سپیدرود",
+      "population_target": 9200000
+    },
+    {
+      "province_id": "map_province_006",
+      "capital_city_id": "city_bandare_nilgun",
+      "name": "بندر نیلگون",
+      "population_target": 21300000
+    },
+    {
+      "province_id": "map_province_007",
+      "capital_city_id": "city_kuhsar",
+      "name": "کوهسار",
+      "population_target": 4900000
+    },
+    {
+      "province_id": "map_province_008",
+      "capital_city_id": "city_dashtan",
+      "name": "دشتان",
+      "population_target": 18500000
+    },
+    {
+      "province_id": "map_province_009",
+      "capital_city_id": "city_sarvestan",
+      "name": "سروستان",
+      "population_target": 7100000
+    },
+    {
+      "province_id": "map_province_010",
+      "capital_city_id": "city_barandash",
+      "name": "باران‌دشت",
+      "population_target": 12400000
+    }
+  ],
+  "locality_profiles": {
+    "small_cities_per_metropolis": [
+      2,
+      6
+    ],
+    "satellite_townships_per_metropolis": [
+      1,
+      7
+    ],
+    "villages_per_metropolis": [
+      4,
+      18
+    ]
+  },
+  "name_policy": {
+    "state_and_province_names_are_unique": true,
+    "metropolitan_names_are_unique_against_existing_atlas_and_pardis_catalogues": true,
+    "children_include_unique_parent_metropolis_name_type_and_ordinal": true,
+    "child_names_and_coordinates_are_generated_on_demand": true
+  },
+  "geographic_belts": [
+    {
+      "id": "belt_01",
+      "name": "کمربندهای شمالی",
+      "en": "Northern Belts",
+      "theme": "کوهستان، جنگل سردسیر و سرچشمه‌های رودخانه"
+    },
+    {
+      "id": "belt_02",
+      "name": "فلات‌های مرکزی",
+      "en": "Central Plateaus",
+      "theme": "دانشگاه، خدمات ملی، کشاورزی مرتفع و مراکز اداری"
+    },
+    {
+      "id": "belt_03",
+      "name": "کرانه‌های آبی",
+      "en": "Waterfront Coasts",
+      "theme": "بندر، شیلات، تجارت دریایی و گردشگری"
+    },
+    {
+      "id": "belt_04",
+      "name": "جلگه‌های باختری",
+      "en": "Western Plains",
+      "theme": "کشاورزی مکانیزه، صنایع غذایی و لجستیک"
+    },
+    {
+      "id": "belt_05",
+      "name": "کمربندهای خاوری",
+      "en": "Eastern Belts",
+      "theme": "انرژی، صنایع سنگین و شهرهای فناور"
+    },
+    {
+      "id": "belt_06",
+      "name": "دره‌های سبز",
+      "en": "Green Valleys",
+      "theme": "باغداری، جنگل، آب و صنایع چوب"
+    },
+    {
+      "id": "belt_07",
+      "name": "حوضه‌های جنوبی",
+      "en": "Southern Basins",
+      "theme": "انرژی خورشیدی، کشتزار و تالاب"
+    },
+    {
+      "id": "belt_08",
+      "name": "کوهپایه‌های میانی",
+      "en": "Midland Foothills",
+      "theme": "معدن، گردشگری و شهرهای دانشگاهی"
+    },
+    {
+      "id": "belt_09",
+      "name": "دشت‌های آفتابی",
+      "en": "Sunlit Lowlands",
+      "theme": "صنایع سبک، بازارهای منطقه‌ای و حمل‌ونقل"
+    },
+    {
+      "id": "belt_10",
+      "name": "کرانه‌های دوردست",
+      "en": "Outer Shores",
+      "theme": "بندرهای بزرگ، تجارت و صنایع دریایی"
+    }
+  ]
+}
