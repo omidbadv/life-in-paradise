@@ -62,3 +62,10 @@ def test_minor_settlements_are_unique_and_deterministic():
     assert len(names)==len(set(names))
     assert len(ids)==len(set(ids))
     assert len(one["villages"])==city["locality_profile"]["villages"]
+
+def test_state_and_province_major_city_ids_are_disjoint():
+    data=get_data()
+    province_ids={city_id for p in data["provinces"] if p["id"]!="province_pardis" for city_id in p["major_city_ids"]}
+    state_ids={city_id for s in data["states"] for city_id in s["major_city_ids"]}
+    assert province_ids.isdisjoint(state_ids)
+    assert len(province_ids)+len(state_ids)+51==data["totals"]["major_cities"]
