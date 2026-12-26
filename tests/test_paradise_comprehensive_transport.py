@@ -28,7 +28,7 @@ def test_transport_plan_preserves_city_scale_and_administrative_structure(transp
     assert transport["preservation"]["capital_destinations"] == 17939
     assert transport["preservation"]["capital_facility_categories"] == 158
     assert transport["preservation"]["periphery_settlements"] == 760
-    assert transport["metropolitan_area"]["area_expansion_required"] is False if "area_expansion_required" in transport["metropolitan_area"] else True
+    assert transport["master"]["metropolitan_area"]["area_expansion_required"] is False
 
 
 def test_all_existing_urban_high_capacity_stations_are_retained_and_named(transport):
