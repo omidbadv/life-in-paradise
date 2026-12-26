@@ -23911,24 +23911,6 @@
       "district_id": "paradise_district_37"
     },
     {
-      "id": "paradise_plaza_04",
-      "name": "میدان دانش",
-      "kind": "university_plaza",
-      "junction_id": "paradise_j_129",
-      "center": {
-        "x": 5.4,
-        "y": 3.5
-      },
-      "radius_m": 55,
-      "connected_road_segment_ids": [
-        "paradise_rs_h_121",
-        "paradise_rs_h_122",
-        "paradise_rs_v_115",
-        "paradise_rs_v_116"
-      ],
-      "district_id": "paradise_district_26"
-    },
-    {
       "id": "paradise_plaza_05",
       "name": "میدان بهارستان",
       "kind": "civic_plaza",
