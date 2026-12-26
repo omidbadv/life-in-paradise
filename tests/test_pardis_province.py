@@ -54,7 +54,7 @@ def test_province_population_and_land_budgets_balance():
     population = province["population_target"]
     assert population == {
         "major_cities": 60_000_000, "satellite_cities": 56_000_000,
-        "townships": 24_500_000, "villages": 5_775_000, "total": 142_275_000,
+        "townships": 24_500_000, "villages": 5_775_000, "total": 146_275_000,
     }
     land = province["land_use_budget"]
     assert land["province_area_km2"] == 780_750
