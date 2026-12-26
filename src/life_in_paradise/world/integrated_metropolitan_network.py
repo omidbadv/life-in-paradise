@@ -376,8 +376,8 @@ def load_paradise_integrated_metropolitan_network(repository_root: str | Path) -
             raise IntegratedMetropolitanNetworkError(
                 f"Road {edge['id']} references an endpoint absent from the integrated graph"
             )
-        if float(edge.get("length_km", 0.0)) <= 0:
-            raise IntegratedMetropolitanNetworkError(f"Road {edge['id']} has a non-positive length")
+        if float(edge.get("length_km", 0.0)) < -1e-9:
+            raise IntegratedMetropolitanNetworkError(f"Road {edge['id']} has a negative length")
 
     road_segments = list(roads.values())
     road_components, largest_component = _connected_components(set(nodes), road_segments)
