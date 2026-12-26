@@ -73,3 +73,8 @@ def test_noncapital_locations_are_explicitly_planning_anchors(data):
         assert venue["location_quality"]=="settlement_centroid_planning_anchor"
         assert venue["planning_status"]=="planned_venue_cluster_no_building_footprint_yet"
         assert venue["accessibility"]["audio_wayfinding"] is True
+
+def test_outer_satellite_and_rural_venues_do_not_borrow_capital_core_street_names(data):
+    for venue in data["venues"]:
+        if venue.get("settlement_class") in {"satellite_city","township","village"}:
+            assert venue["address"]["planned_street_name"] is None

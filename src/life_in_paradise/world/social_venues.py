@@ -59,8 +59,8 @@ def _normalise_settlement(item: dict[str,Any], settlement_class: str, source: st
     }
 
 def _local_area(settlement: dict[str,Any], category: str, ordinal: int, category_index: int) -> dict[str,Any]:
-    city_id=settlement.get("parent_city_id") or settlement["id"]
-    plan=_CITY_PLANS.get(city_id,{})
+    city_id=settlement["id"] if settlement["settlement_class"]=="major_city" else None
+    plan=_CITY_PLANS.get(city_id,{}) if city_id else {}
     districts=plan.get("districts",[]) if isinstance(plan,dict) else []
     streets=plan.get("streets",[]) if isinstance(plan,dict) else []
     district=None
