@@ -82,4 +82,6 @@ def test_new_specialist_venues_are_catalogued_and_generated():
     for category,count in expected.items():
         assert d["category_counts"][category]==count
     cabaret_districts={x["municipal_district_id"] for x in d["facilities"] if x["category"]=="cabaret_live_music_venue"}
+    produce_market_districts={x["municipal_district_id"] for x in d["facilities"] if x["category"]=="fresh_produce_specialty_market"}
     assert len(cabaret_districts)==48
+    assert len(produce_market_districts)==48
