@@ -161,7 +161,9 @@
       "max_x": 21.483216,
       "min_y": -22.5,
       "max_y": 22.5
-    }
+    },
+    "recorded_district_area_total_km2": 1800,
+    "polygon_coordinate_rounding_note": "District area_km2 values sum to exactly 1,800.000000 km2. Recalculated polygon areas from six-decimal-kilometre vertices differ by less than 0.0001 km2 due solely to coordinate rounding."
   },
   "municipal_districts": [
     {
@@ -2247,7 +2249,7 @@
         "x": 18.923094,
         "y": 18.744276
       },
-      "area_km2": 38.639745,
+      "area_km2": 38.639805000000024,
       "spatial_status": "planned_centroid_only",
       "density_profile": "mixed_urban",
       "bounds_km": {
@@ -2274,7 +2276,8 @@
           22.5
         ]
       ],
-      "boundary_status": "schematic_irregular_polygon_shared_with_adjacent_districts"
+      "boundary_status": "schematic_irregular_polygon_shared_with_adjacent_districts",
+      "area_rounding_adjustment_km2": 0.00006
     }
   ],
   "central_core": {

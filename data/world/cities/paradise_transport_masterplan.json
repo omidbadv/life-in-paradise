@@ -3,7 +3,7 @@
   "city_id": "city_paradise",
   "name": "طرح جامع حمل‌ونقل کلان‌شهر پردیس",
   "en": "Paradise Metropolitan Multimodal Transport Master Plan",
-  "status": "citywide_street_backbone_connected_transit_corridors_planned",
+  "status": "planned_network_not_yet_routable",
   "design_principles": [
     "Every municipal district must connect to at least two high-capacity transit modes.",
     "The two banks must have multiple independent cross-strait links.",
@@ -1571,5 +1571,7 @@
     "timed_transfers": true,
     "audible_platform_and_pier_announcements": true
   },
-  "implementation_boundary": "The citywide arterial backbone is connected and has explicit cross-strait portals plus two links into the detailed central-core graph. Ferry piers and bus district hubs have geographic anchors. Full track topology, individual platform and stop coordinates, schedules, fleet, and street-level routing remain future layers."
+  "implementation_boundary": "The citywide arterial backbone is connected and has explicit cross-strait portals plus two links into the detailed central-core graph. Ferry piers and bus district hubs have geographic anchors. However, the full metro, tram, BRT, commuter rail and bus service graphs, individual platforms and stop coordinates, schedules, fleet, and street-level routing are not yet fully routable.",
+  "road_network_status": "citywide_schematic_backbone_connected",
+  "ferry_anchor_status": "district_and_island_piers_have_schematic_coordinates"
 }
