@@ -7,6 +7,8 @@ from collections import Counter, defaultdict
 from pathlib import Path
 from typing import Any
 
+from .comprehensive_transport import load_paradise_comprehensive_transport
+
 
 class PeripheryFacilitiesDataError(ValueError):
     """Raised when the peripheral settlement facilities plan is inconsistent."""
@@ -102,7 +104,9 @@ def _route_access(settlement_id: str, routes_by_stop: dict[str, list[dict[str, A
         {
             "route_id": route["id"],
             "route_name": route.get("name"),
+            "route_name_en": route.get("en") or route.get("name_en"),
             "mode": route.get("mode"),
+            "station_ids": route.get("station_ids", []),
             "status": route.get("status", "planned_not_operational"),
         }
         for route in routes_by_stop.get(settlement_id, [])
@@ -250,9 +254,20 @@ def load_paradise_periphery_facilities(repository_root: str | Path) -> dict[str,
     if len(settlements) != 765 or len(ids) != len(set(ids)):
         raise PeripheryFacilitiesDataError("Expected 765 unique settlement IDs including five legacy villages")
 
+    # Use the expanded transport loader: its radial rail routes serve all 60 cities,
+    # while the original periphery graph remains the source of township/village feeders.
+    transport = load_paradise_comprehensive_transport(root)
     routes_by_stop: dict[str, list[dict[str, Any]]] = defaultdict(list)
-    for route in network.get("transit_routes", []):
-        for stop_id in set(route.get("stop_ids", [])):
+    route_groups = (
+        transport["regional_rail"]["radial_routes"]
+        + transport["regional_rail"]["orbital_routes"]
+        + transport["regional_bus"]["express_routes"]
+        + transport["regional_bus"]["township_feeders"]
+        + transport["regional_bus"]["village_minibuses"]
+    )
+    for route in route_groups:
+        stop_ids = route.get("settlement_stop_ids") or route.get("stop_ids", [])
+        for stop_id in set(stop_ids):
             routes_by_stop[stop_id].append(route)
 
     definitions = {row["category_id"]: row for row in policy["facility_catalog"]}
