@@ -42,18 +42,23 @@ def _profile_weight(spec: dict[str,Any], district: dict[str,Any]) -> float:
     return max(weight,0.08)
 
 def _allocate(spec: dict[str,Any], districts: list[dict[str,Any]]) -> list[str]:
+    count=int(spec.get("target_count",spec.get("count",0)))
+    if count<=0:
+        raise CapitalFacilitiesDataError(f"{spec.get('category_id')} has no positive target_count")
     if spec.get("one_per_district"):
-        if spec["count"]!=len(districts):
+        if count!=len(districts):
             raise CapitalFacilitiesDataError(f"{spec['category_id']} must have one item per district")
         return [d["id"] for d in districts]
     fixed=spec.get("fixed_district_numbers")
     if fixed:
+        if len(fixed)!=count:
+            raise CapitalFacilitiesDataError(f"{spec['category_id']} fixed district count does not match target_count")
         return [f"paradise_municipal_district_{int(n):02d}" for n in fixed]
     weights=[_profile_weight(spec,d) for d in districts]
     total=sum(weights)
-    quotas=[spec["count"]*v/total for v in weights]
+    quotas=[count*v/total for v in weights]
     counts=[math.floor(v) for v in quotas]
-    remainder=spec["count"]-sum(counts)
+    remainder=count-sum(counts)
     order=sorted(range(len(districts)),key=lambda i:(-(quotas[i]-counts[i]),(i*37+len(spec["category_id"])*11)%59))
     for index in order[:remainder]:
         counts[index]+=1
@@ -61,7 +66,7 @@ def _allocate(spec: dict[str,Any], districts: list[dict[str,Any]]) -> list[str]:
 
 def _name(spec: dict[str,Any], district: dict[str,Any], ordinal: int, sequence: int) -> tuple[str,str]:
     names=spec.get("explicit_names")
-    if names:
+    if names and sequence<=len(names):
         fa_name=names[sequence-1]
         en_name=f"Ministry of {fa_name.removeprefix('وزارت').strip()}"
         return fa_name,en_name
@@ -185,6 +190,18 @@ def load_paradise_capital_facilities(repository_root: str|Path) -> dict[str,Any]
     stations=transit["station_registry"]
     interchanges={x["district_id"]:x for x in transit["bus_district_interchanges"]}
     specs=master["facility_catalog"]
+    required_spec_fields=("category_id","group","target_count","name_prefix_fa","name_prefix_en",
+        "capacity_unit","capacity_range","operating_profile","public_access","service_radius_km")
+    for spec in specs:
+        if any(spec.get(field) is None for field in required_spec_fields):
+            raise CapitalFacilitiesDataError(f"Incomplete facility category specification: {spec.get('category_id')}")
+        capacity_range=spec["capacity_range"]
+        if (not isinstance(capacity_range,list) or len(capacity_range)!=2
+                or any(not isinstance(value,(int,float)) or value<=0 for value in capacity_range)
+                or capacity_range[1]<capacity_range[0]):
+            raise CapitalFacilitiesDataError(f"Invalid capacity range for {spec['category_id']}")
+        if spec.get("explicit_names") and len(spec["explicit_names"])!=int(spec["target_count"]):
+            raise CapitalFacilitiesDataError(f"Explicit names do not cover {spec['category_id']}")
     category_targets={s["category_id"]:int(s["target_count"]) for s in specs}
     if sum(category_targets.values())!=master["totals"]["new_facilities"]:
         raise CapitalFacilitiesDataError("Facility category counts do not sum to the master total")
