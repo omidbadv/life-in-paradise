@@ -11,8 +11,8 @@
     "municipal_district_count": 48,
     "existing_central_neighborhood_count": 50,
     "existing_core_places": 1000,
-    "new_citywide_facilities": 14183,
-    "total_named_capital_destinations": 15183
+    "new_citywide_facilities": 15643,
+    "total_named_capital_destinations": 16643
   },
   "preservation": {
     "legacy_places_file": "data/world/cities/paradise_places.json",
@@ -25,10 +25,10 @@
     "existing_transit_network": "data/world/cities/paradise_transit_network.json"
   },
   "totals": {
-    "new_facilities": 14183,
+    "new_facilities": 15643,
     "existing_core_places": 1000,
-    "total_named_capital_destinations": 15183,
-    "facility_categories": 138,
+    "total_named_capital_destinations": 16643,
+    "facility_categories": 147,
     "municipal_districts": 48,
     "west_bank_districts": 24,
     "east_bank_districts": 24,
@@ -37,12 +37,13 @@
       "justice_safety_emergency": 512,
       "healthcare": 1752,
       "education_research": 2346,
-      "culture_media_worship": 636,
+      "culture_media_worship": 1380,
       "sport_and_open_space": 1006,
       "commerce_finance": 2813,
       "mobility_and_logistics": 3347,
       "urban_utilities_environment": 518,
-      "tourism_and_social_support": 624
+      "tourism_and_social_support": 624,
+      "nightlife_and_social_life": 716
     }
   },
   "transport_reference": {
@@ -1460,6 +1461,354 @@
         null
       ],
       "explicit_names": null
+    },
+    {
+      "category_id": "traditional_coffeehouse",
+      "group": "nightlife_and_social_life",
+      "target_count": 360,
+      "name_prefix_fa": "قهوه‌خانهٔ سنتی",
+      "name_prefix_en": "Traditional Coffeehouse",
+      "capacity_unit": "seats",
+      "capacity_range": [
+        40,
+        220
+      ],
+      "preferred_district_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        9,
+        13,
+        14,
+        15,
+        16,
+        17,
+        20,
+        21,
+        25,
+        30,
+        33,
+        34,
+        40,
+        43,
+        47
+      ],
+      "preferred_district_kinds": [],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "explicit_names": null,
+      "operating_profile": "evening_and_night",
+      "public_access": true,
+      "service_radius_km": 2
+    },
+    {
+      "category_id": "bar_and_pub",
+      "group": "nightlife_and_social_life",
+      "target_count": 240,
+      "name_prefix_fa": "بار و پاب",
+      "name_prefix_en": "Bar and Pub",
+      "capacity_unit": "seats",
+      "capacity_range": [
+        35,
+        260
+      ],
+      "preferred_district_numbers": [
+        2,
+        4,
+        5,
+        9,
+        14,
+        15,
+        16,
+        21,
+        25,
+        26,
+        30,
+        33,
+        34,
+        36,
+        40,
+        43,
+        47
+      ],
+      "preferred_district_kinds": [
+        "commercial",
+        "financial",
+        "waterfront",
+        "recreation"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "explicit_names": null,
+      "operating_profile": "evening_and_night",
+      "public_access": true,
+      "service_radius_km": 3
+    },
+    {
+      "category_id": "casino",
+      "group": "nightlife_and_social_life",
+      "target_count": 36,
+      "name_prefix_fa": "کازینو",
+      "name_prefix_en": "Casino",
+      "capacity_unit": "gaming_tables_and_seats",
+      "capacity_range": [
+        20,
+        360
+      ],
+      "preferred_district_numbers": [
+        5,
+        14,
+        16,
+        21,
+        25,
+        26,
+        30,
+        33,
+        34,
+        36,
+        40,
+        43,
+        47,
+        48
+      ],
+      "preferred_district_kinds": [
+        "commercial",
+        "waterfront",
+        "recreation",
+        "port_passenger"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "explicit_names": null,
+      "operating_profile": "evening_and_night",
+      "public_access": false,
+      "service_radius_km": 8
+    },
+    {
+      "category_id": "nightclub",
+      "group": "nightlife_and_social_life",
+      "target_count": 80,
+      "name_prefix_fa": "باشگاه شبانه",
+      "name_prefix_en": "Nightclub",
+      "capacity_unit": "seats",
+      "capacity_range": [
+        80,
+        850
+      ],
+      "preferred_district_numbers": [
+        2,
+        4,
+        5,
+        9,
+        14,
+        15,
+        16,
+        21,
+        25,
+        26,
+        30,
+        33,
+        34,
+        36,
+        40,
+        43,
+        47,
+        48
+      ],
+      "preferred_district_kinds": [
+        "commercial",
+        "waterfront",
+        "recreation"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "explicit_names": null,
+      "operating_profile": "evening_and_night",
+      "public_access": true,
+      "service_radius_km": 4
+    },
+    {
+      "category_id": "mosque",
+      "group": "culture_media_worship",
+      "target_count": 360,
+      "name_prefix_fa": "مسجد",
+      "name_prefix_en": "Mosque",
+      "capacity_unit": "prayer_spaces",
+      "capacity_range": [
+        120,
+        2200
+      ],
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "residential",
+        "green_residential",
+        "mixed_urban",
+        "historic_residential"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "explicit_names": null,
+      "operating_profile": "community_schedule",
+      "public_access": true,
+      "service_radius_km": 2.5
+    },
+    {
+      "category_id": "church",
+      "group": "culture_media_worship",
+      "target_count": 220,
+      "name_prefix_fa": "کلیسا",
+      "name_prefix_en": "Church",
+      "capacity_unit": "worship_seats",
+      "capacity_range": [
+        60,
+        900
+      ],
+      "preferred_district_numbers": [
+        2,
+        3,
+        5,
+        6,
+        13,
+        14,
+        15,
+        16,
+        20,
+        26,
+        30,
+        34,
+        40,
+        43,
+        47
+      ],
+      "preferred_district_kinds": [
+        "historic_commercial",
+        "commercial",
+        "cultural"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "explicit_names": null,
+      "operating_profile": "community_schedule",
+      "public_access": true,
+      "service_radius_km": 4
+    },
+    {
+      "category_id": "synagogue",
+      "group": "culture_media_worship",
+      "target_count": 60,
+      "name_prefix_fa": "کنیسه",
+      "name_prefix_en": "Synagogue",
+      "capacity_unit": "worship_seats",
+      "capacity_range": [
+        40,
+        450
+      ],
+      "preferred_district_numbers": [
+        2,
+        3,
+        5,
+        6,
+        14,
+        15,
+        16,
+        26,
+        30,
+        34,
+        40,
+        43
+      ],
+      "preferred_district_kinds": [
+        "historic_commercial",
+        "commercial",
+        "cultural"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "explicit_names": null,
+      "operating_profile": "community_schedule",
+      "public_access": true,
+      "service_radius_km": 8
+    },
+    {
+      "category_id": "temple_and_shrine",
+      "group": "culture_media_worship",
+      "target_count": 80,
+      "name_prefix_fa": "معبد و نیایشگاه",
+      "name_prefix_en": "Temple and Shrine",
+      "capacity_unit": "worship_seats",
+      "capacity_range": [
+        40,
+        650
+      ],
+      "preferred_district_numbers": [
+        3,
+        6,
+        7,
+        13,
+        14,
+        15,
+        16,
+        20,
+        23,
+        28,
+        30,
+        34,
+        40,
+        43,
+        47
+      ],
+      "preferred_district_kinds": [
+        "cultural",
+        "historic_commercial",
+        "waterfront"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "explicit_names": null,
+      "operating_profile": "community_schedule",
+      "public_access": true,
+      "service_radius_km": 6
+    },
+    {
+      "category_id": "interfaith_center",
+      "group": "culture_media_worship",
+      "target_count": 24,
+      "name_prefix_fa": "مرکز گفت‌وگوی ادیان",
+      "name_prefix_en": "Interfaith Centre",
+      "capacity_unit": "event_seats",
+      "capacity_range": [
+        100,
+        800
+      ],
+      "preferred_district_numbers": [
+        2,
+        3,
+        5,
+        6,
+        14,
+        15,
+        16,
+        20,
+        26,
+        30,
+        34,
+        40,
+        43,
+        47
+      ],
+      "preferred_district_kinds": [
+        "cultural",
+        "historic_commercial"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "explicit_names": null,
+      "operating_profile": "community_schedule",
+      "public_access": true,
+      "service_radius_km": 8
     }
   ],
   "accessibility_contract": {
@@ -1481,5 +1830,34 @@
       16
     ],
     "all_48_districts_receive_basic_services": true
+  },
+  "social_venue_design": {
+    "social_venue_category_ids": [
+      "traditional_coffeehouse",
+      "bar_and_pub",
+      "casino",
+      "nightclub",
+      "mosque",
+      "church",
+      "synagogue",
+      "temple_and_shrine",
+      "interfaith_center",
+      "cafe_and_social_cafe",
+      "worship_and_community_hall"
+    ],
+    "additional_social_and_religious_facilities": 1460,
+    "counts": {
+      "traditional_coffeehouse": 360,
+      "bar_and_pub": 240,
+      "casino": 36,
+      "nightclub": 80,
+      "mosque": 360,
+      "church": 220,
+      "synagogue": 60,
+      "temple_and_shrine": 80,
+      "interfaith_center": 24
+    },
+    "distribution_policy": "All 48 districts receive coffeehouses, bars/pubs, mosques and churches; nightlife/casinos are more concentrated in commercial, waterfront, cultural and visitor districts.",
+    "access_policy": "Bars, casinos and nightclubs use age, licensing, opening-hour and local-law checks in the simulation."
   }
 }

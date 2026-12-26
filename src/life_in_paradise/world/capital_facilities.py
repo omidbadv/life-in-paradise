@@ -149,7 +149,7 @@ def _nearest_station(point: dict[str,float], stations: list[dict[str,Any]]) -> t
     return best,math.sqrt(best_sq)
 
 def load_paradise_capital_facilities(repository_root: str|Path) -> dict[str,Any]:
-    """Build 14,183 deterministic facilities using existing district blocks and transit links."""
+    """Build 15,643 deterministic facilities using existing district blocks and transit links."""
     root=Path(repository_root).expanduser().resolve()
     master=_read(root/"data/world/cities/paradise_capital_facilities.json")
     plan=_read(root/"data/world/cities/paradise_metropolis_masterplan.json")

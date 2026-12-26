@@ -6,13 +6,13 @@ def data(): return load_paradise_capital_facilities(ROOT)
 def test_capital_layer_preserves_original_places_and_adds_complete_facility_inventory():
     d=data()
     assert len(d["legacy_core_places"])==1000
-    assert len(d["facilities"])==14183
-    assert d["master"]["totals"]["total_named_capital_destinations"]==15183
+    assert len(d["facilities"])==15643
+    assert d["master"]["totals"]["total_named_capital_destinations"]==16643
 def test_all_48_municipal_districts_are_covered_on_both_banks():
     d=data()
     assert len(d["district_counts"])==48
     assert all(value>=100 for value in d["district_counts"].values())
-    assert sum(d["district_counts"].values())==14183
+    assert sum(d["district_counts"].values())==15643
     assert {f["urban_side"] for f in d["facilities"]}=={"western_bank","eastern_bank"}
 def test_facility_category_counts_match_master_catalogue():
     d=data()
