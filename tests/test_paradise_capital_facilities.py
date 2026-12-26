@@ -49,3 +49,37 @@ def test_city_bus_taxi_inventory_and_bus_route_catalogue():
     assert d["transit_reference"]["district_interchanges"]==48
     assert d["transit_reference"]["bus_stops"]==2600
     assert d["transit_reference"]["taxi_stands"]==450
+
+
+def test_every_facility_category_has_complete_generation_metadata():
+    master=data()["master"]
+    specs=master["facility_catalog"]
+    required={"category_id","group","target_count","name_prefix_fa","name_prefix_en",
+              "capacity_unit","capacity_range","operating_profile","public_access","service_radius_km"}
+    assert len(specs)==158
+    assert all(required<=set(spec) for spec in specs)
+    assert all(isinstance(spec["target_count"],int) and spec["target_count"]>0 for spec in specs)
+    assert all(len(spec["capacity_range"])==2 and 0<spec["capacity_range"][0]<=spec["capacity_range"][1] for spec in specs)
+    assert sum(spec["target_count"] for spec in specs)==16939
+    assert all(not spec.get("one_per_district") or spec["target_count"]==48 for spec in specs)
+
+
+def test_new_specialist_venues_are_catalogued_and_generated():
+    d=data()
+    expected={
+        "shisha_lounge":240,
+        "cabaret_live_music_venue":48,
+        "traditional_restaurant_with_live_music":72,
+        "live_music_stage":60,
+        "domestic_chain_restaurant":120,
+        "international_chain_restaurant":120,
+        "luxury_restaurant":120,
+        "fresh_produce_specialty_market":48,
+        "language_academy":240,
+        "arts_music_academy":180,
+        "culinary_hospitality_academy":48,
+    }
+    for category,count in expected.items():
+        assert d["category_counts"][category]==count
+    cabaret_districts={x["municipal_district_id"] for x in d["facilities"] if x["category"]=="cabaret_live_music_venue"}
+    assert len(cabaret_districts)==48
