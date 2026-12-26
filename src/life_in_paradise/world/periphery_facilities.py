@@ -7,14 +7,11 @@ from collections import Counter, defaultdict
 from pathlib import Path
 from typing import Any
 
-from .comprehensive_transport import load_paradise_comprehensive_transport
 
 
 class PeripheryFacilitiesDataError(ValueError):
     """Raised when the peripheral settlement facilities plan is inconsistent."""
 
-
-_TRANSPORT_CACHE: dict[str, dict[str, Any]] = {}
 
 
 def _read(path: Path) -> dict[str, Any]:
@@ -257,21 +254,41 @@ def load_paradise_periphery_facilities(repository_root: str | Path) -> dict[str,
     if len(settlements) != 765 or len(ids) != len(set(ids)):
         raise PeripheryFacilitiesDataError("Expected 765 unique settlement IDs including five legacy villages")
 
-    # Use the expanded transport loader: its radial rail routes serve all 60 cities,
-    # while the original periphery graph remains the source of township/village feeders.
-    cache_key = str(root)
-    transport = _TRANSPORT_CACHE.get(cache_key)
-    if transport is None:
-        transport = load_paradise_comprehensive_transport(root)
-        _TRANSPORT_CACHE[cache_key] = transport
-    routes_by_stop: dict[str, list[dict[str, Any]]] = defaultdict(list)
-    route_groups = (
-        transport["regional_rail"]["radial_routes"]
-        + transport["regional_rail"]["orbital_routes"]
-        + transport["regional_bus"]["express_routes"]
-        + transport["regional_bus"]["township_feeders"]
-        + transport["regional_bus"]["village_minibuses"]
+    # Expand the eight preserved radial rail corridors to all cities in their
+    # existing sectors. The original graph remains the source for bus/minibus feeders.
+    source_routes = network.get("transit_routes", [])
+    route_by_id = {row["id"]: row for row in source_routes}
+    route_groups: list[dict[str, Any]] = []
+    for sector in periphery.get("sectors", []):
+        suffix = sector["id"].replace("paradise_periphery_", "")
+        route_id = f"periphery_commuter_rail_{suffix}"
+        source_route = route_by_id.get(route_id)
+        if source_route is None:
+            raise PeripheryFacilitiesDataError(f"Missing radial rail corridor {route_id}")
+        route_groups.append({
+            **source_route,
+            "mode": "commuter_rail",
+            "settlement_stop_ids": [f"paradise_outer_gate_{suffix}", *sector["satellite_city_ids"]],
+        })
+    orbital_order = list(network.get("orbital_ring_order", []))
+    if len(orbital_order) == 8:
+        route_groups.extend([
+            {
+                "id": "POR01", "name": "قطار حلقوی حومه؛ جهت ساعت‌گرد",
+                "mode": "commuter_rail", "settlement_stop_ids": orbital_order,
+                "status": "planned_not_operational",
+            },
+            {
+                "id": "POR02", "name": "قطار حلقوی حومه؛ جهت پادساعت‌گرد",
+                "mode": "commuter_rail", "settlement_stop_ids": list(reversed(orbital_order)),
+                "status": "planned_not_operational",
+            },
+        ])
+    route_groups.extend(
+        row for row in source_routes
+        if row.get("mode") in {"express_regional_bus", "regional_bus", "rural_minibus"}
     )
+    routes_by_stop: dict[str, list[dict[str, Any]]] = defaultdict(list)
     for route in route_groups:
         stop_ids = route.get("settlement_stop_ids") or route.get("stop_ids", [])
         for stop_id in set(stop_ids):
