@@ -1,0 +1,1305 @@
+{
+  "schema_version": 1,
+  "world_id": "life_in_paradise_primary_country",
+  "map_projection": "fictional_local_kilometre_grid",
+  "coordinate_unit": "km",
+  "north_direction": "positive_y",
+  "scale_note": "Coordinates are design coordinates in a fictional planar grid, not real-world latitude/longitude. Road distances are initial planning estimates and must be reconciled against the final road graph before gameplay navigation.",
+  "country": {
+    "id": "country_paradise",
+    "working_name": "کشور پردیس",
+    "en": "Paradise Country (working name)",
+    "capital_city_id": "city_paradise",
+    "coastline": true,
+    "sea_name": "دریای لاجورد",
+    "en_sea_name": "Lajvard Sea",
+    "status": "working_design"
+  },
+  "provinces": [
+    {
+      "id": "province_central",
+      "name": "استان مرکزی",
+      "en": "Central Province",
+      "cities": [
+        "city_paradise",
+        "city_mehrgan"
+      ]
+    },
+    {
+      "id": "province_north",
+      "name": "استان البرزگان",
+      "en": "Alborzgan Province",
+      "cities": [
+        "city_azarکوه",
+        "city_nobahar",
+        "city_kuhsar"
+      ]
+    },
+    {
+      "id": "province_west",
+      "name": "استان سپیدرود",
+      "en": "Sepidrud Province",
+      "cities": [
+        "city_sepidrud"
+      ]
+    },
+    {
+      "id": "province_coastal",
+      "name": "استان ساحل لاجورد",
+      "en": "Lajvard Coast Province",
+      "cities": [
+        "city_bandare_nilgun",
+        "city_barandash"
+      ]
+    },
+    {
+      "id": "province_east",
+      "name": "استان دشتستان",
+      "en": "Dashtestan Province",
+      "cities": [
+        "city_dashtan",
+        "city_sarvestan"
+      ]
+    }
+  ],
+  "cities": [
+    {
+      "id": "city_paradise",
+      "name": "پردیس",
+      "en": "Paradise",
+      "type": "capital",
+      "province": "province_central",
+      "x": 0,
+      "y": 0,
+      "population_band": "very_large",
+      "area_km2": 1850
+    },
+    {
+      "id": "city_mehrgan",
+      "name": "مهرگان",
+      "en": "Mehrgan",
+      "type": "industrial",
+      "province": "province_central",
+      "x": 72,
+      "y": 18,
+      "population_band": "large",
+      "area_km2": 410
+    },
+    {
+      "id": "city_azarکوه",
+      "name": "آذرکوه",
+      "en": "Azarkuh",
+      "type": "mountain",
+      "province": "province_north",
+      "x": -38,
+      "y": 112,
+      "population_band": "large",
+      "area_km2": 360
+    },
+    {
+      "id": "city_nobahar",
+      "name": "نوبهار",
+      "en": "Nobahar",
+      "type": "university",
+      "province": "province_north",
+      "x": 44,
+      "y": 158,
+      "population_band": "large",
+      "area_km2": 330
+    },
+    {
+      "id": "city_sepidrud",
+      "name": "سپیدرود",
+      "en": "Sepidrud",
+      "type": "river",
+      "province": "province_west",
+      "x": -148,
+      "y": 42,
+      "population_band": "large",
+      "area_km2": 390
+    },
+    {
+      "id": "city_bandare_nilgun",
+      "name": "بندر نیلگون",
+      "en": "Bandar-e Nilgun",
+      "type": "port",
+      "province": "province_coastal",
+      "x": -225,
+      "y": -92,
+      "population_band": "large",
+      "area_km2": 520
+    },
+    {
+      "id": "city_kuhsar",
+      "name": "کوهسار",
+      "en": "Kuhsar",
+      "type": "mountain_resort",
+      "province": "province_north",
+      "x": -92,
+      "y": 205,
+      "population_band": "medium_large",
+      "area_km2": 280
+    },
+    {
+      "id": "city_dashtan",
+      "name": "دشتان",
+      "en": "Dashtan",
+      "type": "agricultural",
+      "province": "province_east",
+      "x": 184,
+      "y": 38,
+      "population_band": "medium_large",
+      "area_km2": 460
+    },
+    {
+      "id": "city_sarvestan",
+      "name": "سروستان",
+      "en": "Sarvestan",
+      "type": "cultural",
+      "province": "province_east",
+      "x": 222,
+      "y": -78,
+      "population_band": "medium_large",
+      "area_km2": 310
+    },
+    {
+      "id": "city_barandash",
+      "name": "باران‌دشت",
+      "en": "Barandasht",
+      "type": "river_delta",
+      "province": "province_coastal",
+      "x": -112,
+      "y": -178,
+      "population_band": "medium_large",
+      "area_km2": 370
+    }
+  ],
+  "villages": [
+    {
+      "id": "village_01",
+      "name": "چشمه‌زار",
+      "en": "Cheshmezar 1",
+      "parent_city_id": "city_paradise",
+      "x": 14,
+      "y": 0,
+      "access": "regional_road"
+    },
+    {
+      "id": "village_02",
+      "name": "باغستان",
+      "en": "Baghestan 1",
+      "parent_city_id": "city_paradise",
+      "x": 8.6,
+      "y": 19.2,
+      "access": "regional_road"
+    },
+    {
+      "id": "village_03",
+      "name": "قلعه‌نو",
+      "en": "Qaleh Now 1",
+      "parent_city_id": "city_paradise",
+      "x": -18.7,
+      "y": 20.9,
+      "access": "regional_road"
+    },
+    {
+      "id": "village_04",
+      "name": "گل‌تپه",
+      "en": "Goltapeh 1",
+      "parent_city_id": "city_paradise",
+      "x": -13.3,
+      "y": -4.2,
+      "access": "regional_road"
+    },
+    {
+      "id": "village_05",
+      "name": "مهرآباد",
+      "en": "Mehrabad 1",
+      "parent_city_id": "city_paradise",
+      "x": -2.4,
+      "y": -20.9,
+      "access": "regional_road"
+    },
+    {
+      "id": "village_06",
+      "name": "کاروان‌سرا",
+      "en": "Cheshmezar 2",
+      "parent_city_id": "city_mehrgan",
+      "x": 84.8,
+      "y": 23.6,
+      "access": "regional_road"
+    },
+    {
+      "id": "village_07",
+      "name": "دودکوه",
+      "en": "Baghestan 2",
+      "parent_city_id": "city_mehrgan",
+      "x": 72.2,
+      "y": 39,
+      "access": "regional_road"
+    },
+    {
+      "id": "village_08",
+      "name": "سنگان",
+      "en": "Qaleh Now 2",
+      "parent_city_id": "city_mehrgan",
+      "x": 46.6,
+      "y": 29.7,
+      "access": "regional_road"
+    },
+    {
+      "id": "village_09",
+      "name": "چنارک",
+      "en": "Goltapeh 2",
+      "parent_city_id": "city_mehrgan",
+      "x": 61.5,
+      "y": 8.8,
+      "access": "regional_road"
+    },
+    {
+      "id": "village_10",
+      "name": "آب‌پرده",
+      "en": "Mehrabad 2",
+      "parent_city_id": "city_mehrgan",
+      "x": 78.2,
+      "y": -2.1,
+      "access": "regional_road"
+    },
+    {
+      "id": "village_11",
+      "name": "بهارک",
+      "en": "Cheshmezar 3",
+      "parent_city_id": "city_azarکوه",
+      "x": -28.4,
+      "y": 122.2,
+      "access": "regional_road"
+    },
+    {
+      "id": "village_12",
+      "name": "دره‌سپید",
+      "en": "Baghestan 3",
+      "parent_city_id": "city_azarکوه",
+      "x": -46.2,
+      "y": 131.3,
+      "access": "regional_road"
+    },
+    {
+      "id": "village_13",
+      "name": "آفتاب‌رو",
+      "en": "Qaleh Now 3",
+      "parent_city_id": "city_azarکوه",
+      "x": -66,
+      "y": 112.6,
+      "access": "regional_road"
+    },
+    {
+      "id": "village_14",
+      "name": "کهن‌دژ",
+      "en": "Goltapeh 3",
+      "parent_city_id": "city_azarکوه",
+      "x": -44,
+      "y": 99.3,
+      "access": "regional_road"
+    },
+    {
+      "id": "village_15",
+      "name": "سیبستان",
+      "en": "Mehrabad 3",
+      "parent_city_id": "city_azarکوه",
+      "x": -24.3,
+      "y": 96,
+      "access": "regional_road"
+    },
+    {
+      "id": "village_16",
+      "name": "نیلوفران",
+      "en": "Cheshmezar 4",
+      "parent_city_id": "city_nobahar",
+      "x": 48.7,
+      "y": 171.2,
+      "access": "regional_road"
+    },
+    {
+      "id": "village_17",
+      "name": "رودکنار",
+      "en": "Baghestan 4",
+      "parent_city_id": "city_nobahar",
+      "x": 28.8,
+      "y": 172.5,
+      "access": "regional_road"
+    },
+    {
+      "id": "village_18",
+      "name": "میان‌بیشه",
+      "en": "Qaleh Now 4",
+      "parent_city_id": "city_nobahar",
+      "x": 18.1,
+      "y": 147.4,
+      "access": "regional_road"
+    },
+    {
+      "id": "village_19",
+      "name": "خرمن‌آباد",
+      "en": "Goltapeh 4",
+      "parent_city_id": "city_nobahar",
+      "x": 43.5,
+      "y": 144,
+      "access": "regional_road"
+    },
+    {
+      "id": "village_20",
+      "name": "سپیدچشمه",
+      "en": "Mehrabad 4",
+      "parent_city_id": "city_nobahar",
+      "x": 62.9,
+      "y": 148.8,
+      "access": "regional_road"
+    },
+    {
+      "id": "village_21",
+      "name": "آبکند",
+      "en": "Cheshmezar 5",
+      "parent_city_id": "city_sepidrud",
+      "x": -149,
+      "y": 56,
+      "access": "regional_road"
+    },
+    {
+      "id": "village_22",
+      "name": "پل‌سنگی",
+      "en": "Baghestan 5",
+      "parent_city_id": "city_sepidrud",
+      "x": -167.7,
+      "y": 49.2,
+      "access": "regional_road"
+    },
+    {
+      "id": "village_23",
+      "name": "نخلستان",
+      "en": "Qaleh Now 5",
+      "parent_city_id": "city_sepidrud",
+      "x": -167.5,
+      "y": 21.9,
+      "access": "regional_road"
+    },
+    {
+      "id": "village_24",
+      "name": "ماهی‌سرا",
+      "en": "Goltapeh 5",
+      "parent_city_id": "city_sepidrud",
+      "x": -142.8,
+      "y": 29,
+      "access": "regional_road"
+    },
+    {
+      "id": "village_25",
+      "name": "دریاکنار",
+      "en": "Mehrabad 5",
+      "parent_city_id": "city_sepidrud",
+      "x": -127,
+      "y": 41.1,
+      "access": "regional_road"
+    },
+    {
+      "id": "village_26",
+      "name": "چشمه‌سار",
+      "en": "Cheshmezar 6",
+      "parent_city_id": "city_bandare_nilgun",
+      "x": -231.5,
+      "y": -79.6,
+      "access": "regional_road"
+    },
+    {
+      "id": "village_27",
+      "name": "ارغوان",
+      "en": "Baghestan 6",
+      "parent_city_id": "city_bandare_nilgun",
+      "x": -246,
+      "y": -93.2,
+      "access": "regional_road"
+    },
+    {
+      "id": "village_28",
+      "name": "سرخه‌دشت",
+      "en": "Qaleh Now 6",
+      "parent_city_id": "city_bandare_nilgun",
+      "x": -234.9,
+      "y": -118.2,
+      "access": "regional_road"
+    },
+    {
+      "id": "village_29",
+      "name": "گردو‌بُن",
+      "en": "Goltapeh 6",
+      "parent_city_id": "city_bandare_nilgun",
+      "x": -215.1,
+      "y": -101.9,
+      "access": "regional_road"
+    },
+    {
+      "id": "village_30",
+      "name": "کوه‌پایه",
+      "en": "Mehrabad 6",
+      "parent_city_id": "city_bandare_nilgun",
+      "x": -205.4,
+      "y": -84.5,
+      "access": "regional_road"
+    },
+    {
+      "id": "village_31",
+      "name": "یخچالان",
+      "en": "Cheshmezar 7",
+      "parent_city_id": "city_kuhsar",
+      "x": -102.9,
+      "y": 213.8,
+      "access": "regional_road"
+    },
+    {
+      "id": "village_32",
+      "name": "بلوط‌دره",
+      "en": "Baghestan 7",
+      "parent_city_id": "city_kuhsar",
+      "x": -110.7,
+      "y": 195.5,
+      "access": "regional_road"
+    },
+    {
+      "id": "village_33",
+      "name": "چمن‌زار",
+      "en": "Qaleh Now 7",
+      "parent_city_id": "city_kuhsar",
+      "x": -90.7,
+      "y": 177,
+      "access": "regional_road"
+    },
+    {
+      "id": "village_34",
+      "name": "سروک",
+      "en": "Goltapeh 7",
+      "parent_city_id": "city_kuhsar",
+      "x": -79,
+      "y": 199.9,
+      "access": "regional_road"
+    },
+    {
+      "id": "village_35",
+      "name": "سنگ‌آباد",
+      "en": "Mehrabad 7",
+      "parent_city_id": "city_kuhsar",
+      "x": -77,
+      "y": 219.7,
+      "access": "regional_road"
+    },
+    {
+      "id": "village_36",
+      "name": "گندم‌زار",
+      "en": "Cheshmezar 8",
+      "parent_city_id": "city_dashtan",
+      "x": 170.5,
+      "y": 41.8,
+      "access": "regional_road"
+    },
+    {
+      "id": "village_37",
+      "name": "کاریزک",
+      "en": "Baghestan 8",
+      "parent_city_id": "city_dashtan",
+      "x": 170.6,
+      "y": 21.8,
+      "access": "regional_road"
+    },
+    {
+      "id": "village_38",
+      "name": "دشت‌گل",
+      "en": "Qaleh Now 8",
+      "parent_city_id": "city_dashtan",
+      "x": 196.4,
+      "y": 12.9,
+      "access": "regional_road"
+    },
+    {
+      "id": "village_39",
+      "name": "آب‌روشن",
+      "en": "Goltapeh 8",
+      "parent_city_id": "city_dashtan",
+      "x": 198,
+      "y": 38.5,
+      "access": "regional_road"
+    },
+    {
+      "id": "village_40",
+      "name": "پسته‌زار",
+      "en": "Mehrabad 8",
+      "parent_city_id": "city_dashtan",
+      "x": 191.9,
+      "y": 57.5,
+      "access": "regional_road"
+    },
+    {
+      "id": "village_41",
+      "name": "سروچین",
+      "en": "Cheshmezar 9",
+      "parent_city_id": "city_sarvestan",
+      "x": 208.1,
+      "y": -79.9,
+      "access": "regional_road"
+    },
+    {
+      "id": "village_42",
+      "name": "آسیاب‌کهن",
+      "en": "Baghestan 9",
+      "parent_city_id": "city_sarvestan",
+      "x": 216.1,
+      "y": -98.2,
+      "access": "regional_road"
+    },
+    {
+      "id": "village_43",
+      "name": "گل‌افشان",
+      "en": "Qaleh Now 9",
+      "parent_city_id": "city_sarvestan",
+      "x": 243.4,
+      "y": -96.1,
+      "access": "regional_road"
+    },
+    {
+      "id": "village_44",
+      "name": "دشت‌بهار",
+      "en": "Goltapeh 9",
+      "parent_city_id": "city_sarvestan",
+      "x": 234.6,
+      "y": -72,
+      "access": "regional_road"
+    },
+    {
+      "id": "village_45",
+      "name": "چاه‌نو",
+      "en": "Mehrabad 9",
+      "parent_city_id": "city_sarvestan",
+      "x": 221.5,
+      "y": -57,
+      "access": "regional_road"
+    },
+    {
+      "id": "village_46",
+      "name": "تالابک",
+      "en": "Cheshmezar 10",
+      "parent_city_id": "city_barandash",
+      "x": -123.9,
+      "y": -185.3,
+      "access": "regional_road"
+    },
+    {
+      "id": "village_47",
+      "name": "نی‌زار",
+      "en": "Baghestan 10",
+      "parent_city_id": "city_barandash",
+      "x": -109.3,
+      "y": -198.8,
+      "access": "regional_road"
+    },
+    {
+      "id": "village_48",
+      "name": "رودپیچ",
+      "en": "Qaleh Now 10",
+      "parent_city_id": "city_barandash",
+      "x": -85.2,
+      "y": -186.1,
+      "access": "regional_road"
+    },
+    {
+      "id": "village_49",
+      "name": "مرغاب",
+      "en": "Goltapeh 10",
+      "parent_city_id": "city_barandash",
+      "x": -102.8,
+      "y": -167.4,
+      "access": "regional_road"
+    },
+    {
+      "id": "village_50",
+      "name": "آب‌شیرین",
+      "en": "Mehrabad 10",
+      "parent_city_id": "city_barandash",
+      "x": -120.9,
+      "y": -159,
+      "access": "regional_road"
+    }
+  ],
+  "islands": [
+    {
+      "id": "island_01",
+      "name": "مهتاب",
+      "en": "Mahtab",
+      "group": "north_coast",
+      "x": -255,
+      "y": -112,
+      "settlement": "small_harbour"
+    },
+    {
+      "id": "island_02",
+      "name": "مرجان",
+      "en": "Marjan",
+      "group": "north_coast",
+      "x": -242,
+      "y": -108,
+      "settlement": "uninhabited_or_seasonal"
+    },
+    {
+      "id": "island_03",
+      "name": "آبی‌سار",
+      "en": "Abisar",
+      "group": "north_coast",
+      "x": -229,
+      "y": -104,
+      "settlement": "uninhabited_or_seasonal"
+    },
+    {
+      "id": "island_04",
+      "name": "پرستو",
+      "en": "Parasto",
+      "group": "north_coast",
+      "x": -216,
+      "y": -112,
+      "settlement": "research_station"
+    },
+    {
+      "id": "island_05",
+      "name": "لاله",
+      "en": "Laleh",
+      "group": "north_coast",
+      "x": -203,
+      "y": -108,
+      "settlement": "uninhabited_or_seasonal"
+    },
+    {
+      "id": "island_06",
+      "name": "صخره‌سپید",
+      "en": "Sakhr-e Sefid",
+      "group": "north_coast",
+      "x": -190,
+      "y": -104,
+      "settlement": "small_harbour"
+    },
+    {
+      "id": "island_07",
+      "name": "نقره‌فام",
+      "en": "NoghreFam",
+      "group": "north_coast",
+      "x": -177,
+      "y": -112,
+      "settlement": "research_station"
+    },
+    {
+      "id": "island_08",
+      "name": "صدف",
+      "en": "Sadaf",
+      "group": "north_coast",
+      "x": -164,
+      "y": -108,
+      "settlement": "uninhabited_or_seasonal"
+    },
+    {
+      "id": "island_09",
+      "name": "دلفین",
+      "en": "Dolfin",
+      "group": "north_coast",
+      "x": -151,
+      "y": -104,
+      "settlement": "uninhabited_or_seasonal"
+    },
+    {
+      "id": "island_10",
+      "name": "آفتاب",
+      "en": "Aftab",
+      "group": "north_coast",
+      "x": -138,
+      "y": -112,
+      "settlement": "research_station"
+    },
+    {
+      "id": "island_11",
+      "name": "نیلوفر",
+      "en": "Nilufar",
+      "group": "outer_bay",
+      "x": -233,
+      "y": -137,
+      "settlement": "small_harbour"
+    },
+    {
+      "id": "island_12",
+      "name": "بادبان",
+      "en": "Badban",
+      "group": "outer_bay",
+      "x": -220,
+      "y": -133,
+      "settlement": "uninhabited_or_seasonal"
+    },
+    {
+      "id": "island_13",
+      "name": "آرام",
+      "en": "Aram",
+      "group": "outer_bay",
+      "x": -207,
+      "y": -141,
+      "settlement": "research_station"
+    },
+    {
+      "id": "island_14",
+      "name": "شفق",
+      "en": "Shafaq",
+      "group": "outer_bay",
+      "x": -194,
+      "y": -137,
+      "settlement": "uninhabited_or_seasonal"
+    },
+    {
+      "id": "island_15",
+      "name": "گوهر",
+      "en": "Gohar",
+      "group": "outer_bay",
+      "x": -181,
+      "y": -133,
+      "settlement": "uninhabited_or_seasonal"
+    },
+    {
+      "id": "island_16",
+      "name": "ساحلک",
+      "en": "Sahelak",
+      "group": "outer_bay",
+      "x": -168,
+      "y": -141,
+      "settlement": "small_harbour"
+    },
+    {
+      "id": "island_17",
+      "name": "مروارید",
+      "en": "Morvarid",
+      "group": "outer_bay",
+      "x": -155,
+      "y": -137,
+      "settlement": "uninhabited_or_seasonal"
+    },
+    {
+      "id": "island_18",
+      "name": "کبوتر",
+      "en": "Kabutar",
+      "group": "outer_bay",
+      "x": -142,
+      "y": -133,
+      "settlement": "uninhabited_or_seasonal"
+    },
+    {
+      "id": "island_19",
+      "name": "کاج",
+      "en": "Kaj",
+      "group": "outer_bay",
+      "x": -129,
+      "y": -141,
+      "settlement": "research_station"
+    },
+    {
+      "id": "island_20",
+      "name": "آذرخش",
+      "en": "Azarakhsh",
+      "group": "outer_bay",
+      "x": -116,
+      "y": -137,
+      "settlement": "uninhabited_or_seasonal"
+    },
+    {
+      "id": "island_21",
+      "name": "زمرد",
+      "en": "Zomorod",
+      "group": "southern_archipelago",
+      "x": -215,
+      "y": -162,
+      "settlement": "small_harbour"
+    },
+    {
+      "id": "island_22",
+      "name": "یاس",
+      "en": "Yas",
+      "group": "southern_archipelago",
+      "x": -202,
+      "y": -170,
+      "settlement": "research_station"
+    },
+    {
+      "id": "island_23",
+      "name": "سپهر",
+      "en": "Sepehr",
+      "group": "southern_archipelago",
+      "x": -189,
+      "y": -166,
+      "settlement": "uninhabited_or_seasonal"
+    },
+    {
+      "id": "island_24",
+      "name": "خرچنگ",
+      "en": "Kharchang",
+      "group": "southern_archipelago",
+      "x": -176,
+      "y": -162,
+      "settlement": "uninhabited_or_seasonal"
+    },
+    {
+      "id": "island_25",
+      "name": "فانوس",
+      "en": "Fanoos",
+      "group": "southern_archipelago",
+      "x": -163,
+      "y": -170,
+      "settlement": "research_station"
+    },
+    {
+      "id": "island_26",
+      "name": "نهنگ",
+      "en": "Nahang",
+      "group": "southern_archipelago",
+      "x": -150,
+      "y": -166,
+      "settlement": "small_harbour"
+    },
+    {
+      "id": "island_27",
+      "name": "باران",
+      "en": "Baran",
+      "group": "southern_archipelago",
+      "x": -137,
+      "y": -162,
+      "settlement": "uninhabited_or_seasonal"
+    },
+    {
+      "id": "island_28",
+      "name": "سرو",
+      "en": "Sarv",
+      "group": "southern_archipelago",
+      "x": -124,
+      "y": -170,
+      "settlement": "research_station"
+    },
+    {
+      "id": "island_29",
+      "name": "بلور",
+      "en": "Bolur",
+      "group": "southern_archipelago",
+      "x": -111,
+      "y": -166,
+      "settlement": "uninhabited_or_seasonal"
+    },
+    {
+      "id": "island_30",
+      "name": "آوید",
+      "en": "Avid",
+      "group": "southern_archipelago",
+      "x": -98,
+      "y": -162,
+      "settlement": "uninhabited_or_seasonal"
+    }
+  ],
+  "intercity_roads": [
+    {
+      "id": "route_01",
+      "name": "بزرگراه حلقهٔ مرکزی",
+      "en": "Central Ring Expressway",
+      "type": "ring_expressway",
+      "connects": [
+        "city_paradise",
+        "city_mehrgan",
+        "city_dashtan",
+        "city_sarvestan",
+        "city_paradise"
+      ],
+      "distance_km": 286
+    },
+    {
+      "id": "route_02",
+      "name": "جادهٔ شمالی پردیس",
+      "en": "Paradise Northern Highway",
+      "type": "national_highway",
+      "connects": [
+        "city_paradise",
+        "city_nobahar",
+        "city_azarکوه"
+      ],
+      "distance_km": 214
+    },
+    {
+      "id": "route_03",
+      "name": "جادهٔ کوهستان",
+      "en": "Mountain Road",
+      "type": "scenic_highway",
+      "connects": [
+        "city_nobahar",
+        "city_kuhsar",
+        "city_azarکوه"
+      ],
+      "distance_km": 173
+    },
+    {
+      "id": "route_04",
+      "name": "بزرگراه غرب",
+      "en": "Western Expressway",
+      "type": "expressway",
+      "connects": [
+        "city_paradise",
+        "city_sepidrud",
+        "city_bandare_nilgun"
+      ],
+      "distance_km": 302
+    },
+    {
+      "id": "route_05",
+      "name": "جادهٔ ساحلی",
+      "en": "Coastal Highway",
+      "type": "coastal_highway",
+      "connects": [
+        "city_bandare_nilgun",
+        "city_barandash",
+        "city_sarvestan"
+      ],
+      "distance_km": 348
+    },
+    {
+      "id": "route_06",
+      "name": "جادهٔ دشت شرقی",
+      "en": "Eastern Plains Road",
+      "type": "national_highway",
+      "connects": [
+        "city_paradise",
+        "city_dashtan",
+        "city_sarvestan"
+      ],
+      "distance_km": 267
+    },
+    {
+      "id": "route_07",
+      "name": "جادهٔ رودخانه",
+      "en": "River Valley Road",
+      "type": "regional_highway",
+      "connects": [
+        "city_sepidrud",
+        "city_paradise",
+        "city_barandash"
+      ],
+      "distance_km": 319
+    },
+    {
+      "id": "route_08",
+      "name": "جادهٔ جنوبی بندر",
+      "en": "Southern Port Road",
+      "type": "regional_highway",
+      "connects": [
+        "city_bandare_nilgun",
+        "city_barandash"
+      ],
+      "distance_km": 126
+    },
+    {
+      "id": "route_09",
+      "name": "کمربندی بیرونی پردیس",
+      "en": "Paradise Outer Bypass",
+      "type": "ring_road",
+      "connects": [
+        "city_paradise",
+        "city_sepidrud",
+        "city_mehrgan",
+        "city_paradise"
+      ],
+      "distance_km": 221
+    },
+    {
+      "id": "route_10",
+      "name": "راه بازرگانی شرق به غرب",
+      "en": "East-West Trade Route",
+      "type": "freight_corridor",
+      "connects": [
+        "city_dashtan",
+        "city_mehrgan",
+        "city_paradise",
+        "city_sepidrud"
+      ],
+      "distance_km": 398
+    }
+  ],
+  "sea_routes": [
+    {
+      "id": "sea_01",
+      "name": "مسیر کشتیرانی شمالی",
+      "connects": [
+        "city_bandare_nilgun",
+        "island_01",
+        "island_06",
+        "island_10"
+      ],
+      "type": "commercial_shipping"
+    },
+    {
+      "id": "sea_02",
+      "name": "مسیر جزایر میانی",
+      "connects": [
+        "city_bandare_nilgun",
+        "island_11",
+        "island_15",
+        "island_20"
+      ],
+      "type": "ferry_and_supply"
+    },
+    {
+      "id": "sea_03",
+      "name": "مسیر مجمع‌الجزایر جنوبی",
+      "connects": [
+        "city_bandare_nilgun",
+        "island_21",
+        "island_25",
+        "island_30"
+      ],
+      "type": "ferry_and_tourism"
+    }
+  ],
+  "capital_city_plan": {
+    "city_id": "city_paradise",
+    "districts": [
+      {
+        "id": "paradise_district_01",
+        "name": "مرکز حکومتی",
+        "en": "Government Quarter"
+      },
+      {
+        "id": "paradise_district_02",
+        "name": "بازار کهن",
+        "en": "Old Bazaar"
+      },
+      {
+        "id": "paradise_district_03",
+        "name": "دانشگاه",
+        "en": "University District"
+      },
+      {
+        "id": "paradise_district_04",
+        "name": "باغ‌های شمالی",
+        "en": "Northern Gardens"
+      },
+      {
+        "id": "paradise_district_05",
+        "name": "ساحل رود",
+        "en": "Riverfront"
+      },
+      {
+        "id": "paradise_district_06",
+        "name": "شهرک صنعتی",
+        "en": "Industrial Quarter"
+      },
+      {
+        "id": "paradise_district_07",
+        "name": "بهارستان",
+        "en": "Baharestan"
+      },
+      {
+        "id": "paradise_district_08",
+        "name": "فرودگاه",
+        "en": "Airport District"
+      },
+      {
+        "id": "paradise_district_09",
+        "name": "شهر نو",
+        "en": "New Town"
+      },
+      {
+        "id": "paradise_district_10",
+        "name": "بندر خشک",
+        "en": "Inland Logistics Quarter"
+      },
+      {
+        "id": "paradise_district_11",
+        "name": "تپه‌های شرقی",
+        "en": "Eastern Hills"
+      },
+      {
+        "id": "paradise_district_12",
+        "name": "مسکونی جنوبی",
+        "en": "Southern Residential"
+      }
+    ],
+    "avenues": [
+      "بلوار استقلال",
+      "بلوار فردوسی",
+      "بلوار دانش",
+      "بلوار بهار",
+      "بلوار آزادی",
+      "بلوار فرهنگ",
+      "بلوار سپهر",
+      "بلوار پارک",
+      "بلوار کارآفرین",
+      "بلوار رودکی",
+      "بلوار اندیشه",
+      "بلوار آفتاب"
+    ],
+    "streets": [
+      "خیابان حافظ",
+      "خیابان سعدی",
+      "خیابان بهار",
+      "خیابان نسترن",
+      "خیابان یاس",
+      "خیابان ارغوان",
+      "خیابان لاله",
+      "خیابان سرو",
+      "خیابان سپیدار",
+      "خیابان نیلوفر",
+      "خیابان باران",
+      "خیابان آذر",
+      "خیابان مهر",
+      "خیابان فروردین",
+      "خیابان اردیبهشت",
+      "خیابان خرداد",
+      "خیابان شهریور",
+      "خیابان آبان"
+    ],
+    "squares": [
+      "میدان مرکزی",
+      "میدان آزادی",
+      "میدان فرهنگ",
+      "میدان دانش",
+      "میدان بهارستان",
+      "میدان سپهر",
+      "میدان رودکی",
+      "میدان کارگر",
+      "میدان آفتاب",
+      "میدان باغ‌ملی"
+    ],
+    "junctions": [
+      {
+        "id": "paradise_junction_01",
+        "name": "چهارراه مرکزی",
+        "road_a": "بلوار استقلال",
+        "road_b": "خیابان حافظ",
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_junction_02",
+        "name": "چهارراه دانشگاه",
+        "road_a": "بلوار دانش",
+        "road_b": "خیابان فردوسی",
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_junction_03",
+        "name": "چهارراه بهار",
+        "road_a": "بلوار بهار",
+        "road_b": "خیابان سعدی",
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_junction_04",
+        "name": "چهارراه فرهنگ",
+        "road_a": "بلوار فرهنگ",
+        "road_b": "خیابان نسترن",
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_junction_05",
+        "name": "چهارراه آزادی",
+        "road_a": "بلوار آزادی",
+        "road_b": "خیابان یاس",
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_junction_06",
+        "name": "تقاطع سپهر",
+        "road_a": "بلوار سپهر",
+        "road_b": "خیابان ارغوان",
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_junction_07",
+        "name": "تقاطع رودکی",
+        "road_a": "بلوار رودکی",
+        "road_b": "خیابان سرو",
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_junction_08",
+        "name": "چهارراه آفتاب",
+        "road_a": "بلوار آفتاب",
+        "road_b": "خیابان باران",
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_junction_09",
+        "name": "تقاطع پارک",
+        "road_a": "بلوار پارک",
+        "road_b": "خیابان لاله",
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_junction_10",
+        "name": "چهارراه مهر",
+        "road_a": "بلوار کارآفرین",
+        "road_b": "خیابان مهر",
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_junction_11",
+        "name": "تقاطع نیلوفر",
+        "road_a": "بلوار اندیشه",
+        "road_b": "خیابان نیلوفر",
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_junction_12",
+        "name": "چهارراه فروردین",
+        "road_a": "بلوار فردوسی",
+        "road_b": "خیابان فروردین",
+        "control": "signalized"
+      }
+    ]
+  },
+  "port_city_plan": {
+    "city_id": "city_bandare_nilgun",
+    "facilities": [
+      "بندر تجاری اصلی",
+      "اسکلهٔ مسافری",
+      "اسکلهٔ باربری",
+      "ترمینال کانتینری",
+      "بازار ماهی",
+      "گمرک",
+      "انبارهای سردخانه‌ای",
+      "کشتی‌سازی",
+      "ایستگاه گارد ساحلی"
+    ],
+    "districts": [
+      "بافت قدیمی بندر",
+      "منطقهٔ اسکله‌ها",
+      "بازار ساحلی",
+      "شهرک دریانوردان",
+      "منطقهٔ صنعتی ساحلی",
+      "تپه‌های فانوس"
+    ]
+  },
+  "mapping_rules": {
+    "all_places_have_stable_ids": true,
+    "all_roads_have_named_endpoints": true,
+    "junctions_are_explicit_nodes": true,
+    "street_addresses_require_numbered_segments": true,
+    "road_types": [
+      "expressway",
+      "national_highway",
+      "regional_highway",
+      "urban_arterial",
+      "collector",
+      "local_street",
+      "service_road"
+    ],
+    "future_extensions": [
+      "street_segments",
+      "junction_geometry",
+      "bridges",
+      "tunnels",
+      "railways",
+      "bus_routes",
+      "ferry_timetables",
+      "building_parcels"
+    ]
+  }
+}
