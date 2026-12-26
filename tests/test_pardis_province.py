@@ -20,7 +20,11 @@ def test_pardis_province_has_fifty_major_cities_and_expected_settlement_scale():
         "villages": 10500, "total_settlements": 16050, "geographic_zones": 5, "city_shards": 50,
     }
     assert len(province["city_shards"]) == 50
-    assert province["administrative_capital_city_id"] == "pardis_province_major_city_015"
+    assert province["administrative_capital_city_id"] == "city_paradise"
+    assert province["major_city_count_including_existing_capital"] == 51
+    armandezh = next(city for city in province["major_cities"] if city["id"] == "pardis_province_major_city_015")
+    assert armandezh["is_provincial_capital"] is False
+    assert len(province["city_shard_manifest"]) == 50
 
 
 def test_each_major_city_has_forty_satellite_cities_seventy_townships_and_210_villages():
@@ -86,6 +90,12 @@ def test_national_atlas_preserves_original_cities_and_registers_pardis_province(
         "city_bandare_nilgun", "city_kuhsar", "city_dashtan", "city_sarvestan", "city_barandash",
     }
     assert province["administrative_capital_city_id"] in {city["id"] for city in atlas["cities"]}
+    pardis_record = next(city for city in atlas["cities"] if city["id"] == "city_paradise")
+    assert pardis_record["province"] == "province_central"
+    pardis_province = next(item for item in atlas["provinces"] if item["id"] == "province_pardis")
+    assert pardis_province["administrative_capital_city_id"] == "city_paradise"
+    assert pardis_province["major_city_count_including_existing_capital"] == 51
+    assert len(pardis_province["cities"]) == 50
 
 
 def test_missing_or_corrupt_city_shard_is_rejected(tmp_path):
