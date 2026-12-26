@@ -4137,7 +4137,7 @@
         "historic_commercial"
       ],
       "preferred_district_numbers": [],
-      "one_per_district": false,
+      "one_per_district": true,
       "fixed_district_numbers": null,
       "explicit_names": null,
       "operating_profile": "daytime",
