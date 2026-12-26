@@ -617,6 +617,17 @@ def load_paradise_comprehensive_transport(repository_root: str | Path) -> dict[s
                 row for row in facilities_by_district[district_id]
                 if row.get("category") in categories
             ]
+            if not candidates:
+                candidates = [
+                    row for row in facilities_by_district[district_id]
+                    if row.get("category") in {
+                        "cultural_center", "public_park", "restaurant_and_food_court",
+                        "hotel", "shopping_mall", "tourist_information_center",
+                        "museum", "public_library"
+                    }
+                ]
+            if not candidates:
+                candidates = facilities_by_district[district_id]
             if candidates:
                 poi_ids.append(candidates[(number + offset) % len(candidates)]["id"])
         path_parts = []
