@@ -2189,5 +2189,26 @@
     "building_footprints": "not_yet_generated",
     "parcel_boundaries": "not_surveyed",
     "status": "planning_anchor_only"
+  },
+  "city_service_mapping": {
+    "municipal_office": "city_hall",
+    "secondary_school": "secondary_school",
+    "health_center": "community_health_center",
+    "fire_station": "fire_station",
+    "police_station": "police_station",
+    "public_market": "central_market",
+    "sports_center": "sports_complex",
+    "public_park": "public_park",
+    "intercity_bus_terminal": "bus_terminal"
+  },
+  "township_service_mapping": {
+    "township_administration": "township_admin",
+    "primary_school": "primary_school",
+    "health_clinic": "health_clinic",
+    "local_market": "neighborhood_market",
+    "community_center": "community_center",
+    "public_park": "local_park",
+    "fire_response_point": "fire_response_point",
+    "regional_bus_terminal": "bus_terminal"
   }
 }
