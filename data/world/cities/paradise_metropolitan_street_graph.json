@@ -348,8 +348,8 @@
     },
     {
       "id": "paradise_hub_15",
-      "name": "مرکز منطقهٔ شهرک دانشگاهی شمال‌غرب",
-      "name_en": "Northwest Academic City Mobility Hub",
+      "name": "مرکز منطقهٔ هستهٔ مدنی و تاریخی",
+      "name_en": "Central Civic and Historic Core Mobility Hub",
       "node_type": "municipal_district_hub",
       "district_id": "paradise_municipal_district_15",
       "side": "western_bank",
@@ -371,8 +371,8 @@
     },
     {
       "id": "paradise_hub_16",
-      "name": "مرکز منطقهٔ دروازهٔ فرودگاه غرب",
-      "name_en": "Western Airport Gateway Mobility Hub",
+      "name": "مرکز منطقهٔ بازار و مرکز مالی مرکزی",
+      "name_en": "Central Bazaar and Financial District Mobility Hub",
       "node_type": "municipal_district_hub",
       "district_id": "paradise_municipal_district_16",
       "side": "western_bank",
@@ -532,8 +532,8 @@
     },
     {
       "id": "paradise_hub_23",
-      "name": "مرکز منطقهٔ دهکدهٔ ورزشی غرب",
-      "name_en": "Western Sports Village Mobility Hub",
+      "name": "مرکز منطقهٔ شهرک دانشگاهی شمال‌غرب",
+      "name_en": "Northwest Academic City Mobility Hub",
       "node_type": "municipal_district_hub",
       "district_id": "paradise_municipal_district_23",
       "side": "western_bank",

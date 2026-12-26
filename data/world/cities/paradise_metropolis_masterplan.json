@@ -784,10 +784,10 @@
     },
     {
       "id": "paradise_municipal_district_15",
-      "name": "شهرک دانشگاهی شمال‌غرب",
-      "en": "Northwest Academic City",
+      "name": "هستهٔ مدنی و تاریخی",
+      "en": "Central Civic and Historic Core",
       "side": "western_bank",
-      "kind": "education",
+      "kind": "government_historic",
       "planning_band": "central",
       "grid": {
         "side_row": 3,
@@ -828,10 +828,10 @@
     },
     {
       "id": "paradise_municipal_district_16",
-      "name": "دروازهٔ فرودگاه غرب",
-      "en": "Western Airport Gateway",
+      "name": "بازار و مرکز مالی مرکزی",
+      "en": "Central Bazaar and Financial District",
       "side": "western_bank",
-      "kind": "airport",
+      "kind": "commercial_financial",
       "planning_band": "central",
       "grid": {
         "side_row": 3,
@@ -1136,10 +1136,10 @@
     },
     {
       "id": "paradise_municipal_district_23",
-      "name": "دهکدهٔ ورزشی غرب",
-      "en": "Western Sports Village",
+      "name": "شهرک دانشگاهی شمال‌غرب",
+      "en": "Northwest Academic City",
       "side": "western_bank",
-      "kind": "sports",
+      "kind": "education",
       "planning_band": "northern",
       "grid": {
         "side_row": 5,
@@ -2603,5 +2603,7 @@
     "detailed_core_graph_file": "data/world/cities/paradise_street_graph.json",
     "core_access_connectors": 2,
     "citywide_backbone_status": "connected_schematic_backbone"
-  }
+  },
+  "transit_network_file": "data/world/cities/paradise_transit_network.json",
+  "transit_network_status": "georeferenced_schematic_routes_with_accessibility_contract"
 }
