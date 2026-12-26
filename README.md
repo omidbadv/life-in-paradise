@@ -28,6 +28,7 @@ The repository is in its foundation and design phase. Paradise is now planned as
 - [Geographic atlas](docs/ATLAS.md)
 - [Paradise metropolitan master plan — 48 districts, two shores](data/world/cities/paradise_metropolis_masterplan.json)
 - [Paradise metropolitan street backbone — 48 hubs, six crossings](data/world/cities/paradise_metropolitan_street_graph.json)
+- [Paradise local streets and blocks — 11,040 blocks in 23 geographic shards](data/world/cities/paradise_metropolitan_local_streets.json)
 - [Paradise public transport network — georeferenced routes and stations](data/world/cities/paradise_transit_network.json)
 - [Paradise multimodal transport master plan](data/world/cities/paradise_transport_masterplan.json)
 - [Paradise street graph data — 50 urban districts](data/world/cities/paradise_street_graph.json)

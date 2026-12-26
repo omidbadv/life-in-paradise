@@ -2605,5 +2605,304 @@
     "citywide_backbone_status": "connected_schematic_backbone"
   },
   "transit_network_file": "data/world/cities/paradise_transit_network.json",
-  "transit_network_status": "georeferenced_schematic_routes_with_accessibility_contract"
+  "transit_network_status": "georeferenced_schematic_routes_with_accessibility_contract",
+  "local_street_network_file": "data/world/cities/paradise_metropolitan_local_streets.json",
+  "local_street_network_summary": {
+    "mapped_municipal_districts": 46,
+    "central_core_host_districts": 2,
+    "columns_per_district": 12,
+    "rows_per_district": 20,
+    "blocks_per_district": 240,
+    "local_block_count": 11040,
+    "local_junction_unique_count": 11402,
+    "local_road_segment_unique_count": 22440,
+    "local_street_registry_unique_count": 340,
+    "district_access_connectors": 46,
+    "existing_core_blocks": 192,
+    "combined_detailed_block_count": 11232,
+    "local_grid_area_km2": 1725.203219,
+    "central_core_area_km2": 57.6,
+    "host_district_residual_area_km2": 17.1964
+  },
+  "local_street_shards": [
+    {
+      "shard_id": "w_1_1",
+      "district_ids": [
+        "paradise_municipal_district_01",
+        "paradise_municipal_district_02"
+      ],
+      "path": "data/world/cities/paradise_local_streets/w_1_1.json",
+      "district_count": 2,
+      "block_count": 480,
+      "junction_count": 525,
+      "road_segment_count": 1004
+    },
+    {
+      "shard_id": "w_1_2",
+      "district_ids": [
+        "paradise_municipal_district_03",
+        "paradise_municipal_district_04"
+      ],
+      "path": "data/world/cities/paradise_local_streets/w_1_2.json",
+      "district_count": 2,
+      "block_count": 480,
+      "junction_count": 525,
+      "road_segment_count": 1004
+    },
+    {
+      "shard_id": "w_2_1",
+      "district_ids": [
+        "paradise_municipal_district_05",
+        "paradise_municipal_district_06"
+      ],
+      "path": "data/world/cities/paradise_local_streets/w_2_1.json",
+      "district_count": 2,
+      "block_count": 480,
+      "junction_count": 525,
+      "road_segment_count": 1004
+    },
+    {
+      "shard_id": "w_2_2",
+      "district_ids": [
+        "paradise_municipal_district_07",
+        "paradise_municipal_district_08"
+      ],
+      "path": "data/world/cities/paradise_local_streets/w_2_2.json",
+      "district_count": 2,
+      "block_count": 480,
+      "junction_count": 525,
+      "road_segment_count": 1004
+    },
+    {
+      "shard_id": "w_3_1",
+      "district_ids": [
+        "paradise_municipal_district_09",
+        "paradise_municipal_district_10"
+      ],
+      "path": "data/world/cities/paradise_local_streets/w_3_1.json",
+      "district_count": 2,
+      "block_count": 480,
+      "junction_count": 525,
+      "road_segment_count": 1004
+    },
+    {
+      "shard_id": "w_3_2",
+      "district_ids": [
+        "paradise_municipal_district_11",
+        "paradise_municipal_district_12"
+      ],
+      "path": "data/world/cities/paradise_local_streets/w_3_2.json",
+      "district_count": 2,
+      "block_count": 480,
+      "junction_count": 525,
+      "road_segment_count": 1004
+    },
+    {
+      "shard_id": "w_4_1",
+      "district_ids": [
+        "paradise_municipal_district_13",
+        "paradise_municipal_district_14"
+      ],
+      "path": "data/world/cities/paradise_local_streets/w_4_1.json",
+      "district_count": 2,
+      "block_count": 480,
+      "junction_count": 525,
+      "road_segment_count": 1004
+    },
+    {
+      "shard_id": "w_5_1",
+      "district_ids": [
+        "paradise_municipal_district_17",
+        "paradise_municipal_district_18"
+      ],
+      "path": "data/world/cities/paradise_local_streets/w_5_1.json",
+      "district_count": 2,
+      "block_count": 480,
+      "junction_count": 525,
+      "road_segment_count": 1004
+    },
+    {
+      "shard_id": "w_5_2",
+      "district_ids": [
+        "paradise_municipal_district_19",
+        "paradise_municipal_district_20"
+      ],
+      "path": "data/world/cities/paradise_local_streets/w_5_2.json",
+      "district_count": 2,
+      "block_count": 480,
+      "junction_count": 525,
+      "road_segment_count": 1004
+    },
+    {
+      "shard_id": "w_6_1",
+      "district_ids": [
+        "paradise_municipal_district_21",
+        "paradise_municipal_district_22"
+      ],
+      "path": "data/world/cities/paradise_local_streets/w_6_1.json",
+      "district_count": 2,
+      "block_count": 480,
+      "junction_count": 525,
+      "road_segment_count": 1004
+    },
+    {
+      "shard_id": "w_6_2",
+      "district_ids": [
+        "paradise_municipal_district_23",
+        "paradise_municipal_district_24"
+      ],
+      "path": "data/world/cities/paradise_local_streets/w_6_2.json",
+      "district_count": 2,
+      "block_count": 480,
+      "junction_count": 525,
+      "road_segment_count": 1004
+    },
+    {
+      "shard_id": "e_1_1",
+      "district_ids": [
+        "paradise_municipal_district_25",
+        "paradise_municipal_district_26"
+      ],
+      "path": "data/world/cities/paradise_local_streets/e_1_1.json",
+      "district_count": 2,
+      "block_count": 480,
+      "junction_count": 525,
+      "road_segment_count": 1004
+    },
+    {
+      "shard_id": "e_1_2",
+      "district_ids": [
+        "paradise_municipal_district_27",
+        "paradise_municipal_district_28"
+      ],
+      "path": "data/world/cities/paradise_local_streets/e_1_2.json",
+      "district_count": 2,
+      "block_count": 480,
+      "junction_count": 525,
+      "road_segment_count": 1004
+    },
+    {
+      "shard_id": "e_2_1",
+      "district_ids": [
+        "paradise_municipal_district_29",
+        "paradise_municipal_district_30"
+      ],
+      "path": "data/world/cities/paradise_local_streets/e_2_1.json",
+      "district_count": 2,
+      "block_count": 480,
+      "junction_count": 525,
+      "road_segment_count": 1004
+    },
+    {
+      "shard_id": "e_2_2",
+      "district_ids": [
+        "paradise_municipal_district_31",
+        "paradise_municipal_district_32"
+      ],
+      "path": "data/world/cities/paradise_local_streets/e_2_2.json",
+      "district_count": 2,
+      "block_count": 480,
+      "junction_count": 525,
+      "road_segment_count": 1004
+    },
+    {
+      "shard_id": "e_3_1",
+      "district_ids": [
+        "paradise_municipal_district_33",
+        "paradise_municipal_district_34"
+      ],
+      "path": "data/world/cities/paradise_local_streets/e_3_1.json",
+      "district_count": 2,
+      "block_count": 480,
+      "junction_count": 525,
+      "road_segment_count": 1004
+    },
+    {
+      "shard_id": "e_3_2",
+      "district_ids": [
+        "paradise_municipal_district_35",
+        "paradise_municipal_district_36"
+      ],
+      "path": "data/world/cities/paradise_local_streets/e_3_2.json",
+      "district_count": 2,
+      "block_count": 480,
+      "junction_count": 525,
+      "road_segment_count": 1004
+    },
+    {
+      "shard_id": "e_4_1",
+      "district_ids": [
+        "paradise_municipal_district_37",
+        "paradise_municipal_district_38"
+      ],
+      "path": "data/world/cities/paradise_local_streets/e_4_1.json",
+      "district_count": 2,
+      "block_count": 480,
+      "junction_count": 525,
+      "road_segment_count": 1004
+    },
+    {
+      "shard_id": "e_4_2",
+      "district_ids": [
+        "paradise_municipal_district_39",
+        "paradise_municipal_district_40"
+      ],
+      "path": "data/world/cities/paradise_local_streets/e_4_2.json",
+      "district_count": 2,
+      "block_count": 480,
+      "junction_count": 525,
+      "road_segment_count": 1004
+    },
+    {
+      "shard_id": "e_5_1",
+      "district_ids": [
+        "paradise_municipal_district_41",
+        "paradise_municipal_district_42"
+      ],
+      "path": "data/world/cities/paradise_local_streets/e_5_1.json",
+      "district_count": 2,
+      "block_count": 480,
+      "junction_count": 525,
+      "road_segment_count": 1004
+    },
+    {
+      "shard_id": "e_5_2",
+      "district_ids": [
+        "paradise_municipal_district_43",
+        "paradise_municipal_district_44"
+      ],
+      "path": "data/world/cities/paradise_local_streets/e_5_2.json",
+      "district_count": 2,
+      "block_count": 480,
+      "junction_count": 525,
+      "road_segment_count": 1004
+    },
+    {
+      "shard_id": "e_6_1",
+      "district_ids": [
+        "paradise_municipal_district_45",
+        "paradise_municipal_district_46"
+      ],
+      "path": "data/world/cities/paradise_local_streets/e_6_1.json",
+      "district_count": 2,
+      "block_count": 480,
+      "junction_count": 525,
+      "road_segment_count": 1004
+    },
+    {
+      "shard_id": "e_6_2",
+      "district_ids": [
+        "paradise_municipal_district_47",
+        "paradise_municipal_district_48"
+      ],
+      "path": "data/world/cities/paradise_local_streets/e_6_2.json",
+      "district_count": 2,
+      "block_count": 480,
+      "junction_count": 525,
+      "road_segment_count": 1004
+    }
+  ],
+  "block_count_total": 11232,
+  "citywide_mapping_status": "46 municipal districts have local block and street grids; two host districts retain the detailed central-core graph, with residual infill reserved.",
+  "local_street_network_status": "detailed_local_grid_for_46_of_48_municipal_districts"
 }
