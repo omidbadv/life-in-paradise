@@ -43,6 +43,7 @@ The repository is in its foundation and design phase. Paradise is now planned as
 - [Worldwide social venues and settlement rules](data/world/settlement_social_venues.json)
 - [Paradise capital facilities design](docs/PARADISE_CAPITAL_FACILITIES.md)
 - [Worldwide social venue design](docs/SETTLEMENT_SOCIAL_VENUES.md)
+- [Paradise comprehensive transport master plan — roads, rail, metro, tram, BRT, buses, minibuses and charging](docs/PARADISE_COMPREHENSIVE_TRANSPORT.md)
 - [Architecture](docs/ARCHITECTURE.md)
 - [Audio and accessibility](docs/AUDIO_ACCESSIBILITY.md)
 - [Development roadmap](docs/ROADMAP.md)
@@ -74,3 +75,6 @@ A world-wide social venue layer ensures coffeehouses, bars/pubs, casinos, mosque
 
 
 The capital facilities catalogue defines 16,939 additional facilities across 158 categories (17,939 named destinations including the preserved 1,000-place core). The national settlement hierarchy contains 16,870 settlements across five classes.
+
+
+Paradise's integrated transport plan preserves the 48 districts and all existing rail stations, while adding 300 city-bus routes, 8 regional commuter-rail corridors, 36 electric-bus services, 48 local minibus routes and named access points for every suburban settlement. See [Comprehensive Transport](docs/PARADISE_COMPREHENSIVE_TRANSPORT.md).
