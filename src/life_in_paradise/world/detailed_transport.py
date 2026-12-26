@@ -687,7 +687,7 @@ def load_paradise_detailed_transport(repository_root: str | Path) -> dict[str, A
             path["route_length_km"], route["station_count"]
         )
         high_capacity_lines.append({
-            **path, "station_ids": route["station_ids"],
+            "id": route["id"], **path, "station_ids": route["station_ids"],
             "corridor_edge_ids": list(route["edge_path"]),
             "schedule": schedule, "fleet": schedule["peak_fleet_total"],
         })
