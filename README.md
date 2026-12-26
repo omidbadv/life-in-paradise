@@ -1,63 +1,12 @@
 # Life in Paradise
 
-**A Fully Accessible, Audio-Driven Life Simulation**  
-*A Living World. An Endless Life.*
+A blind-accessible, audio-driven life simulation set in a large fictional country.
 
-Life in Paradise is an ambitious, independent life-and-world simulation built with Python. Its player experience is designed to be fully playable without sight: audio-first, keyboard-driven, and compatible with screen readers.
+## World map
 
-The world itself is not a world about blindness. People living inside it are sighted characters with ordinary, diverse lives. Accessibility belongs to the game's interface and presentation—not to the identity or limitations of the player's in-world character.
+- Existing Pardis capital city and metropolitan periphery.
+- Existing, independently designed Pardis Province.
+- National map layer with **500 independent provinces and 500 independent states**. These are separate, non-overlapping territorial systems; neither is inside the other.
+- Every state has at least 20 metropolitan cities. The ten original national metropolises are capitals of ten provinces.
 
-## Project principles
-
-- **A living simulation:** systems interact instead of behaving like disconnected mini-games.
-- **Audio as the primary interface:** meaningful sound, speech, spatial cues, and nonvisual feedback.
-- **Keyboard-first interaction:** every essential action must be available without a mouse.
-- **Screen-reader compatibility:** clear, predictable text output and accessible menus.
-- **A coherent fictional world:** geography, history, culture, institutions, economy, and everyday life.
-- **Bilingual foundation:** Persian and English are planned as supported game languages.
-- **Independent identity:** this project is separate from Puerto Bravo.
-
-## Current status
-
-The repository is in its foundation and design phase. Paradise is now planned as a fictional two-bank megacity: 1,800 km2 of built-up urban area, a 5,300 km2 metropolitan region, a 17 million population target, 48 municipal districts, and a multimodal transit master plan. The existing 57.6 km2 central core remains the first detailed street-graph area; the wider city is not yet fully mapped or routable.
-
-## Documentation
-
-- [Vision and design principles](docs/VISION.md)
-- [World bible](docs/WORLD_BIBLE.md)
-- [Geographic atlas](docs/ATLAS.md)
-- [Paradise metropolitan master plan — 48 districts, two shores](data/world/cities/paradise_metropolis_masterplan.json)
-- [Pardis Province — 50 major cities, 2,000 satellite cities, 3,500 townships and 10,500 villages](data/world/provinces/pardis_province.json)
-- [Pardis Province detailed master plan](docs/PARDIS_PROVINCE.md)
-- [Pardis Province settlement catalogue — 50 independent city shards](data/world/provinces/pardis/)
-- [Paradise metropolitan periphery — 60 satellite cities, 100 townships and 600 villages](data/world/cities/paradise_metropolitan_periphery.json)
-- [Paradise periphery regional roads and transit network — 776 nodes, 828 road edges, 216 planned services](data/world/cities/paradise_periphery_network.json)
-- [Detailed Paradise periphery design](docs/PARADISE_PERIPHERY.md)
-- [Paradise metropolitan street backbone — 48 hubs, six crossings](data/world/cities/paradise_metropolitan_street_graph.json)
-- [Paradise local streets and blocks — 11,040 blocks in 23 geographic shards](data/world/cities/paradise_metropolitan_local_streets.json)
-- [Paradise public transport network — georeferenced routes and stations](data/world/cities/paradise_transit_network.json)
-- [Paradise multimodal transport master plan](data/world/cities/paradise_transport_masterplan.json)
-- [Paradise street graph data — 50 urban districts](data/world/cities/paradise_street_graph.json)
-- [Paradise destinations — 1,000 named places](data/world/cities/paradise_places.json)
-- [Architecture](docs/ARCHITECTURE.md)
-- [Audio and accessibility](docs/AUDIO_ACCESSIBILITY.md)
-- [Development roadmap](docs/ROADMAP.md)
-
-## Development
-
-The project targets modern Python 3.11+ initially. Runtime dependencies will be kept minimal; optional audio backends will be isolated behind interfaces so the simulation can be tested without audio hardware.
-
-No claim of production readiness is made at this stage. The architecture and content will evolve through small, testable milestones.
-
-## Languages
-
-- Persian (fa)
-- English (en)
-
-## License
-
-No license has been selected yet. Until a license is added, all rights are reserved by the repository owner.
-
-The Python world package provides a sharded local-street loader and a unified metropolitan street graph with mode-aware shortest-path routing. See `src/life_in_paradise/world/`.
-
-The multimodal network loader connects all 722 rail/BRT stations and 20 ferry piers to the walkable street graph, adds transfers between nearby stations, and models metro, tram, BRT, commuter rail, and vapur service edges.
+See [the independent 500-province and 500-state map](docs/NATIONAL_ADMIN_MAP_500.md).
