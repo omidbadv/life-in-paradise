@@ -16,428 +16,1156 @@
       "width": 9.6,
       "height": 6
     },
-    "projection": "fictional_local_cartesian"
+    "projection": "fictional_local_cartesian",
+    "district_grid": {
+      "columns": 10,
+      "rows": 5,
+      "district_width_km": 0.96,
+      "district_height_km": 1.2
+    }
   },
-  "design_note": "This is a fictional, deliberately regularized planning grid for a playable city, not a surveyed real-world street map. Coordinates and road topology are explicit and internally connected. Future districts can extend the graph without renumbering existing IDs.",
+  "design_note": "The 9.6 km by 6 km mapped urban core is divided into 50 named districts arranged as a 10 by 5 planning grid. The wider metropolitan municipality remains larger; this street graph is the first mapped core, not the full 1,850 km2 metropolitan territory. District boundaries are planning geometry and can later become irregular.",
   "districts": [
     {
       "id": "paradise_district_01",
-      "name": "مرکز حکومتی",
-      "en": "Government Quarter",
-      "kind": "civic",
+      "name": "هستهٔ حکومتی",
+      "en": "Civic Government Core",
+      "kind": "government_civic",
+      "grid": {
+        "column": 0,
+        "row": 0
+      },
+      "bounds_km": {
+        "min_x": 0,
+        "max_x": 0.96,
+        "min_y": 0,
+        "max_y": 1.2
+      },
+      "area_km2": 1.152,
+      "block_ids": [
+        "paradise_block_08_01",
+        "paradise_block_08_02",
+        "paradise_block_08_05",
+        "paradise_block_08_06"
+      ]
+    },
+    {
+      "id": "paradise_district_02",
+      "name": "ارگ و بافت تاریخی",
+      "en": "Citadel and Historic Quarter",
+      "kind": "historic",
+      "grid": {
+        "column": 1,
+        "row": 0
+      },
+      "bounds_km": {
+        "min_x": 0.96,
+        "max_x": 1.92,
+        "min_y": 0,
+        "max_y": 1.2
+      },
+      "area_km2": 1.152,
+      "block_ids": [
+        "paradise_block_08_03",
+        "paradise_block_08_07"
+      ]
+    },
+    {
+      "id": "paradise_district_03",
+      "name": "بازار بزرگ",
+      "en": "Grand Bazaar District",
+      "kind": "commercial",
+      "grid": {
+        "column": 2,
+        "row": 0
+      },
+      "bounds_km": {
+        "min_x": 1.92,
+        "max_x": 2.88,
+        "min_y": 0,
+        "max_y": 1.2
+      },
+      "area_km2": 1.152,
+      "block_ids": [
+        "paradise_block_08_04",
+        "paradise_block_08_08",
+        "paradise_block_12_01",
+        "paradise_block_12_05"
+      ]
+    },
+    {
+      "id": "paradise_district_04",
+      "name": "بازارچه‌های سنتی",
+      "en": "Traditional Markets Quarter",
+      "kind": "commercial",
+      "grid": {
+        "column": 3,
+        "row": 0
+      },
+      "bounds_km": {
+        "min_x": 2.88,
+        "max_x": 3.84,
+        "min_y": 0,
+        "max_y": 1.2
+      },
+      "area_km2": 1.152,
+      "block_ids": [
+        "paradise_block_12_02",
+        "paradise_block_12_06"
+      ]
+    },
+    {
+      "id": "paradise_district_05",
+      "name": "مرکز مالی و بورس",
+      "en": "Financial and Exchange District",
+      "kind": "financial",
+      "grid": {
+        "column": 4,
+        "row": 0
+      },
+      "bounds_km": {
+        "min_x": 3.84,
+        "max_x": 4.8,
+        "min_y": 0,
+        "max_y": 1.2
+      },
+      "area_km2": 1.152,
+      "block_ids": [
+        "paradise_block_12_03",
+        "paradise_block_12_04",
+        "paradise_block_12_07",
+        "paradise_block_12_08"
+      ]
+    },
+    {
+      "id": "paradise_district_06",
+      "name": "محور سفارتخانه‌ها",
+      "en": "Embassy Row",
+      "kind": "diplomatic",
+      "grid": {
+        "column": 5,
+        "row": 0
+      },
+      "bounds_km": {
+        "min_x": 4.8,
+        "max_x": 5.76,
+        "min_y": 0,
+        "max_y": 1.2
+      },
+      "area_km2": 1.152,
+      "block_ids": [
+        "paradise_block_10_01",
+        "paradise_block_10_02",
+        "paradise_block_10_05",
+        "paradise_block_10_06"
+      ]
+    },
+    {
+      "id": "paradise_district_07",
+      "name": "دادگستری و حقوق",
+      "en": "Justice and Legal Quarter",
+      "kind": "justice",
+      "grid": {
+        "column": 6,
+        "row": 0
+      },
+      "bounds_km": {
+        "min_x": 5.76,
+        "max_x": 6.72,
+        "min_y": 0,
+        "max_y": 1.2
+      },
+      "area_km2": 1.152,
+      "block_ids": [
+        "paradise_block_10_03",
+        "paradise_block_10_07"
+      ]
+    },
+    {
+      "id": "paradise_district_08",
+      "name": "دانشگاه مرکزی",
+      "en": "Central University District",
+      "kind": "education",
+      "grid": {
+        "column": 7,
+        "row": 0
+      },
+      "bounds_km": {
+        "min_x": 6.72,
+        "max_x": 7.68,
+        "min_y": 0,
+        "max_y": 1.2
+      },
+      "area_km2": 1.152,
+      "block_ids": [
+        "paradise_block_10_04",
+        "paradise_block_10_08",
+        "paradise_block_06_01",
+        "paradise_block_06_05"
+      ]
+    },
+    {
+      "id": "paradise_district_09",
+      "name": "شهرک دانشگاهی شمال",
+      "en": "Northern Academic Campus",
+      "kind": "education",
+      "grid": {
+        "column": 8,
+        "row": 0
+      },
+      "bounds_km": {
+        "min_x": 7.68,
+        "max_x": 8.64,
+        "min_y": 0,
+        "max_y": 1.2
+      },
+      "area_km2": 1.152,
+      "block_ids": [
+        "paradise_block_06_02",
+        "paradise_block_06_06"
+      ]
+    },
+    {
+      "id": "paradise_district_10",
+      "name": "پارک فناوری",
+      "en": "Technology Park",
+      "kind": "technology",
+      "grid": {
+        "column": 9,
+        "row": 0
+      },
+      "bounds_km": {
+        "min_x": 8.64,
+        "max_x": 9.6,
+        "min_y": 0,
+        "max_y": 1.2
+      },
+      "area_km2": 1.152,
+      "block_ids": [
+        "paradise_block_06_03",
+        "paradise_block_06_04",
+        "paradise_block_06_07",
+        "paradise_block_06_08"
+      ]
+    },
+    {
+      "id": "paradise_district_11",
+      "name": "پژوهشگاه‌ها",
+      "en": "Research Institutes Quarter",
+      "kind": "research",
+      "grid": {
+        "column": 0,
+        "row": 1
+      },
+      "bounds_km": {
+        "min_x": 0,
+        "max_x": 0.96,
+        "min_y": 1.2,
+        "max_y": 2.4
+      },
+      "area_km2": 1.152,
+      "block_ids": [
+        "paradise_block_08_09",
+        "paradise_block_08_10",
+        "paradise_block_08_13",
+        "paradise_block_08_14",
+        "paradise_block_05_01",
+        "paradise_block_05_02"
+      ]
+    },
+    {
+      "id": "paradise_district_12",
+      "name": "بیمارستان‌های مرکزی",
+      "en": "Central Medical District",
+      "kind": "healthcare",
+      "grid": {
+        "column": 1,
+        "row": 1
+      },
+      "bounds_km": {
+        "min_x": 0.96,
+        "max_x": 1.92,
+        "min_y": 1.2,
+        "max_y": 2.4
+      },
+      "area_km2": 1.152,
+      "block_ids": [
+        "paradise_block_08_11",
+        "paradise_block_08_15",
+        "paradise_block_05_03"
+      ]
+    },
+    {
+      "id": "paradise_district_13",
+      "name": "درمان و سلامت شرق",
+      "en": "Eastern Health Quarter",
+      "kind": "healthcare",
+      "grid": {
+        "column": 2,
+        "row": 1
+      },
+      "bounds_km": {
+        "min_x": 1.92,
+        "max_x": 2.88,
+        "min_y": 1.2,
+        "max_y": 2.4
+      },
+      "area_km2": 1.152,
+      "block_ids": [
+        "paradise_block_08_12",
+        "paradise_block_08_16",
+        "paradise_block_12_09",
+        "paradise_block_12_13",
+        "paradise_block_05_04",
+        "paradise_block_02_01"
+      ]
+    },
+    {
+      "id": "paradise_district_14",
+      "name": "باغ‌های شمالی",
+      "en": "Northern Gardens",
+      "kind": "green_residential",
+      "grid": {
+        "column": 3,
+        "row": 1
+      },
+      "bounds_km": {
+        "min_x": 2.88,
+        "max_x": 3.84,
+        "min_y": 1.2,
+        "max_y": 2.4
+      },
+      "area_km2": 1.152,
+      "block_ids": [
+        "paradise_block_12_10",
+        "paradise_block_12_14",
+        "paradise_block_02_02"
+      ]
+    },
+    {
+      "id": "paradise_district_15",
+      "name": "باغستان",
+      "en": "Orchard Quarter",
+      "kind": "green_residential",
+      "grid": {
+        "column": 4,
+        "row": 1
+      },
+      "bounds_km": {
+        "min_x": 3.84,
+        "max_x": 4.8,
+        "min_y": 1.2,
+        "max_y": 2.4
+      },
+      "area_km2": 1.152,
+      "block_ids": [
+        "paradise_block_12_11",
+        "paradise_block_12_12",
+        "paradise_block_12_15",
+        "paradise_block_12_16",
+        "paradise_block_02_03",
+        "paradise_block_02_04"
+      ]
+    },
+    {
+      "id": "paradise_district_16",
+      "name": "محلهٔ خانه‌باغ‌ها",
+      "en": "Garden Homes Quarter",
+      "kind": "residential",
+      "grid": {
+        "column": 5,
+        "row": 1
+      },
+      "bounds_km": {
+        "min_x": 4.8,
+        "max_x": 5.76,
+        "min_y": 1.2,
+        "max_y": 2.4
+      },
+      "area_km2": 1.152,
+      "block_ids": [
+        "paradise_block_10_09",
+        "paradise_block_10_10",
+        "paradise_block_10_13",
+        "paradise_block_10_14",
+        "paradise_block_07_01",
+        "paradise_block_07_02"
+      ]
+    },
+    {
+      "id": "paradise_district_17",
+      "name": "ساحل رود",
+      "en": "Riverfront",
+      "kind": "riverfront",
+      "grid": {
+        "column": 6,
+        "row": 1
+      },
+      "bounds_km": {
+        "min_x": 5.76,
+        "max_x": 6.72,
+        "min_y": 1.2,
+        "max_y": 2.4
+      },
+      "area_km2": 1.152,
+      "block_ids": [
+        "paradise_block_10_11",
+        "paradise_block_10_15",
+        "paradise_block_07_03"
+      ]
+    },
+    {
+      "id": "paradise_district_18",
+      "name": "پارک‌های رودکنار",
+      "en": "Riverside Parks",
+      "kind": "recreation",
+      "grid": {
+        "column": 7,
+        "row": 1
+      },
+      "bounds_km": {
+        "min_x": 6.72,
+        "max_x": 7.68,
+        "min_y": 1.2,
+        "max_y": 2.4
+      },
+      "area_km2": 1.152,
+      "block_ids": [
+        "paradise_block_10_12",
+        "paradise_block_10_16",
+        "paradise_block_06_09",
+        "paradise_block_06_13",
+        "paradise_block_07_04",
+        "paradise_block_11_01"
+      ]
+    },
+    {
+      "id": "paradise_district_19",
+      "name": "اسکلهٔ شهری",
+      "en": "Urban Marina Quarter",
+      "kind": "transport",
+      "grid": {
+        "column": 8,
+        "row": 1
+      },
+      "bounds_km": {
+        "min_x": 7.68,
+        "max_x": 8.64,
+        "min_y": 1.2,
+        "max_y": 2.4
+      },
+      "area_km2": 1.152,
+      "block_ids": [
+        "paradise_block_06_10",
+        "paradise_block_06_14",
+        "paradise_block_11_02"
+      ]
+    },
+    {
+      "id": "paradise_district_20",
+      "name": "فرهنگ و هنر",
+      "en": "Arts and Culture Quarter",
+      "kind": "culture",
+      "grid": {
+        "column": 9,
+        "row": 1
+      },
+      "bounds_km": {
+        "min_x": 8.64,
+        "max_x": 9.6,
+        "min_y": 1.2,
+        "max_y": 2.4
+      },
+      "area_km2": 1.152,
+      "block_ids": [
+        "paradise_block_06_11",
+        "paradise_block_06_12",
+        "paradise_block_06_15",
+        "paradise_block_06_16",
+        "paradise_block_11_03",
+        "paradise_block_11_04"
+      ]
+    },
+    {
+      "id": "paradise_district_21",
+      "name": "موزه‌ها و میراث",
+      "en": "Museums and Heritage Quarter",
+      "kind": "culture",
+      "grid": {
+        "column": 0,
+        "row": 2
+      },
+      "bounds_km": {
+        "min_x": 0,
+        "max_x": 0.96,
+        "min_y": 2.4,
+        "max_y": 3.6
+      },
+      "area_km2": 1.152,
+      "block_ids": [
+        "paradise_block_05_05",
+        "paradise_block_05_06",
+        "paradise_block_05_09",
+        "paradise_block_05_10"
+      ]
+    },
+    {
+      "id": "paradise_district_22",
+      "name": "تئاتر و موسیقی",
+      "en": "Theatre and Music Quarter",
+      "kind": "culture",
       "grid": {
         "column": 1,
         "row": 2
       },
       "bounds_km": {
-        "min_x": 2.4,
-        "max_x": 4.8,
-        "min_y": 4,
-        "max_y": 6
+        "min_x": 0.96,
+        "max_x": 1.92,
+        "min_y": 2.4,
+        "max_y": 3.6
       },
-      "area_km2": 4.8,
+      "area_km2": 1.152,
       "block_ids": [
+        "paradise_block_05_07",
+        "paradise_block_05_11"
+      ]
+    },
+    {
+      "id": "paradise_district_23",
+      "name": "ورزشگاه‌ها",
+      "en": "Stadiums and Sports Quarter",
+      "kind": "sports",
+      "grid": {
+        "column": 2,
+        "row": 2
+      },
+      "bounds_km": {
+        "min_x": 1.92,
+        "max_x": 2.88,
+        "min_y": 2.4,
+        "max_y": 3.6
+      },
+      "area_km2": 1.152,
+      "block_ids": [
+        "paradise_block_05_08",
+        "paradise_block_05_12",
+        "paradise_block_02_05",
+        "paradise_block_02_09"
+      ]
+    },
+    {
+      "id": "paradise_district_24",
+      "name": "دهکدهٔ المپیک",
+      "en": "Olympic Village",
+      "kind": "sports",
+      "grid": {
+        "column": 3,
+        "row": 2
+      },
+      "bounds_km": {
+        "min_x": 2.88,
+        "max_x": 3.84,
+        "min_y": 2.4,
+        "max_y": 3.6
+      },
+      "area_km2": 1.152,
+      "block_ids": [
+        "paradise_block_02_06",
+        "paradise_block_02_10"
+      ]
+    },
+    {
+      "id": "paradise_district_25",
+      "name": "شهرک صنعتی غرب",
+      "en": "Western Industrial Quarter",
+      "kind": "industrial",
+      "grid": {
+        "column": 4,
+        "row": 2
+      },
+      "bounds_km": {
+        "min_x": 3.84,
+        "max_x": 4.8,
+        "min_y": 2.4,
+        "max_y": 3.6
+      },
+      "area_km2": 1.152,
+      "block_ids": [
+        "paradise_block_02_07",
+        "paradise_block_02_08",
+        "paradise_block_02_11",
+        "paradise_block_02_12"
+      ]
+    },
+    {
+      "id": "paradise_district_26",
+      "name": "صنایع سنگین",
+      "en": "Heavy Industry Quarter",
+      "kind": "industrial",
+      "grid": {
+        "column": 5,
+        "row": 2
+      },
+      "bounds_km": {
+        "min_x": 4.8,
+        "max_x": 5.76,
+        "min_y": 2.4,
+        "max_y": 3.6
+      },
+      "area_km2": 1.152,
+      "block_ids": [
+        "paradise_block_07_05",
+        "paradise_block_07_06",
+        "paradise_block_07_09",
+        "paradise_block_07_10"
+      ]
+    },
+    {
+      "id": "paradise_district_27",
+      "name": "صنایع سبک و کارگاهی",
+      "en": "Light Industry and Workshops",
+      "kind": "industrial",
+      "grid": {
+        "column": 6,
+        "row": 2
+      },
+      "bounds_km": {
+        "min_x": 5.76,
+        "max_x": 6.72,
+        "min_y": 2.4,
+        "max_y": 3.6
+      },
+      "area_km2": 1.152,
+      "block_ids": [
+        "paradise_block_07_07",
+        "paradise_block_07_11"
+      ]
+    },
+    {
+      "id": "paradise_district_28",
+      "name": "انبارها و پخش کالا",
+      "en": "Warehousing and Distribution",
+      "kind": "logistics",
+      "grid": {
+        "column": 7,
+        "row": 2
+      },
+      "bounds_km": {
+        "min_x": 6.72,
+        "max_x": 7.68,
+        "min_y": 2.4,
+        "max_y": 3.6
+      },
+      "area_km2": 1.152,
+      "block_ids": [
+        "paradise_block_07_08",
+        "paradise_block_07_12",
+        "paradise_block_11_05",
+        "paradise_block_11_09"
+      ]
+    },
+    {
+      "id": "paradise_district_29",
+      "name": "پایانهٔ بار ریلی",
+      "en": "Rail Freight Terminal District",
+      "kind": "logistics",
+      "grid": {
+        "column": 8,
+        "row": 2
+      },
+      "bounds_km": {
+        "min_x": 7.68,
+        "max_x": 8.64,
+        "min_y": 2.4,
+        "max_y": 3.6
+      },
+      "area_km2": 1.152,
+      "block_ids": [
+        "paradise_block_11_06",
+        "paradise_block_11_10"
+      ]
+    },
+    {
+      "id": "paradise_district_30",
+      "name": "فرودگاه و هوانوردی",
+      "en": "Airport and Aviation Quarter",
+      "kind": "airport",
+      "grid": {
+        "column": 9,
+        "row": 2
+      },
+      "bounds_km": {
+        "min_x": 8.64,
+        "max_x": 9.6,
+        "min_y": 2.4,
+        "max_y": 3.6
+      },
+      "area_km2": 1.152,
+      "block_ids": [
+        "paradise_block_11_07",
+        "paradise_block_11_08",
+        "paradise_block_11_11",
+        "paradise_block_11_12"
+      ]
+    },
+    {
+      "id": "paradise_district_31",
+      "name": "شهرک لجستیک هوایی",
+      "en": "Air Logistics Park",
+      "kind": "logistics",
+      "grid": {
+        "column": 0,
+        "row": 3
+      },
+      "bounds_km": {
+        "min_x": 0,
+        "max_x": 0.96,
+        "min_y": 3.6,
+        "max_y": 4.8
+      },
+      "area_km2": 1.152,
+      "block_ids": [
+        "paradise_block_05_13",
+        "paradise_block_05_14",
+        "paradise_block_04_01",
+        "paradise_block_04_02",
+        "paradise_block_04_05",
+        "paradise_block_04_06"
+      ]
+    },
+    {
+      "id": "paradise_district_32",
+      "name": "ایستگاه مرکزی راه‌آهن",
+      "en": "Central Railway Quarter",
+      "kind": "railway",
+      "grid": {
+        "column": 1,
+        "row": 3
+      },
+      "bounds_km": {
+        "min_x": 0.96,
+        "max_x": 1.92,
+        "min_y": 3.6,
+        "max_y": 4.8
+      },
+      "area_km2": 1.152,
+      "block_ids": [
+        "paradise_block_05_15",
+        "paradise_block_04_03",
+        "paradise_block_04_07"
+      ]
+    },
+    {
+      "id": "paradise_district_33",
+      "name": "پایانهٔ اتوبوسرانی",
+      "en": "Intercity Bus Terminal Quarter",
+      "kind": "transport",
+      "grid": {
+        "column": 2,
+        "row": 3
+      },
+      "bounds_km": {
+        "min_x": 1.92,
+        "max_x": 2.88,
+        "min_y": 3.6,
+        "max_y": 4.8
+      },
+      "area_km2": 1.152,
+      "block_ids": [
+        "paradise_block_05_16",
+        "paradise_block_02_13",
+        "paradise_block_04_04",
+        "paradise_block_04_08",
         "paradise_block_01_01",
+        "paradise_block_01_05"
+      ]
+    },
+    {
+      "id": "paradise_district_34",
+      "name": "مترو و حمل‌ونقل",
+      "en": "Metro and Transit Quarter",
+      "kind": "transport",
+      "grid": {
+        "column": 3,
+        "row": 3
+      },
+      "bounds_km": {
+        "min_x": 2.88,
+        "max_x": 3.84,
+        "min_y": 3.6,
+        "max_y": 4.8
+      },
+      "area_km2": 1.152,
+      "block_ids": [
+        "paradise_block_02_14",
         "paradise_block_01_02",
+        "paradise_block_01_06"
+      ]
+    },
+    {
+      "id": "paradise_district_35",
+      "name": "شهر نو شمالی",
+      "en": "Northern New Town",
+      "kind": "residential",
+      "grid": {
+        "column": 4,
+        "row": 3
+      },
+      "bounds_km": {
+        "min_x": 3.84,
+        "max_x": 4.8,
+        "min_y": 3.6,
+        "max_y": 4.8
+      },
+      "area_km2": 1.152,
+      "block_ids": [
+        "paradise_block_02_15",
+        "paradise_block_02_16",
         "paradise_block_01_03",
         "paradise_block_01_04",
-        "paradise_block_01_05",
-        "paradise_block_01_06",
         "paradise_block_01_07",
-        "paradise_block_01_08",
+        "paradise_block_01_08"
+      ]
+    },
+    {
+      "id": "paradise_district_36",
+      "name": "شهر نو جنوبی",
+      "en": "Southern New Town",
+      "kind": "residential",
+      "grid": {
+        "column": 5,
+        "row": 3
+      },
+      "bounds_km": {
+        "min_x": 4.8,
+        "max_x": 5.76,
+        "min_y": 3.6,
+        "max_y": 4.8
+      },
+      "area_km2": 1.152,
+      "block_ids": [
+        "paradise_block_07_13",
+        "paradise_block_07_14",
+        "paradise_block_03_01",
+        "paradise_block_03_02",
+        "paradise_block_03_05",
+        "paradise_block_03_06"
+      ]
+    },
+    {
+      "id": "paradise_district_37",
+      "name": "بهارستان",
+      "en": "Baharestan",
+      "kind": "mixed_residential",
+      "grid": {
+        "column": 6,
+        "row": 3
+      },
+      "bounds_km": {
+        "min_x": 5.76,
+        "max_x": 6.72,
+        "min_y": 3.6,
+        "max_y": 4.8
+      },
+      "area_km2": 1.152,
+      "block_ids": [
+        "paradise_block_07_15",
+        "paradise_block_03_03",
+        "paradise_block_03_07"
+      ]
+    },
+    {
+      "id": "paradise_district_38",
+      "name": "محلهٔ خانواده",
+      "en": "Family Residential Quarter",
+      "kind": "residential",
+      "grid": {
+        "column": 7,
+        "row": 3
+      },
+      "bounds_km": {
+        "min_x": 6.72,
+        "max_x": 7.68,
+        "min_y": 3.6,
+        "max_y": 4.8
+      },
+      "area_km2": 1.152,
+      "block_ids": [
+        "paradise_block_07_16",
+        "paradise_block_11_13",
+        "paradise_block_03_04",
+        "paradise_block_03_08",
+        "paradise_block_09_01",
+        "paradise_block_09_05"
+      ]
+    },
+    {
+      "id": "paradise_district_39",
+      "name": "محلهٔ فرهنگیان",
+      "en": "Educators Residential Quarter",
+      "kind": "residential",
+      "grid": {
+        "column": 8,
+        "row": 3
+      },
+      "bounds_km": {
+        "min_x": 7.68,
+        "max_x": 8.64,
+        "min_y": 3.6,
+        "max_y": 4.8
+      },
+      "area_km2": 1.152,
+      "block_ids": [
+        "paradise_block_11_14",
+        "paradise_block_09_02",
+        "paradise_block_09_06"
+      ]
+    },
+    {
+      "id": "paradise_district_40",
+      "name": "محلهٔ کارمندان",
+      "en": "Civic Employees Quarter",
+      "kind": "residential",
+      "grid": {
+        "column": 9,
+        "row": 3
+      },
+      "bounds_km": {
+        "min_x": 8.64,
+        "max_x": 9.6,
+        "min_y": 3.6,
+        "max_y": 4.8
+      },
+      "area_km2": 1.152,
+      "block_ids": [
+        "paradise_block_11_15",
+        "paradise_block_11_16",
+        "paradise_block_09_03",
+        "paradise_block_09_04",
+        "paradise_block_09_07",
+        "paradise_block_09_08"
+      ]
+    },
+    {
+      "id": "paradise_district_41",
+      "name": "تپه‌های شرقی",
+      "en": "Eastern Hills",
+      "kind": "low_density_residential",
+      "grid": {
+        "column": 0,
+        "row": 4
+      },
+      "bounds_km": {
+        "min_x": 0,
+        "max_x": 0.96,
+        "min_y": 4.8,
+        "max_y": 6
+      },
+      "area_km2": 1.152,
+      "block_ids": [
+        "paradise_block_04_09",
+        "paradise_block_04_10",
+        "paradise_block_04_13",
+        "paradise_block_04_14"
+      ]
+    },
+    {
+      "id": "paradise_district_42",
+      "name": "باغ‌ویلاهای شرقی",
+      "en": "Eastern Garden Villas",
+      "kind": "low_density_residential",
+      "grid": {
+        "column": 1,
+        "row": 4
+      },
+      "bounds_km": {
+        "min_x": 0.96,
+        "max_x": 1.92,
+        "min_y": 4.8,
+        "max_y": 6
+      },
+      "area_km2": 1.152,
+      "block_ids": [
+        "paradise_block_04_11",
+        "paradise_block_04_15"
+      ]
+    },
+    {
+      "id": "paradise_district_43",
+      "name": "دهکدهٔ گردشگری",
+      "en": "Tourism Village Quarter",
+      "kind": "tourism",
+      "grid": {
+        "column": 2,
+        "row": 4
+      },
+      "bounds_km": {
+        "min_x": 1.92,
+        "max_x": 2.88,
+        "min_y": 4.8,
+        "max_y": 6
+      },
+      "area_km2": 1.152,
+      "block_ids": [
+        "paradise_block_04_12",
+        "paradise_block_04_16",
         "paradise_block_01_09",
+        "paradise_block_01_13"
+      ]
+    },
+    {
+      "id": "paradise_district_44",
+      "name": "هتل‌ها و مهمان‌پذیرها",
+      "en": "Hotels and Hospitality Quarter",
+      "kind": "hospitality",
+      "grid": {
+        "column": 3,
+        "row": 4
+      },
+      "bounds_km": {
+        "min_x": 2.88,
+        "max_x": 3.84,
+        "min_y": 4.8,
+        "max_y": 6
+      },
+      "area_km2": 1.152,
+      "block_ids": [
         "paradise_block_01_10",
+        "paradise_block_01_14"
+      ]
+    },
+    {
+      "id": "paradise_district_45",
+      "name": "نمایشگاه بین‌المللی",
+      "en": "International Exhibition Quarter",
+      "kind": "events",
+      "grid": {
+        "column": 4,
+        "row": 4
+      },
+      "bounds_km": {
+        "min_x": 3.84,
+        "max_x": 4.8,
+        "min_y": 4.8,
+        "max_y": 6
+      },
+      "area_km2": 1.152,
+      "block_ids": [
         "paradise_block_01_11",
         "paradise_block_01_12",
-        "paradise_block_01_13",
-        "paradise_block_01_14",
         "paradise_block_01_15",
         "paradise_block_01_16"
       ]
     },
     {
-      "id": "paradise_district_02",
-      "name": "بازار کهن",
-      "en": "Old Bazaar",
-      "kind": "historic_commercial",
+      "id": "paradise_district_46",
+      "name": "مرکز همایش‌ها",
+      "en": "Convention Center Quarter",
+      "kind": "events",
       "grid": {
-        "column": 1,
-        "row": 1
-      },
-      "bounds_km": {
-        "min_x": 2.4,
-        "max_x": 4.8,
-        "min_y": 2,
-        "max_y": 4
-      },
-      "area_km2": 4.8,
-      "block_ids": [
-        "paradise_block_02_01",
-        "paradise_block_02_02",
-        "paradise_block_02_03",
-        "paradise_block_02_04",
-        "paradise_block_02_05",
-        "paradise_block_02_06",
-        "paradise_block_02_07",
-        "paradise_block_02_08",
-        "paradise_block_02_09",
-        "paradise_block_02_10",
-        "paradise_block_02_11",
-        "paradise_block_02_12",
-        "paradise_block_02_13",
-        "paradise_block_02_14",
-        "paradise_block_02_15",
-        "paradise_block_02_16"
-      ]
-    },
-    {
-      "id": "paradise_district_03",
-      "name": "دانشگاه",
-      "en": "University District",
-      "kind": "education",
-      "grid": {
-        "column": 2,
-        "row": 2
+        "column": 5,
+        "row": 4
       },
       "bounds_km": {
         "min_x": 4.8,
-        "max_x": 7.199999999999999,
-        "min_y": 4,
+        "max_x": 5.76,
+        "min_y": 4.8,
         "max_y": 6
       },
-      "area_km2": 4.8,
+      "area_km2": 1.152,
       "block_ids": [
-        "paradise_block_03_01",
-        "paradise_block_03_02",
-        "paradise_block_03_03",
-        "paradise_block_03_04",
-        "paradise_block_03_05",
-        "paradise_block_03_06",
-        "paradise_block_03_07",
-        "paradise_block_03_08",
         "paradise_block_03_09",
         "paradise_block_03_10",
-        "paradise_block_03_11",
-        "paradise_block_03_12",
         "paradise_block_03_13",
-        "paradise_block_03_14",
-        "paradise_block_03_15",
-        "paradise_block_03_16"
+        "paradise_block_03_14"
       ]
     },
     {
-      "id": "paradise_district_04",
-      "name": "باغ‌های شمالی",
-      "en": "Northern Gardens",
-      "kind": "residential_green",
+      "id": "paradise_district_47",
+      "name": "بازار گل و گیاه",
+      "en": "Flower and Plant Market Quarter",
+      "kind": "market",
       "grid": {
-        "column": 0,
-        "row": 2
+        "column": 6,
+        "row": 4
       },
       "bounds_km": {
-        "min_x": 0,
-        "max_x": 2.4,
-        "min_y": 4,
+        "min_x": 5.76,
+        "max_x": 6.72,
+        "min_y": 4.8,
         "max_y": 6
       },
-      "area_km2": 4.8,
+      "area_km2": 1.152,
       "block_ids": [
-        "paradise_block_04_01",
-        "paradise_block_04_02",
-        "paradise_block_04_03",
-        "paradise_block_04_04",
-        "paradise_block_04_05",
-        "paradise_block_04_06",
-        "paradise_block_04_07",
-        "paradise_block_04_08",
-        "paradise_block_04_09",
-        "paradise_block_04_10",
-        "paradise_block_04_11",
-        "paradise_block_04_12",
-        "paradise_block_04_13",
-        "paradise_block_04_14",
-        "paradise_block_04_15",
-        "paradise_block_04_16"
+        "paradise_block_03_11",
+        "paradise_block_03_15"
       ]
     },
     {
-      "id": "paradise_district_05",
-      "name": "ساحل رود",
-      "en": "Riverfront",
-      "kind": "riverfront",
+      "id": "paradise_district_48",
+      "name": "محلهٔ خوراک و رستوران",
+      "en": "Food and Restaurant Quarter",
+      "kind": "food",
       "grid": {
-        "column": 0,
-        "row": 1
+        "column": 7,
+        "row": 4
       },
       "bounds_km": {
-        "min_x": 0,
-        "max_x": 2.4,
-        "min_y": 2,
-        "max_y": 4
-      },
-      "area_km2": 4.8,
-      "block_ids": [
-        "paradise_block_05_01",
-        "paradise_block_05_02",
-        "paradise_block_05_03",
-        "paradise_block_05_04",
-        "paradise_block_05_05",
-        "paradise_block_05_06",
-        "paradise_block_05_07",
-        "paradise_block_05_08",
-        "paradise_block_05_09",
-        "paradise_block_05_10",
-        "paradise_block_05_11",
-        "paradise_block_05_12",
-        "paradise_block_05_13",
-        "paradise_block_05_14",
-        "paradise_block_05_15",
-        "paradise_block_05_16"
-      ]
-    },
-    {
-      "id": "paradise_district_06",
-      "name": "شهرک صنعتی",
-      "en": "Industrial Quarter",
-      "kind": "industrial",
-      "grid": {
-        "column": 3,
-        "row": 0
-      },
-      "bounds_km": {
-        "min_x": 7.199999999999999,
-        "max_x": 9.6,
-        "min_y": 0,
-        "max_y": 2
-      },
-      "area_km2": 4.8,
-      "block_ids": [
-        "paradise_block_06_01",
-        "paradise_block_06_02",
-        "paradise_block_06_03",
-        "paradise_block_06_04",
-        "paradise_block_06_05",
-        "paradise_block_06_06",
-        "paradise_block_06_07",
-        "paradise_block_06_08",
-        "paradise_block_06_09",
-        "paradise_block_06_10",
-        "paradise_block_06_11",
-        "paradise_block_06_12",
-        "paradise_block_06_13",
-        "paradise_block_06_14",
-        "paradise_block_06_15",
-        "paradise_block_06_16"
-      ]
-    },
-    {
-      "id": "paradise_district_07",
-      "name": "بهارستان",
-      "en": "Baharestan",
-      "kind": "mixed_residential",
-      "grid": {
-        "column": 2,
-        "row": 1
-      },
-      "bounds_km": {
-        "min_x": 4.8,
-        "max_x": 7.199999999999999,
-        "min_y": 2,
-        "max_y": 4
-      },
-      "area_km2": 4.8,
-      "block_ids": [
-        "paradise_block_07_01",
-        "paradise_block_07_02",
-        "paradise_block_07_03",
-        "paradise_block_07_04",
-        "paradise_block_07_05",
-        "paradise_block_07_06",
-        "paradise_block_07_07",
-        "paradise_block_07_08",
-        "paradise_block_07_09",
-        "paradise_block_07_10",
-        "paradise_block_07_11",
-        "paradise_block_07_12",
-        "paradise_block_07_13",
-        "paradise_block_07_14",
-        "paradise_block_07_15",
-        "paradise_block_07_16"
-      ]
-    },
-    {
-      "id": "paradise_district_08",
-      "name": "فرودگاه",
-      "en": "Airport District",
-      "kind": "airport",
-      "grid": {
-        "column": 0,
-        "row": 0
-      },
-      "bounds_km": {
-        "min_x": 0,
-        "max_x": 2.4,
-        "min_y": 0,
-        "max_y": 2
-      },
-      "area_km2": 4.8,
-      "block_ids": [
-        "paradise_block_08_01",
-        "paradise_block_08_02",
-        "paradise_block_08_03",
-        "paradise_block_08_04",
-        "paradise_block_08_05",
-        "paradise_block_08_06",
-        "paradise_block_08_07",
-        "paradise_block_08_08",
-        "paradise_block_08_09",
-        "paradise_block_08_10",
-        "paradise_block_08_11",
-        "paradise_block_08_12",
-        "paradise_block_08_13",
-        "paradise_block_08_14",
-        "paradise_block_08_15",
-        "paradise_block_08_16"
-      ]
-    },
-    {
-      "id": "paradise_district_09",
-      "name": "شهر نو",
-      "en": "New Town",
-      "kind": "new_residential",
-      "grid": {
-        "column": 3,
-        "row": 2
-      },
-      "bounds_km": {
-        "min_x": 7.199999999999999,
-        "max_x": 9.6,
-        "min_y": 4,
+        "min_x": 6.72,
+        "max_x": 7.68,
+        "min_y": 4.8,
         "max_y": 6
       },
-      "area_km2": 4.8,
+      "area_km2": 1.152,
       "block_ids": [
-        "paradise_block_09_01",
-        "paradise_block_09_02",
-        "paradise_block_09_03",
-        "paradise_block_09_04",
-        "paradise_block_09_05",
-        "paradise_block_09_06",
-        "paradise_block_09_07",
-        "paradise_block_09_08",
+        "paradise_block_03_12",
+        "paradise_block_03_16",
         "paradise_block_09_09",
+        "paradise_block_09_13"
+      ]
+    },
+    {
+      "id": "paradise_district_49",
+      "name": "منطقهٔ مذهبی و آیینی",
+      "en": "Religious and Ceremonial Quarter",
+      "kind": "community",
+      "grid": {
+        "column": 8,
+        "row": 4
+      },
+      "bounds_km": {
+        "min_x": 7.68,
+        "max_x": 8.64,
+        "min_y": 4.8,
+        "max_y": 6
+      },
+      "area_km2": 1.152,
+      "block_ids": [
         "paradise_block_09_10",
-        "paradise_block_09_11",
-        "paradise_block_09_12",
-        "paradise_block_09_13",
-        "paradise_block_09_14",
-        "paradise_block_09_15",
-        "paradise_block_09_16"
+        "paradise_block_09_14"
       ]
     },
     {
-      "id": "paradise_district_10",
-      "name": "بندر خشک و پایانه‌های بار",
-      "en": "Inland Logistics Quarter",
-      "kind": "logistics",
-      "grid": {
-        "column": 2,
-        "row": 0
-      },
-      "bounds_km": {
-        "min_x": 4.8,
-        "max_x": 7.199999999999999,
-        "min_y": 0,
-        "max_y": 2
-      },
-      "area_km2": 4.8,
-      "block_ids": [
-        "paradise_block_10_01",
-        "paradise_block_10_02",
-        "paradise_block_10_03",
-        "paradise_block_10_04",
-        "paradise_block_10_05",
-        "paradise_block_10_06",
-        "paradise_block_10_07",
-        "paradise_block_10_08",
-        "paradise_block_10_09",
-        "paradise_block_10_10",
-        "paradise_block_10_11",
-        "paradise_block_10_12",
-        "paradise_block_10_13",
-        "paradise_block_10_14",
-        "paradise_block_10_15",
-        "paradise_block_10_16"
-      ]
-    },
-    {
-      "id": "paradise_district_11",
-      "name": "تپه‌های شرقی",
-      "en": "Eastern Hills",
-      "kind": "low_density_residential",
-      "grid": {
-        "column": 3,
-        "row": 1
-      },
-      "bounds_km": {
-        "min_x": 7.199999999999999,
-        "max_x": 9.6,
-        "min_y": 2,
-        "max_y": 4
-      },
-      "area_km2": 4.8,
-      "block_ids": [
-        "paradise_block_11_01",
-        "paradise_block_11_02",
-        "paradise_block_11_03",
-        "paradise_block_11_04",
-        "paradise_block_11_05",
-        "paradise_block_11_06",
-        "paradise_block_11_07",
-        "paradise_block_11_08",
-        "paradise_block_11_09",
-        "paradise_block_11_10",
-        "paradise_block_11_11",
-        "paradise_block_11_12",
-        "paradise_block_11_13",
-        "paradise_block_11_14",
-        "paradise_block_11_15",
-        "paradise_block_11_16"
-      ]
-    },
-    {
-      "id": "paradise_district_12",
-      "name": "منطقهٔ مسکونی جنوبی",
-      "en": "Southern Residential",
+      "id": "paradise_district_50",
+      "name": "جنوب مسکونی",
+      "en": "Southern Residential Quarter",
       "kind": "residential",
       "grid": {
-        "column": 1,
-        "row": 0
+        "column": 9,
+        "row": 4
       },
       "bounds_km": {
-        "min_x": 2.4,
-        "max_x": 4.8,
-        "min_y": 0,
-        "max_y": 2
+        "min_x": 8.64,
+        "max_x": 9.6,
+        "min_y": 4.8,
+        "max_y": 6
       },
-      "area_km2": 4.8,
+      "area_km2": 1.152,
       "block_ids": [
-        "paradise_block_12_01",
-        "paradise_block_12_02",
-        "paradise_block_12_03",
-        "paradise_block_12_04",
-        "paradise_block_12_05",
-        "paradise_block_12_06",
-        "paradise_block_12_07",
-        "paradise_block_12_08",
-        "paradise_block_12_09",
-        "paradise_block_12_10",
-        "paradise_block_12_11",
-        "paradise_block_12_12",
-        "paradise_block_12_13",
-        "paradise_block_12_14",
-        "paradise_block_12_15",
-        "paradise_block_12_16"
+        "paradise_block_09_11",
+        "paradise_block_09_12",
+        "paradise_block_09_15",
+        "paradise_block_09_16"
       ]
     }
   ],
@@ -1143,7 +1871,7 @@
       "degree": 2,
       "control": "priority_control",
       "district_ids": [
-        "paradise_district_08"
+        "paradise_district_01"
       ],
       "name_en": "Perimeter junction of Hafez Street and Esteghlal Boulevard"
     },
@@ -1165,7 +1893,7 @@
       "degree": 3,
       "control": "priority_control",
       "district_ids": [
-        "paradise_district_08"
+        "paradise_district_01"
       ],
       "name_en": "Three-way junction of Hafez Street and Ferdowsi Boulevard"
     },
@@ -1187,7 +1915,7 @@
       "degree": 3,
       "control": "priority_control",
       "district_ids": [
-        "paradise_district_08"
+        "paradise_district_02"
       ],
       "name_en": "Three-way junction of Hafez Street and Danesh Boulevard"
     },
@@ -1209,7 +1937,7 @@
       "degree": 3,
       "control": "priority_control",
       "district_ids": [
-        "paradise_district_08"
+        "paradise_district_02"
       ],
       "name_en": "Three-way junction of Hafez Street and Bahar Boulevard"
     },
@@ -1231,8 +1959,7 @@
       "degree": 3,
       "control": "priority_control",
       "district_ids": [
-        "paradise_district_08",
-        "paradise_district_12"
+        "paradise_district_03"
       ],
       "name_en": "Three-way junction of Hafez Street and Azadi Boulevard"
     },
@@ -1254,7 +1981,7 @@
       "degree": 3,
       "control": "priority_control",
       "district_ids": [
-        "paradise_district_12"
+        "paradise_district_04"
       ],
       "name_en": "Three-way junction of Hafez Street and Farhang Boulevard"
     },
@@ -1276,7 +2003,7 @@
       "degree": 3,
       "control": "priority_control",
       "district_ids": [
-        "paradise_district_12"
+        "paradise_district_04"
       ],
       "name_en": "Three-way junction of Hafez Street and Sepehr Boulevard"
     },
@@ -1298,7 +2025,7 @@
       "degree": 3,
       "control": "priority_control",
       "district_ids": [
-        "paradise_district_12"
+        "paradise_district_05"
       ],
       "name_en": "Three-way junction of Hafez Street and Park Boulevard"
     },
@@ -1320,8 +2047,8 @@
       "degree": 3,
       "control": "priority_control",
       "district_ids": [
-        "paradise_district_10",
-        "paradise_district_12"
+        "paradise_district_05",
+        "paradise_district_06"
       ],
       "name_en": "Three-way junction of Hafez Street and Karafarin Boulevard"
     },
@@ -1343,7 +2070,7 @@
       "degree": 3,
       "control": "priority_control",
       "district_ids": [
-        "paradise_district_10"
+        "paradise_district_06"
       ],
       "name_en": "Three-way junction of Hafez Street and Rudaki Boulevard"
     },
@@ -1365,7 +2092,7 @@
       "degree": 3,
       "control": "priority_control",
       "district_ids": [
-        "paradise_district_10"
+        "paradise_district_07"
       ],
       "name_en": "Three-way junction of Hafez Street and Andisheh Boulevard"
     },
@@ -1387,7 +2114,7 @@
       "degree": 3,
       "control": "priority_control",
       "district_ids": [
-        "paradise_district_10"
+        "paradise_district_07"
       ],
       "name_en": "Three-way junction of Hafez Street and Aftab Boulevard"
     },
@@ -1409,8 +2136,7 @@
       "degree": 3,
       "control": "priority_control",
       "district_ids": [
-        "paradise_district_06",
-        "paradise_district_10"
+        "paradise_district_08"
       ],
       "name_en": "Three-way junction of Hafez Street and Municipality Boulevard"
     },
@@ -1432,7 +2158,7 @@
       "degree": 3,
       "control": "priority_control",
       "district_ids": [
-        "paradise_district_06"
+        "paradise_district_09"
       ],
       "name_en": "Three-way junction of Hafez Street and Aseman Boulevard"
     },
@@ -1454,7 +2180,7 @@
       "degree": 3,
       "control": "priority_control",
       "district_ids": [
-        "paradise_district_06"
+        "paradise_district_09"
       ],
       "name_en": "Three-way junction of Hafez Street and Sarvestan Boulevard"
     },
@@ -1476,7 +2202,7 @@
       "degree": 3,
       "control": "priority_control",
       "district_ids": [
-        "paradise_district_06"
+        "paradise_district_10"
       ],
       "name_en": "Three-way junction of Hafez Street and Varzesh Boulevard"
     },
@@ -1497,7 +2223,7 @@
       "degree": 2,
       "control": "priority_control",
       "district_ids": [
-        "paradise_district_06"
+        "paradise_district_10"
       ],
       "name_en": "Perimeter junction of Hafez Street and Airport Boulevard"
     },
@@ -1519,7 +2245,7 @@
       "degree": 3,
       "control": "priority_control",
       "district_ids": [
-        "paradise_district_08"
+        "paradise_district_01"
       ],
       "name_en": "Three-way junction of Saadi Street and Esteghlal Boulevard"
     },
@@ -1542,7 +2268,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_08"
+        "paradise_district_01"
       ],
       "name_en": "Intersection of Saadi Street and Ferdowsi Boulevard"
     },
@@ -1565,7 +2291,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_08"
+        "paradise_district_02"
       ],
       "name_en": "Intersection of Saadi Street and Danesh Boulevard"
     },
@@ -1588,7 +2314,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_08"
+        "paradise_district_02"
       ],
       "name_en": "Intersection of Saadi Street and Bahar Boulevard"
     },
@@ -1611,8 +2337,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_08",
-        "paradise_district_12"
+        "paradise_district_03"
       ],
       "name_en": "Intersection of Saadi Street and Azadi Boulevard"
     },
@@ -1635,7 +2360,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_12"
+        "paradise_district_04"
       ],
       "name_en": "Intersection of Saadi Street and Farhang Boulevard"
     },
@@ -1658,7 +2383,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_12"
+        "paradise_district_04"
       ],
       "name_en": "Intersection of Saadi Street and Sepehr Boulevard"
     },
@@ -1681,7 +2406,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_12"
+        "paradise_district_05"
       ],
       "name_en": "Intersection of Saadi Street and Park Boulevard"
     },
@@ -1704,8 +2429,8 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_10",
-        "paradise_district_12"
+        "paradise_district_05",
+        "paradise_district_06"
       ],
       "name_en": "Intersection of Saadi Street and Karafarin Boulevard"
     },
@@ -1728,7 +2453,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_10"
+        "paradise_district_06"
       ],
       "name_en": "Intersection of Saadi Street and Rudaki Boulevard"
     },
@@ -1751,7 +2476,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_10"
+        "paradise_district_07"
       ],
       "name_en": "Intersection of Saadi Street and Andisheh Boulevard"
     },
@@ -1774,7 +2499,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_10"
+        "paradise_district_07"
       ],
       "name_en": "Intersection of Saadi Street and Aftab Boulevard"
     },
@@ -1797,8 +2522,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_06",
-        "paradise_district_10"
+        "paradise_district_08"
       ],
       "name_en": "Intersection of Saadi Street and Municipality Boulevard"
     },
@@ -1821,7 +2545,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_06"
+        "paradise_district_09"
       ],
       "name_en": "Intersection of Saadi Street and Aseman Boulevard"
     },
@@ -1844,7 +2568,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_06"
+        "paradise_district_09"
       ],
       "name_en": "Intersection of Saadi Street and Sarvestan Boulevard"
     },
@@ -1867,7 +2591,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_06"
+        "paradise_district_10"
       ],
       "name_en": "Intersection of Saadi Street and Varzesh Boulevard"
     },
@@ -1889,7 +2613,7 @@
       "degree": 3,
       "control": "priority_control",
       "district_ids": [
-        "paradise_district_06"
+        "paradise_district_10"
       ],
       "name_en": "Three-way junction of Saadi Street and Airport Boulevard"
     },
@@ -1911,7 +2635,7 @@
       "degree": 3,
       "control": "priority_control",
       "district_ids": [
-        "paradise_district_08"
+        "paradise_district_01"
       ],
       "name_en": "Three-way junction of Bahar Street and Esteghlal Boulevard"
     },
@@ -1934,7 +2658,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_08"
+        "paradise_district_01"
       ],
       "name_en": "Intersection of Bahar Street and Ferdowsi Boulevard"
     },
@@ -1957,7 +2681,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_08"
+        "paradise_district_02"
       ],
       "name_en": "Intersection of Bahar Street and Danesh Boulevard"
     },
@@ -1980,7 +2704,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_08"
+        "paradise_district_02"
       ],
       "name_en": "Intersection of Bahar Street and Bahar Boulevard"
     },
@@ -2003,8 +2727,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_08",
-        "paradise_district_12"
+        "paradise_district_03"
       ],
       "name_en": "Intersection of Bahar Street and Azadi Boulevard"
     },
@@ -2027,7 +2750,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_12"
+        "paradise_district_04"
       ],
       "name_en": "Intersection of Bahar Street and Farhang Boulevard"
     },
@@ -2050,7 +2773,7 @@
       "degree": 4,
       "control": "signalized_with_pedestrian_phase",
       "district_ids": [
-        "paradise_district_12"
+        "paradise_district_04"
       ],
       "name_en": "Intersection of Bahar Street and Sepehr Boulevard"
     },
@@ -2073,7 +2796,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_12"
+        "paradise_district_05"
       ],
       "name_en": "Intersection of Bahar Street and Park Boulevard"
     },
@@ -2096,8 +2819,8 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_10",
-        "paradise_district_12"
+        "paradise_district_05",
+        "paradise_district_06"
       ],
       "name_en": "Intersection of Bahar Street and Karafarin Boulevard"
     },
@@ -2120,7 +2843,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_10"
+        "paradise_district_06"
       ],
       "name_en": "Intersection of Bahar Street and Rudaki Boulevard"
     },
@@ -2143,7 +2866,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_10"
+        "paradise_district_07"
       ],
       "name_en": "Intersection of Bahar Street and Andisheh Boulevard"
     },
@@ -2166,7 +2889,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_10"
+        "paradise_district_07"
       ],
       "name_en": "Intersection of Bahar Street and Aftab Boulevard"
     },
@@ -2189,8 +2912,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_06",
-        "paradise_district_10"
+        "paradise_district_08"
       ],
       "name_en": "Intersection of Bahar Street and Municipality Boulevard"
     },
@@ -2213,7 +2935,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_06"
+        "paradise_district_09"
       ],
       "name_en": "Intersection of Bahar Street and Aseman Boulevard"
     },
@@ -2236,7 +2958,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_06"
+        "paradise_district_09"
       ],
       "name_en": "Intersection of Bahar Street and Sarvestan Boulevard"
     },
@@ -2259,7 +2981,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_06"
+        "paradise_district_10"
       ],
       "name_en": "Intersection of Bahar Street and Varzesh Boulevard"
     },
@@ -2281,7 +3003,7 @@
       "degree": 3,
       "control": "priority_control",
       "district_ids": [
-        "paradise_district_06"
+        "paradise_district_10"
       ],
       "name_en": "Three-way junction of Bahar Street and Airport Boulevard"
     },
@@ -2303,7 +3025,7 @@
       "degree": 3,
       "control": "priority_control",
       "district_ids": [
-        "paradise_district_08"
+        "paradise_district_11"
       ],
       "name_en": "Three-way junction of Nastaran Street and Esteghlal Boulevard"
     },
@@ -2326,7 +3048,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_08"
+        "paradise_district_11"
       ],
       "name_en": "Intersection of Nastaran Street and Ferdowsi Boulevard"
     },
@@ -2349,7 +3071,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_08"
+        "paradise_district_12"
       ],
       "name_en": "Intersection of Nastaran Street and Danesh Boulevard"
     },
@@ -2372,7 +3094,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_08"
+        "paradise_district_12"
       ],
       "name_en": "Intersection of Nastaran Street and Bahar Boulevard"
     },
@@ -2395,8 +3117,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_08",
-        "paradise_district_12"
+        "paradise_district_13"
       ],
       "name_en": "Intersection of Nastaran Street and Azadi Boulevard"
     },
@@ -2419,7 +3140,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_12"
+        "paradise_district_14"
       ],
       "name_en": "Intersection of Nastaran Street and Farhang Boulevard"
     },
@@ -2442,7 +3163,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_12"
+        "paradise_district_14"
       ],
       "name_en": "Intersection of Nastaran Street and Sepehr Boulevard"
     },
@@ -2465,7 +3186,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_12"
+        "paradise_district_15"
       ],
       "name_en": "Intersection of Nastaran Street and Park Boulevard"
     },
@@ -2488,8 +3209,8 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_10",
-        "paradise_district_12"
+        "paradise_district_15",
+        "paradise_district_16"
       ],
       "name_en": "Intersection of Nastaran Street and Karafarin Boulevard"
     },
@@ -2512,7 +3233,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_10"
+        "paradise_district_16"
       ],
       "name_en": "Intersection of Nastaran Street and Rudaki Boulevard"
     },
@@ -2535,7 +3256,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_10"
+        "paradise_district_17"
       ],
       "name_en": "Intersection of Nastaran Street and Andisheh Boulevard"
     },
@@ -2558,7 +3279,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_10"
+        "paradise_district_17"
       ],
       "name_en": "Intersection of Nastaran Street and Aftab Boulevard"
     },
@@ -2581,8 +3302,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_06",
-        "paradise_district_10"
+        "paradise_district_18"
       ],
       "name_en": "Intersection of Nastaran Street and Municipality Boulevard"
     },
@@ -2605,7 +3325,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_06"
+        "paradise_district_19"
       ],
       "name_en": "Intersection of Nastaran Street and Aseman Boulevard"
     },
@@ -2628,7 +3348,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_06"
+        "paradise_district_19"
       ],
       "name_en": "Intersection of Nastaran Street and Sarvestan Boulevard"
     },
@@ -2651,7 +3371,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_06"
+        "paradise_district_20"
       ],
       "name_en": "Intersection of Nastaran Street and Varzesh Boulevard"
     },
@@ -2673,7 +3393,7 @@
       "degree": 3,
       "control": "priority_control",
       "district_ids": [
-        "paradise_district_06"
+        "paradise_district_20"
       ],
       "name_en": "Three-way junction of Nastaran Street and Airport Boulevard"
     },
@@ -2695,8 +3415,7 @@
       "degree": 3,
       "control": "priority_control",
       "district_ids": [
-        "paradise_district_05",
-        "paradise_district_08"
+        "paradise_district_11"
       ],
       "name_en": "Three-way junction of Yas Street and Esteghlal Boulevard"
     },
@@ -2719,8 +3438,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_05",
-        "paradise_district_08"
+        "paradise_district_11"
       ],
       "name_en": "Intersection of Yas Street and Ferdowsi Boulevard"
     },
@@ -2743,8 +3461,7 @@
       "degree": 4,
       "control": "signalized_with_pedestrian_phase",
       "district_ids": [
-        "paradise_district_05",
-        "paradise_district_08"
+        "paradise_district_12"
       ],
       "name_en": "Intersection of Yas Street and Danesh Boulevard"
     },
@@ -2767,8 +3484,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_05",
-        "paradise_district_08"
+        "paradise_district_12"
       ],
       "name_en": "Intersection of Yas Street and Bahar Boulevard"
     },
@@ -2791,10 +3507,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_02",
-        "paradise_district_05",
-        "paradise_district_08",
-        "paradise_district_12"
+        "paradise_district_13"
       ],
       "name_en": "Intersection of Yas Street and Azadi Boulevard"
     },
@@ -2817,8 +3530,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_02",
-        "paradise_district_12"
+        "paradise_district_14"
       ],
       "name_en": "Intersection of Yas Street and Farhang Boulevard"
     },
@@ -2841,8 +3553,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_02",
-        "paradise_district_12"
+        "paradise_district_14"
       ],
       "name_en": "Intersection of Yas Street and Sepehr Boulevard"
     },
@@ -2865,8 +3576,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_02",
-        "paradise_district_12"
+        "paradise_district_15"
       ],
       "name_en": "Intersection of Yas Street and Park Boulevard"
     },
@@ -2889,10 +3599,8 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_02",
-        "paradise_district_07",
-        "paradise_district_10",
-        "paradise_district_12"
+        "paradise_district_15",
+        "paradise_district_16"
       ],
       "name_en": "Intersection of Yas Street and Karafarin Boulevard"
     },
@@ -2915,8 +3623,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_07",
-        "paradise_district_10"
+        "paradise_district_16"
       ],
       "name_en": "Intersection of Yas Street and Rudaki Boulevard"
     },
@@ -2939,8 +3646,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_07",
-        "paradise_district_10"
+        "paradise_district_17"
       ],
       "name_en": "Intersection of Yas Street and Andisheh Boulevard"
     },
@@ -2963,8 +3669,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_07",
-        "paradise_district_10"
+        "paradise_district_17"
       ],
       "name_en": "Intersection of Yas Street and Aftab Boulevard"
     },
@@ -2987,10 +3692,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_06",
-        "paradise_district_07",
-        "paradise_district_10",
-        "paradise_district_11"
+        "paradise_district_18"
       ],
       "name_en": "Intersection of Yas Street and Municipality Boulevard"
     },
@@ -3013,8 +3715,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_06",
-        "paradise_district_11"
+        "paradise_district_19"
       ],
       "name_en": "Intersection of Yas Street and Aseman Boulevard"
     },
@@ -3037,8 +3738,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_06",
-        "paradise_district_11"
+        "paradise_district_19"
       ],
       "name_en": "Intersection of Yas Street and Sarvestan Boulevard"
     },
@@ -3061,8 +3761,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_06",
-        "paradise_district_11"
+        "paradise_district_20"
       ],
       "name_en": "Intersection of Yas Street and Varzesh Boulevard"
     },
@@ -3084,8 +3783,7 @@
       "degree": 3,
       "control": "priority_control",
       "district_ids": [
-        "paradise_district_06",
-        "paradise_district_11"
+        "paradise_district_20"
       ],
       "name_en": "Three-way junction of Yas Street and Airport Boulevard"
     },
@@ -3107,7 +3805,7 @@
       "degree": 3,
       "control": "priority_control",
       "district_ids": [
-        "paradise_district_05"
+        "paradise_district_21"
       ],
       "name_en": "Three-way junction of Arghavan Street and Esteghlal Boulevard"
     },
@@ -3130,7 +3828,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_05"
+        "paradise_district_21"
       ],
       "name_en": "Intersection of Arghavan Street and Ferdowsi Boulevard"
     },
@@ -3153,7 +3851,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_05"
+        "paradise_district_22"
       ],
       "name_en": "Intersection of Arghavan Street and Danesh Boulevard"
     },
@@ -3176,7 +3874,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_05"
+        "paradise_district_22"
       ],
       "name_en": "Intersection of Arghavan Street and Bahar Boulevard"
     },
@@ -3199,8 +3897,7 @@
       "degree": 4,
       "control": "signalized_with_pedestrian_phase",
       "district_ids": [
-        "paradise_district_02",
-        "paradise_district_05"
+        "paradise_district_23"
       ],
       "name_en": "Intersection of Arghavan Street and Azadi Boulevard"
     },
@@ -3223,7 +3920,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_02"
+        "paradise_district_24"
       ],
       "name_en": "Intersection of Arghavan Street and Farhang Boulevard"
     },
@@ -3246,7 +3943,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_02"
+        "paradise_district_24"
       ],
       "name_en": "Intersection of Arghavan Street and Sepehr Boulevard"
     },
@@ -3269,7 +3966,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_02"
+        "paradise_district_25"
       ],
       "name_en": "Intersection of Arghavan Street and Park Boulevard"
     },
@@ -3292,8 +3989,8 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_02",
-        "paradise_district_07"
+        "paradise_district_25",
+        "paradise_district_26"
       ],
       "name_en": "Intersection of Arghavan Street and Karafarin Boulevard"
     },
@@ -3316,7 +4013,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_07"
+        "paradise_district_26"
       ],
       "name_en": "Intersection of Arghavan Street and Rudaki Boulevard"
     },
@@ -3339,7 +4036,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_07"
+        "paradise_district_27"
       ],
       "name_en": "Intersection of Arghavan Street and Andisheh Boulevard"
     },
@@ -3362,7 +4059,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_07"
+        "paradise_district_27"
       ],
       "name_en": "Intersection of Arghavan Street and Aftab Boulevard"
     },
@@ -3385,8 +4082,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_07",
-        "paradise_district_11"
+        "paradise_district_28"
       ],
       "name_en": "Intersection of Arghavan Street and Municipality Boulevard"
     },
@@ -3409,7 +4105,7 @@
       "degree": 4,
       "control": "signalized_with_pedestrian_phase",
       "district_ids": [
-        "paradise_district_11"
+        "paradise_district_29"
       ],
       "name_en": "Intersection of Arghavan Street and Aseman Boulevard"
     },
@@ -3432,7 +4128,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_11"
+        "paradise_district_29"
       ],
       "name_en": "Intersection of Arghavan Street and Sarvestan Boulevard"
     },
@@ -3455,7 +4151,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_11"
+        "paradise_district_30"
       ],
       "name_en": "Intersection of Arghavan Street and Varzesh Boulevard"
     },
@@ -3477,7 +4173,7 @@
       "degree": 3,
       "control": "priority_control",
       "district_ids": [
-        "paradise_district_11"
+        "paradise_district_30"
       ],
       "name_en": "Three-way junction of Arghavan Street and Airport Boulevard"
     },
@@ -3499,7 +4195,7 @@
       "degree": 3,
       "control": "priority_control",
       "district_ids": [
-        "paradise_district_05"
+        "paradise_district_21"
       ],
       "name_en": "Three-way junction of Laleh Street and Esteghlal Boulevard"
     },
@@ -3522,7 +4218,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_05"
+        "paradise_district_21"
       ],
       "name_en": "Intersection of Laleh Street and Ferdowsi Boulevard"
     },
@@ -3545,7 +4241,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_05"
+        "paradise_district_22"
       ],
       "name_en": "Intersection of Laleh Street and Danesh Boulevard"
     },
@@ -3568,7 +4264,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_05"
+        "paradise_district_22"
       ],
       "name_en": "Intersection of Laleh Street and Bahar Boulevard"
     },
@@ -3591,8 +4287,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_02",
-        "paradise_district_05"
+        "paradise_district_23"
       ],
       "name_en": "Intersection of Laleh Street and Azadi Boulevard"
     },
@@ -3615,7 +4310,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_02"
+        "paradise_district_24"
       ],
       "name_en": "Intersection of Laleh Street and Farhang Boulevard"
     },
@@ -3638,7 +4333,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_02"
+        "paradise_district_24"
       ],
       "name_en": "Intersection of Laleh Street and Sepehr Boulevard"
     },
@@ -3661,7 +4356,7 @@
       "degree": 4,
       "control": "signalized_with_pedestrian_phase",
       "district_ids": [
-        "paradise_district_02"
+        "paradise_district_25"
       ],
       "name_en": "Intersection of Laleh Street and Park Boulevard"
     },
@@ -3684,8 +4379,8 @@
       "degree": 4,
       "control": "signalized_with_pedestrian_phase",
       "district_ids": [
-        "paradise_district_02",
-        "paradise_district_07"
+        "paradise_district_25",
+        "paradise_district_26"
       ],
       "name_en": "Intersection of Laleh Street and Karafarin Boulevard"
     },
@@ -3708,7 +4403,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_07"
+        "paradise_district_26"
       ],
       "name_en": "Intersection of Laleh Street and Rudaki Boulevard"
     },
@@ -3731,7 +4426,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_07"
+        "paradise_district_27"
       ],
       "name_en": "Intersection of Laleh Street and Andisheh Boulevard"
     },
@@ -3754,7 +4449,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_07"
+        "paradise_district_27"
       ],
       "name_en": "Intersection of Laleh Street and Aftab Boulevard"
     },
@@ -3777,8 +4472,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_07",
-        "paradise_district_11"
+        "paradise_district_28"
       ],
       "name_en": "Intersection of Laleh Street and Municipality Boulevard"
     },
@@ -3801,7 +4495,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_11"
+        "paradise_district_29"
       ],
       "name_en": "Intersection of Laleh Street and Aseman Boulevard"
     },
@@ -3824,7 +4518,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_11"
+        "paradise_district_29"
       ],
       "name_en": "Intersection of Laleh Street and Sarvestan Boulevard"
     },
@@ -3847,7 +4541,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_11"
+        "paradise_district_30"
       ],
       "name_en": "Intersection of Laleh Street and Varzesh Boulevard"
     },
@@ -3869,7 +4563,7 @@
       "degree": 3,
       "control": "priority_control",
       "district_ids": [
-        "paradise_district_11"
+        "paradise_district_30"
       ],
       "name_en": "Three-way junction of Laleh Street and Airport Boulevard"
     },
@@ -3891,7 +4585,7 @@
       "degree": 3,
       "control": "priority_control",
       "district_ids": [
-        "paradise_district_05"
+        "paradise_district_21"
       ],
       "name_en": "Three-way junction of Sarv Street and Esteghlal Boulevard"
     },
@@ -3914,7 +4608,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_05"
+        "paradise_district_21"
       ],
       "name_en": "Intersection of Sarv Street and Ferdowsi Boulevard"
     },
@@ -3937,7 +4631,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_05"
+        "paradise_district_22"
       ],
       "name_en": "Intersection of Sarv Street and Danesh Boulevard"
     },
@@ -3960,7 +4654,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_05"
+        "paradise_district_22"
       ],
       "name_en": "Intersection of Sarv Street and Bahar Boulevard"
     },
@@ -3983,8 +4677,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_02",
-        "paradise_district_05"
+        "paradise_district_23"
       ],
       "name_en": "Intersection of Sarv Street and Azadi Boulevard"
     },
@@ -4007,7 +4700,7 @@
       "degree": 4,
       "control": "signalized_with_pedestrian_phase",
       "district_ids": [
-        "paradise_district_02"
+        "paradise_district_24"
       ],
       "name_en": "Intersection of Sarv Street and Farhang Boulevard"
     },
@@ -4030,7 +4723,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_02"
+        "paradise_district_24"
       ],
       "name_en": "Intersection of Sarv Street and Sepehr Boulevard"
     },
@@ -4053,7 +4746,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_02"
+        "paradise_district_25"
       ],
       "name_en": "Intersection of Sarv Street and Park Boulevard"
     },
@@ -4076,8 +4769,8 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_02",
-        "paradise_district_07"
+        "paradise_district_25",
+        "paradise_district_26"
       ],
       "name_en": "Intersection of Sarv Street and Karafarin Boulevard"
     },
@@ -4100,7 +4793,7 @@
       "degree": 4,
       "control": "signalized_with_pedestrian_phase",
       "district_ids": [
-        "paradise_district_07"
+        "paradise_district_26"
       ],
       "name_en": "Intersection of Sarv Street and Rudaki Boulevard"
     },
@@ -4123,7 +4816,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_07"
+        "paradise_district_27"
       ],
       "name_en": "Intersection of Sarv Street and Andisheh Boulevard"
     },
@@ -4146,7 +4839,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_07"
+        "paradise_district_27"
       ],
       "name_en": "Intersection of Sarv Street and Aftab Boulevard"
     },
@@ -4169,8 +4862,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_07",
-        "paradise_district_11"
+        "paradise_district_28"
       ],
       "name_en": "Intersection of Sarv Street and Municipality Boulevard"
     },
@@ -4193,7 +4885,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_11"
+        "paradise_district_29"
       ],
       "name_en": "Intersection of Sarv Street and Aseman Boulevard"
     },
@@ -4216,7 +4908,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_11"
+        "paradise_district_29"
       ],
       "name_en": "Intersection of Sarv Street and Sarvestan Boulevard"
     },
@@ -4239,7 +4931,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_11"
+        "paradise_district_30"
       ],
       "name_en": "Intersection of Sarv Street and Varzesh Boulevard"
     },
@@ -4261,7 +4953,7 @@
       "degree": 3,
       "control": "priority_control",
       "district_ids": [
-        "paradise_district_11"
+        "paradise_district_30"
       ],
       "name_en": "Three-way junction of Sarv Street and Airport Boulevard"
     },
@@ -4283,8 +4975,7 @@
       "degree": 3,
       "control": "priority_control",
       "district_ids": [
-        "paradise_district_04",
-        "paradise_district_05"
+        "paradise_district_31"
       ],
       "name_en": "Three-way junction of Sepidar Street and Esteghlal Boulevard"
     },
@@ -4307,8 +4998,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_04",
-        "paradise_district_05"
+        "paradise_district_31"
       ],
       "name_en": "Intersection of Sepidar Street and Ferdowsi Boulevard"
     },
@@ -4331,8 +5021,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_04",
-        "paradise_district_05"
+        "paradise_district_32"
       ],
       "name_en": "Intersection of Sepidar Street and Danesh Boulevard"
     },
@@ -4355,8 +5044,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_04",
-        "paradise_district_05"
+        "paradise_district_32"
       ],
       "name_en": "Intersection of Sepidar Street and Bahar Boulevard"
     },
@@ -4379,10 +5067,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_01",
-        "paradise_district_02",
-        "paradise_district_04",
-        "paradise_district_05"
+        "paradise_district_33"
       ],
       "name_en": "Intersection of Sepidar Street and Azadi Boulevard"
     },
@@ -4405,8 +5090,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_01",
-        "paradise_district_02"
+        "paradise_district_34"
       ],
       "name_en": "Intersection of Sepidar Street and Farhang Boulevard"
     },
@@ -4429,8 +5113,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_01",
-        "paradise_district_02"
+        "paradise_district_34"
       ],
       "name_en": "Intersection of Sepidar Street and Sepehr Boulevard"
     },
@@ -4453,8 +5136,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_01",
-        "paradise_district_02"
+        "paradise_district_35"
       ],
       "name_en": "Intersection of Sepidar Street and Park Boulevard"
     },
@@ -4477,10 +5159,8 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_01",
-        "paradise_district_02",
-        "paradise_district_03",
-        "paradise_district_07"
+        "paradise_district_35",
+        "paradise_district_36"
       ],
       "name_en": "Intersection of Sepidar Street and Karafarin Boulevard"
     },
@@ -4503,8 +5183,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_03",
-        "paradise_district_07"
+        "paradise_district_36"
       ],
       "name_en": "Intersection of Sepidar Street and Rudaki Boulevard"
     },
@@ -4527,8 +5206,7 @@
       "degree": 4,
       "control": "signalized_with_pedestrian_phase",
       "district_ids": [
-        "paradise_district_03",
-        "paradise_district_07"
+        "paradise_district_37"
       ],
       "name_en": "Intersection of Sepidar Street and Andisheh Boulevard"
     },
@@ -4551,8 +5229,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_03",
-        "paradise_district_07"
+        "paradise_district_37"
       ],
       "name_en": "Intersection of Sepidar Street and Aftab Boulevard"
     },
@@ -4575,10 +5252,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_03",
-        "paradise_district_07",
-        "paradise_district_09",
-        "paradise_district_11"
+        "paradise_district_38"
       ],
       "name_en": "Intersection of Sepidar Street and Municipality Boulevard"
     },
@@ -4601,8 +5275,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_09",
-        "paradise_district_11"
+        "paradise_district_39"
       ],
       "name_en": "Intersection of Sepidar Street and Aseman Boulevard"
     },
@@ -4625,8 +5298,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_09",
-        "paradise_district_11"
+        "paradise_district_39"
       ],
       "name_en": "Intersection of Sepidar Street and Sarvestan Boulevard"
     },
@@ -4649,8 +5321,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_09",
-        "paradise_district_11"
+        "paradise_district_40"
       ],
       "name_en": "Intersection of Sepidar Street and Varzesh Boulevard"
     },
@@ -4672,8 +5343,7 @@
       "degree": 3,
       "control": "priority_control",
       "district_ids": [
-        "paradise_district_09",
-        "paradise_district_11"
+        "paradise_district_40"
       ],
       "name_en": "Three-way junction of Sepidar Street and Airport Boulevard"
     },
@@ -4695,7 +5365,7 @@
       "degree": 3,
       "control": "priority_control",
       "district_ids": [
-        "paradise_district_04"
+        "paradise_district_31"
       ],
       "name_en": "Three-way junction of Nilufar Street and Esteghlal Boulevard"
     },
@@ -4718,7 +5388,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_04"
+        "paradise_district_31"
       ],
       "name_en": "Intersection of Nilufar Street and Ferdowsi Boulevard"
     },
@@ -4741,7 +5411,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_04"
+        "paradise_district_32"
       ],
       "name_en": "Intersection of Nilufar Street and Danesh Boulevard"
     },
@@ -4764,7 +5434,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_04"
+        "paradise_district_32"
       ],
       "name_en": "Intersection of Nilufar Street and Bahar Boulevard"
     },
@@ -4787,8 +5457,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_01",
-        "paradise_district_04"
+        "paradise_district_33"
       ],
       "name_en": "Intersection of Nilufar Street and Azadi Boulevard"
     },
@@ -4811,7 +5480,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_01"
+        "paradise_district_34"
       ],
       "name_en": "Intersection of Nilufar Street and Farhang Boulevard"
     },
@@ -4834,7 +5503,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_01"
+        "paradise_district_34"
       ],
       "name_en": "Intersection of Nilufar Street and Sepehr Boulevard"
     },
@@ -4857,7 +5526,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_01"
+        "paradise_district_35"
       ],
       "name_en": "Intersection of Nilufar Street and Park Boulevard"
     },
@@ -4880,8 +5549,8 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_01",
-        "paradise_district_03"
+        "paradise_district_35",
+        "paradise_district_36"
       ],
       "name_en": "Intersection of Nilufar Street and Karafarin Boulevard"
     },
@@ -4904,7 +5573,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_03"
+        "paradise_district_36"
       ],
       "name_en": "Intersection of Nilufar Street and Rudaki Boulevard"
     },
@@ -4927,7 +5596,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_03"
+        "paradise_district_37"
       ],
       "name_en": "Intersection of Nilufar Street and Andisheh Boulevard"
     },
@@ -4950,7 +5619,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_03"
+        "paradise_district_37"
       ],
       "name_en": "Intersection of Nilufar Street and Aftab Boulevard"
     },
@@ -4973,8 +5642,7 @@
       "degree": 4,
       "control": "signalized_with_pedestrian_phase",
       "district_ids": [
-        "paradise_district_03",
-        "paradise_district_09"
+        "paradise_district_38"
       ],
       "name_en": "Intersection of Nilufar Street and Municipality Boulevard"
     },
@@ -4997,7 +5665,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_09"
+        "paradise_district_39"
       ],
       "name_en": "Intersection of Nilufar Street and Aseman Boulevard"
     },
@@ -5020,7 +5688,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_09"
+        "paradise_district_39"
       ],
       "name_en": "Intersection of Nilufar Street and Sarvestan Boulevard"
     },
@@ -5043,7 +5711,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_09"
+        "paradise_district_40"
       ],
       "name_en": "Intersection of Nilufar Street and Varzesh Boulevard"
     },
@@ -5065,7 +5733,7 @@
       "degree": 3,
       "control": "priority_control",
       "district_ids": [
-        "paradise_district_09"
+        "paradise_district_40"
       ],
       "name_en": "Three-way junction of Nilufar Street and Airport Boulevard"
     },
@@ -5087,7 +5755,7 @@
       "degree": 3,
       "control": "priority_control",
       "district_ids": [
-        "paradise_district_04"
+        "paradise_district_41"
       ],
       "name_en": "Three-way junction of Baran Street and Esteghlal Boulevard"
     },
@@ -5110,7 +5778,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_04"
+        "paradise_district_41"
       ],
       "name_en": "Intersection of Baran Street and Ferdowsi Boulevard"
     },
@@ -5133,7 +5801,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_04"
+        "paradise_district_42"
       ],
       "name_en": "Intersection of Baran Street and Danesh Boulevard"
     },
@@ -5156,7 +5824,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_04"
+        "paradise_district_42"
       ],
       "name_en": "Intersection of Baran Street and Bahar Boulevard"
     },
@@ -5179,8 +5847,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_01",
-        "paradise_district_04"
+        "paradise_district_43"
       ],
       "name_en": "Intersection of Baran Street and Azadi Boulevard"
     },
@@ -5203,7 +5870,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_01"
+        "paradise_district_44"
       ],
       "name_en": "Intersection of Baran Street and Farhang Boulevard"
     },
@@ -5226,7 +5893,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_01"
+        "paradise_district_44"
       ],
       "name_en": "Intersection of Baran Street and Sepehr Boulevard"
     },
@@ -5249,7 +5916,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_01"
+        "paradise_district_45"
       ],
       "name_en": "Intersection of Baran Street and Park Boulevard"
     },
@@ -5272,8 +5939,8 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_01",
-        "paradise_district_03"
+        "paradise_district_45",
+        "paradise_district_46"
       ],
       "name_en": "Intersection of Baran Street and Karafarin Boulevard"
     },
@@ -5296,7 +5963,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_03"
+        "paradise_district_46"
       ],
       "name_en": "Intersection of Baran Street and Rudaki Boulevard"
     },
@@ -5319,7 +5986,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_03"
+        "paradise_district_47"
       ],
       "name_en": "Intersection of Baran Street and Andisheh Boulevard"
     },
@@ -5342,7 +6009,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_03"
+        "paradise_district_47"
       ],
       "name_en": "Intersection of Baran Street and Aftab Boulevard"
     },
@@ -5365,8 +6032,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_03",
-        "paradise_district_09"
+        "paradise_district_48"
       ],
       "name_en": "Intersection of Baran Street and Municipality Boulevard"
     },
@@ -5389,7 +6055,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_09"
+        "paradise_district_49"
       ],
       "name_en": "Intersection of Baran Street and Aseman Boulevard"
     },
@@ -5412,7 +6078,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_09"
+        "paradise_district_49"
       ],
       "name_en": "Intersection of Baran Street and Sarvestan Boulevard"
     },
@@ -5435,7 +6101,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_09"
+        "paradise_district_50"
       ],
       "name_en": "Intersection of Baran Street and Varzesh Boulevard"
     },
@@ -5457,7 +6123,7 @@
       "degree": 3,
       "control": "priority_control",
       "district_ids": [
-        "paradise_district_09"
+        "paradise_district_50"
       ],
       "name_en": "Three-way junction of Baran Street and Airport Boulevard"
     },
@@ -5479,7 +6145,7 @@
       "degree": 3,
       "control": "priority_control",
       "district_ids": [
-        "paradise_district_04"
+        "paradise_district_41"
       ],
       "name_en": "Three-way junction of Azar Street and Esteghlal Boulevard"
     },
@@ -5502,7 +6168,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_04"
+        "paradise_district_41"
       ],
       "name_en": "Intersection of Azar Street and Ferdowsi Boulevard"
     },
@@ -5525,7 +6191,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_04"
+        "paradise_district_42"
       ],
       "name_en": "Intersection of Azar Street and Danesh Boulevard"
     },
@@ -5548,7 +6214,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_04"
+        "paradise_district_42"
       ],
       "name_en": "Intersection of Azar Street and Bahar Boulevard"
     },
@@ -5571,8 +6237,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_01",
-        "paradise_district_04"
+        "paradise_district_43"
       ],
       "name_en": "Intersection of Azar Street and Azadi Boulevard"
     },
@@ -5595,7 +6260,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_01"
+        "paradise_district_44"
       ],
       "name_en": "Intersection of Azar Street and Farhang Boulevard"
     },
@@ -5618,7 +6283,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_01"
+        "paradise_district_44"
       ],
       "name_en": "Intersection of Azar Street and Sepehr Boulevard"
     },
@@ -5641,7 +6306,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_01"
+        "paradise_district_45"
       ],
       "name_en": "Intersection of Azar Street and Park Boulevard"
     },
@@ -5664,8 +6329,8 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_01",
-        "paradise_district_03"
+        "paradise_district_45",
+        "paradise_district_46"
       ],
       "name_en": "Intersection of Azar Street and Karafarin Boulevard"
     },
@@ -5688,7 +6353,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_03"
+        "paradise_district_46"
       ],
       "name_en": "Intersection of Azar Street and Rudaki Boulevard"
     },
@@ -5711,7 +6376,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_03"
+        "paradise_district_47"
       ],
       "name_en": "Intersection of Azar Street and Andisheh Boulevard"
     },
@@ -5734,7 +6399,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_03"
+        "paradise_district_47"
       ],
       "name_en": "Intersection of Azar Street and Aftab Boulevard"
     },
@@ -5757,8 +6422,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_03",
-        "paradise_district_09"
+        "paradise_district_48"
       ],
       "name_en": "Intersection of Azar Street and Municipality Boulevard"
     },
@@ -5781,7 +6445,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_09"
+        "paradise_district_49"
       ],
       "name_en": "Intersection of Azar Street and Aseman Boulevard"
     },
@@ -5804,7 +6468,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_09"
+        "paradise_district_49"
       ],
       "name_en": "Intersection of Azar Street and Sarvestan Boulevard"
     },
@@ -5827,7 +6491,7 @@
       "degree": 4,
       "control": "signalized",
       "district_ids": [
-        "paradise_district_09"
+        "paradise_district_50"
       ],
       "name_en": "Intersection of Azar Street and Varzesh Boulevard"
     },
@@ -5849,7 +6513,7 @@
       "degree": 3,
       "control": "priority_control",
       "district_ids": [
-        "paradise_district_09"
+        "paradise_district_50"
       ],
       "name_en": "Three-way junction of Azar Street and Airport Boulevard"
     },
@@ -5870,7 +6534,7 @@
       "degree": 2,
       "control": "priority_control",
       "district_ids": [
-        "paradise_district_04"
+        "paradise_district_41"
       ],
       "name_en": "Perimeter junction of Mehr Street and Esteghlal Boulevard"
     },
@@ -5892,7 +6556,7 @@
       "degree": 3,
       "control": "priority_control",
       "district_ids": [
-        "paradise_district_04"
+        "paradise_district_41"
       ],
       "name_en": "Three-way junction of Mehr Street and Ferdowsi Boulevard"
     },
@@ -5914,7 +6578,7 @@
       "degree": 3,
       "control": "priority_control",
       "district_ids": [
-        "paradise_district_04"
+        "paradise_district_42"
       ],
       "name_en": "Three-way junction of Mehr Street and Danesh Boulevard"
     },
@@ -5936,7 +6600,7 @@
       "degree": 3,
       "control": "priority_control",
       "district_ids": [
-        "paradise_district_04"
+        "paradise_district_42"
       ],
       "name_en": "Three-way junction of Mehr Street and Bahar Boulevard"
     },
@@ -5958,8 +6622,7 @@
       "degree": 3,
       "control": "priority_control",
       "district_ids": [
-        "paradise_district_01",
-        "paradise_district_04"
+        "paradise_district_43"
       ],
       "name_en": "Three-way junction of Mehr Street and Azadi Boulevard"
     },
@@ -5981,7 +6644,7 @@
       "degree": 3,
       "control": "priority_control",
       "district_ids": [
-        "paradise_district_01"
+        "paradise_district_44"
       ],
       "name_en": "Three-way junction of Mehr Street and Farhang Boulevard"
     },
@@ -6003,7 +6666,7 @@
       "degree": 3,
       "control": "priority_control",
       "district_ids": [
-        "paradise_district_01"
+        "paradise_district_44"
       ],
       "name_en": "Three-way junction of Mehr Street and Sepehr Boulevard"
     },
@@ -6025,7 +6688,7 @@
       "degree": 3,
       "control": "priority_control",
       "district_ids": [
-        "paradise_district_01"
+        "paradise_district_45"
       ],
       "name_en": "Three-way junction of Mehr Street and Park Boulevard"
     },
@@ -6047,8 +6710,8 @@
       "degree": 3,
       "control": "priority_control",
       "district_ids": [
-        "paradise_district_01",
-        "paradise_district_03"
+        "paradise_district_45",
+        "paradise_district_46"
       ],
       "name_en": "Three-way junction of Mehr Street and Karafarin Boulevard"
     },
@@ -6070,7 +6733,7 @@
       "degree": 3,
       "control": "priority_control",
       "district_ids": [
-        "paradise_district_03"
+        "paradise_district_46"
       ],
       "name_en": "Three-way junction of Mehr Street and Rudaki Boulevard"
     },
@@ -6092,7 +6755,7 @@
       "degree": 3,
       "control": "priority_control",
       "district_ids": [
-        "paradise_district_03"
+        "paradise_district_47"
       ],
       "name_en": "Three-way junction of Mehr Street and Andisheh Boulevard"
     },
@@ -6114,7 +6777,7 @@
       "degree": 3,
       "control": "priority_control",
       "district_ids": [
-        "paradise_district_03"
+        "paradise_district_47"
       ],
       "name_en": "Three-way junction of Mehr Street and Aftab Boulevard"
     },
@@ -6136,8 +6799,7 @@
       "degree": 3,
       "control": "priority_control",
       "district_ids": [
-        "paradise_district_03",
-        "paradise_district_09"
+        "paradise_district_48"
       ],
       "name_en": "Three-way junction of Mehr Street and Municipality Boulevard"
     },
@@ -6159,7 +6821,7 @@
       "degree": 3,
       "control": "priority_control",
       "district_ids": [
-        "paradise_district_09"
+        "paradise_district_49"
       ],
       "name_en": "Three-way junction of Mehr Street and Aseman Boulevard"
     },
@@ -6181,7 +6843,7 @@
       "degree": 3,
       "control": "priority_control",
       "district_ids": [
-        "paradise_district_09"
+        "paradise_district_49"
       ],
       "name_en": "Three-way junction of Mehr Street and Sarvestan Boulevard"
     },
@@ -6203,7 +6865,7 @@
       "degree": 3,
       "control": "priority_control",
       "district_ids": [
-        "paradise_district_09"
+        "paradise_district_50"
       ],
       "name_en": "Three-way junction of Mehr Street and Varzesh Boulevard"
     },
@@ -6224,7 +6886,7 @@
       "degree": 2,
       "control": "priority_control",
       "district_ids": [
-        "paradise_district_09"
+        "paradise_district_50"
       ],
       "name_en": "Perimeter junction of Mehr Street and Airport Boulevard"
     }
@@ -12826,7 +13488,7 @@
   "blocks": [
     {
       "id": "paradise_block_08_01",
-      "district_id": "paradise_district_08",
+      "district_id": "paradise_district_01",
       "grid": {
         "column": 0,
         "row": 0
@@ -12880,7 +13542,7 @@
     },
     {
       "id": "paradise_block_08_02",
-      "district_id": "paradise_district_08",
+      "district_id": "paradise_district_01",
       "grid": {
         "column": 1,
         "row": 0
@@ -12934,7 +13596,7 @@
     },
     {
       "id": "paradise_block_08_03",
-      "district_id": "paradise_district_08",
+      "district_id": "paradise_district_02",
       "grid": {
         "column": 2,
         "row": 0
@@ -12988,7 +13650,7 @@
     },
     {
       "id": "paradise_block_08_04",
-      "district_id": "paradise_district_08",
+      "district_id": "paradise_district_03",
       "grid": {
         "column": 3,
         "row": 0
@@ -13042,7 +13704,7 @@
     },
     {
       "id": "paradise_block_08_05",
-      "district_id": "paradise_district_08",
+      "district_id": "paradise_district_01",
       "grid": {
         "column": 0,
         "row": 1
@@ -13096,7 +13758,7 @@
     },
     {
       "id": "paradise_block_08_06",
-      "district_id": "paradise_district_08",
+      "district_id": "paradise_district_01",
       "grid": {
         "column": 1,
         "row": 1
@@ -13150,7 +13812,7 @@
     },
     {
       "id": "paradise_block_08_07",
-      "district_id": "paradise_district_08",
+      "district_id": "paradise_district_02",
       "grid": {
         "column": 2,
         "row": 1
@@ -13204,7 +13866,7 @@
     },
     {
       "id": "paradise_block_08_08",
-      "district_id": "paradise_district_08",
+      "district_id": "paradise_district_03",
       "grid": {
         "column": 3,
         "row": 1
@@ -13258,7 +13920,7 @@
     },
     {
       "id": "paradise_block_08_09",
-      "district_id": "paradise_district_08",
+      "district_id": "paradise_district_11",
       "grid": {
         "column": 0,
         "row": 2
@@ -13312,7 +13974,7 @@
     },
     {
       "id": "paradise_block_08_10",
-      "district_id": "paradise_district_08",
+      "district_id": "paradise_district_11",
       "grid": {
         "column": 1,
         "row": 2
@@ -13366,7 +14028,7 @@
     },
     {
       "id": "paradise_block_08_11",
-      "district_id": "paradise_district_08",
+      "district_id": "paradise_district_12",
       "grid": {
         "column": 2,
         "row": 2
@@ -13420,7 +14082,7 @@
     },
     {
       "id": "paradise_block_08_12",
-      "district_id": "paradise_district_08",
+      "district_id": "paradise_district_13",
       "grid": {
         "column": 3,
         "row": 2
@@ -13474,7 +14136,7 @@
     },
     {
       "id": "paradise_block_08_13",
-      "district_id": "paradise_district_08",
+      "district_id": "paradise_district_11",
       "grid": {
         "column": 0,
         "row": 3
@@ -13528,7 +14190,7 @@
     },
     {
       "id": "paradise_block_08_14",
-      "district_id": "paradise_district_08",
+      "district_id": "paradise_district_11",
       "grid": {
         "column": 1,
         "row": 3
@@ -13582,7 +14244,7 @@
     },
     {
       "id": "paradise_block_08_15",
-      "district_id": "paradise_district_08",
+      "district_id": "paradise_district_12",
       "grid": {
         "column": 2,
         "row": 3
@@ -13636,7 +14298,7 @@
     },
     {
       "id": "paradise_block_08_16",
-      "district_id": "paradise_district_08",
+      "district_id": "paradise_district_13",
       "grid": {
         "column": 3,
         "row": 3
@@ -13690,7 +14352,7 @@
     },
     {
       "id": "paradise_block_12_01",
-      "district_id": "paradise_district_12",
+      "district_id": "paradise_district_03",
       "grid": {
         "column": 4,
         "row": 0
@@ -13744,7 +14406,7 @@
     },
     {
       "id": "paradise_block_12_02",
-      "district_id": "paradise_district_12",
+      "district_id": "paradise_district_04",
       "grid": {
         "column": 5,
         "row": 0
@@ -13798,7 +14460,7 @@
     },
     {
       "id": "paradise_block_12_03",
-      "district_id": "paradise_district_12",
+      "district_id": "paradise_district_05",
       "grid": {
         "column": 6,
         "row": 0
@@ -13852,7 +14514,7 @@
     },
     {
       "id": "paradise_block_12_04",
-      "district_id": "paradise_district_12",
+      "district_id": "paradise_district_05",
       "grid": {
         "column": 7,
         "row": 0
@@ -13906,7 +14568,7 @@
     },
     {
       "id": "paradise_block_12_05",
-      "district_id": "paradise_district_12",
+      "district_id": "paradise_district_03",
       "grid": {
         "column": 4,
         "row": 1
@@ -13960,7 +14622,7 @@
     },
     {
       "id": "paradise_block_12_06",
-      "district_id": "paradise_district_12",
+      "district_id": "paradise_district_04",
       "grid": {
         "column": 5,
         "row": 1
@@ -14014,7 +14676,7 @@
     },
     {
       "id": "paradise_block_12_07",
-      "district_id": "paradise_district_12",
+      "district_id": "paradise_district_05",
       "grid": {
         "column": 6,
         "row": 1
@@ -14068,7 +14730,7 @@
     },
     {
       "id": "paradise_block_12_08",
-      "district_id": "paradise_district_12",
+      "district_id": "paradise_district_05",
       "grid": {
         "column": 7,
         "row": 1
@@ -14122,7 +14784,7 @@
     },
     {
       "id": "paradise_block_12_09",
-      "district_id": "paradise_district_12",
+      "district_id": "paradise_district_13",
       "grid": {
         "column": 4,
         "row": 2
@@ -14176,7 +14838,7 @@
     },
     {
       "id": "paradise_block_12_10",
-      "district_id": "paradise_district_12",
+      "district_id": "paradise_district_14",
       "grid": {
         "column": 5,
         "row": 2
@@ -14230,7 +14892,7 @@
     },
     {
       "id": "paradise_block_12_11",
-      "district_id": "paradise_district_12",
+      "district_id": "paradise_district_15",
       "grid": {
         "column": 6,
         "row": 2
@@ -14284,7 +14946,7 @@
     },
     {
       "id": "paradise_block_12_12",
-      "district_id": "paradise_district_12",
+      "district_id": "paradise_district_15",
       "grid": {
         "column": 7,
         "row": 2
@@ -14338,7 +15000,7 @@
     },
     {
       "id": "paradise_block_12_13",
-      "district_id": "paradise_district_12",
+      "district_id": "paradise_district_13",
       "grid": {
         "column": 4,
         "row": 3
@@ -14392,7 +15054,7 @@
     },
     {
       "id": "paradise_block_12_14",
-      "district_id": "paradise_district_12",
+      "district_id": "paradise_district_14",
       "grid": {
         "column": 5,
         "row": 3
@@ -14446,7 +15108,7 @@
     },
     {
       "id": "paradise_block_12_15",
-      "district_id": "paradise_district_12",
+      "district_id": "paradise_district_15",
       "grid": {
         "column": 6,
         "row": 3
@@ -14500,7 +15162,7 @@
     },
     {
       "id": "paradise_block_12_16",
-      "district_id": "paradise_district_12",
+      "district_id": "paradise_district_15",
       "grid": {
         "column": 7,
         "row": 3
@@ -14554,7 +15216,7 @@
     },
     {
       "id": "paradise_block_10_01",
-      "district_id": "paradise_district_10",
+      "district_id": "paradise_district_06",
       "grid": {
         "column": 8,
         "row": 0
@@ -14608,7 +15270,7 @@
     },
     {
       "id": "paradise_block_10_02",
-      "district_id": "paradise_district_10",
+      "district_id": "paradise_district_06",
       "grid": {
         "column": 9,
         "row": 0
@@ -14662,7 +15324,7 @@
     },
     {
       "id": "paradise_block_10_03",
-      "district_id": "paradise_district_10",
+      "district_id": "paradise_district_07",
       "grid": {
         "column": 10,
         "row": 0
@@ -14716,7 +15378,7 @@
     },
     {
       "id": "paradise_block_10_04",
-      "district_id": "paradise_district_10",
+      "district_id": "paradise_district_08",
       "grid": {
         "column": 11,
         "row": 0
@@ -14770,7 +15432,7 @@
     },
     {
       "id": "paradise_block_10_05",
-      "district_id": "paradise_district_10",
+      "district_id": "paradise_district_06",
       "grid": {
         "column": 8,
         "row": 1
@@ -14824,7 +15486,7 @@
     },
     {
       "id": "paradise_block_10_06",
-      "district_id": "paradise_district_10",
+      "district_id": "paradise_district_06",
       "grid": {
         "column": 9,
         "row": 1
@@ -14878,7 +15540,7 @@
     },
     {
       "id": "paradise_block_10_07",
-      "district_id": "paradise_district_10",
+      "district_id": "paradise_district_07",
       "grid": {
         "column": 10,
         "row": 1
@@ -14932,7 +15594,7 @@
     },
     {
       "id": "paradise_block_10_08",
-      "district_id": "paradise_district_10",
+      "district_id": "paradise_district_08",
       "grid": {
         "column": 11,
         "row": 1
@@ -14986,7 +15648,7 @@
     },
     {
       "id": "paradise_block_10_09",
-      "district_id": "paradise_district_10",
+      "district_id": "paradise_district_16",
       "grid": {
         "column": 8,
         "row": 2
@@ -15040,7 +15702,7 @@
     },
     {
       "id": "paradise_block_10_10",
-      "district_id": "paradise_district_10",
+      "district_id": "paradise_district_16",
       "grid": {
         "column": 9,
         "row": 2
@@ -15094,7 +15756,7 @@
     },
     {
       "id": "paradise_block_10_11",
-      "district_id": "paradise_district_10",
+      "district_id": "paradise_district_17",
       "grid": {
         "column": 10,
         "row": 2
@@ -15148,7 +15810,7 @@
     },
     {
       "id": "paradise_block_10_12",
-      "district_id": "paradise_district_10",
+      "district_id": "paradise_district_18",
       "grid": {
         "column": 11,
         "row": 2
@@ -15202,7 +15864,7 @@
     },
     {
       "id": "paradise_block_10_13",
-      "district_id": "paradise_district_10",
+      "district_id": "paradise_district_16",
       "grid": {
         "column": 8,
         "row": 3
@@ -15256,7 +15918,7 @@
     },
     {
       "id": "paradise_block_10_14",
-      "district_id": "paradise_district_10",
+      "district_id": "paradise_district_16",
       "grid": {
         "column": 9,
         "row": 3
@@ -15310,7 +15972,7 @@
     },
     {
       "id": "paradise_block_10_15",
-      "district_id": "paradise_district_10",
+      "district_id": "paradise_district_17",
       "grid": {
         "column": 10,
         "row": 3
@@ -15364,7 +16026,7 @@
     },
     {
       "id": "paradise_block_10_16",
-      "district_id": "paradise_district_10",
+      "district_id": "paradise_district_18",
       "grid": {
         "column": 11,
         "row": 3
@@ -15418,7 +16080,7 @@
     },
     {
       "id": "paradise_block_06_01",
-      "district_id": "paradise_district_06",
+      "district_id": "paradise_district_08",
       "grid": {
         "column": 12,
         "row": 0
@@ -15472,7 +16134,7 @@
     },
     {
       "id": "paradise_block_06_02",
-      "district_id": "paradise_district_06",
+      "district_id": "paradise_district_09",
       "grid": {
         "column": 13,
         "row": 0
@@ -15526,7 +16188,7 @@
     },
     {
       "id": "paradise_block_06_03",
-      "district_id": "paradise_district_06",
+      "district_id": "paradise_district_10",
       "grid": {
         "column": 14,
         "row": 0
@@ -15580,7 +16242,7 @@
     },
     {
       "id": "paradise_block_06_04",
-      "district_id": "paradise_district_06",
+      "district_id": "paradise_district_10",
       "grid": {
         "column": 15,
         "row": 0
@@ -15634,7 +16296,7 @@
     },
     {
       "id": "paradise_block_06_05",
-      "district_id": "paradise_district_06",
+      "district_id": "paradise_district_08",
       "grid": {
         "column": 12,
         "row": 1
@@ -15688,7 +16350,7 @@
     },
     {
       "id": "paradise_block_06_06",
-      "district_id": "paradise_district_06",
+      "district_id": "paradise_district_09",
       "grid": {
         "column": 13,
         "row": 1
@@ -15742,7 +16404,7 @@
     },
     {
       "id": "paradise_block_06_07",
-      "district_id": "paradise_district_06",
+      "district_id": "paradise_district_10",
       "grid": {
         "column": 14,
         "row": 1
@@ -15796,7 +16458,7 @@
     },
     {
       "id": "paradise_block_06_08",
-      "district_id": "paradise_district_06",
+      "district_id": "paradise_district_10",
       "grid": {
         "column": 15,
         "row": 1
@@ -15850,7 +16512,7 @@
     },
     {
       "id": "paradise_block_06_09",
-      "district_id": "paradise_district_06",
+      "district_id": "paradise_district_18",
       "grid": {
         "column": 12,
         "row": 2
@@ -15904,7 +16566,7 @@
     },
     {
       "id": "paradise_block_06_10",
-      "district_id": "paradise_district_06",
+      "district_id": "paradise_district_19",
       "grid": {
         "column": 13,
         "row": 2
@@ -15958,7 +16620,7 @@
     },
     {
       "id": "paradise_block_06_11",
-      "district_id": "paradise_district_06",
+      "district_id": "paradise_district_20",
       "grid": {
         "column": 14,
         "row": 2
@@ -16012,7 +16674,7 @@
     },
     {
       "id": "paradise_block_06_12",
-      "district_id": "paradise_district_06",
+      "district_id": "paradise_district_20",
       "grid": {
         "column": 15,
         "row": 2
@@ -16066,7 +16728,7 @@
     },
     {
       "id": "paradise_block_06_13",
-      "district_id": "paradise_district_06",
+      "district_id": "paradise_district_18",
       "grid": {
         "column": 12,
         "row": 3
@@ -16120,7 +16782,7 @@
     },
     {
       "id": "paradise_block_06_14",
-      "district_id": "paradise_district_06",
+      "district_id": "paradise_district_19",
       "grid": {
         "column": 13,
         "row": 3
@@ -16174,7 +16836,7 @@
     },
     {
       "id": "paradise_block_06_15",
-      "district_id": "paradise_district_06",
+      "district_id": "paradise_district_20",
       "grid": {
         "column": 14,
         "row": 3
@@ -16228,7 +16890,7 @@
     },
     {
       "id": "paradise_block_06_16",
-      "district_id": "paradise_district_06",
+      "district_id": "paradise_district_20",
       "grid": {
         "column": 15,
         "row": 3
@@ -16282,7 +16944,7 @@
     },
     {
       "id": "paradise_block_05_01",
-      "district_id": "paradise_district_05",
+      "district_id": "paradise_district_11",
       "grid": {
         "column": 0,
         "row": 4
@@ -16336,7 +16998,7 @@
     },
     {
       "id": "paradise_block_05_02",
-      "district_id": "paradise_district_05",
+      "district_id": "paradise_district_11",
       "grid": {
         "column": 1,
         "row": 4
@@ -16390,7 +17052,7 @@
     },
     {
       "id": "paradise_block_05_03",
-      "district_id": "paradise_district_05",
+      "district_id": "paradise_district_12",
       "grid": {
         "column": 2,
         "row": 4
@@ -16444,7 +17106,7 @@
     },
     {
       "id": "paradise_block_05_04",
-      "district_id": "paradise_district_05",
+      "district_id": "paradise_district_13",
       "grid": {
         "column": 3,
         "row": 4
@@ -16498,7 +17160,7 @@
     },
     {
       "id": "paradise_block_05_05",
-      "district_id": "paradise_district_05",
+      "district_id": "paradise_district_21",
       "grid": {
         "column": 0,
         "row": 5
@@ -16552,7 +17214,7 @@
     },
     {
       "id": "paradise_block_05_06",
-      "district_id": "paradise_district_05",
+      "district_id": "paradise_district_21",
       "grid": {
         "column": 1,
         "row": 5
@@ -16606,7 +17268,7 @@
     },
     {
       "id": "paradise_block_05_07",
-      "district_id": "paradise_district_05",
+      "district_id": "paradise_district_22",
       "grid": {
         "column": 2,
         "row": 5
@@ -16660,7 +17322,7 @@
     },
     {
       "id": "paradise_block_05_08",
-      "district_id": "paradise_district_05",
+      "district_id": "paradise_district_23",
       "grid": {
         "column": 3,
         "row": 5
@@ -16714,7 +17376,7 @@
     },
     {
       "id": "paradise_block_05_09",
-      "district_id": "paradise_district_05",
+      "district_id": "paradise_district_21",
       "grid": {
         "column": 0,
         "row": 6
@@ -16768,7 +17430,7 @@
     },
     {
       "id": "paradise_block_05_10",
-      "district_id": "paradise_district_05",
+      "district_id": "paradise_district_21",
       "grid": {
         "column": 1,
         "row": 6
@@ -16822,7 +17484,7 @@
     },
     {
       "id": "paradise_block_05_11",
-      "district_id": "paradise_district_05",
+      "district_id": "paradise_district_22",
       "grid": {
         "column": 2,
         "row": 6
@@ -16876,7 +17538,7 @@
     },
     {
       "id": "paradise_block_05_12",
-      "district_id": "paradise_district_05",
+      "district_id": "paradise_district_23",
       "grid": {
         "column": 3,
         "row": 6
@@ -16930,7 +17592,7 @@
     },
     {
       "id": "paradise_block_05_13",
-      "district_id": "paradise_district_05",
+      "district_id": "paradise_district_31",
       "grid": {
         "column": 0,
         "row": 7
@@ -16984,7 +17646,7 @@
     },
     {
       "id": "paradise_block_05_14",
-      "district_id": "paradise_district_05",
+      "district_id": "paradise_district_31",
       "grid": {
         "column": 1,
         "row": 7
@@ -17038,7 +17700,7 @@
     },
     {
       "id": "paradise_block_05_15",
-      "district_id": "paradise_district_05",
+      "district_id": "paradise_district_32",
       "grid": {
         "column": 2,
         "row": 7
@@ -17092,7 +17754,7 @@
     },
     {
       "id": "paradise_block_05_16",
-      "district_id": "paradise_district_05",
+      "district_id": "paradise_district_33",
       "grid": {
         "column": 3,
         "row": 7
@@ -17146,7 +17808,7 @@
     },
     {
       "id": "paradise_block_02_01",
-      "district_id": "paradise_district_02",
+      "district_id": "paradise_district_13",
       "grid": {
         "column": 4,
         "row": 4
@@ -17200,7 +17862,7 @@
     },
     {
       "id": "paradise_block_02_02",
-      "district_id": "paradise_district_02",
+      "district_id": "paradise_district_14",
       "grid": {
         "column": 5,
         "row": 4
@@ -17254,7 +17916,7 @@
     },
     {
       "id": "paradise_block_02_03",
-      "district_id": "paradise_district_02",
+      "district_id": "paradise_district_15",
       "grid": {
         "column": 6,
         "row": 4
@@ -17308,7 +17970,7 @@
     },
     {
       "id": "paradise_block_02_04",
-      "district_id": "paradise_district_02",
+      "district_id": "paradise_district_15",
       "grid": {
         "column": 7,
         "row": 4
@@ -17362,7 +18024,7 @@
     },
     {
       "id": "paradise_block_02_05",
-      "district_id": "paradise_district_02",
+      "district_id": "paradise_district_23",
       "grid": {
         "column": 4,
         "row": 5
@@ -17416,7 +18078,7 @@
     },
     {
       "id": "paradise_block_02_06",
-      "district_id": "paradise_district_02",
+      "district_id": "paradise_district_24",
       "grid": {
         "column": 5,
         "row": 5
@@ -17470,7 +18132,7 @@
     },
     {
       "id": "paradise_block_02_07",
-      "district_id": "paradise_district_02",
+      "district_id": "paradise_district_25",
       "grid": {
         "column": 6,
         "row": 5
@@ -17524,7 +18186,7 @@
     },
     {
       "id": "paradise_block_02_08",
-      "district_id": "paradise_district_02",
+      "district_id": "paradise_district_25",
       "grid": {
         "column": 7,
         "row": 5
@@ -17578,7 +18240,7 @@
     },
     {
       "id": "paradise_block_02_09",
-      "district_id": "paradise_district_02",
+      "district_id": "paradise_district_23",
       "grid": {
         "column": 4,
         "row": 6
@@ -17632,7 +18294,7 @@
     },
     {
       "id": "paradise_block_02_10",
-      "district_id": "paradise_district_02",
+      "district_id": "paradise_district_24",
       "grid": {
         "column": 5,
         "row": 6
@@ -17686,7 +18348,7 @@
     },
     {
       "id": "paradise_block_02_11",
-      "district_id": "paradise_district_02",
+      "district_id": "paradise_district_25",
       "grid": {
         "column": 6,
         "row": 6
@@ -17740,7 +18402,7 @@
     },
     {
       "id": "paradise_block_02_12",
-      "district_id": "paradise_district_02",
+      "district_id": "paradise_district_25",
       "grid": {
         "column": 7,
         "row": 6
@@ -17794,7 +18456,7 @@
     },
     {
       "id": "paradise_block_02_13",
-      "district_id": "paradise_district_02",
+      "district_id": "paradise_district_33",
       "grid": {
         "column": 4,
         "row": 7
@@ -17848,7 +18510,7 @@
     },
     {
       "id": "paradise_block_02_14",
-      "district_id": "paradise_district_02",
+      "district_id": "paradise_district_34",
       "grid": {
         "column": 5,
         "row": 7
@@ -17902,7 +18564,7 @@
     },
     {
       "id": "paradise_block_02_15",
-      "district_id": "paradise_district_02",
+      "district_id": "paradise_district_35",
       "grid": {
         "column": 6,
         "row": 7
@@ -17956,7 +18618,7 @@
     },
     {
       "id": "paradise_block_02_16",
-      "district_id": "paradise_district_02",
+      "district_id": "paradise_district_35",
       "grid": {
         "column": 7,
         "row": 7
@@ -18010,7 +18672,7 @@
     },
     {
       "id": "paradise_block_07_01",
-      "district_id": "paradise_district_07",
+      "district_id": "paradise_district_16",
       "grid": {
         "column": 8,
         "row": 4
@@ -18064,7 +18726,7 @@
     },
     {
       "id": "paradise_block_07_02",
-      "district_id": "paradise_district_07",
+      "district_id": "paradise_district_16",
       "grid": {
         "column": 9,
         "row": 4
@@ -18118,7 +18780,7 @@
     },
     {
       "id": "paradise_block_07_03",
-      "district_id": "paradise_district_07",
+      "district_id": "paradise_district_17",
       "grid": {
         "column": 10,
         "row": 4
@@ -18172,7 +18834,7 @@
     },
     {
       "id": "paradise_block_07_04",
-      "district_id": "paradise_district_07",
+      "district_id": "paradise_district_18",
       "grid": {
         "column": 11,
         "row": 4
@@ -18226,7 +18888,7 @@
     },
     {
       "id": "paradise_block_07_05",
-      "district_id": "paradise_district_07",
+      "district_id": "paradise_district_26",
       "grid": {
         "column": 8,
         "row": 5
@@ -18280,7 +18942,7 @@
     },
     {
       "id": "paradise_block_07_06",
-      "district_id": "paradise_district_07",
+      "district_id": "paradise_district_26",
       "grid": {
         "column": 9,
         "row": 5
@@ -18334,7 +18996,7 @@
     },
     {
       "id": "paradise_block_07_07",
-      "district_id": "paradise_district_07",
+      "district_id": "paradise_district_27",
       "grid": {
         "column": 10,
         "row": 5
@@ -18388,7 +19050,7 @@
     },
     {
       "id": "paradise_block_07_08",
-      "district_id": "paradise_district_07",
+      "district_id": "paradise_district_28",
       "grid": {
         "column": 11,
         "row": 5
@@ -18442,7 +19104,7 @@
     },
     {
       "id": "paradise_block_07_09",
-      "district_id": "paradise_district_07",
+      "district_id": "paradise_district_26",
       "grid": {
         "column": 8,
         "row": 6
@@ -18496,7 +19158,7 @@
     },
     {
       "id": "paradise_block_07_10",
-      "district_id": "paradise_district_07",
+      "district_id": "paradise_district_26",
       "grid": {
         "column": 9,
         "row": 6
@@ -18550,7 +19212,7 @@
     },
     {
       "id": "paradise_block_07_11",
-      "district_id": "paradise_district_07",
+      "district_id": "paradise_district_27",
       "grid": {
         "column": 10,
         "row": 6
@@ -18604,7 +19266,7 @@
     },
     {
       "id": "paradise_block_07_12",
-      "district_id": "paradise_district_07",
+      "district_id": "paradise_district_28",
       "grid": {
         "column": 11,
         "row": 6
@@ -18658,7 +19320,7 @@
     },
     {
       "id": "paradise_block_07_13",
-      "district_id": "paradise_district_07",
+      "district_id": "paradise_district_36",
       "grid": {
         "column": 8,
         "row": 7
@@ -18712,7 +19374,7 @@
     },
     {
       "id": "paradise_block_07_14",
-      "district_id": "paradise_district_07",
+      "district_id": "paradise_district_36",
       "grid": {
         "column": 9,
         "row": 7
@@ -18766,7 +19428,7 @@
     },
     {
       "id": "paradise_block_07_15",
-      "district_id": "paradise_district_07",
+      "district_id": "paradise_district_37",
       "grid": {
         "column": 10,
         "row": 7
@@ -18820,7 +19482,7 @@
     },
     {
       "id": "paradise_block_07_16",
-      "district_id": "paradise_district_07",
+      "district_id": "paradise_district_38",
       "grid": {
         "column": 11,
         "row": 7
@@ -18874,7 +19536,7 @@
     },
     {
       "id": "paradise_block_11_01",
-      "district_id": "paradise_district_11",
+      "district_id": "paradise_district_18",
       "grid": {
         "column": 12,
         "row": 4
@@ -18928,7 +19590,7 @@
     },
     {
       "id": "paradise_block_11_02",
-      "district_id": "paradise_district_11",
+      "district_id": "paradise_district_19",
       "grid": {
         "column": 13,
         "row": 4
@@ -18982,7 +19644,7 @@
     },
     {
       "id": "paradise_block_11_03",
-      "district_id": "paradise_district_11",
+      "district_id": "paradise_district_20",
       "grid": {
         "column": 14,
         "row": 4
@@ -19036,7 +19698,7 @@
     },
     {
       "id": "paradise_block_11_04",
-      "district_id": "paradise_district_11",
+      "district_id": "paradise_district_20",
       "grid": {
         "column": 15,
         "row": 4
@@ -19090,7 +19752,7 @@
     },
     {
       "id": "paradise_block_11_05",
-      "district_id": "paradise_district_11",
+      "district_id": "paradise_district_28",
       "grid": {
         "column": 12,
         "row": 5
@@ -19144,7 +19806,7 @@
     },
     {
       "id": "paradise_block_11_06",
-      "district_id": "paradise_district_11",
+      "district_id": "paradise_district_29",
       "grid": {
         "column": 13,
         "row": 5
@@ -19198,7 +19860,7 @@
     },
     {
       "id": "paradise_block_11_07",
-      "district_id": "paradise_district_11",
+      "district_id": "paradise_district_30",
       "grid": {
         "column": 14,
         "row": 5
@@ -19252,7 +19914,7 @@
     },
     {
       "id": "paradise_block_11_08",
-      "district_id": "paradise_district_11",
+      "district_id": "paradise_district_30",
       "grid": {
         "column": 15,
         "row": 5
@@ -19306,7 +19968,7 @@
     },
     {
       "id": "paradise_block_11_09",
-      "district_id": "paradise_district_11",
+      "district_id": "paradise_district_28",
       "grid": {
         "column": 12,
         "row": 6
@@ -19360,7 +20022,7 @@
     },
     {
       "id": "paradise_block_11_10",
-      "district_id": "paradise_district_11",
+      "district_id": "paradise_district_29",
       "grid": {
         "column": 13,
         "row": 6
@@ -19414,7 +20076,7 @@
     },
     {
       "id": "paradise_block_11_11",
-      "district_id": "paradise_district_11",
+      "district_id": "paradise_district_30",
       "grid": {
         "column": 14,
         "row": 6
@@ -19468,7 +20130,7 @@
     },
     {
       "id": "paradise_block_11_12",
-      "district_id": "paradise_district_11",
+      "district_id": "paradise_district_30",
       "grid": {
         "column": 15,
         "row": 6
@@ -19522,7 +20184,7 @@
     },
     {
       "id": "paradise_block_11_13",
-      "district_id": "paradise_district_11",
+      "district_id": "paradise_district_38",
       "grid": {
         "column": 12,
         "row": 7
@@ -19576,7 +20238,7 @@
     },
     {
       "id": "paradise_block_11_14",
-      "district_id": "paradise_district_11",
+      "district_id": "paradise_district_39",
       "grid": {
         "column": 13,
         "row": 7
@@ -19630,7 +20292,7 @@
     },
     {
       "id": "paradise_block_11_15",
-      "district_id": "paradise_district_11",
+      "district_id": "paradise_district_40",
       "grid": {
         "column": 14,
         "row": 7
@@ -19684,7 +20346,7 @@
     },
     {
       "id": "paradise_block_11_16",
-      "district_id": "paradise_district_11",
+      "district_id": "paradise_district_40",
       "grid": {
         "column": 15,
         "row": 7
@@ -19738,7 +20400,7 @@
     },
     {
       "id": "paradise_block_04_01",
-      "district_id": "paradise_district_04",
+      "district_id": "paradise_district_31",
       "grid": {
         "column": 0,
         "row": 8
@@ -19792,7 +20454,7 @@
     },
     {
       "id": "paradise_block_04_02",
-      "district_id": "paradise_district_04",
+      "district_id": "paradise_district_31",
       "grid": {
         "column": 1,
         "row": 8
@@ -19846,7 +20508,7 @@
     },
     {
       "id": "paradise_block_04_03",
-      "district_id": "paradise_district_04",
+      "district_id": "paradise_district_32",
       "grid": {
         "column": 2,
         "row": 8
@@ -19900,7 +20562,7 @@
     },
     {
       "id": "paradise_block_04_04",
-      "district_id": "paradise_district_04",
+      "district_id": "paradise_district_33",
       "grid": {
         "column": 3,
         "row": 8
@@ -19954,7 +20616,7 @@
     },
     {
       "id": "paradise_block_04_05",
-      "district_id": "paradise_district_04",
+      "district_id": "paradise_district_31",
       "grid": {
         "column": 0,
         "row": 9
@@ -20008,7 +20670,7 @@
     },
     {
       "id": "paradise_block_04_06",
-      "district_id": "paradise_district_04",
+      "district_id": "paradise_district_31",
       "grid": {
         "column": 1,
         "row": 9
@@ -20062,7 +20724,7 @@
     },
     {
       "id": "paradise_block_04_07",
-      "district_id": "paradise_district_04",
+      "district_id": "paradise_district_32",
       "grid": {
         "column": 2,
         "row": 9
@@ -20116,7 +20778,7 @@
     },
     {
       "id": "paradise_block_04_08",
-      "district_id": "paradise_district_04",
+      "district_id": "paradise_district_33",
       "grid": {
         "column": 3,
         "row": 9
@@ -20170,7 +20832,7 @@
     },
     {
       "id": "paradise_block_04_09",
-      "district_id": "paradise_district_04",
+      "district_id": "paradise_district_41",
       "grid": {
         "column": 0,
         "row": 10
@@ -20224,7 +20886,7 @@
     },
     {
       "id": "paradise_block_04_10",
-      "district_id": "paradise_district_04",
+      "district_id": "paradise_district_41",
       "grid": {
         "column": 1,
         "row": 10
@@ -20278,7 +20940,7 @@
     },
     {
       "id": "paradise_block_04_11",
-      "district_id": "paradise_district_04",
+      "district_id": "paradise_district_42",
       "grid": {
         "column": 2,
         "row": 10
@@ -20332,7 +20994,7 @@
     },
     {
       "id": "paradise_block_04_12",
-      "district_id": "paradise_district_04",
+      "district_id": "paradise_district_43",
       "grid": {
         "column": 3,
         "row": 10
@@ -20386,7 +21048,7 @@
     },
     {
       "id": "paradise_block_04_13",
-      "district_id": "paradise_district_04",
+      "district_id": "paradise_district_41",
       "grid": {
         "column": 0,
         "row": 11
@@ -20440,7 +21102,7 @@
     },
     {
       "id": "paradise_block_04_14",
-      "district_id": "paradise_district_04",
+      "district_id": "paradise_district_41",
       "grid": {
         "column": 1,
         "row": 11
@@ -20494,7 +21156,7 @@
     },
     {
       "id": "paradise_block_04_15",
-      "district_id": "paradise_district_04",
+      "district_id": "paradise_district_42",
       "grid": {
         "column": 2,
         "row": 11
@@ -20548,7 +21210,7 @@
     },
     {
       "id": "paradise_block_04_16",
-      "district_id": "paradise_district_04",
+      "district_id": "paradise_district_43",
       "grid": {
         "column": 3,
         "row": 11
@@ -20602,7 +21264,7 @@
     },
     {
       "id": "paradise_block_01_01",
-      "district_id": "paradise_district_01",
+      "district_id": "paradise_district_33",
       "grid": {
         "column": 4,
         "row": 8
@@ -20656,7 +21318,7 @@
     },
     {
       "id": "paradise_block_01_02",
-      "district_id": "paradise_district_01",
+      "district_id": "paradise_district_34",
       "grid": {
         "column": 5,
         "row": 8
@@ -20710,7 +21372,7 @@
     },
     {
       "id": "paradise_block_01_03",
-      "district_id": "paradise_district_01",
+      "district_id": "paradise_district_35",
       "grid": {
         "column": 6,
         "row": 8
@@ -20764,7 +21426,7 @@
     },
     {
       "id": "paradise_block_01_04",
-      "district_id": "paradise_district_01",
+      "district_id": "paradise_district_35",
       "grid": {
         "column": 7,
         "row": 8
@@ -20818,7 +21480,7 @@
     },
     {
       "id": "paradise_block_01_05",
-      "district_id": "paradise_district_01",
+      "district_id": "paradise_district_33",
       "grid": {
         "column": 4,
         "row": 9
@@ -20872,7 +21534,7 @@
     },
     {
       "id": "paradise_block_01_06",
-      "district_id": "paradise_district_01",
+      "district_id": "paradise_district_34",
       "grid": {
         "column": 5,
         "row": 9
@@ -20926,7 +21588,7 @@
     },
     {
       "id": "paradise_block_01_07",
-      "district_id": "paradise_district_01",
+      "district_id": "paradise_district_35",
       "grid": {
         "column": 6,
         "row": 9
@@ -20980,7 +21642,7 @@
     },
     {
       "id": "paradise_block_01_08",
-      "district_id": "paradise_district_01",
+      "district_id": "paradise_district_35",
       "grid": {
         "column": 7,
         "row": 9
@@ -21034,7 +21696,7 @@
     },
     {
       "id": "paradise_block_01_09",
-      "district_id": "paradise_district_01",
+      "district_id": "paradise_district_43",
       "grid": {
         "column": 4,
         "row": 10
@@ -21088,7 +21750,7 @@
     },
     {
       "id": "paradise_block_01_10",
-      "district_id": "paradise_district_01",
+      "district_id": "paradise_district_44",
       "grid": {
         "column": 5,
         "row": 10
@@ -21142,7 +21804,7 @@
     },
     {
       "id": "paradise_block_01_11",
-      "district_id": "paradise_district_01",
+      "district_id": "paradise_district_45",
       "grid": {
         "column": 6,
         "row": 10
@@ -21196,7 +21858,7 @@
     },
     {
       "id": "paradise_block_01_12",
-      "district_id": "paradise_district_01",
+      "district_id": "paradise_district_45",
       "grid": {
         "column": 7,
         "row": 10
@@ -21250,7 +21912,7 @@
     },
     {
       "id": "paradise_block_01_13",
-      "district_id": "paradise_district_01",
+      "district_id": "paradise_district_43",
       "grid": {
         "column": 4,
         "row": 11
@@ -21304,7 +21966,7 @@
     },
     {
       "id": "paradise_block_01_14",
-      "district_id": "paradise_district_01",
+      "district_id": "paradise_district_44",
       "grid": {
         "column": 5,
         "row": 11
@@ -21358,7 +22020,7 @@
     },
     {
       "id": "paradise_block_01_15",
-      "district_id": "paradise_district_01",
+      "district_id": "paradise_district_45",
       "grid": {
         "column": 6,
         "row": 11
@@ -21412,7 +22074,7 @@
     },
     {
       "id": "paradise_block_01_16",
-      "district_id": "paradise_district_01",
+      "district_id": "paradise_district_45",
       "grid": {
         "column": 7,
         "row": 11
@@ -21466,7 +22128,7 @@
     },
     {
       "id": "paradise_block_03_01",
-      "district_id": "paradise_district_03",
+      "district_id": "paradise_district_36",
       "grid": {
         "column": 8,
         "row": 8
@@ -21520,7 +22182,7 @@
     },
     {
       "id": "paradise_block_03_02",
-      "district_id": "paradise_district_03",
+      "district_id": "paradise_district_36",
       "grid": {
         "column": 9,
         "row": 8
@@ -21574,7 +22236,7 @@
     },
     {
       "id": "paradise_block_03_03",
-      "district_id": "paradise_district_03",
+      "district_id": "paradise_district_37",
       "grid": {
         "column": 10,
         "row": 8
@@ -21628,7 +22290,7 @@
     },
     {
       "id": "paradise_block_03_04",
-      "district_id": "paradise_district_03",
+      "district_id": "paradise_district_38",
       "grid": {
         "column": 11,
         "row": 8
@@ -21682,7 +22344,7 @@
     },
     {
       "id": "paradise_block_03_05",
-      "district_id": "paradise_district_03",
+      "district_id": "paradise_district_36",
       "grid": {
         "column": 8,
         "row": 9
@@ -21736,7 +22398,7 @@
     },
     {
       "id": "paradise_block_03_06",
-      "district_id": "paradise_district_03",
+      "district_id": "paradise_district_36",
       "grid": {
         "column": 9,
         "row": 9
@@ -21790,7 +22452,7 @@
     },
     {
       "id": "paradise_block_03_07",
-      "district_id": "paradise_district_03",
+      "district_id": "paradise_district_37",
       "grid": {
         "column": 10,
         "row": 9
@@ -21844,7 +22506,7 @@
     },
     {
       "id": "paradise_block_03_08",
-      "district_id": "paradise_district_03",
+      "district_id": "paradise_district_38",
       "grid": {
         "column": 11,
         "row": 9
@@ -21898,7 +22560,7 @@
     },
     {
       "id": "paradise_block_03_09",
-      "district_id": "paradise_district_03",
+      "district_id": "paradise_district_46",
       "grid": {
         "column": 8,
         "row": 10
@@ -21952,7 +22614,7 @@
     },
     {
       "id": "paradise_block_03_10",
-      "district_id": "paradise_district_03",
+      "district_id": "paradise_district_46",
       "grid": {
         "column": 9,
         "row": 10
@@ -22006,7 +22668,7 @@
     },
     {
       "id": "paradise_block_03_11",
-      "district_id": "paradise_district_03",
+      "district_id": "paradise_district_47",
       "grid": {
         "column": 10,
         "row": 10
@@ -22060,7 +22722,7 @@
     },
     {
       "id": "paradise_block_03_12",
-      "district_id": "paradise_district_03",
+      "district_id": "paradise_district_48",
       "grid": {
         "column": 11,
         "row": 10
@@ -22114,7 +22776,7 @@
     },
     {
       "id": "paradise_block_03_13",
-      "district_id": "paradise_district_03",
+      "district_id": "paradise_district_46",
       "grid": {
         "column": 8,
         "row": 11
@@ -22168,7 +22830,7 @@
     },
     {
       "id": "paradise_block_03_14",
-      "district_id": "paradise_district_03",
+      "district_id": "paradise_district_46",
       "grid": {
         "column": 9,
         "row": 11
@@ -22222,7 +22884,7 @@
     },
     {
       "id": "paradise_block_03_15",
-      "district_id": "paradise_district_03",
+      "district_id": "paradise_district_47",
       "grid": {
         "column": 10,
         "row": 11
@@ -22276,7 +22938,7 @@
     },
     {
       "id": "paradise_block_03_16",
-      "district_id": "paradise_district_03",
+      "district_id": "paradise_district_48",
       "grid": {
         "column": 11,
         "row": 11
@@ -22330,7 +22992,7 @@
     },
     {
       "id": "paradise_block_09_01",
-      "district_id": "paradise_district_09",
+      "district_id": "paradise_district_38",
       "grid": {
         "column": 12,
         "row": 8
@@ -22384,7 +23046,7 @@
     },
     {
       "id": "paradise_block_09_02",
-      "district_id": "paradise_district_09",
+      "district_id": "paradise_district_39",
       "grid": {
         "column": 13,
         "row": 8
@@ -22438,7 +23100,7 @@
     },
     {
       "id": "paradise_block_09_03",
-      "district_id": "paradise_district_09",
+      "district_id": "paradise_district_40",
       "grid": {
         "column": 14,
         "row": 8
@@ -22492,7 +23154,7 @@
     },
     {
       "id": "paradise_block_09_04",
-      "district_id": "paradise_district_09",
+      "district_id": "paradise_district_40",
       "grid": {
         "column": 15,
         "row": 8
@@ -22546,7 +23208,7 @@
     },
     {
       "id": "paradise_block_09_05",
-      "district_id": "paradise_district_09",
+      "district_id": "paradise_district_38",
       "grid": {
         "column": 12,
         "row": 9
@@ -22600,7 +23262,7 @@
     },
     {
       "id": "paradise_block_09_06",
-      "district_id": "paradise_district_09",
+      "district_id": "paradise_district_39",
       "grid": {
         "column": 13,
         "row": 9
@@ -22654,7 +23316,7 @@
     },
     {
       "id": "paradise_block_09_07",
-      "district_id": "paradise_district_09",
+      "district_id": "paradise_district_40",
       "grid": {
         "column": 14,
         "row": 9
@@ -22708,7 +23370,7 @@
     },
     {
       "id": "paradise_block_09_08",
-      "district_id": "paradise_district_09",
+      "district_id": "paradise_district_40",
       "grid": {
         "column": 15,
         "row": 9
@@ -22762,7 +23424,7 @@
     },
     {
       "id": "paradise_block_09_09",
-      "district_id": "paradise_district_09",
+      "district_id": "paradise_district_48",
       "grid": {
         "column": 12,
         "row": 10
@@ -22816,7 +23478,7 @@
     },
     {
       "id": "paradise_block_09_10",
-      "district_id": "paradise_district_09",
+      "district_id": "paradise_district_49",
       "grid": {
         "column": 13,
         "row": 10
@@ -22870,7 +23532,7 @@
     },
     {
       "id": "paradise_block_09_11",
-      "district_id": "paradise_district_09",
+      "district_id": "paradise_district_50",
       "grid": {
         "column": 14,
         "row": 10
@@ -22924,7 +23586,7 @@
     },
     {
       "id": "paradise_block_09_12",
-      "district_id": "paradise_district_09",
+      "district_id": "paradise_district_50",
       "grid": {
         "column": 15,
         "row": 10
@@ -22978,7 +23640,7 @@
     },
     {
       "id": "paradise_block_09_13",
-      "district_id": "paradise_district_09",
+      "district_id": "paradise_district_48",
       "grid": {
         "column": 12,
         "row": 11
@@ -23032,7 +23694,7 @@
     },
     {
       "id": "paradise_block_09_14",
-      "district_id": "paradise_district_09",
+      "district_id": "paradise_district_49",
       "grid": {
         "column": 13,
         "row": 11
@@ -23086,7 +23748,7 @@
     },
     {
       "id": "paradise_block_09_15",
-      "district_id": "paradise_district_09",
+      "district_id": "paradise_district_50",
       "grid": {
         "column": 14,
         "row": 11
@@ -23140,7 +23802,7 @@
     },
     {
       "id": "paradise_block_09_16",
-      "district_id": "paradise_district_09",
+      "district_id": "paradise_district_50",
       "grid": {
         "column": 15,
         "row": 11
@@ -23209,7 +23871,8 @@
         "paradise_rs_h_105",
         "paradise_rs_v_102",
         "paradise_rs_v_103"
-      ]
+      ],
+      "district_id": "paradise_district_26"
     },
     {
       "id": "paradise_plaza_02",
@@ -23226,7 +23889,8 @@
         "paradise_rs_h_085",
         "paradise_rs_v_053",
         "paradise_rs_v_054"
-      ]
+      ],
+      "district_id": "paradise_district_23"
     },
     {
       "id": "paradise_plaza_03",
@@ -23243,7 +23907,8 @@
         "paradise_rs_h_139",
         "paradise_rs_v_128",
         "paradise_rs_v_129"
-      ]
+      ],
+      "district_id": "paradise_district_37"
     },
     {
       "id": "paradise_plaza_04",
@@ -23260,7 +23925,8 @@
         "paradise_rs_h_122",
         "paradise_rs_v_115",
         "paradise_rs_v_116"
-      ]
+      ],
+      "district_id": "paradise_district_26"
     },
     {
       "id": "paradise_plaza_05",
@@ -23277,7 +23943,8 @@
         "paradise_rs_h_118",
         "paradise_rs_v_067",
         "paradise_rs_v_068"
-      ]
+      ],
+      "district_id": "paradise_district_24"
     },
     {
       "id": "paradise_plaza_06",
@@ -23294,7 +23961,8 @@
         "paradise_rs_h_157",
         "paradise_rs_v_153",
         "paradise_rs_v_154"
-      ]
+      ],
+      "district_id": "paradise_district_38"
     },
     {
       "id": "paradise_plaza_07",
@@ -23311,7 +23979,8 @@
         "paradise_rs_h_067",
         "paradise_rs_v_028",
         "paradise_rs_v_029"
-      ]
+      ],
+      "district_id": "paradise_district_12"
     },
     {
       "id": "paradise_plaza_08",
@@ -23328,7 +23997,8 @@
         "paradise_rs_h_039",
         "paradise_rs_v_074",
         "paradise_rs_v_075"
-      ]
+      ],
+      "district_id": "paradise_district_04"
     },
     {
       "id": "paradise_plaza_09",
@@ -23345,7 +24015,8 @@
         "paradise_rs_h_094",
         "paradise_rs_v_161",
         "paradise_rs_v_162"
-      ]
+      ],
+      "district_id": "paradise_district_29"
     },
     {
       "id": "paradise_plaza_10",
@@ -23362,6 +24033,786 @@
         "paradise_rs_h_104",
         "paradise_rs_v_090",
         "paradise_rs_v_091"
+      ],
+      "district_id": "paradise_district_25"
+    },
+    {
+      "id": "paradise_plaza_11",
+      "name": "میدان هستهٔ حکومتی",
+      "name_en": "Civic Government Core Square",
+      "kind": "district_square",
+      "district_id": "paradise_district_01",
+      "junction_id": "paradise_j_019",
+      "center": {
+        "x": 0.6,
+        "y": 0.5
+      },
+      "radius_m": 45,
+      "connected_road_segment_ids": [
+        "paradise_rs_h_017",
+        "paradise_rs_h_018",
+        "paradise_rs_v_013",
+        "paradise_rs_v_014"
+      ]
+    },
+    {
+      "id": "paradise_plaza_12",
+      "name": "میدان ارگ و بافت تاریخی",
+      "name_en": "Citadel and Historic Quarter Square",
+      "kind": "district_square",
+      "district_id": "paradise_district_02",
+      "junction_id": "paradise_j_020",
+      "center": {
+        "x": 1.2,
+        "y": 0.5
+      },
+      "radius_m": 45,
+      "connected_road_segment_ids": [
+        "paradise_rs_h_018",
+        "paradise_rs_h_019",
+        "paradise_rs_v_025",
+        "paradise_rs_v_026"
+      ]
+    },
+    {
+      "id": "paradise_plaza_13",
+      "name": "میدان بازار بزرگ",
+      "name_en": "Grand Bazaar District Square",
+      "kind": "district_square",
+      "district_id": "paradise_district_03",
+      "junction_id": "paradise_j_022",
+      "center": {
+        "x": 2.4,
+        "y": 0.5
+      },
+      "radius_m": 45,
+      "connected_road_segment_ids": [
+        "paradise_rs_h_020",
+        "paradise_rs_h_021",
+        "paradise_rs_v_049",
+        "paradise_rs_v_050"
+      ]
+    },
+    {
+      "id": "paradise_plaza_14",
+      "name": "میدان مرکز مالی و بورس",
+      "name_en": "Financial and Exchange District Square",
+      "kind": "district_square",
+      "district_id": "paradise_district_05",
+      "junction_id": "paradise_j_025",
+      "center": {
+        "x": 4.2,
+        "y": 0.5
+      },
+      "radius_m": 45,
+      "connected_road_segment_ids": [
+        "paradise_rs_h_023",
+        "paradise_rs_h_024",
+        "paradise_rs_v_085",
+        "paradise_rs_v_086"
+      ]
+    },
+    {
+      "id": "paradise_plaza_15",
+      "name": "میدان محور سفارتخانه‌ها",
+      "name_en": "Embassy Row Square",
+      "kind": "district_square",
+      "district_id": "paradise_district_06",
+      "junction_id": "paradise_j_027",
+      "center": {
+        "x": 5.4,
+        "y": 0.5
+      },
+      "radius_m": 45,
+      "connected_road_segment_ids": [
+        "paradise_rs_h_025",
+        "paradise_rs_h_026",
+        "paradise_rs_v_109",
+        "paradise_rs_v_110"
+      ]
+    },
+    {
+      "id": "paradise_plaza_16",
+      "name": "میدان دادگستری و حقوق",
+      "name_en": "Justice and Legal Quarter Square",
+      "kind": "district_square",
+      "district_id": "paradise_district_07",
+      "junction_id": "paradise_j_028",
+      "center": {
+        "x": 6,
+        "y": 0.5
+      },
+      "radius_m": 45,
+      "connected_road_segment_ids": [
+        "paradise_rs_h_026",
+        "paradise_rs_h_027",
+        "paradise_rs_v_121",
+        "paradise_rs_v_122"
+      ]
+    },
+    {
+      "id": "paradise_plaza_17",
+      "name": "میدان دانشگاه مرکزی",
+      "name_en": "Central University District Square",
+      "kind": "district_square",
+      "district_id": "paradise_district_08",
+      "junction_id": "paradise_j_030",
+      "center": {
+        "x": 7.2,
+        "y": 0.5
+      },
+      "radius_m": 45,
+      "connected_road_segment_ids": [
+        "paradise_rs_h_028",
+        "paradise_rs_h_029",
+        "paradise_rs_v_145",
+        "paradise_rs_v_146"
+      ]
+    },
+    {
+      "id": "paradise_plaza_18",
+      "name": "میدان شهرک دانشگاهی شمال",
+      "name_en": "Northern Academic Campus Square",
+      "kind": "district_square",
+      "district_id": "paradise_district_09",
+      "junction_id": "paradise_j_032",
+      "center": {
+        "x": 8.4,
+        "y": 0.5
+      },
+      "radius_m": 45,
+      "connected_road_segment_ids": [
+        "paradise_rs_h_030",
+        "paradise_rs_h_031",
+        "paradise_rs_v_169",
+        "paradise_rs_v_170"
+      ]
+    },
+    {
+      "id": "paradise_plaza_19",
+      "name": "میدان پارک فناوری",
+      "name_en": "Technology Park Square",
+      "kind": "district_square",
+      "district_id": "paradise_district_10",
+      "junction_id": "paradise_j_033",
+      "center": {
+        "x": 9,
+        "y": 0.5
+      },
+      "radius_m": 45,
+      "connected_road_segment_ids": [
+        "paradise_rs_h_031",
+        "paradise_rs_h_032",
+        "paradise_rs_v_181",
+        "paradise_rs_v_182"
+      ]
+    },
+    {
+      "id": "paradise_plaza_20",
+      "name": "میدان پژوهشگاه‌ها",
+      "name_en": "Research Institutes Quarter Square",
+      "kind": "district_square",
+      "district_id": "paradise_district_11",
+      "junction_id": "paradise_j_070",
+      "center": {
+        "x": 0.6,
+        "y": 2
+      },
+      "radius_m": 45,
+      "connected_road_segment_ids": [
+        "paradise_rs_h_065",
+        "paradise_rs_h_066",
+        "paradise_rs_v_016",
+        "paradise_rs_v_017"
+      ]
+    },
+    {
+      "id": "paradise_plaza_21",
+      "name": "میدان درمان و سلامت شرق",
+      "name_en": "Eastern Health Quarter Square",
+      "kind": "district_square",
+      "district_id": "paradise_district_13",
+      "junction_id": "paradise_j_073",
+      "center": {
+        "x": 2.4,
+        "y": 2
+      },
+      "radius_m": 45,
+      "connected_road_segment_ids": [
+        "paradise_rs_h_068",
+        "paradise_rs_h_069",
+        "paradise_rs_v_052",
+        "paradise_rs_v_053"
+      ]
+    },
+    {
+      "id": "paradise_plaza_22",
+      "name": "میدان باغ‌های شمالی",
+      "name_en": "Northern Gardens Square",
+      "kind": "district_square",
+      "district_id": "paradise_district_14",
+      "junction_id": "paradise_j_075",
+      "center": {
+        "x": 3.6,
+        "y": 2
+      },
+      "radius_m": 45,
+      "connected_road_segment_ids": [
+        "paradise_rs_h_070",
+        "paradise_rs_h_071",
+        "paradise_rs_v_076",
+        "paradise_rs_v_077"
+      ]
+    },
+    {
+      "id": "paradise_plaza_23",
+      "name": "میدان باغستان",
+      "name_en": "Orchard Quarter Square",
+      "kind": "district_square",
+      "district_id": "paradise_district_15",
+      "junction_id": "paradise_j_076",
+      "center": {
+        "x": 4.2,
+        "y": 2
+      },
+      "radius_m": 45,
+      "connected_road_segment_ids": [
+        "paradise_rs_h_071",
+        "paradise_rs_h_072",
+        "paradise_rs_v_088",
+        "paradise_rs_v_089"
+      ]
+    },
+    {
+      "id": "paradise_plaza_24",
+      "name": "میدان محلهٔ خانه‌باغ‌ها",
+      "name_en": "Garden Homes Quarter Square",
+      "kind": "district_square",
+      "district_id": "paradise_district_16",
+      "junction_id": "paradise_j_078",
+      "center": {
+        "x": 5.4,
+        "y": 2
+      },
+      "radius_m": 45,
+      "connected_road_segment_ids": [
+        "paradise_rs_h_073",
+        "paradise_rs_h_074",
+        "paradise_rs_v_112",
+        "paradise_rs_v_113"
+      ]
+    },
+    {
+      "id": "paradise_plaza_25",
+      "name": "میدان ساحل رود",
+      "name_en": "Riverfront Square",
+      "kind": "district_square",
+      "district_id": "paradise_district_17",
+      "junction_id": "paradise_j_079",
+      "center": {
+        "x": 6,
+        "y": 2
+      },
+      "radius_m": 45,
+      "connected_road_segment_ids": [
+        "paradise_rs_h_074",
+        "paradise_rs_h_075",
+        "paradise_rs_v_124",
+        "paradise_rs_v_125"
+      ]
+    },
+    {
+      "id": "paradise_plaza_26",
+      "name": "میدان پارک‌های رودکنار",
+      "name_en": "Riverside Parks Square",
+      "kind": "district_square",
+      "district_id": "paradise_district_18",
+      "junction_id": "paradise_j_081",
+      "center": {
+        "x": 7.2,
+        "y": 2
+      },
+      "radius_m": 45,
+      "connected_road_segment_ids": [
+        "paradise_rs_h_076",
+        "paradise_rs_h_077",
+        "paradise_rs_v_148",
+        "paradise_rs_v_149"
+      ]
+    },
+    {
+      "id": "paradise_plaza_27",
+      "name": "میدان اسکلهٔ شهری",
+      "name_en": "Urban Marina Quarter Square",
+      "kind": "district_square",
+      "district_id": "paradise_district_19",
+      "junction_id": "paradise_j_083",
+      "center": {
+        "x": 8.4,
+        "y": 2
+      },
+      "radius_m": 45,
+      "connected_road_segment_ids": [
+        "paradise_rs_h_078",
+        "paradise_rs_h_079",
+        "paradise_rs_v_172",
+        "paradise_rs_v_173"
+      ]
+    },
+    {
+      "id": "paradise_plaza_28",
+      "name": "میدان فرهنگ و هنر",
+      "name_en": "Arts and Culture Quarter Square",
+      "kind": "district_square",
+      "district_id": "paradise_district_20",
+      "junction_id": "paradise_j_084",
+      "center": {
+        "x": 9,
+        "y": 2
+      },
+      "radius_m": 45,
+      "connected_road_segment_ids": [
+        "paradise_rs_h_079",
+        "paradise_rs_h_080",
+        "paradise_rs_v_184",
+        "paradise_rs_v_185"
+      ]
+    },
+    {
+      "id": "paradise_plaza_29",
+      "name": "میدان موزه‌ها و میراث",
+      "name_en": "Museums and Heritage Quarter Square",
+      "kind": "district_square",
+      "district_id": "paradise_district_21",
+      "junction_id": "paradise_j_104",
+      "center": {
+        "x": 0.6,
+        "y": 3
+      },
+      "radius_m": 45,
+      "connected_road_segment_ids": [
+        "paradise_rs_h_097",
+        "paradise_rs_h_098",
+        "paradise_rs_v_018",
+        "paradise_rs_v_019"
+      ]
+    },
+    {
+      "id": "paradise_plaza_30",
+      "name": "میدان تئاتر و موسیقی",
+      "name_en": "Theatre and Music Quarter Square",
+      "kind": "district_square",
+      "district_id": "paradise_district_22",
+      "junction_id": "paradise_j_105",
+      "center": {
+        "x": 1.2,
+        "y": 3
+      },
+      "radius_m": 45,
+      "connected_road_segment_ids": [
+        "paradise_rs_h_098",
+        "paradise_rs_h_099",
+        "paradise_rs_v_030",
+        "paradise_rs_v_031"
+      ]
+    },
+    {
+      "id": "paradise_plaza_31",
+      "name": "میدان صنایع سبک و کارگاهی",
+      "name_en": "Light Industry and Workshops Square",
+      "kind": "district_square",
+      "district_id": "paradise_district_27",
+      "junction_id": "paradise_j_113",
+      "center": {
+        "x": 6,
+        "y": 3
+      },
+      "radius_m": 45,
+      "connected_road_segment_ids": [
+        "paradise_rs_h_106",
+        "paradise_rs_h_107",
+        "paradise_rs_v_126",
+        "paradise_rs_v_127"
+      ]
+    },
+    {
+      "id": "paradise_plaza_32",
+      "name": "میدان انبارها و پخش کالا",
+      "name_en": "Warehousing and Distribution Square",
+      "kind": "district_square",
+      "district_id": "paradise_district_28",
+      "junction_id": "paradise_j_115",
+      "center": {
+        "x": 7.2,
+        "y": 3
+      },
+      "radius_m": 45,
+      "connected_road_segment_ids": [
+        "paradise_rs_h_108",
+        "paradise_rs_h_109",
+        "paradise_rs_v_150",
+        "paradise_rs_v_151"
+      ]
+    },
+    {
+      "id": "paradise_plaza_33",
+      "name": "میدان فرودگاه و هوانوردی",
+      "name_en": "Airport and Aviation Quarter Square",
+      "kind": "district_square",
+      "district_id": "paradise_district_30",
+      "junction_id": "paradise_j_118",
+      "center": {
+        "x": 9,
+        "y": 3
+      },
+      "radius_m": 45,
+      "connected_road_segment_ids": [
+        "paradise_rs_h_111",
+        "paradise_rs_h_112",
+        "paradise_rs_v_186",
+        "paradise_rs_v_187"
+      ]
+    },
+    {
+      "id": "paradise_plaza_34",
+      "name": "میدان شهرک لجستیک هوایی",
+      "name_en": "Air Logistics Park Square",
+      "kind": "district_square",
+      "district_id": "paradise_district_31",
+      "junction_id": "paradise_j_138",
+      "center": {
+        "x": 0.6,
+        "y": 4
+      },
+      "radius_m": 45,
+      "connected_road_segment_ids": [
+        "paradise_rs_h_129",
+        "paradise_rs_h_130",
+        "paradise_rs_v_020",
+        "paradise_rs_v_021"
+      ]
+    },
+    {
+      "id": "paradise_plaza_35",
+      "name": "میدان ایستگاه مرکزی راه‌آهن",
+      "name_en": "Central Railway Quarter Square",
+      "kind": "district_square",
+      "district_id": "paradise_district_32",
+      "junction_id": "paradise_j_139",
+      "center": {
+        "x": 1.2,
+        "y": 4
+      },
+      "radius_m": 45,
+      "connected_road_segment_ids": [
+        "paradise_rs_h_130",
+        "paradise_rs_h_131",
+        "paradise_rs_v_032",
+        "paradise_rs_v_033"
+      ]
+    },
+    {
+      "id": "paradise_plaza_36",
+      "name": "میدان پایانهٔ اتوبوسرانی",
+      "name_en": "Intercity Bus Terminal Quarter Square",
+      "kind": "district_square",
+      "district_id": "paradise_district_33",
+      "junction_id": "paradise_j_141",
+      "center": {
+        "x": 2.4,
+        "y": 4
+      },
+      "radius_m": 45,
+      "connected_road_segment_ids": [
+        "paradise_rs_h_132",
+        "paradise_rs_h_133",
+        "paradise_rs_v_056",
+        "paradise_rs_v_057"
+      ]
+    },
+    {
+      "id": "paradise_plaza_37",
+      "name": "میدان مترو و حمل‌ونقل",
+      "name_en": "Metro and Transit Quarter Square",
+      "kind": "district_square",
+      "district_id": "paradise_district_34",
+      "junction_id": "paradise_j_143",
+      "center": {
+        "x": 3.6,
+        "y": 4
+      },
+      "radius_m": 45,
+      "connected_road_segment_ids": [
+        "paradise_rs_h_134",
+        "paradise_rs_h_135",
+        "paradise_rs_v_080",
+        "paradise_rs_v_081"
+      ]
+    },
+    {
+      "id": "paradise_plaza_38",
+      "name": "میدان شهر نو شمالی",
+      "name_en": "Northern New Town Square",
+      "kind": "district_square",
+      "district_id": "paradise_district_35",
+      "junction_id": "paradise_j_144",
+      "center": {
+        "x": 4.2,
+        "y": 4
+      },
+      "radius_m": 45,
+      "connected_road_segment_ids": [
+        "paradise_rs_h_135",
+        "paradise_rs_h_136",
+        "paradise_rs_v_092",
+        "paradise_rs_v_093"
+      ]
+    },
+    {
+      "id": "paradise_plaza_39",
+      "name": "میدان شهر نو جنوبی",
+      "name_en": "Southern New Town Square",
+      "kind": "district_square",
+      "district_id": "paradise_district_36",
+      "junction_id": "paradise_j_146",
+      "center": {
+        "x": 5.4,
+        "y": 4
+      },
+      "radius_m": 45,
+      "connected_road_segment_ids": [
+        "paradise_rs_h_137",
+        "paradise_rs_h_138",
+        "paradise_rs_v_116",
+        "paradise_rs_v_117"
+      ]
+    },
+    {
+      "id": "paradise_plaza_40",
+      "name": "میدان محلهٔ فرهنگیان",
+      "name_en": "Educators Residential Quarter Square",
+      "kind": "district_square",
+      "district_id": "paradise_district_39",
+      "junction_id": "paradise_j_151",
+      "center": {
+        "x": 8.4,
+        "y": 4
+      },
+      "radius_m": 45,
+      "connected_road_segment_ids": [
+        "paradise_rs_h_142",
+        "paradise_rs_h_143",
+        "paradise_rs_v_176",
+        "paradise_rs_v_177"
+      ]
+    },
+    {
+      "id": "paradise_plaza_41",
+      "name": "میدان محلهٔ کارمندان",
+      "name_en": "Civic Employees Quarter Square",
+      "kind": "district_square",
+      "district_id": "paradise_district_40",
+      "junction_id": "paradise_j_152",
+      "center": {
+        "x": 9,
+        "y": 4
+      },
+      "radius_m": 45,
+      "connected_road_segment_ids": [
+        "paradise_rs_h_143",
+        "paradise_rs_h_144",
+        "paradise_rs_v_188",
+        "paradise_rs_v_189"
+      ]
+    },
+    {
+      "id": "paradise_plaza_42",
+      "name": "میدان تپه‌های شرقی",
+      "name_en": "Eastern Hills Square",
+      "kind": "district_square",
+      "district_id": "paradise_district_41",
+      "junction_id": "paradise_j_189",
+      "center": {
+        "x": 0.6,
+        "y": 5.5
+      },
+      "radius_m": 45,
+      "connected_road_segment_ids": [
+        "paradise_rs_h_177",
+        "paradise_rs_h_178",
+        "paradise_rs_v_023",
+        "paradise_rs_v_024"
+      ]
+    },
+    {
+      "id": "paradise_plaza_43",
+      "name": "میدان باغ‌ویلاهای شرقی",
+      "name_en": "Eastern Garden Villas Square",
+      "kind": "district_square",
+      "district_id": "paradise_district_42",
+      "junction_id": "paradise_j_190",
+      "center": {
+        "x": 1.2,
+        "y": 5.5
+      },
+      "radius_m": 45,
+      "connected_road_segment_ids": [
+        "paradise_rs_h_178",
+        "paradise_rs_h_179",
+        "paradise_rs_v_035",
+        "paradise_rs_v_036"
+      ]
+    },
+    {
+      "id": "paradise_plaza_44",
+      "name": "میدان دهکدهٔ گردشگری",
+      "name_en": "Tourism Village Quarter Square",
+      "kind": "district_square",
+      "district_id": "paradise_district_43",
+      "junction_id": "paradise_j_192",
+      "center": {
+        "x": 2.4,
+        "y": 5.5
+      },
+      "radius_m": 45,
+      "connected_road_segment_ids": [
+        "paradise_rs_h_180",
+        "paradise_rs_h_181",
+        "paradise_rs_v_059",
+        "paradise_rs_v_060"
+      ]
+    },
+    {
+      "id": "paradise_plaza_45",
+      "name": "میدان هتل‌ها و مهمان‌پذیرها",
+      "name_en": "Hotels and Hospitality Quarter Square",
+      "kind": "district_square",
+      "district_id": "paradise_district_44",
+      "junction_id": "paradise_j_194",
+      "center": {
+        "x": 3.6,
+        "y": 5.5
+      },
+      "radius_m": 45,
+      "connected_road_segment_ids": [
+        "paradise_rs_h_182",
+        "paradise_rs_h_183",
+        "paradise_rs_v_083",
+        "paradise_rs_v_084"
+      ]
+    },
+    {
+      "id": "paradise_plaza_46",
+      "name": "میدان نمایشگاه بین‌المللی",
+      "name_en": "International Exhibition Quarter Square",
+      "kind": "district_square",
+      "district_id": "paradise_district_45",
+      "junction_id": "paradise_j_195",
+      "center": {
+        "x": 4.2,
+        "y": 5.5
+      },
+      "radius_m": 45,
+      "connected_road_segment_ids": [
+        "paradise_rs_h_183",
+        "paradise_rs_h_184",
+        "paradise_rs_v_095",
+        "paradise_rs_v_096"
+      ]
+    },
+    {
+      "id": "paradise_plaza_47",
+      "name": "میدان مرکز همایش‌ها",
+      "name_en": "Convention Center Quarter Square",
+      "kind": "district_square",
+      "district_id": "paradise_district_46",
+      "junction_id": "paradise_j_197",
+      "center": {
+        "x": 5.4,
+        "y": 5.5
+      },
+      "radius_m": 45,
+      "connected_road_segment_ids": [
+        "paradise_rs_h_185",
+        "paradise_rs_h_186",
+        "paradise_rs_v_119",
+        "paradise_rs_v_120"
+      ]
+    },
+    {
+      "id": "paradise_plaza_48",
+      "name": "میدان بازار گل و گیاه",
+      "name_en": "Flower and Plant Market Quarter Square",
+      "kind": "district_square",
+      "district_id": "paradise_district_47",
+      "junction_id": "paradise_j_198",
+      "center": {
+        "x": 6,
+        "y": 5.5
+      },
+      "radius_m": 45,
+      "connected_road_segment_ids": [
+        "paradise_rs_h_186",
+        "paradise_rs_h_187",
+        "paradise_rs_v_131",
+        "paradise_rs_v_132"
+      ]
+    },
+    {
+      "id": "paradise_plaza_49",
+      "name": "میدان محلهٔ خوراک و رستوران",
+      "name_en": "Food and Restaurant Quarter Square",
+      "kind": "district_square",
+      "district_id": "paradise_district_48",
+      "junction_id": "paradise_j_200",
+      "center": {
+        "x": 7.2,
+        "y": 5.5
+      },
+      "radius_m": 45,
+      "connected_road_segment_ids": [
+        "paradise_rs_h_188",
+        "paradise_rs_h_189",
+        "paradise_rs_v_155",
+        "paradise_rs_v_156"
+      ]
+    },
+    {
+      "id": "paradise_plaza_50",
+      "name": "میدان منطقهٔ مذهبی و آیینی",
+      "name_en": "Religious and Ceremonial Quarter Square",
+      "kind": "district_square",
+      "district_id": "paradise_district_49",
+      "junction_id": "paradise_j_202",
+      "center": {
+        "x": 8.4,
+        "y": 5.5
+      },
+      "radius_m": 45,
+      "connected_road_segment_ids": [
+        "paradise_rs_h_190",
+        "paradise_rs_h_191",
+        "paradise_rs_v_179",
+        "paradise_rs_v_180"
+      ]
+    },
+    {
+      "id": "paradise_plaza_51",
+      "name": "میدان جنوب مسکونی",
+      "name_en": "Southern Residential Quarter Square",
+      "kind": "district_square",
+      "district_id": "paradise_district_50",
+      "junction_id": "paradise_j_203",
+      "center": {
+        "x": 9,
+        "y": 5.5
+      },
+      "radius_m": 45,
+      "connected_road_segment_ids": [
+        "paradise_rs_h_191",
+        "paradise_rs_h_192",
+        "paradise_rs_v_191",
+        "paradise_rs_v_192"
       ]
     }
   ],
@@ -23389,12 +24840,16 @@
     "junction_count": 221,
     "road_segment_count": 412,
     "block_count": 192,
-    "district_count": 12,
+    "district_count": 50,
     "street_count": 30,
     "all_internal_junctions_have_four_arms": true,
     "all_segments_reference_existing_junctions": true,
     "all_blocks_reference_four_existing_corner_junctions": true,
     "named_junction_count": 221,
-    "every_junction_has_a_name": true
+    "every_junction_has_a_name": true,
+    "districts_form_complete_10_by_5_grid": true,
+    "every_block_belongs_to_one_district": true,
+    "every_junction_has_district_membership": true,
+    "public_square_count": 50
   }
 }
