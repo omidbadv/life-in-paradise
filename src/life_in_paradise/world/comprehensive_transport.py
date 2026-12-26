@@ -541,7 +541,11 @@ def load_paradise_comprehensive_transport(repository_root: str | Path) -> dict[s
         target["stop_access_road_segment_ids"].append(stop.get("access", {}).get("road_segment_id"))
         target["stop_access_road_segment_ids"] = [x for x in dict.fromkeys(target["stop_access_road_segment_ids"]) if x]
         target["stop_count"] = len(target["stop_ids"])
-    if {stop_id for route in city_bus_routes for stop_id in route["stop_ids"] if stop_id in bus_stop_ids} != bus_stop_ids:
+    covered_stops = {
+        stop_id for route in city_bus_routes for stop_id in route["stop_ids"]
+        if stop_id in bus_stop_ids
+    }
+    if covered_stops != bus_stop_ids:
         raise ComprehensiveTransportDataError("Every existing city bus stop must be served by at least one route")
 
     # 8. Local minibuses, battery-electric buses and accessible tourist loops reuse existing stops.
