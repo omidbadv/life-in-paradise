@@ -30,7 +30,7 @@
       "name": "استان البرزگان",
       "en": "Alborzgan Province",
       "cities": [
-        "city_azarکوه",
+        "city_azarkuh",
         "city_nobahar",
         "city_kuhsar"
       ]
@@ -86,7 +86,7 @@
       "area_km2": 410
     },
     {
-      "id": "city_azarکوه",
+      "id": "city_azarkuh",
       "name": "آذرکوه",
       "en": "Azarkuh",
       "type": "mountain",
@@ -178,7 +178,7 @@
     {
       "id": "village_01",
       "name": "چشمه‌زار",
-      "en": "Cheshmezar 1",
+      "en": "Cheshmehzar",
       "parent_city_id": "city_paradise",
       "x": 14,
       "y": 0,
@@ -187,7 +187,7 @@
     {
       "id": "village_02",
       "name": "باغستان",
-      "en": "Baghestan 1",
+      "en": "Baghestan",
       "parent_city_id": "city_paradise",
       "x": 8.6,
       "y": 19.2,
@@ -196,7 +196,7 @@
     {
       "id": "village_03",
       "name": "قلعه‌نو",
-      "en": "Qaleh Now 1",
+      "en": "Qaleh Now",
       "parent_city_id": "city_paradise",
       "x": -18.7,
       "y": 20.9,
@@ -205,7 +205,7 @@
     {
       "id": "village_04",
       "name": "گل‌تپه",
-      "en": "Goltapeh 1",
+      "en": "Goltapeh",
       "parent_city_id": "city_paradise",
       "x": -13.3,
       "y": -4.2,
@@ -214,7 +214,7 @@
     {
       "id": "village_05",
       "name": "مهرآباد",
-      "en": "Mehrabad 1",
+      "en": "Mehrabad",
       "parent_city_id": "city_paradise",
       "x": -2.4,
       "y": -20.9,
@@ -223,7 +223,7 @@
     {
       "id": "village_06",
       "name": "کاروان‌سرا",
-      "en": "Cheshmezar 2",
+      "en": "Karvansara",
       "parent_city_id": "city_mehrgan",
       "x": 84.8,
       "y": 23.6,
@@ -232,7 +232,7 @@
     {
       "id": "village_07",
       "name": "دودکوه",
-      "en": "Baghestan 2",
+      "en": "Dudkuh",
       "parent_city_id": "city_mehrgan",
       "x": 72.2,
       "y": 39,
@@ -241,7 +241,7 @@
     {
       "id": "village_08",
       "name": "سنگان",
-      "en": "Qaleh Now 2",
+      "en": "Sangan",
       "parent_city_id": "city_mehrgan",
       "x": 46.6,
       "y": 29.7,
@@ -250,7 +250,7 @@
     {
       "id": "village_09",
       "name": "چنارک",
-      "en": "Goltapeh 2",
+      "en": "Chenarak",
       "parent_city_id": "city_mehrgan",
       "x": 61.5,
       "y": 8.8,
@@ -259,7 +259,7 @@
     {
       "id": "village_10",
       "name": "آب‌پرده",
-      "en": "Mehrabad 2",
+      "en": "Abpardeh",
       "parent_city_id": "city_mehrgan",
       "x": 78.2,
       "y": -2.1,
@@ -268,7 +268,7 @@
     {
       "id": "village_11",
       "name": "بهارک",
-      "en": "Cheshmezar 3",
+      "en": "Baharak",
       "parent_city_id": "city_azarکوه",
       "x": -28.4,
       "y": 122.2,
@@ -277,7 +277,7 @@
     {
       "id": "village_12",
       "name": "دره‌سپید",
-      "en": "Baghestan 3",
+      "en": "Dareh Sepid",
       "parent_city_id": "city_azarکوه",
       "x": -46.2,
       "y": 131.3,
@@ -286,7 +286,7 @@
     {
       "id": "village_13",
       "name": "آفتاب‌رو",
-      "en": "Qaleh Now 3",
+      "en": "Aftabru",
       "parent_city_id": "city_azarکوه",
       "x": -66,
       "y": 112.6,
@@ -295,7 +295,7 @@
     {
       "id": "village_14",
       "name": "کهن‌دژ",
-      "en": "Goltapeh 3",
+      "en": "Kohne Dezh",
       "parent_city_id": "city_azarکوه",
       "x": -44,
       "y": 99.3,
@@ -304,7 +304,7 @@
     {
       "id": "village_15",
       "name": "سیبستان",
-      "en": "Mehrabad 3",
+      "en": "Sibestan",
       "parent_city_id": "city_azarکوه",
       "x": -24.3,
       "y": 96,
@@ -313,7 +313,7 @@
     {
       "id": "village_16",
       "name": "نیلوفران",
-      "en": "Cheshmezar 4",
+      "en": "Nilufaran",
       "parent_city_id": "city_nobahar",
       "x": 48.7,
       "y": 171.2,
@@ -322,7 +322,7 @@
     {
       "id": "village_17",
       "name": "رودکنار",
-      "en": "Baghestan 4",
+      "en": "Rudkenar",
       "parent_city_id": "city_nobahar",
       "x": 28.8,
       "y": 172.5,
@@ -331,7 +331,7 @@
     {
       "id": "village_18",
       "name": "میان‌بیشه",
-      "en": "Qaleh Now 4",
+      "en": "Mian Bisheh",
       "parent_city_id": "city_nobahar",
       "x": 18.1,
       "y": 147.4,
@@ -340,7 +340,7 @@
     {
       "id": "village_19",
       "name": "خرمن‌آباد",
-      "en": "Goltapeh 4",
+      "en": "Kharmanabad",
       "parent_city_id": "city_nobahar",
       "x": 43.5,
       "y": 144,
@@ -349,7 +349,7 @@
     {
       "id": "village_20",
       "name": "سپیدچشمه",
-      "en": "Mehrabad 4",
+      "en": "Sepidcheshmeh",
       "parent_city_id": "city_nobahar",
       "x": 62.9,
       "y": 148.8,
@@ -358,7 +358,7 @@
     {
       "id": "village_21",
       "name": "آبکند",
-      "en": "Cheshmezar 5",
+      "en": "Abkand",
       "parent_city_id": "city_sepidrud",
       "x": -149,
       "y": 56,
@@ -367,7 +367,7 @@
     {
       "id": "village_22",
       "name": "پل‌سنگی",
-      "en": "Baghestan 5",
+      "en": "Pol Sangi",
       "parent_city_id": "city_sepidrud",
       "x": -167.7,
       "y": 49.2,
@@ -376,7 +376,7 @@
     {
       "id": "village_23",
       "name": "نخلستان",
-      "en": "Qaleh Now 5",
+      "en": "Nakhlestan",
       "parent_city_id": "city_sepidrud",
       "x": -167.5,
       "y": 21.9,
@@ -385,7 +385,7 @@
     {
       "id": "village_24",
       "name": "ماهی‌سرا",
-      "en": "Goltapeh 5",
+      "en": "Mahisara",
       "parent_city_id": "city_sepidrud",
       "x": -142.8,
       "y": 29,
@@ -394,7 +394,7 @@
     {
       "id": "village_25",
       "name": "دریاکنار",
-      "en": "Mehrabad 5",
+      "en": "Daryakenar",
       "parent_city_id": "city_sepidrud",
       "x": -127,
       "y": 41.1,
@@ -403,7 +403,7 @@
     {
       "id": "village_26",
       "name": "چشمه‌سار",
-      "en": "Cheshmezar 6",
+      "en": "Cheshmesar",
       "parent_city_id": "city_bandare_nilgun",
       "x": -231.5,
       "y": -79.6,
@@ -412,7 +412,7 @@
     {
       "id": "village_27",
       "name": "ارغوان",
-      "en": "Baghestan 6",
+      "en": "Arghavan",
       "parent_city_id": "city_bandare_nilgun",
       "x": -246,
       "y": -93.2,
@@ -421,7 +421,7 @@
     {
       "id": "village_28",
       "name": "سرخه‌دشت",
-      "en": "Qaleh Now 6",
+      "en": "Sorkheh Dasht",
       "parent_city_id": "city_bandare_nilgun",
       "x": -234.9,
       "y": -118.2,
@@ -430,7 +430,7 @@
     {
       "id": "village_29",
       "name": "گردو‌بُن",
-      "en": "Goltapeh 6",
+      "en": "Gerdobon",
       "parent_city_id": "city_bandare_nilgun",
       "x": -215.1,
       "y": -101.9,
@@ -439,7 +439,7 @@
     {
       "id": "village_30",
       "name": "کوه‌پایه",
-      "en": "Mehrabad 6",
+      "en": "Kuhpaye",
       "parent_city_id": "city_bandare_nilgun",
       "x": -205.4,
       "y": -84.5,
@@ -448,7 +448,7 @@
     {
       "id": "village_31",
       "name": "یخچالان",
-      "en": "Cheshmezar 7",
+      "en": "Yakhchalan",
       "parent_city_id": "city_kuhsar",
       "x": -102.9,
       "y": 213.8,
@@ -457,7 +457,7 @@
     {
       "id": "village_32",
       "name": "بلوط‌دره",
-      "en": "Baghestan 7",
+      "en": "Balut Dareh",
       "parent_city_id": "city_kuhsar",
       "x": -110.7,
       "y": 195.5,
@@ -466,7 +466,7 @@
     {
       "id": "village_33",
       "name": "چمن‌زار",
-      "en": "Qaleh Now 7",
+      "en": "Chaman Zar",
       "parent_city_id": "city_kuhsar",
       "x": -90.7,
       "y": 177,
@@ -475,7 +475,7 @@
     {
       "id": "village_34",
       "name": "سروک",
-      "en": "Goltapeh 7",
+      "en": "Sarvak",
       "parent_city_id": "city_kuhsar",
       "x": -79,
       "y": 199.9,
@@ -484,7 +484,7 @@
     {
       "id": "village_35",
       "name": "سنگ‌آباد",
-      "en": "Mehrabad 7",
+      "en": "Sangabad",
       "parent_city_id": "city_kuhsar",
       "x": -77,
       "y": 219.7,
@@ -493,7 +493,7 @@
     {
       "id": "village_36",
       "name": "گندم‌زار",
-      "en": "Cheshmezar 8",
+      "en": "Gandomzar",
       "parent_city_id": "city_dashtan",
       "x": 170.5,
       "y": 41.8,
@@ -502,7 +502,7 @@
     {
       "id": "village_37",
       "name": "کاریزک",
-      "en": "Baghestan 8",
+      "en": "Karizak",
       "parent_city_id": "city_dashtan",
       "x": 170.6,
       "y": 21.8,
@@ -511,7 +511,7 @@
     {
       "id": "village_38",
       "name": "دشت‌گل",
-      "en": "Qaleh Now 8",
+      "en": "Dashtgol",
       "parent_city_id": "city_dashtan",
       "x": 196.4,
       "y": 12.9,
@@ -520,7 +520,7 @@
     {
       "id": "village_39",
       "name": "آب‌روشن",
-      "en": "Goltapeh 8",
+      "en": "Ab Roshan",
       "parent_city_id": "city_dashtan",
       "x": 198,
       "y": 38.5,
@@ -529,7 +529,7 @@
     {
       "id": "village_40",
       "name": "پسته‌زار",
-      "en": "Mehrabad 8",
+      "en": "Pestehzar",
       "parent_city_id": "city_dashtan",
       "x": 191.9,
       "y": 57.5,
@@ -538,7 +538,7 @@
     {
       "id": "village_41",
       "name": "سروچین",
-      "en": "Cheshmezar 9",
+      "en": "Sarvchin",
       "parent_city_id": "city_sarvestan",
       "x": 208.1,
       "y": -79.9,
@@ -547,7 +547,7 @@
     {
       "id": "village_42",
       "name": "آسیاب‌کهن",
-      "en": "Baghestan 9",
+      "en": "Asiyab Kohan",
       "parent_city_id": "city_sarvestan",
       "x": 216.1,
       "y": -98.2,
@@ -556,7 +556,7 @@
     {
       "id": "village_43",
       "name": "گل‌افشان",
-      "en": "Qaleh Now 9",
+      "en": "Golafshan",
       "parent_city_id": "city_sarvestan",
       "x": 243.4,
       "y": -96.1,
@@ -565,7 +565,7 @@
     {
       "id": "village_44",
       "name": "دشت‌بهار",
-      "en": "Goltapeh 9",
+      "en": "Dashtbahar",
       "parent_city_id": "city_sarvestan",
       "x": 234.6,
       "y": -72,
@@ -574,7 +574,7 @@
     {
       "id": "village_45",
       "name": "چاه‌نو",
-      "en": "Mehrabad 9",
+      "en": "Chah Now",
       "parent_city_id": "city_sarvestan",
       "x": 221.5,
       "y": -57,
@@ -583,7 +583,7 @@
     {
       "id": "village_46",
       "name": "تالابک",
-      "en": "Cheshmezar 10",
+      "en": "Talabak",
       "parent_city_id": "city_barandash",
       "x": -123.9,
       "y": -185.3,
@@ -592,7 +592,7 @@
     {
       "id": "village_47",
       "name": "نی‌زار",
-      "en": "Baghestan 10",
+      "en": "Nizar",
       "parent_city_id": "city_barandash",
       "x": -109.3,
       "y": -198.8,
@@ -601,7 +601,7 @@
     {
       "id": "village_48",
       "name": "رودپیچ",
-      "en": "Qaleh Now 10",
+      "en": "Rudpich",
       "parent_city_id": "city_barandash",
       "x": -85.2,
       "y": -186.1,
@@ -610,7 +610,7 @@
     {
       "id": "village_49",
       "name": "مرغاب",
-      "en": "Goltapeh 10",
+      "en": "Morghab",
       "parent_city_id": "city_barandash",
       "x": -102.8,
       "y": -167.4,
@@ -619,7 +619,7 @@
     {
       "id": "village_50",
       "name": "آب‌شیرین",
-      "en": "Mehrabad 10",
+      "en": "Ab Shirin",
       "parent_city_id": "city_barandash",
       "x": -120.9,
       "y": -159,
@@ -921,7 +921,7 @@
       "connects": [
         "city_paradise",
         "city_nobahar",
-        "city_azarکوه"
+        "city_azarkuh"
       ],
       "distance_km": 214
     },
@@ -933,7 +933,7 @@
       "connects": [
         "city_nobahar",
         "city_kuhsar",
-        "city_azarکوه"
+        "city_azarkuh"
       ],
       "distance_km": 173
     },
