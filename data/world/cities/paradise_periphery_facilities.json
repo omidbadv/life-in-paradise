@@ -189,7 +189,7 @@
     "eco_tourism": {
       "nature_interpretation_center": 1,
       "eco_lodge": 3,
-      "trailhead": 1
+      "mountain_trailhead": 1
     },
     "mountain_services": {
       "mountain_rescue_base": 1,
@@ -2150,6 +2150,24 @@
       "operating_profile": "daytime_and_evening",
       "public_access": true,
       "accessibility_required": false
+    },
+    {
+      "category_id": "student_housing",
+      "name_prefix_fa": "مجموعه خوابگاه دانشجویی",
+      "name_prefix_en": "Student Housing Complex",
+      "group": "education",
+      "counts": {
+        "satellite_city": 0,
+        "township": 0,
+        "village": 0
+      },
+      "capacity_range": [
+        100,
+        1200
+      ],
+      "operating_profile": "all_day",
+      "public_access": false,
+      "accessibility_required": true
     }
   ],
   "social_venue_reference": {
