@@ -78,3 +78,6 @@ The capital facilities catalogue defines 16,939 additional facilities across 158
 
 
 Paradise's integrated transport plan preserves the 48 districts and all existing rail stations, while adding 300 city-bus routes, 8 regional commuter-rail corridors, 36 electric-bus services, 48 local minibus routes and named access points for every suburban settlement. See [Comprehensive Transport](docs/PARADISE_COMPREHENSIVE_TRANSPORT.md).
+
+
+The detailed transport-operations layer assigns all 2,600 city bus stops to existing street segments, computes ordered stop-to-stop street routes, and derives service headways and peak fleet requirements for 666 public-transport lines. See [Detailed Transport Operations](docs/PARADISE_DETAILED_TRANSPORT_OPERATIONS.md).

@@ -1,0 +1,284 @@
+{
+  "schema_version": 1,
+  "city_id": "city_paradise",
+  "name": "سیاست بهره‌برداری، زمان‌بندی و ناوگان حمل‌ونقل پردیس",
+  "en": "Paradise Transport Operations, Timetable and Fleet Policy",
+  "status": "planned_operational_assumptions",
+  "fleet_policy": {
+    "reserve_ratio": 0.15,
+    "minimum_spare_vehicles": 1,
+    "method": "peak_in_service = ceil(cycle_time / peak_headway); total_peak_fleet = in_service + max(minimum_spare, ceil(in_service * reserve_ratio))",
+    "cycle_rule": "two_direction_lines use outbound plus inbound running time and two terminal recovery periods; circular lines use one complete loop plus one recovery period"
+  },
+  "service_periods": {
+    "am_peak": "06:30-09:30",
+    "midday": "09:30-16:00",
+    "pm_peak": "16:00-19:00",
+    "evening": "19:00-23:00",
+    "late_night": "23:00-01:30+1d",
+    "night_network": "22:00-05:00"
+  },
+  "service_profiles": {
+    "metro": {
+      "average_speed_kmh": 35,
+      "dwell_min": 0.4,
+      "terminal_recovery_min": 8,
+      "headways_min": {
+        "peak": 4,
+        "midday": 6,
+        "evening": 8,
+        "late": 12
+      },
+      "operating_hours": "04:45-01:30",
+      "vehicle_type": "8-car metro trainset",
+      "vehicle_capacity_passengers": 1200
+    },
+    "tram": {
+      "average_speed_kmh": 21,
+      "dwell_min": 0.35,
+      "terminal_recovery_min": 6,
+      "headways_min": {
+        "peak": 6,
+        "midday": 10,
+        "evening": 12,
+        "late": 15
+      },
+      "operating_hours": "05:00-01:00",
+      "vehicle_type": "3-section low-floor tram",
+      "vehicle_capacity_passengers": 220
+    },
+    "brt": {
+      "average_speed_kmh": 23,
+      "dwell_min": 0.35,
+      "terminal_recovery_min": 7,
+      "headways_min": {
+        "peak": 4,
+        "midday": 6,
+        "evening": 8,
+        "late": 12
+      },
+      "operating_hours": "04:45-01:30",
+      "vehicle_type": "18-metre articulated BRT bus",
+      "vehicle_capacity_passengers": 135
+    },
+    "urban_commuter_rail": {
+      "average_speed_kmh": 42,
+      "dwell_min": 0.6,
+      "terminal_recovery_min": 10,
+      "headways_min": {
+        "peak": 12,
+        "midday": 20,
+        "evening": 30,
+        "late": 45
+      },
+      "operating_hours": "05:00-00:30",
+      "vehicle_type": "6-car electric multiple unit",
+      "vehicle_capacity_passengers": 900
+    },
+    "regional_rail": {
+      "average_speed_kmh": 55,
+      "dwell_min": 0.75,
+      "terminal_recovery_min": 12,
+      "headways_min": {
+        "peak": 15,
+        "midday": 30,
+        "evening": 45,
+        "late": 60
+      },
+      "operating_hours": "05:00-00:30",
+      "vehicle_type": "6-car regional electric multiple unit",
+      "vehicle_capacity_passengers": 1100
+    },
+    "orbital_rail": {
+      "average_speed_kmh": 50,
+      "dwell_min": 0.75,
+      "terminal_recovery_min": 12,
+      "headways_min": {
+        "peak": 20,
+        "midday": 30,
+        "evening": 45,
+        "late": 60
+      },
+      "operating_hours": "05:00-00:30",
+      "vehicle_type": "6-car orbital electric multiple unit",
+      "vehicle_capacity_passengers": 1000
+    },
+    "city_bus_trunk": {
+      "average_speed_kmh": 22,
+      "dwell_min": 0.45,
+      "terminal_recovery_min": 8,
+      "headways_min": {
+        "peak": 6,
+        "midday": 10,
+        "evening": 12,
+        "late": 20
+      },
+      "operating_hours": "04:45-01:30",
+      "vehicle_type": "18-metre articulated low-floor city bus",
+      "vehicle_capacity_passengers": 120
+    },
+    "city_bus_cross_shore": {
+      "average_speed_kmh": 21,
+      "dwell_min": 0.5,
+      "terminal_recovery_min": 10,
+      "headways_min": {
+        "peak": 6,
+        "midday": 10,
+        "evening": 12,
+        "late": 20
+      },
+      "operating_hours": "04:45-01:30",
+      "vehicle_type": "18-metre articulated low-floor cross-shore bus",
+      "vehicle_capacity_passengers": 120
+    },
+    "city_bus_feeder": {
+      "average_speed_kmh": 19,
+      "dwell_min": 0.5,
+      "terminal_recovery_min": 7,
+      "headways_min": {
+        "peak": 10,
+        "midday": 15,
+        "evening": 20,
+        "late": 30
+      },
+      "operating_hours": "05:00-00:30",
+      "vehicle_type": "12-metre low-floor city bus",
+      "vehicle_capacity_passengers": 80
+    },
+    "city_bus_express": {
+      "average_speed_kmh": 26,
+      "dwell_min": 0.35,
+      "terminal_recovery_min": 8,
+      "headways_min": {
+        "peak": 7,
+        "midday": 10,
+        "evening": 12,
+        "late": 20
+      },
+      "operating_hours": "05:00-00:30",
+      "vehicle_type": "12-metre low-floor express bus",
+      "vehicle_capacity_passengers": 80
+    },
+    "city_bus_night": {
+      "average_speed_kmh": 20,
+      "dwell_min": 0.45,
+      "terminal_recovery_min": 8,
+      "headways_min": {
+        "peak": 20,
+        "midday": 30,
+        "evening": 25,
+        "late": 30
+      },
+      "operating_hours": "22:00-05:00+1d",
+      "vehicle_type": "12-metre low-floor night bus",
+      "vehicle_capacity_passengers": 80
+    },
+    "electric_bus": {
+      "average_speed_kmh": 21,
+      "dwell_min": 0.45,
+      "terminal_recovery_min": 8,
+      "headways_min": {
+        "peak": 10,
+        "midday": 15,
+        "evening": 20,
+        "late": 30
+      },
+      "operating_hours": "05:00-00:30",
+      "vehicle_type": "12-metre battery-electric low-floor bus 420 kWh",
+      "vehicle_capacity_passengers": 80
+    },
+    "urban_minibus": {
+      "average_speed_kmh": 17,
+      "dwell_min": 0.35,
+      "terminal_recovery_min": 5,
+      "headways_min": {
+        "peak": 12,
+        "midday": 20,
+        "evening": 25,
+        "late": 30
+      },
+      "operating_hours": "05:30-00:30",
+      "vehicle_type": "low-floor accessible minibus",
+      "vehicle_capacity_passengers": 24
+    },
+    "tourist_bus": {
+      "average_speed_kmh": 15,
+      "dwell_min": 5,
+      "terminal_recovery_min": 15,
+      "headways_min": {
+        "peak": 30,
+        "midday": 45,
+        "evening": 60,
+        "late": 60
+      },
+      "operating_hours": "09:00-22:30",
+      "vehicle_type": "panoramic accessible tourist coach",
+      "vehicle_capacity_passengers": 50
+    },
+    "regional_express_bus": {
+      "average_speed_kmh": 55,
+      "dwell_min": 1.5,
+      "terminal_recovery_min": 12,
+      "headways_min": {
+        "peak": 20,
+        "midday": 30,
+        "evening": 45,
+        "late": 60
+      },
+      "operating_hours": "05:00-00:00",
+      "vehicle_type": "intercity low-floor coach",
+      "vehicle_capacity_passengers": 55
+    },
+    "township_feeder_bus": {
+      "average_speed_kmh": 35,
+      "dwell_min": 1.2,
+      "terminal_recovery_min": 10,
+      "headways_min": {
+        "peak": 30,
+        "midday": 45,
+        "evening": 60,
+        "late": 90
+      },
+      "operating_hours": "05:30-23:00",
+      "vehicle_type": "accessible regional midibus",
+      "vehicle_capacity_passengers": 35
+    },
+    "rural_minibus": {
+      "average_speed_kmh": 28,
+      "dwell_min": 1.5,
+      "terminal_recovery_min": 8,
+      "headways_min": {
+        "peak": 45,
+        "midday": 60,
+        "evening": 90,
+        "late": 120
+      },
+      "operating_hours": "06:00-22:00",
+      "vehicle_type": "accessible rural minibus",
+      "vehicle_capacity_passengers": 22
+    },
+    "vapur": {
+      "average_speed_kmh": 32,
+      "dwell_min": 3,
+      "terminal_recovery_min": 10,
+      "headways_min": {
+        "peak": 15,
+        "midday": 30,
+        "evening": 45,
+        "late": 60
+      },
+      "operating_hours": "05:30-00:30",
+      "vehicle_type": "accessible passenger vapur ferry",
+      "vehicle_capacity_passengers": 180
+    }
+  },
+  "routing_policy": {
+    "urban_street_graph": "merge the existing 22,440 local street segments, 412 central-core street segments and 94 citywide arterial segments using the existing 46 district connectors and two central-core connectors",
+    "bus_stop_snap": "retain all 2,600 facility IDs; project each existing block-based stop to its existing frontage road segment and record the walking distance separately",
+    "bus_routing": "build ordered stop-to-stop paths with a speed-weighted A-star search over existing bus-permitted street edges; retain route IDs PB001-PB300",
+    "surface_transit": "tram and BRT use their existing arterial corridor street segments",
+    "rail": "metro, urban rail and regional rail use dedicated guideway references; never classify those references as road-lane paths",
+    "periphery": "regional road and transit routes retain existing settlement node and road-edge IDs; no fabricated parcel-level street graph",
+    "preservation": "no district, neighborhood, street, station, route, stop, settlement or facility ID may be removed or renumbered"
+  }
+}

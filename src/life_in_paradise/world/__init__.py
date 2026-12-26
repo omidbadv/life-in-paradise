@@ -7,6 +7,7 @@ from .province import PardisProvinceDataError, load_pardis_province
 from .capital_facilities import CapitalFacilitiesDataError, load_paradise_capital_facilities
 from .social_venues import SocialVenueDataError, load_paradise_social_venues
 from .comprehensive_transport import ComprehensiveTransportDataError, load_paradise_comprehensive_transport
+from .detailed_transport import DetailedTransportDataError, load_paradise_detailed_transport
 
 __all__ = [
     "LocalStreetDataError",
@@ -26,4 +27,6 @@ __all__ = [
     "load_paradise_social_venues",
     "ComprehensiveTransportDataError",
     "load_paradise_comprehensive_transport",
+    "DetailedTransportDataError",
+    "load_paradise_detailed_transport",
 ]
