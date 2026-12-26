@@ -1,7 +1,7 @@
 import json
 from pathlib import Path
 import pytest
-from life_in_paradise.world import MetropolitanPeripheryDataError, load_paradise_metropolitan_periphery
+from life_in_paradise.world import MetropolitanPeripheryDataError, load_paradise_metropolitan_periphery, load_paradise_metropolitan_periphery_network
 ROOT=Path(__file__).resolve().parents[1]
 DATA=ROOT/"data/world/cities/paradise_metropolitan_periphery.json"
 ATLAS=ROOT/"data/world/atlas.json"
@@ -40,3 +40,17 @@ def test_invalid_parent_is_rejected(tmp_path):
  target=tmp_path/"data/world/cities"; target.mkdir(parents=True)
  (target/DATA.name).write_text(json.dumps(d,ensure_ascii=False),encoding="utf-8")
  with pytest.raises(MetropolitanPeripheryDataError): load_paradise_metropolitan_periphery(tmp_path)
+
+
+def test_regional_network_is_connected_and_routes_have_road_access():
+    network = load_paradise_metropolitan_periphery_network(ROOT)
+    assert len(network["node_registry"]) == 776
+    assert len(network["road_edges"]) == 828
+    assert len(network["transit_routes"]) == 216
+    modes = [route["mode"] for route in network["transit_routes"]]
+    assert modes.count("commuter_rail") == 8
+    assert modes.count("express_regional_bus") == 8
+    assert modes.count("regional_bus") == 100
+    assert modes.count("rural_minibus") == 100
+    assert network["network_summary"]["connected_components"] == 1
+    assert all(route["service_status"] == "planned_not_operational" for route in network["transit_routes"])
