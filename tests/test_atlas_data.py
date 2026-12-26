@@ -32,6 +32,8 @@ def test_paradise_street_graph_has_expected_scale():
     assert len(graph["road_segments"]) == 412
     assert len(graph["street_registry"]) == 30
     assert len(graph["public_squares"]) == 10
+    assert all(node["name"] and node["name_en"] for node in graph["junctions"])
+    assert len({node["name"] for node in graph["junctions"]}) == 221
 
 
 def test_paradise_graph_references_and_degrees_are_valid():
