@@ -14,6 +14,9 @@ class PeripheryFacilitiesDataError(ValueError):
     """Raised when the peripheral settlement facilities plan is inconsistent."""
 
 
+_TRANSPORT_CACHE: dict[str, dict[str, Any]] = {}
+
+
 def _read(path: Path) -> dict[str, Any]:
     try:
         value = json.loads(path.read_text(encoding="utf-8"))
@@ -256,7 +259,11 @@ def load_paradise_periphery_facilities(repository_root: str | Path) -> dict[str,
 
     # Use the expanded transport loader: its radial rail routes serve all 60 cities,
     # while the original periphery graph remains the source of township/village feeders.
-    transport = load_paradise_comprehensive_transport(root)
+    cache_key = str(root)
+    transport = _TRANSPORT_CACHE.get(cache_key)
+    if transport is None:
+        transport = load_paradise_comprehensive_transport(root)
+        _TRANSPORT_CACHE[cache_key] = transport
     routes_by_stop: dict[str, list[dict[str, Any]]] = defaultdict(list)
     route_groups = (
         transport["regional_rail"]["radial_routes"]
