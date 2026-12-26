@@ -1210,8 +1210,587 @@
     ],
     "junctions": [
       {
+        "id": "paradise_j_001",
+        "name": "تقاطع حافظ و استقلال",
+        "name_en": "Perimeter junction of Hafez Street and Esteghlal Boulevard",
+        "x": 0,
+        "y": 0,
+        "arms": [
+          "north",
+          "east"
+        ],
+        "degree": 2,
+        "control": "priority_control"
+      },
+      {
+        "id": "paradise_j_002",
+        "name": "سه‌راه حافظ و فردوسی",
+        "name_en": "Three-way junction of Hafez Street and Ferdowsi Boulevard",
+        "x": 0.6,
+        "y": 0,
+        "arms": [
+          "north",
+          "east",
+          "west"
+        ],
+        "degree": 3,
+        "control": "priority_control"
+      },
+      {
+        "id": "paradise_j_003",
+        "name": "سه‌راه حافظ و دانش",
+        "name_en": "Three-way junction of Hafez Street and Danesh Boulevard",
+        "x": 1.2,
+        "y": 0,
+        "arms": [
+          "north",
+          "east",
+          "west"
+        ],
+        "degree": 3,
+        "control": "priority_control"
+      },
+      {
+        "id": "paradise_j_004",
+        "name": "سه‌راه حافظ و بهار",
+        "name_en": "Three-way junction of Hafez Street and Bahar Boulevard",
+        "x": 1.8,
+        "y": 0,
+        "arms": [
+          "north",
+          "east",
+          "west"
+        ],
+        "degree": 3,
+        "control": "priority_control"
+      },
+      {
+        "id": "paradise_j_005",
+        "name": "سه‌راه حافظ و آزادی",
+        "name_en": "Three-way junction of Hafez Street and Azadi Boulevard",
+        "x": 2.4,
+        "y": 0,
+        "arms": [
+          "north",
+          "east",
+          "west"
+        ],
+        "degree": 3,
+        "control": "priority_control"
+      },
+      {
+        "id": "paradise_j_006",
+        "name": "سه‌راه حافظ و فرهنگ",
+        "name_en": "Three-way junction of Hafez Street and Farhang Boulevard",
+        "x": 3,
+        "y": 0,
+        "arms": [
+          "north",
+          "east",
+          "west"
+        ],
+        "degree": 3,
+        "control": "priority_control"
+      },
+      {
+        "id": "paradise_j_007",
+        "name": "سه‌راه حافظ و سپهر",
+        "name_en": "Three-way junction of Hafez Street and Sepehr Boulevard",
+        "x": 3.6,
+        "y": 0,
+        "arms": [
+          "north",
+          "east",
+          "west"
+        ],
+        "degree": 3,
+        "control": "priority_control"
+      },
+      {
+        "id": "paradise_j_008",
+        "name": "سه‌راه حافظ و پارک",
+        "name_en": "Three-way junction of Hafez Street and Park Boulevard",
+        "x": 4.2,
+        "y": 0,
+        "arms": [
+          "north",
+          "east",
+          "west"
+        ],
+        "degree": 3,
+        "control": "priority_control"
+      },
+      {
+        "id": "paradise_j_009",
+        "name": "سه‌راه حافظ و کارآفرین",
+        "name_en": "Three-way junction of Hafez Street and Karafarin Boulevard",
+        "x": 4.8,
+        "y": 0,
+        "arms": [
+          "north",
+          "east",
+          "west"
+        ],
+        "degree": 3,
+        "control": "priority_control"
+      },
+      {
+        "id": "paradise_j_010",
+        "name": "سه‌راه حافظ و رودکی",
+        "name_en": "Three-way junction of Hafez Street and Rudaki Boulevard",
+        "x": 5.4,
+        "y": 0,
+        "arms": [
+          "north",
+          "east",
+          "west"
+        ],
+        "degree": 3,
+        "control": "priority_control"
+      },
+      {
+        "id": "paradise_j_011",
+        "name": "سه‌راه حافظ و اندیشه",
+        "name_en": "Three-way junction of Hafez Street and Andisheh Boulevard",
+        "x": 6,
+        "y": 0,
+        "arms": [
+          "north",
+          "east",
+          "west"
+        ],
+        "degree": 3,
+        "control": "priority_control"
+      },
+      {
+        "id": "paradise_j_012",
+        "name": "سه‌راه حافظ و آفتاب",
+        "name_en": "Three-way junction of Hafez Street and Aftab Boulevard",
+        "x": 6.6,
+        "y": 0,
+        "arms": [
+          "north",
+          "east",
+          "west"
+        ],
+        "degree": 3,
+        "control": "priority_control"
+      },
+      {
+        "id": "paradise_j_013",
+        "name": "سه‌راه حافظ و شهرداری",
+        "name_en": "Three-way junction of Hafez Street and Municipality Boulevard",
+        "x": 7.2,
+        "y": 0,
+        "arms": [
+          "north",
+          "east",
+          "west"
+        ],
+        "degree": 3,
+        "control": "priority_control"
+      },
+      {
+        "id": "paradise_j_014",
+        "name": "سه‌راه حافظ و آسمان",
+        "name_en": "Three-way junction of Hafez Street and Aseman Boulevard",
+        "x": 7.8,
+        "y": 0,
+        "arms": [
+          "north",
+          "east",
+          "west"
+        ],
+        "degree": 3,
+        "control": "priority_control"
+      },
+      {
+        "id": "paradise_j_015",
+        "name": "سه‌راه حافظ و سروستان",
+        "name_en": "Three-way junction of Hafez Street and Sarvestan Boulevard",
+        "x": 8.4,
+        "y": 0,
+        "arms": [
+          "north",
+          "east",
+          "west"
+        ],
+        "degree": 3,
+        "control": "priority_control"
+      },
+      {
+        "id": "paradise_j_016",
+        "name": "سه‌راه حافظ و ورزش",
+        "name_en": "Three-way junction of Hafez Street and Varzesh Boulevard",
+        "x": 9,
+        "y": 0,
+        "arms": [
+          "north",
+          "east",
+          "west"
+        ],
+        "degree": 3,
+        "control": "priority_control"
+      },
+      {
+        "id": "paradise_j_017",
+        "name": "تقاطع حافظ و فرودگاه",
+        "name_en": "Perimeter junction of Hafez Street and Airport Boulevard",
+        "x": 9.6,
+        "y": 0,
+        "arms": [
+          "north",
+          "west"
+        ],
+        "degree": 2,
+        "control": "priority_control"
+      },
+      {
+        "id": "paradise_j_018",
+        "name": "سه‌راه سعدی و استقلال",
+        "name_en": "Three-way junction of Saadi Street and Esteghlal Boulevard",
+        "x": 0,
+        "y": 0.5,
+        "arms": [
+          "north",
+          "south",
+          "east"
+        ],
+        "degree": 3,
+        "control": "priority_control"
+      },
+      {
+        "id": "paradise_j_019",
+        "name": "چهارراه سعدی و فردوسی",
+        "name_en": "Intersection of Saadi Street and Ferdowsi Boulevard",
+        "x": 0.6,
+        "y": 0.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_020",
+        "name": "چهارراه سعدی و دانش",
+        "name_en": "Intersection of Saadi Street and Danesh Boulevard",
+        "x": 1.2,
+        "y": 0.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_021",
+        "name": "چهارراه سعدی و بهار",
+        "name_en": "Intersection of Saadi Street and Bahar Boulevard",
+        "x": 1.8,
+        "y": 0.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_022",
+        "name": "چهارراه سعدی و آزادی",
+        "name_en": "Intersection of Saadi Street and Azadi Boulevard",
+        "x": 2.4,
+        "y": 0.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_023",
+        "name": "چهارراه سعدی و فرهنگ",
+        "name_en": "Intersection of Saadi Street and Farhang Boulevard",
+        "x": 3,
+        "y": 0.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_024",
+        "name": "چهارراه سعدی و سپهر",
+        "name_en": "Intersection of Saadi Street and Sepehr Boulevard",
+        "x": 3.6,
+        "y": 0.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_025",
+        "name": "چهارراه سعدی و پارک",
+        "name_en": "Intersection of Saadi Street and Park Boulevard",
+        "x": 4.2,
+        "y": 0.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_026",
+        "name": "چهارراه سعدی و کارآفرین",
+        "name_en": "Intersection of Saadi Street and Karafarin Boulevard",
+        "x": 4.8,
+        "y": 0.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_027",
+        "name": "چهارراه سعدی و رودکی",
+        "name_en": "Intersection of Saadi Street and Rudaki Boulevard",
+        "x": 5.4,
+        "y": 0.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_028",
+        "name": "چهارراه سعدی و اندیشه",
+        "name_en": "Intersection of Saadi Street and Andisheh Boulevard",
+        "x": 6,
+        "y": 0.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_029",
+        "name": "چهارراه سعدی و آفتاب",
+        "name_en": "Intersection of Saadi Street and Aftab Boulevard",
+        "x": 6.6,
+        "y": 0.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_030",
+        "name": "چهارراه سعدی و شهرداری",
+        "name_en": "Intersection of Saadi Street and Municipality Boulevard",
+        "x": 7.2,
+        "y": 0.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_031",
+        "name": "چهارراه سعدی و آسمان",
+        "name_en": "Intersection of Saadi Street and Aseman Boulevard",
+        "x": 7.8,
+        "y": 0.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_032",
+        "name": "چهارراه سعدی و سروستان",
+        "name_en": "Intersection of Saadi Street and Sarvestan Boulevard",
+        "x": 8.4,
+        "y": 0.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_033",
+        "name": "چهارراه سعدی و ورزش",
+        "name_en": "Intersection of Saadi Street and Varzesh Boulevard",
+        "x": 9,
+        "y": 0.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_034",
+        "name": "سه‌راه سعدی و فرودگاه",
+        "name_en": "Three-way junction of Saadi Street and Airport Boulevard",
+        "x": 9.6,
+        "y": 0.5,
+        "arms": [
+          "north",
+          "south",
+          "west"
+        ],
+        "degree": 3,
+        "control": "priority_control"
+      },
+      {
+        "id": "paradise_j_035",
+        "name": "سه‌راه بهار و استقلال",
+        "name_en": "Three-way junction of Bahar Street and Esteghlal Boulevard",
+        "x": 0,
+        "y": 1,
+        "arms": [
+          "north",
+          "south",
+          "east"
+        ],
+        "degree": 3,
+        "control": "priority_control"
+      },
+      {
+        "id": "paradise_j_036",
+        "name": "چهارراه بهار و فردوسی",
+        "name_en": "Intersection of Bahar Street and Ferdowsi Boulevard",
+        "x": 0.6,
+        "y": 1,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_037",
+        "name": "چهارراه بهار و دانش",
+        "name_en": "Intersection of Bahar Street and Danesh Boulevard",
+        "x": 1.2,
+        "y": 1,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_038",
+        "name": "چهارراه بهار و بهار",
+        "name_en": "Intersection of Bahar Street and Bahar Boulevard",
+        "x": 1.8,
+        "y": 1,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_039",
+        "name": "چهارراه بهار و آزادی",
+        "name_en": "Intersection of Bahar Street and Azadi Boulevard",
+        "x": 2.4,
+        "y": 1,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_040",
+        "name": "چهارراه بهار و فرهنگ",
+        "name_en": "Intersection of Bahar Street and Farhang Boulevard",
+        "x": 3,
+        "y": 1,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
         "id": "paradise_j_041",
         "name": "میدان کارگر",
+        "name_en": "Intersection of Bahar Street and Sepehr Boulevard",
         "x": 3.6,
         "y": 1,
         "arms": [
@@ -1224,8 +1803,202 @@
         "control": "signalized_with_pedestrian_phase"
       },
       {
+        "id": "paradise_j_042",
+        "name": "چهارراه بهار و پارک",
+        "name_en": "Intersection of Bahar Street and Park Boulevard",
+        "x": 4.2,
+        "y": 1,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_043",
+        "name": "چهارراه بهار و کارآفرین",
+        "name_en": "Intersection of Bahar Street and Karafarin Boulevard",
+        "x": 4.8,
+        "y": 1,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_044",
+        "name": "چهارراه بهار و رودکی",
+        "name_en": "Intersection of Bahar Street and Rudaki Boulevard",
+        "x": 5.4,
+        "y": 1,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_045",
+        "name": "چهارراه بهار و اندیشه",
+        "name_en": "Intersection of Bahar Street and Andisheh Boulevard",
+        "x": 6,
+        "y": 1,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_046",
+        "name": "چهارراه بهار و آفتاب",
+        "name_en": "Intersection of Bahar Street and Aftab Boulevard",
+        "x": 6.6,
+        "y": 1,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_047",
+        "name": "چهارراه بهار و شهرداری",
+        "name_en": "Intersection of Bahar Street and Municipality Boulevard",
+        "x": 7.2,
+        "y": 1,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_048",
+        "name": "چهارراه بهار و آسمان",
+        "name_en": "Intersection of Bahar Street and Aseman Boulevard",
+        "x": 7.8,
+        "y": 1,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_049",
+        "name": "چهارراه بهار و سروستان",
+        "name_en": "Intersection of Bahar Street and Sarvestan Boulevard",
+        "x": 8.4,
+        "y": 1,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_050",
+        "name": "چهارراه بهار و ورزش",
+        "name_en": "Intersection of Bahar Street and Varzesh Boulevard",
+        "x": 9,
+        "y": 1,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_051",
+        "name": "سه‌راه بهار و فرودگاه",
+        "name_en": "Three-way junction of Bahar Street and Airport Boulevard",
+        "x": 9.6,
+        "y": 1,
+        "arms": [
+          "north",
+          "south",
+          "west"
+        ],
+        "degree": 3,
+        "control": "priority_control"
+      },
+      {
+        "id": "paradise_j_052",
+        "name": "سه‌راه نسترن و استقلال",
+        "name_en": "Three-way junction of Nastaran Street and Esteghlal Boulevard",
+        "x": 0,
+        "y": 1.5,
+        "arms": [
+          "north",
+          "south",
+          "east"
+        ],
+        "degree": 3,
+        "control": "priority_control"
+      },
+      {
+        "id": "paradise_j_053",
+        "name": "چهارراه نسترن و فردوسی",
+        "name_en": "Intersection of Nastaran Street and Ferdowsi Boulevard",
+        "x": 0.6,
+        "y": 1.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_054",
+        "name": "چهارراه نسترن و دانش",
+        "name_en": "Intersection of Nastaran Street and Danesh Boulevard",
+        "x": 1.2,
+        "y": 1.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
         "id": "paradise_j_055",
         "name": "چهارراه فروردین",
+        "name_en": "Intersection of Nastaran Street and Bahar Boulevard",
         "x": 1.8,
         "y": 1.5,
         "arms": [
@@ -1238,8 +2011,232 @@
         "control": "signalized"
       },
       {
+        "id": "paradise_j_056",
+        "name": "چهارراه نسترن و آزادی",
+        "name_en": "Intersection of Nastaran Street and Azadi Boulevard",
+        "x": 2.4,
+        "y": 1.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_057",
+        "name": "چهارراه نسترن و فرهنگ",
+        "name_en": "Intersection of Nastaran Street and Farhang Boulevard",
+        "x": 3,
+        "y": 1.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_058",
+        "name": "چهارراه نسترن و سپهر",
+        "name_en": "Intersection of Nastaran Street and Sepehr Boulevard",
+        "x": 3.6,
+        "y": 1.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_059",
+        "name": "چهارراه نسترن و پارک",
+        "name_en": "Intersection of Nastaran Street and Park Boulevard",
+        "x": 4.2,
+        "y": 1.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_060",
+        "name": "چهارراه نسترن و کارآفرین",
+        "name_en": "Intersection of Nastaran Street and Karafarin Boulevard",
+        "x": 4.8,
+        "y": 1.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_061",
+        "name": "چهارراه نسترن و رودکی",
+        "name_en": "Intersection of Nastaran Street and Rudaki Boulevard",
+        "x": 5.4,
+        "y": 1.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_062",
+        "name": "چهارراه نسترن و اندیشه",
+        "name_en": "Intersection of Nastaran Street and Andisheh Boulevard",
+        "x": 6,
+        "y": 1.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_063",
+        "name": "چهارراه نسترن و آفتاب",
+        "name_en": "Intersection of Nastaran Street and Aftab Boulevard",
+        "x": 6.6,
+        "y": 1.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_064",
+        "name": "چهارراه نسترن و شهرداری",
+        "name_en": "Intersection of Nastaran Street and Municipality Boulevard",
+        "x": 7.2,
+        "y": 1.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_065",
+        "name": "چهارراه نسترن و آسمان",
+        "name_en": "Intersection of Nastaran Street and Aseman Boulevard",
+        "x": 7.8,
+        "y": 1.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_066",
+        "name": "چهارراه نسترن و سروستان",
+        "name_en": "Intersection of Nastaran Street and Sarvestan Boulevard",
+        "x": 8.4,
+        "y": 1.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_067",
+        "name": "چهارراه نسترن و ورزش",
+        "name_en": "Intersection of Nastaran Street and Varzesh Boulevard",
+        "x": 9,
+        "y": 1.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_068",
+        "name": "سه‌راه نسترن و فرودگاه",
+        "name_en": "Three-way junction of Nastaran Street and Airport Boulevard",
+        "x": 9.6,
+        "y": 1.5,
+        "arms": [
+          "north",
+          "south",
+          "west"
+        ],
+        "degree": 3,
+        "control": "priority_control"
+      },
+      {
+        "id": "paradise_j_069",
+        "name": "سه‌راه یاس و استقلال",
+        "name_en": "Three-way junction of Yas Street and Esteghlal Boulevard",
+        "x": 0,
+        "y": 2,
+        "arms": [
+          "north",
+          "south",
+          "east"
+        ],
+        "degree": 3,
+        "control": "priority_control"
+      },
+      {
+        "id": "paradise_j_070",
+        "name": "چهارراه یاس و فردوسی",
+        "name_en": "Intersection of Yas Street and Ferdowsi Boulevard",
+        "x": 0.6,
+        "y": 2,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
         "id": "paradise_j_071",
         "name": "تقاطع رودکی",
+        "name_en": "Intersection of Yas Street and Danesh Boulevard",
         "x": 1.2,
         "y": 2,
         "arms": [
@@ -1252,8 +2249,129 @@
         "control": "signalized_with_pedestrian_phase"
       },
       {
+        "id": "paradise_j_072",
+        "name": "چهارراه یاس و بهار",
+        "name_en": "Intersection of Yas Street and Bahar Boulevard",
+        "x": 1.8,
+        "y": 2,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_073",
+        "name": "چهارراه یاس و آزادی",
+        "name_en": "Intersection of Yas Street and Azadi Boulevard",
+        "x": 2.4,
+        "y": 2,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_074",
+        "name": "چهارراه یاس و فرهنگ",
+        "name_en": "Intersection of Yas Street and Farhang Boulevard",
+        "x": 3,
+        "y": 2,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_075",
+        "name": "چهارراه یاس و سپهر",
+        "name_en": "Intersection of Yas Street and Sepehr Boulevard",
+        "x": 3.6,
+        "y": 2,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_076",
+        "name": "چهارراه یاس و پارک",
+        "name_en": "Intersection of Yas Street and Park Boulevard",
+        "x": 4.2,
+        "y": 2,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_077",
+        "name": "چهارراه یاس و کارآفرین",
+        "name_en": "Intersection of Yas Street and Karafarin Boulevard",
+        "x": 4.8,
+        "y": 2,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_078",
+        "name": "چهارراه یاس و رودکی",
+        "name_en": "Intersection of Yas Street and Rudaki Boulevard",
+        "x": 5.4,
+        "y": 2,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_079",
+        "name": "چهارراه یاس و اندیشه",
+        "name_en": "Intersection of Yas Street and Andisheh Boulevard",
+        "x": 6,
+        "y": 2,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
         "id": "paradise_j_080",
         "name": "چهارراه مهر",
+        "name_en": "Intersection of Yas Street and Aftab Boulevard",
         "x": 6.6,
         "y": 2,
         "arms": [
@@ -1266,8 +2384,142 @@
         "control": "signalized"
       },
       {
+        "id": "paradise_j_081",
+        "name": "چهارراه یاس و شهرداری",
+        "name_en": "Intersection of Yas Street and Municipality Boulevard",
+        "x": 7.2,
+        "y": 2,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_082",
+        "name": "چهارراه یاس و آسمان",
+        "name_en": "Intersection of Yas Street and Aseman Boulevard",
+        "x": 7.8,
+        "y": 2,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_083",
+        "name": "چهارراه یاس و سروستان",
+        "name_en": "Intersection of Yas Street and Sarvestan Boulevard",
+        "x": 8.4,
+        "y": 2,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_084",
+        "name": "چهارراه یاس و ورزش",
+        "name_en": "Intersection of Yas Street and Varzesh Boulevard",
+        "x": 9,
+        "y": 2,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_085",
+        "name": "سه‌راه یاس و فرودگاه",
+        "name_en": "Three-way junction of Yas Street and Airport Boulevard",
+        "x": 9.6,
+        "y": 2,
+        "arms": [
+          "north",
+          "south",
+          "west"
+        ],
+        "degree": 3,
+        "control": "priority_control"
+      },
+      {
+        "id": "paradise_j_086",
+        "name": "سه‌راه ارغوان و استقلال",
+        "name_en": "Three-way junction of Arghavan Street and Esteghlal Boulevard",
+        "x": 0,
+        "y": 2.5,
+        "arms": [
+          "north",
+          "south",
+          "east"
+        ],
+        "degree": 3,
+        "control": "priority_control"
+      },
+      {
+        "id": "paradise_j_087",
+        "name": "چهارراه ارغوان و فردوسی",
+        "name_en": "Intersection of Arghavan Street and Ferdowsi Boulevard",
+        "x": 0.6,
+        "y": 2.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_088",
+        "name": "چهارراه ارغوان و دانش",
+        "name_en": "Intersection of Arghavan Street and Danesh Boulevard",
+        "x": 1.2,
+        "y": 2.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_089",
+        "name": "چهارراه ارغوان و بهار",
+        "name_en": "Intersection of Arghavan Street and Bahar Boulevard",
+        "x": 1.8,
+        "y": 2.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
         "id": "paradise_j_090",
         "name": "چهارراه آزادی",
+        "name_en": "Intersection of Arghavan Street and Azadi Boulevard",
         "x": 2.4,
         "y": 2.5,
         "arms": [
@@ -1280,8 +2532,129 @@
         "control": "signalized_with_pedestrian_phase"
       },
       {
+        "id": "paradise_j_091",
+        "name": "چهارراه ارغوان و فرهنگ",
+        "name_en": "Intersection of Arghavan Street and Farhang Boulevard",
+        "x": 3,
+        "y": 2.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_092",
+        "name": "چهارراه ارغوان و سپهر",
+        "name_en": "Intersection of Arghavan Street and Sepehr Boulevard",
+        "x": 3.6,
+        "y": 2.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_093",
+        "name": "چهارراه ارغوان و پارک",
+        "name_en": "Intersection of Arghavan Street and Park Boulevard",
+        "x": 4.2,
+        "y": 2.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_094",
+        "name": "چهارراه ارغوان و کارآفرین",
+        "name_en": "Intersection of Arghavan Street and Karafarin Boulevard",
+        "x": 4.8,
+        "y": 2.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_095",
+        "name": "چهارراه ارغوان و رودکی",
+        "name_en": "Intersection of Arghavan Street and Rudaki Boulevard",
+        "x": 5.4,
+        "y": 2.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_096",
+        "name": "چهارراه ارغوان و اندیشه",
+        "name_en": "Intersection of Arghavan Street and Andisheh Boulevard",
+        "x": 6,
+        "y": 2.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_097",
+        "name": "چهارراه ارغوان و آفتاب",
+        "name_en": "Intersection of Arghavan Street and Aftab Boulevard",
+        "x": 6.6,
+        "y": 2.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_098",
+        "name": "چهارراه ارغوان و شهرداری",
+        "name_en": "Intersection of Arghavan Street and Municipality Boulevard",
+        "x": 7.2,
+        "y": 2.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
         "id": "paradise_j_099",
         "name": "چهارراه آفتاب",
+        "name_en": "Intersection of Arghavan Street and Aseman Boulevard",
         "x": 7.8,
         "y": 2.5,
         "arms": [
@@ -1294,8 +2667,157 @@
         "control": "signalized_with_pedestrian_phase"
       },
       {
+        "id": "paradise_j_100",
+        "name": "چهارراه ارغوان و سروستان",
+        "name_en": "Intersection of Arghavan Street and Sarvestan Boulevard",
+        "x": 8.4,
+        "y": 2.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_101",
+        "name": "چهارراه ارغوان و ورزش",
+        "name_en": "Intersection of Arghavan Street and Varzesh Boulevard",
+        "x": 9,
+        "y": 2.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_102",
+        "name": "سه‌راه ارغوان و فرودگاه",
+        "name_en": "Three-way junction of Arghavan Street and Airport Boulevard",
+        "x": 9.6,
+        "y": 2.5,
+        "arms": [
+          "north",
+          "south",
+          "west"
+        ],
+        "degree": 3,
+        "control": "priority_control"
+      },
+      {
+        "id": "paradise_j_103",
+        "name": "سه‌راه لاله و استقلال",
+        "name_en": "Three-way junction of Laleh Street and Esteghlal Boulevard",
+        "x": 0,
+        "y": 3,
+        "arms": [
+          "north",
+          "south",
+          "east"
+        ],
+        "degree": 3,
+        "control": "priority_control"
+      },
+      {
+        "id": "paradise_j_104",
+        "name": "چهارراه لاله و فردوسی",
+        "name_en": "Intersection of Laleh Street and Ferdowsi Boulevard",
+        "x": 0.6,
+        "y": 3,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_105",
+        "name": "چهارراه لاله و دانش",
+        "name_en": "Intersection of Laleh Street and Danesh Boulevard",
+        "x": 1.2,
+        "y": 3,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_106",
+        "name": "چهارراه لاله و بهار",
+        "name_en": "Intersection of Laleh Street and Bahar Boulevard",
+        "x": 1.8,
+        "y": 3,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_107",
+        "name": "چهارراه لاله و آزادی",
+        "name_en": "Intersection of Laleh Street and Azadi Boulevard",
+        "x": 2.4,
+        "y": 3,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_108",
+        "name": "چهارراه لاله و فرهنگ",
+        "name_en": "Intersection of Laleh Street and Farhang Boulevard",
+        "x": 3,
+        "y": 3,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_109",
+        "name": "چهارراه لاله و سپهر",
+        "name_en": "Intersection of Laleh Street and Sepehr Boulevard",
+        "x": 3.6,
+        "y": 3,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
         "id": "paradise_j_110",
         "name": "تقاطع پارک",
+        "name_en": "Intersection of Laleh Street and Park Boulevard",
         "x": 4.2,
         "y": 3,
         "arms": [
@@ -1310,6 +2832,7 @@
       {
         "id": "paradise_j_111",
         "name": "چهارراه مرکزی",
+        "name_en": "Intersection of Laleh Street and Karafarin Boulevard",
         "x": 4.8,
         "y": 3,
         "arms": [
@@ -1322,8 +2845,202 @@
         "control": "signalized_with_pedestrian_phase"
       },
       {
+        "id": "paradise_j_112",
+        "name": "چهارراه لاله و رودکی",
+        "name_en": "Intersection of Laleh Street and Rudaki Boulevard",
+        "x": 5.4,
+        "y": 3,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_113",
+        "name": "چهارراه لاله و اندیشه",
+        "name_en": "Intersection of Laleh Street and Andisheh Boulevard",
+        "x": 6,
+        "y": 3,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_114",
+        "name": "چهارراه لاله و آفتاب",
+        "name_en": "Intersection of Laleh Street and Aftab Boulevard",
+        "x": 6.6,
+        "y": 3,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_115",
+        "name": "چهارراه لاله و شهرداری",
+        "name_en": "Intersection of Laleh Street and Municipality Boulevard",
+        "x": 7.2,
+        "y": 3,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_116",
+        "name": "چهارراه لاله و آسمان",
+        "name_en": "Intersection of Laleh Street and Aseman Boulevard",
+        "x": 7.8,
+        "y": 3,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_117",
+        "name": "چهارراه لاله و سروستان",
+        "name_en": "Intersection of Laleh Street and Sarvestan Boulevard",
+        "x": 8.4,
+        "y": 3,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_118",
+        "name": "چهارراه لاله و ورزش",
+        "name_en": "Intersection of Laleh Street and Varzesh Boulevard",
+        "x": 9,
+        "y": 3,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_119",
+        "name": "سه‌راه لاله و فرودگاه",
+        "name_en": "Three-way junction of Laleh Street and Airport Boulevard",
+        "x": 9.6,
+        "y": 3,
+        "arms": [
+          "north",
+          "south",
+          "west"
+        ],
+        "degree": 3,
+        "control": "priority_control"
+      },
+      {
+        "id": "paradise_j_120",
+        "name": "سه‌راه سرو و استقلال",
+        "name_en": "Three-way junction of Sarv Street and Esteghlal Boulevard",
+        "x": 0,
+        "y": 3.5,
+        "arms": [
+          "north",
+          "south",
+          "east"
+        ],
+        "degree": 3,
+        "control": "priority_control"
+      },
+      {
+        "id": "paradise_j_121",
+        "name": "چهارراه سرو و فردوسی",
+        "name_en": "Intersection of Sarv Street and Ferdowsi Boulevard",
+        "x": 0.6,
+        "y": 3.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_122",
+        "name": "چهارراه سرو و دانش",
+        "name_en": "Intersection of Sarv Street and Danesh Boulevard",
+        "x": 1.2,
+        "y": 3.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_123",
+        "name": "چهارراه سرو و بهار",
+        "name_en": "Intersection of Sarv Street and Bahar Boulevard",
+        "x": 1.8,
+        "y": 3.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_124",
+        "name": "چهارراه سرو و آزادی",
+        "name_en": "Intersection of Sarv Street and Azadi Boulevard",
+        "x": 2.4,
+        "y": 3.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
         "id": "paradise_j_125",
         "name": "چهارراه بهار",
+        "name_en": "Intersection of Sarv Street and Farhang Boulevard",
         "x": 3,
         "y": 3.5,
         "arms": [
@@ -1336,8 +3053,54 @@
         "control": "signalized_with_pedestrian_phase"
       },
       {
+        "id": "paradise_j_126",
+        "name": "چهارراه سرو و سپهر",
+        "name_en": "Intersection of Sarv Street and Sepehr Boulevard",
+        "x": 3.6,
+        "y": 3.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_127",
+        "name": "چهارراه سرو و پارک",
+        "name_en": "Intersection of Sarv Street and Park Boulevard",
+        "x": 4.2,
+        "y": 3.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_128",
+        "name": "چهارراه سرو و کارآفرین",
+        "name_en": "Intersection of Sarv Street and Karafarin Boulevard",
+        "x": 4.8,
+        "y": 3.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
         "id": "paradise_j_129",
         "name": "چهارراه دانشگاه",
+        "name_en": "Intersection of Sarv Street and Rudaki Boulevard",
         "x": 5.4,
         "y": 3.5,
         "arms": [
@@ -1350,9 +3113,248 @@
         "control": "signalized_with_pedestrian_phase"
       },
       {
+        "id": "paradise_j_130",
+        "name": "چهارراه سرو و اندیشه",
+        "name_en": "Intersection of Sarv Street and Andisheh Boulevard",
+        "x": 6,
+        "y": 3.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_131",
+        "name": "چهارراه سرو و آفتاب",
+        "name_en": "Intersection of Sarv Street and Aftab Boulevard",
+        "x": 6.6,
+        "y": 3.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_132",
+        "name": "چهارراه سرو و شهرداری",
+        "name_en": "Intersection of Sarv Street and Municipality Boulevard",
+        "x": 7.2,
+        "y": 3.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_133",
+        "name": "چهارراه سرو و آسمان",
+        "name_en": "Intersection of Sarv Street and Aseman Boulevard",
+        "x": 7.8,
+        "y": 3.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_134",
+        "name": "چهارراه سرو و سروستان",
+        "name_en": "Intersection of Sarv Street and Sarvestan Boulevard",
+        "x": 8.4,
+        "y": 3.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_135",
+        "name": "چهارراه سرو و ورزش",
+        "name_en": "Intersection of Sarv Street and Varzesh Boulevard",
+        "x": 9,
+        "y": 3.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_136",
+        "name": "سه‌راه سرو و فرودگاه",
+        "name_en": "Three-way junction of Sarv Street and Airport Boulevard",
+        "x": 9.6,
+        "y": 3.5,
+        "arms": [
+          "north",
+          "south",
+          "west"
+        ],
+        "degree": 3,
+        "control": "priority_control"
+      },
+      {
+        "id": "paradise_j_137",
+        "name": "سه‌راه سپیدار و استقلال",
+        "name_en": "Three-way junction of Sepidar Street and Esteghlal Boulevard",
+        "x": 0,
+        "y": 4,
+        "arms": [
+          "north",
+          "south",
+          "east"
+        ],
+        "degree": 3,
+        "control": "priority_control"
+      },
+      {
+        "id": "paradise_j_138",
+        "name": "چهارراه سپیدار و فردوسی",
+        "name_en": "Intersection of Sepidar Street and Ferdowsi Boulevard",
+        "x": 0.6,
+        "y": 4,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_139",
+        "name": "چهارراه سپیدار و دانش",
+        "name_en": "Intersection of Sepidar Street and Danesh Boulevard",
+        "x": 1.2,
+        "y": 4,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_140",
+        "name": "چهارراه سپیدار و بهار",
+        "name_en": "Intersection of Sepidar Street and Bahar Boulevard",
+        "x": 1.8,
+        "y": 4,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_141",
+        "name": "چهارراه سپیدار و آزادی",
+        "name_en": "Intersection of Sepidar Street and Azadi Boulevard",
+        "x": 2.4,
+        "y": 4,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_142",
+        "name": "چهارراه سپیدار و فرهنگ",
+        "name_en": "Intersection of Sepidar Street and Farhang Boulevard",
+        "x": 3,
+        "y": 4,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
         "id": "paradise_j_143",
         "name": "تقاطع نیلوفر",
+        "name_en": "Intersection of Sepidar Street and Sepehr Boulevard",
         "x": 3.6,
+        "y": 4,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_144",
+        "name": "چهارراه سپیدار و پارک",
+        "name_en": "Intersection of Sepidar Street and Park Boulevard",
+        "x": 4.2,
+        "y": 4,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_145",
+        "name": "چهارراه سپیدار و کارآفرین",
+        "name_en": "Intersection of Sepidar Street and Karafarin Boulevard",
+        "x": 4.8,
+        "y": 4,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_146",
+        "name": "چهارراه سپیدار و رودکی",
+        "name_en": "Intersection of Sepidar Street and Rudaki Boulevard",
+        "x": 5.4,
         "y": 4,
         "arms": [
           "north",
@@ -1366,6 +3368,7 @@
       {
         "id": "paradise_j_147",
         "name": "چهارراه فرهنگ",
+        "name_en": "Intersection of Sepidar Street and Andisheh Boulevard",
         "x": 6,
         "y": 4,
         "arms": [
@@ -1378,8 +3381,277 @@
         "control": "signalized_with_pedestrian_phase"
       },
       {
+        "id": "paradise_j_148",
+        "name": "چهارراه سپیدار و آفتاب",
+        "name_en": "Intersection of Sepidar Street and Aftab Boulevard",
+        "x": 6.6,
+        "y": 4,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_149",
+        "name": "چهارراه سپیدار و شهرداری",
+        "name_en": "Intersection of Sepidar Street and Municipality Boulevard",
+        "x": 7.2,
+        "y": 4,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_150",
+        "name": "چهارراه سپیدار و آسمان",
+        "name_en": "Intersection of Sepidar Street and Aseman Boulevard",
+        "x": 7.8,
+        "y": 4,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_151",
+        "name": "چهارراه سپیدار و سروستان",
+        "name_en": "Intersection of Sepidar Street and Sarvestan Boulevard",
+        "x": 8.4,
+        "y": 4,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_152",
+        "name": "چهارراه سپیدار و ورزش",
+        "name_en": "Intersection of Sepidar Street and Varzesh Boulevard",
+        "x": 9,
+        "y": 4,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_153",
+        "name": "سه‌راه سپیدار و فرودگاه",
+        "name_en": "Three-way junction of Sepidar Street and Airport Boulevard",
+        "x": 9.6,
+        "y": 4,
+        "arms": [
+          "north",
+          "south",
+          "west"
+        ],
+        "degree": 3,
+        "control": "priority_control"
+      },
+      {
+        "id": "paradise_j_154",
+        "name": "سه‌راه نیلوفر و استقلال",
+        "name_en": "Three-way junction of Nilufar Street and Esteghlal Boulevard",
+        "x": 0,
+        "y": 4.5,
+        "arms": [
+          "north",
+          "south",
+          "east"
+        ],
+        "degree": 3,
+        "control": "priority_control"
+      },
+      {
+        "id": "paradise_j_155",
+        "name": "چهارراه نیلوفر و فردوسی",
+        "name_en": "Intersection of Nilufar Street and Ferdowsi Boulevard",
+        "x": 0.6,
+        "y": 4.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_156",
+        "name": "چهارراه نیلوفر و دانش",
+        "name_en": "Intersection of Nilufar Street and Danesh Boulevard",
+        "x": 1.2,
+        "y": 4.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_157",
+        "name": "چهارراه نیلوفر و بهار",
+        "name_en": "Intersection of Nilufar Street and Bahar Boulevard",
+        "x": 1.8,
+        "y": 4.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_158",
+        "name": "چهارراه نیلوفر و آزادی",
+        "name_en": "Intersection of Nilufar Street and Azadi Boulevard",
+        "x": 2.4,
+        "y": 4.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_159",
+        "name": "چهارراه نیلوفر و فرهنگ",
+        "name_en": "Intersection of Nilufar Street and Farhang Boulevard",
+        "x": 3,
+        "y": 4.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_160",
+        "name": "چهارراه نیلوفر و سپهر",
+        "name_en": "Intersection of Nilufar Street and Sepehr Boulevard",
+        "x": 3.6,
+        "y": 4.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_161",
+        "name": "چهارراه نیلوفر و پارک",
+        "name_en": "Intersection of Nilufar Street and Park Boulevard",
+        "x": 4.2,
+        "y": 4.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_162",
+        "name": "چهارراه نیلوفر و کارآفرین",
+        "name_en": "Intersection of Nilufar Street and Karafarin Boulevard",
+        "x": 4.8,
+        "y": 4.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_163",
+        "name": "چهارراه نیلوفر و رودکی",
+        "name_en": "Intersection of Nilufar Street and Rudaki Boulevard",
+        "x": 5.4,
+        "y": 4.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_164",
+        "name": "چهارراه نیلوفر و اندیشه",
+        "name_en": "Intersection of Nilufar Street and Andisheh Boulevard",
+        "x": 6,
+        "y": 4.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_165",
+        "name": "چهارراه نیلوفر و آفتاب",
+        "name_en": "Intersection of Nilufar Street and Aftab Boulevard",
+        "x": 6.6,
+        "y": 4.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
         "id": "paradise_j_166",
         "name": "تقاطع سپهر",
+        "name_en": "Intersection of Nilufar Street and Municipality Boulevard",
         "x": 7.2,
         "y": 4.5,
         "arms": [
@@ -1390,6 +3662,807 @@
         ],
         "degree": 4,
         "control": "signalized_with_pedestrian_phase"
+      },
+      {
+        "id": "paradise_j_167",
+        "name": "چهارراه نیلوفر و آسمان",
+        "name_en": "Intersection of Nilufar Street and Aseman Boulevard",
+        "x": 7.8,
+        "y": 4.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_168",
+        "name": "چهارراه نیلوفر و سروستان",
+        "name_en": "Intersection of Nilufar Street and Sarvestan Boulevard",
+        "x": 8.4,
+        "y": 4.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_169",
+        "name": "چهارراه نیلوفر و ورزش",
+        "name_en": "Intersection of Nilufar Street and Varzesh Boulevard",
+        "x": 9,
+        "y": 4.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_170",
+        "name": "سه‌راه نیلوفر و فرودگاه",
+        "name_en": "Three-way junction of Nilufar Street and Airport Boulevard",
+        "x": 9.6,
+        "y": 4.5,
+        "arms": [
+          "north",
+          "south",
+          "west"
+        ],
+        "degree": 3,
+        "control": "priority_control"
+      },
+      {
+        "id": "paradise_j_171",
+        "name": "سه‌راه باران و استقلال",
+        "name_en": "Three-way junction of Baran Street and Esteghlal Boulevard",
+        "x": 0,
+        "y": 5,
+        "arms": [
+          "north",
+          "south",
+          "east"
+        ],
+        "degree": 3,
+        "control": "priority_control"
+      },
+      {
+        "id": "paradise_j_172",
+        "name": "چهارراه باران و فردوسی",
+        "name_en": "Intersection of Baran Street and Ferdowsi Boulevard",
+        "x": 0.6,
+        "y": 5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_173",
+        "name": "چهارراه باران و دانش",
+        "name_en": "Intersection of Baran Street and Danesh Boulevard",
+        "x": 1.2,
+        "y": 5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_174",
+        "name": "چهارراه باران و بهار",
+        "name_en": "Intersection of Baran Street and Bahar Boulevard",
+        "x": 1.8,
+        "y": 5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_175",
+        "name": "چهارراه باران و آزادی",
+        "name_en": "Intersection of Baran Street and Azadi Boulevard",
+        "x": 2.4,
+        "y": 5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_176",
+        "name": "چهارراه باران و فرهنگ",
+        "name_en": "Intersection of Baran Street and Farhang Boulevard",
+        "x": 3,
+        "y": 5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_177",
+        "name": "چهارراه باران و سپهر",
+        "name_en": "Intersection of Baran Street and Sepehr Boulevard",
+        "x": 3.6,
+        "y": 5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_178",
+        "name": "چهارراه باران و پارک",
+        "name_en": "Intersection of Baran Street and Park Boulevard",
+        "x": 4.2,
+        "y": 5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_179",
+        "name": "چهارراه باران و کارآفرین",
+        "name_en": "Intersection of Baran Street and Karafarin Boulevard",
+        "x": 4.8,
+        "y": 5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_180",
+        "name": "چهارراه باران و رودکی",
+        "name_en": "Intersection of Baran Street and Rudaki Boulevard",
+        "x": 5.4,
+        "y": 5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_181",
+        "name": "چهارراه باران و اندیشه",
+        "name_en": "Intersection of Baran Street and Andisheh Boulevard",
+        "x": 6,
+        "y": 5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_182",
+        "name": "چهارراه باران و آفتاب",
+        "name_en": "Intersection of Baran Street and Aftab Boulevard",
+        "x": 6.6,
+        "y": 5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_183",
+        "name": "چهارراه باران و شهرداری",
+        "name_en": "Intersection of Baran Street and Municipality Boulevard",
+        "x": 7.2,
+        "y": 5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_184",
+        "name": "چهارراه باران و آسمان",
+        "name_en": "Intersection of Baran Street and Aseman Boulevard",
+        "x": 7.8,
+        "y": 5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_185",
+        "name": "چهارراه باران و سروستان",
+        "name_en": "Intersection of Baran Street and Sarvestan Boulevard",
+        "x": 8.4,
+        "y": 5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_186",
+        "name": "چهارراه باران و ورزش",
+        "name_en": "Intersection of Baran Street and Varzesh Boulevard",
+        "x": 9,
+        "y": 5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_187",
+        "name": "سه‌راه باران و فرودگاه",
+        "name_en": "Three-way junction of Baran Street and Airport Boulevard",
+        "x": 9.6,
+        "y": 5,
+        "arms": [
+          "north",
+          "south",
+          "west"
+        ],
+        "degree": 3,
+        "control": "priority_control"
+      },
+      {
+        "id": "paradise_j_188",
+        "name": "سه‌راه آذر و استقلال",
+        "name_en": "Three-way junction of Azar Street and Esteghlal Boulevard",
+        "x": 0,
+        "y": 5.5,
+        "arms": [
+          "north",
+          "south",
+          "east"
+        ],
+        "degree": 3,
+        "control": "priority_control"
+      },
+      {
+        "id": "paradise_j_189",
+        "name": "چهارراه آذر و فردوسی",
+        "name_en": "Intersection of Azar Street and Ferdowsi Boulevard",
+        "x": 0.6,
+        "y": 5.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_190",
+        "name": "چهارراه آذر و دانش",
+        "name_en": "Intersection of Azar Street and Danesh Boulevard",
+        "x": 1.2,
+        "y": 5.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_191",
+        "name": "چهارراه آذر و بهار",
+        "name_en": "Intersection of Azar Street and Bahar Boulevard",
+        "x": 1.8,
+        "y": 5.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_192",
+        "name": "چهارراه آذر و آزادی",
+        "name_en": "Intersection of Azar Street and Azadi Boulevard",
+        "x": 2.4,
+        "y": 5.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_193",
+        "name": "چهارراه آذر و فرهنگ",
+        "name_en": "Intersection of Azar Street and Farhang Boulevard",
+        "x": 3,
+        "y": 5.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_194",
+        "name": "چهارراه آذر و سپهر",
+        "name_en": "Intersection of Azar Street and Sepehr Boulevard",
+        "x": 3.6,
+        "y": 5.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_195",
+        "name": "چهارراه آذر و پارک",
+        "name_en": "Intersection of Azar Street and Park Boulevard",
+        "x": 4.2,
+        "y": 5.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_196",
+        "name": "چهارراه آذر و کارآفرین",
+        "name_en": "Intersection of Azar Street and Karafarin Boulevard",
+        "x": 4.8,
+        "y": 5.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_197",
+        "name": "چهارراه آذر و رودکی",
+        "name_en": "Intersection of Azar Street and Rudaki Boulevard",
+        "x": 5.4,
+        "y": 5.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_198",
+        "name": "چهارراه آذر و اندیشه",
+        "name_en": "Intersection of Azar Street and Andisheh Boulevard",
+        "x": 6,
+        "y": 5.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_199",
+        "name": "چهارراه آذر و آفتاب",
+        "name_en": "Intersection of Azar Street and Aftab Boulevard",
+        "x": 6.6,
+        "y": 5.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_200",
+        "name": "چهارراه آذر و شهرداری",
+        "name_en": "Intersection of Azar Street and Municipality Boulevard",
+        "x": 7.2,
+        "y": 5.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_201",
+        "name": "چهارراه آذر و آسمان",
+        "name_en": "Intersection of Azar Street and Aseman Boulevard",
+        "x": 7.8,
+        "y": 5.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_202",
+        "name": "چهارراه آذر و سروستان",
+        "name_en": "Intersection of Azar Street and Sarvestan Boulevard",
+        "x": 8.4,
+        "y": 5.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_203",
+        "name": "چهارراه آذر و ورزش",
+        "name_en": "Intersection of Azar Street and Varzesh Boulevard",
+        "x": 9,
+        "y": 5.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_204",
+        "name": "سه‌راه آذر و فرودگاه",
+        "name_en": "Three-way junction of Azar Street and Airport Boulevard",
+        "x": 9.6,
+        "y": 5.5,
+        "arms": [
+          "north",
+          "south",
+          "west"
+        ],
+        "degree": 3,
+        "control": "priority_control"
+      },
+      {
+        "id": "paradise_j_205",
+        "name": "تقاطع مهر و استقلال",
+        "name_en": "Perimeter junction of Mehr Street and Esteghlal Boulevard",
+        "x": 0,
+        "y": 6,
+        "arms": [
+          "south",
+          "east"
+        ],
+        "degree": 2,
+        "control": "priority_control"
+      },
+      {
+        "id": "paradise_j_206",
+        "name": "سه‌راه مهر و فردوسی",
+        "name_en": "Three-way junction of Mehr Street and Ferdowsi Boulevard",
+        "x": 0.6,
+        "y": 6,
+        "arms": [
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 3,
+        "control": "priority_control"
+      },
+      {
+        "id": "paradise_j_207",
+        "name": "سه‌راه مهر و دانش",
+        "name_en": "Three-way junction of Mehr Street and Danesh Boulevard",
+        "x": 1.2,
+        "y": 6,
+        "arms": [
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 3,
+        "control": "priority_control"
+      },
+      {
+        "id": "paradise_j_208",
+        "name": "سه‌راه مهر و بهار",
+        "name_en": "Three-way junction of Mehr Street and Bahar Boulevard",
+        "x": 1.8,
+        "y": 6,
+        "arms": [
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 3,
+        "control": "priority_control"
+      },
+      {
+        "id": "paradise_j_209",
+        "name": "سه‌راه مهر و آزادی",
+        "name_en": "Three-way junction of Mehr Street and Azadi Boulevard",
+        "x": 2.4,
+        "y": 6,
+        "arms": [
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 3,
+        "control": "priority_control"
+      },
+      {
+        "id": "paradise_j_210",
+        "name": "سه‌راه مهر و فرهنگ",
+        "name_en": "Three-way junction of Mehr Street and Farhang Boulevard",
+        "x": 3,
+        "y": 6,
+        "arms": [
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 3,
+        "control": "priority_control"
+      },
+      {
+        "id": "paradise_j_211",
+        "name": "سه‌راه مهر و سپهر",
+        "name_en": "Three-way junction of Mehr Street and Sepehr Boulevard",
+        "x": 3.6,
+        "y": 6,
+        "arms": [
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 3,
+        "control": "priority_control"
+      },
+      {
+        "id": "paradise_j_212",
+        "name": "سه‌راه مهر و پارک",
+        "name_en": "Three-way junction of Mehr Street and Park Boulevard",
+        "x": 4.2,
+        "y": 6,
+        "arms": [
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 3,
+        "control": "priority_control"
+      },
+      {
+        "id": "paradise_j_213",
+        "name": "سه‌راه مهر و کارآفرین",
+        "name_en": "Three-way junction of Mehr Street and Karafarin Boulevard",
+        "x": 4.8,
+        "y": 6,
+        "arms": [
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 3,
+        "control": "priority_control"
+      },
+      {
+        "id": "paradise_j_214",
+        "name": "سه‌راه مهر و رودکی",
+        "name_en": "Three-way junction of Mehr Street and Rudaki Boulevard",
+        "x": 5.4,
+        "y": 6,
+        "arms": [
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 3,
+        "control": "priority_control"
+      },
+      {
+        "id": "paradise_j_215",
+        "name": "سه‌راه مهر و اندیشه",
+        "name_en": "Three-way junction of Mehr Street and Andisheh Boulevard",
+        "x": 6,
+        "y": 6,
+        "arms": [
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 3,
+        "control": "priority_control"
+      },
+      {
+        "id": "paradise_j_216",
+        "name": "سه‌راه مهر و آفتاب",
+        "name_en": "Three-way junction of Mehr Street and Aftab Boulevard",
+        "x": 6.6,
+        "y": 6,
+        "arms": [
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 3,
+        "control": "priority_control"
+      },
+      {
+        "id": "paradise_j_217",
+        "name": "سه‌راه مهر و شهرداری",
+        "name_en": "Three-way junction of Mehr Street and Municipality Boulevard",
+        "x": 7.2,
+        "y": 6,
+        "arms": [
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 3,
+        "control": "priority_control"
+      },
+      {
+        "id": "paradise_j_218",
+        "name": "سه‌راه مهر و آسمان",
+        "name_en": "Three-way junction of Mehr Street and Aseman Boulevard",
+        "x": 7.8,
+        "y": 6,
+        "arms": [
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 3,
+        "control": "priority_control"
+      },
+      {
+        "id": "paradise_j_219",
+        "name": "سه‌راه مهر و سروستان",
+        "name_en": "Three-way junction of Mehr Street and Sarvestan Boulevard",
+        "x": 8.4,
+        "y": 6,
+        "arms": [
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 3,
+        "control": "priority_control"
+      },
+      {
+        "id": "paradise_j_220",
+        "name": "سه‌راه مهر و ورزش",
+        "name_en": "Three-way junction of Mehr Street and Varzesh Boulevard",
+        "x": 9,
+        "y": 6,
+        "arms": [
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 3,
+        "control": "priority_control"
+      },
+      {
+        "id": "paradise_j_221",
+        "name": "تقاطع مهر و فرودگاه",
+        "name_en": "Perimeter junction of Mehr Street and Airport Boulevard",
+        "x": 9.6,
+        "y": 6,
+        "arms": [
+          "south",
+          "west"
+        ],
+        "degree": 2,
+        "control": "priority_control"
       }
     ],
     "street_grid_summary": {
