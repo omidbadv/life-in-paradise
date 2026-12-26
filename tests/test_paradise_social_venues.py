@@ -78,3 +78,10 @@ def test_outer_satellite_and_rural_venues_do_not_borrow_capital_core_street_name
     for venue in data["venues"]:
         if venue.get("settlement_class") in {"satellite_city","township","village"}:
             assert venue["address"]["planned_street_name"] is None
+
+def test_capital_coffeehouses_bars_mosques_and_churches_cover_all_48_districts(data):
+    required={"traditional_coffeehouse","bar_and_pub","mosque","church"}
+    capital=[x for x in data["venues"] if x.get("settlement_id")=="city_paradise"]
+    for category in required:
+        districts={x["municipal_district_id"] for x in capital if x["category"]==category}
+        assert len(districts)==48, (category,len(districts))
