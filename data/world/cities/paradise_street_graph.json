@@ -1134,7 +1134,7 @@
         "column": 0,
         "row": 0
       },
-      "name": null,
+      "name": "تقاطع حافظ و استقلال",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -1144,7 +1144,8 @@
       "control": "priority_control",
       "district_ids": [
         "paradise_district_08"
-      ]
+      ],
+      "name_en": "Perimeter junction of Hafez Street and Esteghlal Boulevard"
     },
     {
       "id": "paradise_j_002",
@@ -1154,7 +1155,7 @@
         "column": 1,
         "row": 0
       },
-      "name": null,
+      "name": "سه‌راه حافظ و فردوسی",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -1165,7 +1166,8 @@
       "control": "priority_control",
       "district_ids": [
         "paradise_district_08"
-      ]
+      ],
+      "name_en": "Three-way junction of Hafez Street and Ferdowsi Boulevard"
     },
     {
       "id": "paradise_j_003",
@@ -1175,7 +1177,7 @@
         "column": 2,
         "row": 0
       },
-      "name": null,
+      "name": "سه‌راه حافظ و دانش",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -1186,7 +1188,8 @@
       "control": "priority_control",
       "district_ids": [
         "paradise_district_08"
-      ]
+      ],
+      "name_en": "Three-way junction of Hafez Street and Danesh Boulevard"
     },
     {
       "id": "paradise_j_004",
@@ -1196,7 +1199,7 @@
         "column": 3,
         "row": 0
       },
-      "name": null,
+      "name": "سه‌راه حافظ و بهار",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -1207,7 +1210,8 @@
       "control": "priority_control",
       "district_ids": [
         "paradise_district_08"
-      ]
+      ],
+      "name_en": "Three-way junction of Hafez Street and Bahar Boulevard"
     },
     {
       "id": "paradise_j_005",
@@ -1217,7 +1221,7 @@
         "column": 4,
         "row": 0
       },
-      "name": null,
+      "name": "سه‌راه حافظ و آزادی",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -1229,7 +1233,8 @@
       "district_ids": [
         "paradise_district_08",
         "paradise_district_12"
-      ]
+      ],
+      "name_en": "Three-way junction of Hafez Street and Azadi Boulevard"
     },
     {
       "id": "paradise_j_006",
@@ -1239,7 +1244,7 @@
         "column": 5,
         "row": 0
       },
-      "name": null,
+      "name": "سه‌راه حافظ و فرهنگ",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -1250,7 +1255,8 @@
       "control": "priority_control",
       "district_ids": [
         "paradise_district_12"
-      ]
+      ],
+      "name_en": "Three-way junction of Hafez Street and Farhang Boulevard"
     },
     {
       "id": "paradise_j_007",
@@ -1260,7 +1266,7 @@
         "column": 6,
         "row": 0
       },
-      "name": null,
+      "name": "سه‌راه حافظ و سپهر",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -1271,7 +1277,8 @@
       "control": "priority_control",
       "district_ids": [
         "paradise_district_12"
-      ]
+      ],
+      "name_en": "Three-way junction of Hafez Street and Sepehr Boulevard"
     },
     {
       "id": "paradise_j_008",
@@ -1281,7 +1288,7 @@
         "column": 7,
         "row": 0
       },
-      "name": null,
+      "name": "سه‌راه حافظ و پارک",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -1292,7 +1299,8 @@
       "control": "priority_control",
       "district_ids": [
         "paradise_district_12"
-      ]
+      ],
+      "name_en": "Three-way junction of Hafez Street and Park Boulevard"
     },
     {
       "id": "paradise_j_009",
@@ -1302,7 +1310,7 @@
         "column": 8,
         "row": 0
       },
-      "name": null,
+      "name": "سه‌راه حافظ و کارآفرین",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -1314,7 +1322,8 @@
       "district_ids": [
         "paradise_district_10",
         "paradise_district_12"
-      ]
+      ],
+      "name_en": "Three-way junction of Hafez Street and Karafarin Boulevard"
     },
     {
       "id": "paradise_j_010",
@@ -1324,7 +1333,7 @@
         "column": 9,
         "row": 0
       },
-      "name": null,
+      "name": "سه‌راه حافظ و رودکی",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -1335,7 +1344,8 @@
       "control": "priority_control",
       "district_ids": [
         "paradise_district_10"
-      ]
+      ],
+      "name_en": "Three-way junction of Hafez Street and Rudaki Boulevard"
     },
     {
       "id": "paradise_j_011",
@@ -1345,7 +1355,7 @@
         "column": 10,
         "row": 0
       },
-      "name": null,
+      "name": "سه‌راه حافظ و اندیشه",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -1356,7 +1366,8 @@
       "control": "priority_control",
       "district_ids": [
         "paradise_district_10"
-      ]
+      ],
+      "name_en": "Three-way junction of Hafez Street and Andisheh Boulevard"
     },
     {
       "id": "paradise_j_012",
@@ -1366,7 +1377,7 @@
         "column": 11,
         "row": 0
       },
-      "name": null,
+      "name": "سه‌راه حافظ و آفتاب",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -1377,7 +1388,8 @@
       "control": "priority_control",
       "district_ids": [
         "paradise_district_10"
-      ]
+      ],
+      "name_en": "Three-way junction of Hafez Street and Aftab Boulevard"
     },
     {
       "id": "paradise_j_013",
@@ -1387,7 +1399,7 @@
         "column": 12,
         "row": 0
       },
-      "name": null,
+      "name": "سه‌راه حافظ و شهرداری",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -1399,7 +1411,8 @@
       "district_ids": [
         "paradise_district_06",
         "paradise_district_10"
-      ]
+      ],
+      "name_en": "Three-way junction of Hafez Street and Municipality Boulevard"
     },
     {
       "id": "paradise_j_014",
@@ -1409,7 +1422,7 @@
         "column": 13,
         "row": 0
       },
-      "name": null,
+      "name": "سه‌راه حافظ و آسمان",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -1420,7 +1433,8 @@
       "control": "priority_control",
       "district_ids": [
         "paradise_district_06"
-      ]
+      ],
+      "name_en": "Three-way junction of Hafez Street and Aseman Boulevard"
     },
     {
       "id": "paradise_j_015",
@@ -1430,7 +1444,7 @@
         "column": 14,
         "row": 0
       },
-      "name": null,
+      "name": "سه‌راه حافظ و سروستان",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -1441,7 +1455,8 @@
       "control": "priority_control",
       "district_ids": [
         "paradise_district_06"
-      ]
+      ],
+      "name_en": "Three-way junction of Hafez Street and Sarvestan Boulevard"
     },
     {
       "id": "paradise_j_016",
@@ -1451,7 +1466,7 @@
         "column": 15,
         "row": 0
       },
-      "name": null,
+      "name": "سه‌راه حافظ و ورزش",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -1462,7 +1477,8 @@
       "control": "priority_control",
       "district_ids": [
         "paradise_district_06"
-      ]
+      ],
+      "name_en": "Three-way junction of Hafez Street and Varzesh Boulevard"
     },
     {
       "id": "paradise_j_017",
@@ -1472,7 +1488,7 @@
         "column": 16,
         "row": 0
       },
-      "name": null,
+      "name": "تقاطع حافظ و فرودگاه",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -1482,7 +1498,8 @@
       "control": "priority_control",
       "district_ids": [
         "paradise_district_06"
-      ]
+      ],
+      "name_en": "Perimeter junction of Hafez Street and Airport Boulevard"
     },
     {
       "id": "paradise_j_018",
@@ -1492,7 +1509,7 @@
         "column": 0,
         "row": 1
       },
-      "name": null,
+      "name": "سه‌راه سعدی و استقلال",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -1503,7 +1520,8 @@
       "control": "priority_control",
       "district_ids": [
         "paradise_district_08"
-      ]
+      ],
+      "name_en": "Three-way junction of Saadi Street and Esteghlal Boulevard"
     },
     {
       "id": "paradise_j_019",
@@ -1513,7 +1531,7 @@
         "column": 1,
         "row": 1
       },
-      "name": null,
+      "name": "چهارراه سعدی و فردوسی",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -1525,7 +1543,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_08"
-      ]
+      ],
+      "name_en": "Intersection of Saadi Street and Ferdowsi Boulevard"
     },
     {
       "id": "paradise_j_020",
@@ -1535,7 +1554,7 @@
         "column": 2,
         "row": 1
       },
-      "name": null,
+      "name": "چهارراه سعدی و دانش",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -1547,7 +1566,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_08"
-      ]
+      ],
+      "name_en": "Intersection of Saadi Street and Danesh Boulevard"
     },
     {
       "id": "paradise_j_021",
@@ -1557,7 +1577,7 @@
         "column": 3,
         "row": 1
       },
-      "name": null,
+      "name": "چهارراه سعدی و بهار",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -1569,7 +1589,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_08"
-      ]
+      ],
+      "name_en": "Intersection of Saadi Street and Bahar Boulevard"
     },
     {
       "id": "paradise_j_022",
@@ -1579,7 +1600,7 @@
         "column": 4,
         "row": 1
       },
-      "name": null,
+      "name": "چهارراه سعدی و آزادی",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -1592,7 +1613,8 @@
       "district_ids": [
         "paradise_district_08",
         "paradise_district_12"
-      ]
+      ],
+      "name_en": "Intersection of Saadi Street and Azadi Boulevard"
     },
     {
       "id": "paradise_j_023",
@@ -1602,7 +1624,7 @@
         "column": 5,
         "row": 1
       },
-      "name": null,
+      "name": "چهارراه سعدی و فرهنگ",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -1614,7 +1636,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_12"
-      ]
+      ],
+      "name_en": "Intersection of Saadi Street and Farhang Boulevard"
     },
     {
       "id": "paradise_j_024",
@@ -1624,7 +1647,7 @@
         "column": 6,
         "row": 1
       },
-      "name": null,
+      "name": "چهارراه سعدی و سپهر",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -1636,7 +1659,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_12"
-      ]
+      ],
+      "name_en": "Intersection of Saadi Street and Sepehr Boulevard"
     },
     {
       "id": "paradise_j_025",
@@ -1646,7 +1670,7 @@
         "column": 7,
         "row": 1
       },
-      "name": null,
+      "name": "چهارراه سعدی و پارک",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -1658,7 +1682,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_12"
-      ]
+      ],
+      "name_en": "Intersection of Saadi Street and Park Boulevard"
     },
     {
       "id": "paradise_j_026",
@@ -1668,7 +1693,7 @@
         "column": 8,
         "row": 1
       },
-      "name": null,
+      "name": "چهارراه سعدی و کارآفرین",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -1681,7 +1706,8 @@
       "district_ids": [
         "paradise_district_10",
         "paradise_district_12"
-      ]
+      ],
+      "name_en": "Intersection of Saadi Street and Karafarin Boulevard"
     },
     {
       "id": "paradise_j_027",
@@ -1691,7 +1717,7 @@
         "column": 9,
         "row": 1
       },
-      "name": null,
+      "name": "چهارراه سعدی و رودکی",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -1703,7 +1729,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_10"
-      ]
+      ],
+      "name_en": "Intersection of Saadi Street and Rudaki Boulevard"
     },
     {
       "id": "paradise_j_028",
@@ -1713,7 +1740,7 @@
         "column": 10,
         "row": 1
       },
-      "name": null,
+      "name": "چهارراه سعدی و اندیشه",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -1725,7 +1752,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_10"
-      ]
+      ],
+      "name_en": "Intersection of Saadi Street and Andisheh Boulevard"
     },
     {
       "id": "paradise_j_029",
@@ -1735,7 +1763,7 @@
         "column": 11,
         "row": 1
       },
-      "name": null,
+      "name": "چهارراه سعدی و آفتاب",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -1747,7 +1775,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_10"
-      ]
+      ],
+      "name_en": "Intersection of Saadi Street and Aftab Boulevard"
     },
     {
       "id": "paradise_j_030",
@@ -1757,7 +1786,7 @@
         "column": 12,
         "row": 1
       },
-      "name": null,
+      "name": "چهارراه سعدی و شهرداری",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -1770,7 +1799,8 @@
       "district_ids": [
         "paradise_district_06",
         "paradise_district_10"
-      ]
+      ],
+      "name_en": "Intersection of Saadi Street and Municipality Boulevard"
     },
     {
       "id": "paradise_j_031",
@@ -1780,7 +1810,7 @@
         "column": 13,
         "row": 1
       },
-      "name": null,
+      "name": "چهارراه سعدی و آسمان",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -1792,7 +1822,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_06"
-      ]
+      ],
+      "name_en": "Intersection of Saadi Street and Aseman Boulevard"
     },
     {
       "id": "paradise_j_032",
@@ -1802,7 +1833,7 @@
         "column": 14,
         "row": 1
       },
-      "name": null,
+      "name": "چهارراه سعدی و سروستان",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -1814,7 +1845,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_06"
-      ]
+      ],
+      "name_en": "Intersection of Saadi Street and Sarvestan Boulevard"
     },
     {
       "id": "paradise_j_033",
@@ -1824,7 +1856,7 @@
         "column": 15,
         "row": 1
       },
-      "name": null,
+      "name": "چهارراه سعدی و ورزش",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -1836,7 +1868,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_06"
-      ]
+      ],
+      "name_en": "Intersection of Saadi Street and Varzesh Boulevard"
     },
     {
       "id": "paradise_j_034",
@@ -1846,7 +1879,7 @@
         "column": 16,
         "row": 1
       },
-      "name": null,
+      "name": "سه‌راه سعدی و فرودگاه",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -1857,7 +1890,8 @@
       "control": "priority_control",
       "district_ids": [
         "paradise_district_06"
-      ]
+      ],
+      "name_en": "Three-way junction of Saadi Street and Airport Boulevard"
     },
     {
       "id": "paradise_j_035",
@@ -1867,7 +1901,7 @@
         "column": 0,
         "row": 2
       },
-      "name": null,
+      "name": "سه‌راه بهار و استقلال",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -1878,7 +1912,8 @@
       "control": "priority_control",
       "district_ids": [
         "paradise_district_08"
-      ]
+      ],
+      "name_en": "Three-way junction of Bahar Street and Esteghlal Boulevard"
     },
     {
       "id": "paradise_j_036",
@@ -1888,7 +1923,7 @@
         "column": 1,
         "row": 2
       },
-      "name": null,
+      "name": "چهارراه بهار و فردوسی",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -1900,7 +1935,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_08"
-      ]
+      ],
+      "name_en": "Intersection of Bahar Street and Ferdowsi Boulevard"
     },
     {
       "id": "paradise_j_037",
@@ -1910,7 +1946,7 @@
         "column": 2,
         "row": 2
       },
-      "name": null,
+      "name": "چهارراه بهار و دانش",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -1922,7 +1958,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_08"
-      ]
+      ],
+      "name_en": "Intersection of Bahar Street and Danesh Boulevard"
     },
     {
       "id": "paradise_j_038",
@@ -1932,7 +1969,7 @@
         "column": 3,
         "row": 2
       },
-      "name": null,
+      "name": "چهارراه بهار و بهار",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -1944,7 +1981,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_08"
-      ]
+      ],
+      "name_en": "Intersection of Bahar Street and Bahar Boulevard"
     },
     {
       "id": "paradise_j_039",
@@ -1954,7 +1992,7 @@
         "column": 4,
         "row": 2
       },
-      "name": null,
+      "name": "چهارراه بهار و آزادی",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -1967,7 +2005,8 @@
       "district_ids": [
         "paradise_district_08",
         "paradise_district_12"
-      ]
+      ],
+      "name_en": "Intersection of Bahar Street and Azadi Boulevard"
     },
     {
       "id": "paradise_j_040",
@@ -1977,7 +2016,7 @@
         "column": 5,
         "row": 2
       },
-      "name": null,
+      "name": "چهارراه بهار و فرهنگ",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -1989,7 +2028,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_12"
-      ]
+      ],
+      "name_en": "Intersection of Bahar Street and Farhang Boulevard"
     },
     {
       "id": "paradise_j_041",
@@ -2011,7 +2051,8 @@
       "control": "signalized_with_pedestrian_phase",
       "district_ids": [
         "paradise_district_12"
-      ]
+      ],
+      "name_en": "Intersection of Bahar Street and Sepehr Boulevard"
     },
     {
       "id": "paradise_j_042",
@@ -2021,7 +2062,7 @@
         "column": 7,
         "row": 2
       },
-      "name": null,
+      "name": "چهارراه بهار و پارک",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -2033,7 +2074,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_12"
-      ]
+      ],
+      "name_en": "Intersection of Bahar Street and Park Boulevard"
     },
     {
       "id": "paradise_j_043",
@@ -2043,7 +2085,7 @@
         "column": 8,
         "row": 2
       },
-      "name": null,
+      "name": "چهارراه بهار و کارآفرین",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -2056,7 +2098,8 @@
       "district_ids": [
         "paradise_district_10",
         "paradise_district_12"
-      ]
+      ],
+      "name_en": "Intersection of Bahar Street and Karafarin Boulevard"
     },
     {
       "id": "paradise_j_044",
@@ -2066,7 +2109,7 @@
         "column": 9,
         "row": 2
       },
-      "name": null,
+      "name": "چهارراه بهار و رودکی",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -2078,7 +2121,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_10"
-      ]
+      ],
+      "name_en": "Intersection of Bahar Street and Rudaki Boulevard"
     },
     {
       "id": "paradise_j_045",
@@ -2088,7 +2132,7 @@
         "column": 10,
         "row": 2
       },
-      "name": null,
+      "name": "چهارراه بهار و اندیشه",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -2100,7 +2144,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_10"
-      ]
+      ],
+      "name_en": "Intersection of Bahar Street and Andisheh Boulevard"
     },
     {
       "id": "paradise_j_046",
@@ -2110,7 +2155,7 @@
         "column": 11,
         "row": 2
       },
-      "name": null,
+      "name": "چهارراه بهار و آفتاب",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -2122,7 +2167,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_10"
-      ]
+      ],
+      "name_en": "Intersection of Bahar Street and Aftab Boulevard"
     },
     {
       "id": "paradise_j_047",
@@ -2132,7 +2178,7 @@
         "column": 12,
         "row": 2
       },
-      "name": null,
+      "name": "چهارراه بهار و شهرداری",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -2145,7 +2191,8 @@
       "district_ids": [
         "paradise_district_06",
         "paradise_district_10"
-      ]
+      ],
+      "name_en": "Intersection of Bahar Street and Municipality Boulevard"
     },
     {
       "id": "paradise_j_048",
@@ -2155,7 +2202,7 @@
         "column": 13,
         "row": 2
       },
-      "name": null,
+      "name": "چهارراه بهار و آسمان",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -2167,7 +2214,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_06"
-      ]
+      ],
+      "name_en": "Intersection of Bahar Street and Aseman Boulevard"
     },
     {
       "id": "paradise_j_049",
@@ -2177,7 +2225,7 @@
         "column": 14,
         "row": 2
       },
-      "name": null,
+      "name": "چهارراه بهار و سروستان",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -2189,7 +2237,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_06"
-      ]
+      ],
+      "name_en": "Intersection of Bahar Street and Sarvestan Boulevard"
     },
     {
       "id": "paradise_j_050",
@@ -2199,7 +2248,7 @@
         "column": 15,
         "row": 2
       },
-      "name": null,
+      "name": "چهارراه بهار و ورزش",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -2211,7 +2260,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_06"
-      ]
+      ],
+      "name_en": "Intersection of Bahar Street and Varzesh Boulevard"
     },
     {
       "id": "paradise_j_051",
@@ -2221,7 +2271,7 @@
         "column": 16,
         "row": 2
       },
-      "name": null,
+      "name": "سه‌راه بهار و فرودگاه",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -2232,7 +2282,8 @@
       "control": "priority_control",
       "district_ids": [
         "paradise_district_06"
-      ]
+      ],
+      "name_en": "Three-way junction of Bahar Street and Airport Boulevard"
     },
     {
       "id": "paradise_j_052",
@@ -2242,7 +2293,7 @@
         "column": 0,
         "row": 3
       },
-      "name": null,
+      "name": "سه‌راه نسترن و استقلال",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -2253,7 +2304,8 @@
       "control": "priority_control",
       "district_ids": [
         "paradise_district_08"
-      ]
+      ],
+      "name_en": "Three-way junction of Nastaran Street and Esteghlal Boulevard"
     },
     {
       "id": "paradise_j_053",
@@ -2263,7 +2315,7 @@
         "column": 1,
         "row": 3
       },
-      "name": null,
+      "name": "چهارراه نسترن و فردوسی",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -2275,7 +2327,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_08"
-      ]
+      ],
+      "name_en": "Intersection of Nastaran Street and Ferdowsi Boulevard"
     },
     {
       "id": "paradise_j_054",
@@ -2285,7 +2338,7 @@
         "column": 2,
         "row": 3
       },
-      "name": null,
+      "name": "چهارراه نسترن و دانش",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -2297,7 +2350,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_08"
-      ]
+      ],
+      "name_en": "Intersection of Nastaran Street and Danesh Boulevard"
     },
     {
       "id": "paradise_j_055",
@@ -2319,7 +2373,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_08"
-      ]
+      ],
+      "name_en": "Intersection of Nastaran Street and Bahar Boulevard"
     },
     {
       "id": "paradise_j_056",
@@ -2329,7 +2384,7 @@
         "column": 4,
         "row": 3
       },
-      "name": null,
+      "name": "چهارراه نسترن و آزادی",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -2342,7 +2397,8 @@
       "district_ids": [
         "paradise_district_08",
         "paradise_district_12"
-      ]
+      ],
+      "name_en": "Intersection of Nastaran Street and Azadi Boulevard"
     },
     {
       "id": "paradise_j_057",
@@ -2352,7 +2408,7 @@
         "column": 5,
         "row": 3
       },
-      "name": null,
+      "name": "چهارراه نسترن و فرهنگ",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -2364,7 +2420,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_12"
-      ]
+      ],
+      "name_en": "Intersection of Nastaran Street and Farhang Boulevard"
     },
     {
       "id": "paradise_j_058",
@@ -2374,7 +2431,7 @@
         "column": 6,
         "row": 3
       },
-      "name": null,
+      "name": "چهارراه نسترن و سپهر",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -2386,7 +2443,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_12"
-      ]
+      ],
+      "name_en": "Intersection of Nastaran Street and Sepehr Boulevard"
     },
     {
       "id": "paradise_j_059",
@@ -2396,7 +2454,7 @@
         "column": 7,
         "row": 3
       },
-      "name": null,
+      "name": "چهارراه نسترن و پارک",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -2408,7 +2466,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_12"
-      ]
+      ],
+      "name_en": "Intersection of Nastaran Street and Park Boulevard"
     },
     {
       "id": "paradise_j_060",
@@ -2418,7 +2477,7 @@
         "column": 8,
         "row": 3
       },
-      "name": null,
+      "name": "چهارراه نسترن و کارآفرین",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -2431,7 +2490,8 @@
       "district_ids": [
         "paradise_district_10",
         "paradise_district_12"
-      ]
+      ],
+      "name_en": "Intersection of Nastaran Street and Karafarin Boulevard"
     },
     {
       "id": "paradise_j_061",
@@ -2441,7 +2501,7 @@
         "column": 9,
         "row": 3
       },
-      "name": null,
+      "name": "چهارراه نسترن و رودکی",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -2453,7 +2513,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_10"
-      ]
+      ],
+      "name_en": "Intersection of Nastaran Street and Rudaki Boulevard"
     },
     {
       "id": "paradise_j_062",
@@ -2463,7 +2524,7 @@
         "column": 10,
         "row": 3
       },
-      "name": null,
+      "name": "چهارراه نسترن و اندیشه",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -2475,7 +2536,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_10"
-      ]
+      ],
+      "name_en": "Intersection of Nastaran Street and Andisheh Boulevard"
     },
     {
       "id": "paradise_j_063",
@@ -2485,7 +2547,7 @@
         "column": 11,
         "row": 3
       },
-      "name": null,
+      "name": "چهارراه نسترن و آفتاب",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -2497,7 +2559,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_10"
-      ]
+      ],
+      "name_en": "Intersection of Nastaran Street and Aftab Boulevard"
     },
     {
       "id": "paradise_j_064",
@@ -2507,7 +2570,7 @@
         "column": 12,
         "row": 3
       },
-      "name": null,
+      "name": "چهارراه نسترن و شهرداری",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -2520,7 +2583,8 @@
       "district_ids": [
         "paradise_district_06",
         "paradise_district_10"
-      ]
+      ],
+      "name_en": "Intersection of Nastaran Street and Municipality Boulevard"
     },
     {
       "id": "paradise_j_065",
@@ -2530,7 +2594,7 @@
         "column": 13,
         "row": 3
       },
-      "name": null,
+      "name": "چهارراه نسترن و آسمان",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -2542,7 +2606,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_06"
-      ]
+      ],
+      "name_en": "Intersection of Nastaran Street and Aseman Boulevard"
     },
     {
       "id": "paradise_j_066",
@@ -2552,7 +2617,7 @@
         "column": 14,
         "row": 3
       },
-      "name": null,
+      "name": "چهارراه نسترن و سروستان",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -2564,7 +2629,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_06"
-      ]
+      ],
+      "name_en": "Intersection of Nastaran Street and Sarvestan Boulevard"
     },
     {
       "id": "paradise_j_067",
@@ -2574,7 +2640,7 @@
         "column": 15,
         "row": 3
       },
-      "name": null,
+      "name": "چهارراه نسترن و ورزش",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -2586,7 +2652,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_06"
-      ]
+      ],
+      "name_en": "Intersection of Nastaran Street and Varzesh Boulevard"
     },
     {
       "id": "paradise_j_068",
@@ -2596,7 +2663,7 @@
         "column": 16,
         "row": 3
       },
-      "name": null,
+      "name": "سه‌راه نسترن و فرودگاه",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -2607,7 +2674,8 @@
       "control": "priority_control",
       "district_ids": [
         "paradise_district_06"
-      ]
+      ],
+      "name_en": "Three-way junction of Nastaran Street and Airport Boulevard"
     },
     {
       "id": "paradise_j_069",
@@ -2617,7 +2685,7 @@
         "column": 0,
         "row": 4
       },
-      "name": null,
+      "name": "سه‌راه یاس و استقلال",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -2629,7 +2697,8 @@
       "district_ids": [
         "paradise_district_05",
         "paradise_district_08"
-      ]
+      ],
+      "name_en": "Three-way junction of Yas Street and Esteghlal Boulevard"
     },
     {
       "id": "paradise_j_070",
@@ -2639,7 +2708,7 @@
         "column": 1,
         "row": 4
       },
-      "name": null,
+      "name": "چهارراه یاس و فردوسی",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -2652,7 +2721,8 @@
       "district_ids": [
         "paradise_district_05",
         "paradise_district_08"
-      ]
+      ],
+      "name_en": "Intersection of Yas Street and Ferdowsi Boulevard"
     },
     {
       "id": "paradise_j_071",
@@ -2675,7 +2745,8 @@
       "district_ids": [
         "paradise_district_05",
         "paradise_district_08"
-      ]
+      ],
+      "name_en": "Intersection of Yas Street and Danesh Boulevard"
     },
     {
       "id": "paradise_j_072",
@@ -2685,7 +2756,7 @@
         "column": 3,
         "row": 4
       },
-      "name": null,
+      "name": "چهارراه یاس و بهار",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -2698,7 +2769,8 @@
       "district_ids": [
         "paradise_district_05",
         "paradise_district_08"
-      ]
+      ],
+      "name_en": "Intersection of Yas Street and Bahar Boulevard"
     },
     {
       "id": "paradise_j_073",
@@ -2708,7 +2780,7 @@
         "column": 4,
         "row": 4
       },
-      "name": null,
+      "name": "چهارراه یاس و آزادی",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -2723,7 +2795,8 @@
         "paradise_district_05",
         "paradise_district_08",
         "paradise_district_12"
-      ]
+      ],
+      "name_en": "Intersection of Yas Street and Azadi Boulevard"
     },
     {
       "id": "paradise_j_074",
@@ -2733,7 +2806,7 @@
         "column": 5,
         "row": 4
       },
-      "name": null,
+      "name": "چهارراه یاس و فرهنگ",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -2746,7 +2819,8 @@
       "district_ids": [
         "paradise_district_02",
         "paradise_district_12"
-      ]
+      ],
+      "name_en": "Intersection of Yas Street and Farhang Boulevard"
     },
     {
       "id": "paradise_j_075",
@@ -2756,7 +2830,7 @@
         "column": 6,
         "row": 4
       },
-      "name": null,
+      "name": "چهارراه یاس و سپهر",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -2769,7 +2843,8 @@
       "district_ids": [
         "paradise_district_02",
         "paradise_district_12"
-      ]
+      ],
+      "name_en": "Intersection of Yas Street and Sepehr Boulevard"
     },
     {
       "id": "paradise_j_076",
@@ -2779,7 +2854,7 @@
         "column": 7,
         "row": 4
       },
-      "name": null,
+      "name": "چهارراه یاس و پارک",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -2792,7 +2867,8 @@
       "district_ids": [
         "paradise_district_02",
         "paradise_district_12"
-      ]
+      ],
+      "name_en": "Intersection of Yas Street and Park Boulevard"
     },
     {
       "id": "paradise_j_077",
@@ -2802,7 +2878,7 @@
         "column": 8,
         "row": 4
       },
-      "name": null,
+      "name": "چهارراه یاس و کارآفرین",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -2817,7 +2893,8 @@
         "paradise_district_07",
         "paradise_district_10",
         "paradise_district_12"
-      ]
+      ],
+      "name_en": "Intersection of Yas Street and Karafarin Boulevard"
     },
     {
       "id": "paradise_j_078",
@@ -2827,7 +2904,7 @@
         "column": 9,
         "row": 4
       },
-      "name": null,
+      "name": "چهارراه یاس و رودکی",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -2840,7 +2917,8 @@
       "district_ids": [
         "paradise_district_07",
         "paradise_district_10"
-      ]
+      ],
+      "name_en": "Intersection of Yas Street and Rudaki Boulevard"
     },
     {
       "id": "paradise_j_079",
@@ -2850,7 +2928,7 @@
         "column": 10,
         "row": 4
       },
-      "name": null,
+      "name": "چهارراه یاس و اندیشه",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -2863,7 +2941,8 @@
       "district_ids": [
         "paradise_district_07",
         "paradise_district_10"
-      ]
+      ],
+      "name_en": "Intersection of Yas Street and Andisheh Boulevard"
     },
     {
       "id": "paradise_j_080",
@@ -2886,7 +2965,8 @@
       "district_ids": [
         "paradise_district_07",
         "paradise_district_10"
-      ]
+      ],
+      "name_en": "Intersection of Yas Street and Aftab Boulevard"
     },
     {
       "id": "paradise_j_081",
@@ -2896,7 +2976,7 @@
         "column": 12,
         "row": 4
       },
-      "name": null,
+      "name": "چهارراه یاس و شهرداری",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -2911,7 +2991,8 @@
         "paradise_district_07",
         "paradise_district_10",
         "paradise_district_11"
-      ]
+      ],
+      "name_en": "Intersection of Yas Street and Municipality Boulevard"
     },
     {
       "id": "paradise_j_082",
@@ -2921,7 +3002,7 @@
         "column": 13,
         "row": 4
       },
-      "name": null,
+      "name": "چهارراه یاس و آسمان",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -2934,7 +3015,8 @@
       "district_ids": [
         "paradise_district_06",
         "paradise_district_11"
-      ]
+      ],
+      "name_en": "Intersection of Yas Street and Aseman Boulevard"
     },
     {
       "id": "paradise_j_083",
@@ -2944,7 +3026,7 @@
         "column": 14,
         "row": 4
       },
-      "name": null,
+      "name": "چهارراه یاس و سروستان",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -2957,7 +3039,8 @@
       "district_ids": [
         "paradise_district_06",
         "paradise_district_11"
-      ]
+      ],
+      "name_en": "Intersection of Yas Street and Sarvestan Boulevard"
     },
     {
       "id": "paradise_j_084",
@@ -2967,7 +3050,7 @@
         "column": 15,
         "row": 4
       },
-      "name": null,
+      "name": "چهارراه یاس و ورزش",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -2980,7 +3063,8 @@
       "district_ids": [
         "paradise_district_06",
         "paradise_district_11"
-      ]
+      ],
+      "name_en": "Intersection of Yas Street and Varzesh Boulevard"
     },
     {
       "id": "paradise_j_085",
@@ -2990,7 +3074,7 @@
         "column": 16,
         "row": 4
       },
-      "name": null,
+      "name": "سه‌راه یاس و فرودگاه",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -3002,7 +3086,8 @@
       "district_ids": [
         "paradise_district_06",
         "paradise_district_11"
-      ]
+      ],
+      "name_en": "Three-way junction of Yas Street and Airport Boulevard"
     },
     {
       "id": "paradise_j_086",
@@ -3012,7 +3097,7 @@
         "column": 0,
         "row": 5
       },
-      "name": null,
+      "name": "سه‌راه ارغوان و استقلال",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -3023,7 +3108,8 @@
       "control": "priority_control",
       "district_ids": [
         "paradise_district_05"
-      ]
+      ],
+      "name_en": "Three-way junction of Arghavan Street and Esteghlal Boulevard"
     },
     {
       "id": "paradise_j_087",
@@ -3033,7 +3119,7 @@
         "column": 1,
         "row": 5
       },
-      "name": null,
+      "name": "چهارراه ارغوان و فردوسی",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -3045,7 +3131,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_05"
-      ]
+      ],
+      "name_en": "Intersection of Arghavan Street and Ferdowsi Boulevard"
     },
     {
       "id": "paradise_j_088",
@@ -3055,7 +3142,7 @@
         "column": 2,
         "row": 5
       },
-      "name": null,
+      "name": "چهارراه ارغوان و دانش",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -3067,7 +3154,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_05"
-      ]
+      ],
+      "name_en": "Intersection of Arghavan Street and Danesh Boulevard"
     },
     {
       "id": "paradise_j_089",
@@ -3077,7 +3165,7 @@
         "column": 3,
         "row": 5
       },
-      "name": null,
+      "name": "چهارراه ارغوان و بهار",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -3089,7 +3177,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_05"
-      ]
+      ],
+      "name_en": "Intersection of Arghavan Street and Bahar Boulevard"
     },
     {
       "id": "paradise_j_090",
@@ -3112,7 +3201,8 @@
       "district_ids": [
         "paradise_district_02",
         "paradise_district_05"
-      ]
+      ],
+      "name_en": "Intersection of Arghavan Street and Azadi Boulevard"
     },
     {
       "id": "paradise_j_091",
@@ -3122,7 +3212,7 @@
         "column": 5,
         "row": 5
       },
-      "name": null,
+      "name": "چهارراه ارغوان و فرهنگ",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -3134,7 +3224,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_02"
-      ]
+      ],
+      "name_en": "Intersection of Arghavan Street and Farhang Boulevard"
     },
     {
       "id": "paradise_j_092",
@@ -3144,7 +3235,7 @@
         "column": 6,
         "row": 5
       },
-      "name": null,
+      "name": "چهارراه ارغوان و سپهر",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -3156,7 +3247,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_02"
-      ]
+      ],
+      "name_en": "Intersection of Arghavan Street and Sepehr Boulevard"
     },
     {
       "id": "paradise_j_093",
@@ -3166,7 +3258,7 @@
         "column": 7,
         "row": 5
       },
-      "name": null,
+      "name": "چهارراه ارغوان و پارک",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -3178,7 +3270,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_02"
-      ]
+      ],
+      "name_en": "Intersection of Arghavan Street and Park Boulevard"
     },
     {
       "id": "paradise_j_094",
@@ -3188,7 +3281,7 @@
         "column": 8,
         "row": 5
       },
-      "name": null,
+      "name": "چهارراه ارغوان و کارآفرین",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -3201,7 +3294,8 @@
       "district_ids": [
         "paradise_district_02",
         "paradise_district_07"
-      ]
+      ],
+      "name_en": "Intersection of Arghavan Street and Karafarin Boulevard"
     },
     {
       "id": "paradise_j_095",
@@ -3211,7 +3305,7 @@
         "column": 9,
         "row": 5
       },
-      "name": null,
+      "name": "چهارراه ارغوان و رودکی",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -3223,7 +3317,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_07"
-      ]
+      ],
+      "name_en": "Intersection of Arghavan Street and Rudaki Boulevard"
     },
     {
       "id": "paradise_j_096",
@@ -3233,7 +3328,7 @@
         "column": 10,
         "row": 5
       },
-      "name": null,
+      "name": "چهارراه ارغوان و اندیشه",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -3245,7 +3340,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_07"
-      ]
+      ],
+      "name_en": "Intersection of Arghavan Street and Andisheh Boulevard"
     },
     {
       "id": "paradise_j_097",
@@ -3255,7 +3351,7 @@
         "column": 11,
         "row": 5
       },
-      "name": null,
+      "name": "چهارراه ارغوان و آفتاب",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -3267,7 +3363,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_07"
-      ]
+      ],
+      "name_en": "Intersection of Arghavan Street and Aftab Boulevard"
     },
     {
       "id": "paradise_j_098",
@@ -3277,7 +3374,7 @@
         "column": 12,
         "row": 5
       },
-      "name": null,
+      "name": "چهارراه ارغوان و شهرداری",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -3290,7 +3387,8 @@
       "district_ids": [
         "paradise_district_07",
         "paradise_district_11"
-      ]
+      ],
+      "name_en": "Intersection of Arghavan Street and Municipality Boulevard"
     },
     {
       "id": "paradise_j_099",
@@ -3312,7 +3410,8 @@
       "control": "signalized_with_pedestrian_phase",
       "district_ids": [
         "paradise_district_11"
-      ]
+      ],
+      "name_en": "Intersection of Arghavan Street and Aseman Boulevard"
     },
     {
       "id": "paradise_j_100",
@@ -3322,7 +3421,7 @@
         "column": 14,
         "row": 5
       },
-      "name": null,
+      "name": "چهارراه ارغوان و سروستان",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -3334,7 +3433,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_11"
-      ]
+      ],
+      "name_en": "Intersection of Arghavan Street and Sarvestan Boulevard"
     },
     {
       "id": "paradise_j_101",
@@ -3344,7 +3444,7 @@
         "column": 15,
         "row": 5
       },
-      "name": null,
+      "name": "چهارراه ارغوان و ورزش",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -3356,7 +3456,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_11"
-      ]
+      ],
+      "name_en": "Intersection of Arghavan Street and Varzesh Boulevard"
     },
     {
       "id": "paradise_j_102",
@@ -3366,7 +3467,7 @@
         "column": 16,
         "row": 5
       },
-      "name": null,
+      "name": "سه‌راه ارغوان و فرودگاه",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -3377,7 +3478,8 @@
       "control": "priority_control",
       "district_ids": [
         "paradise_district_11"
-      ]
+      ],
+      "name_en": "Three-way junction of Arghavan Street and Airport Boulevard"
     },
     {
       "id": "paradise_j_103",
@@ -3387,7 +3489,7 @@
         "column": 0,
         "row": 6
       },
-      "name": null,
+      "name": "سه‌راه لاله و استقلال",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -3398,7 +3500,8 @@
       "control": "priority_control",
       "district_ids": [
         "paradise_district_05"
-      ]
+      ],
+      "name_en": "Three-way junction of Laleh Street and Esteghlal Boulevard"
     },
     {
       "id": "paradise_j_104",
@@ -3408,7 +3511,7 @@
         "column": 1,
         "row": 6
       },
-      "name": null,
+      "name": "چهارراه لاله و فردوسی",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -3420,7 +3523,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_05"
-      ]
+      ],
+      "name_en": "Intersection of Laleh Street and Ferdowsi Boulevard"
     },
     {
       "id": "paradise_j_105",
@@ -3430,7 +3534,7 @@
         "column": 2,
         "row": 6
       },
-      "name": null,
+      "name": "چهارراه لاله و دانش",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -3442,7 +3546,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_05"
-      ]
+      ],
+      "name_en": "Intersection of Laleh Street and Danesh Boulevard"
     },
     {
       "id": "paradise_j_106",
@@ -3452,7 +3557,7 @@
         "column": 3,
         "row": 6
       },
-      "name": null,
+      "name": "چهارراه لاله و بهار",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -3464,7 +3569,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_05"
-      ]
+      ],
+      "name_en": "Intersection of Laleh Street and Bahar Boulevard"
     },
     {
       "id": "paradise_j_107",
@@ -3474,7 +3580,7 @@
         "column": 4,
         "row": 6
       },
-      "name": null,
+      "name": "چهارراه لاله و آزادی",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -3487,7 +3593,8 @@
       "district_ids": [
         "paradise_district_02",
         "paradise_district_05"
-      ]
+      ],
+      "name_en": "Intersection of Laleh Street and Azadi Boulevard"
     },
     {
       "id": "paradise_j_108",
@@ -3497,7 +3604,7 @@
         "column": 5,
         "row": 6
       },
-      "name": null,
+      "name": "چهارراه لاله و فرهنگ",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -3509,7 +3616,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_02"
-      ]
+      ],
+      "name_en": "Intersection of Laleh Street and Farhang Boulevard"
     },
     {
       "id": "paradise_j_109",
@@ -3519,7 +3627,7 @@
         "column": 6,
         "row": 6
       },
-      "name": null,
+      "name": "چهارراه لاله و سپهر",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -3531,7 +3639,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_02"
-      ]
+      ],
+      "name_en": "Intersection of Laleh Street and Sepehr Boulevard"
     },
     {
       "id": "paradise_j_110",
@@ -3553,7 +3662,8 @@
       "control": "signalized_with_pedestrian_phase",
       "district_ids": [
         "paradise_district_02"
-      ]
+      ],
+      "name_en": "Intersection of Laleh Street and Park Boulevard"
     },
     {
       "id": "paradise_j_111",
@@ -3576,7 +3686,8 @@
       "district_ids": [
         "paradise_district_02",
         "paradise_district_07"
-      ]
+      ],
+      "name_en": "Intersection of Laleh Street and Karafarin Boulevard"
     },
     {
       "id": "paradise_j_112",
@@ -3586,7 +3697,7 @@
         "column": 9,
         "row": 6
       },
-      "name": null,
+      "name": "چهارراه لاله و رودکی",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -3598,7 +3709,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_07"
-      ]
+      ],
+      "name_en": "Intersection of Laleh Street and Rudaki Boulevard"
     },
     {
       "id": "paradise_j_113",
@@ -3608,7 +3720,7 @@
         "column": 10,
         "row": 6
       },
-      "name": null,
+      "name": "چهارراه لاله و اندیشه",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -3620,7 +3732,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_07"
-      ]
+      ],
+      "name_en": "Intersection of Laleh Street and Andisheh Boulevard"
     },
     {
       "id": "paradise_j_114",
@@ -3630,7 +3743,7 @@
         "column": 11,
         "row": 6
       },
-      "name": null,
+      "name": "چهارراه لاله و آفتاب",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -3642,7 +3755,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_07"
-      ]
+      ],
+      "name_en": "Intersection of Laleh Street and Aftab Boulevard"
     },
     {
       "id": "paradise_j_115",
@@ -3652,7 +3766,7 @@
         "column": 12,
         "row": 6
       },
-      "name": null,
+      "name": "چهارراه لاله و شهرداری",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -3665,7 +3779,8 @@
       "district_ids": [
         "paradise_district_07",
         "paradise_district_11"
-      ]
+      ],
+      "name_en": "Intersection of Laleh Street and Municipality Boulevard"
     },
     {
       "id": "paradise_j_116",
@@ -3675,7 +3790,7 @@
         "column": 13,
         "row": 6
       },
-      "name": null,
+      "name": "چهارراه لاله و آسمان",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -3687,7 +3802,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_11"
-      ]
+      ],
+      "name_en": "Intersection of Laleh Street and Aseman Boulevard"
     },
     {
       "id": "paradise_j_117",
@@ -3697,7 +3813,7 @@
         "column": 14,
         "row": 6
       },
-      "name": null,
+      "name": "چهارراه لاله و سروستان",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -3709,7 +3825,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_11"
-      ]
+      ],
+      "name_en": "Intersection of Laleh Street and Sarvestan Boulevard"
     },
     {
       "id": "paradise_j_118",
@@ -3719,7 +3836,7 @@
         "column": 15,
         "row": 6
       },
-      "name": null,
+      "name": "چهارراه لاله و ورزش",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -3731,7 +3848,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_11"
-      ]
+      ],
+      "name_en": "Intersection of Laleh Street and Varzesh Boulevard"
     },
     {
       "id": "paradise_j_119",
@@ -3741,7 +3859,7 @@
         "column": 16,
         "row": 6
       },
-      "name": null,
+      "name": "سه‌راه لاله و فرودگاه",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -3752,7 +3870,8 @@
       "control": "priority_control",
       "district_ids": [
         "paradise_district_11"
-      ]
+      ],
+      "name_en": "Three-way junction of Laleh Street and Airport Boulevard"
     },
     {
       "id": "paradise_j_120",
@@ -3762,7 +3881,7 @@
         "column": 0,
         "row": 7
       },
-      "name": null,
+      "name": "سه‌راه سرو و استقلال",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -3773,7 +3892,8 @@
       "control": "priority_control",
       "district_ids": [
         "paradise_district_05"
-      ]
+      ],
+      "name_en": "Three-way junction of Sarv Street and Esteghlal Boulevard"
     },
     {
       "id": "paradise_j_121",
@@ -3783,7 +3903,7 @@
         "column": 1,
         "row": 7
       },
-      "name": null,
+      "name": "چهارراه سرو و فردوسی",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -3795,7 +3915,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_05"
-      ]
+      ],
+      "name_en": "Intersection of Sarv Street and Ferdowsi Boulevard"
     },
     {
       "id": "paradise_j_122",
@@ -3805,7 +3926,7 @@
         "column": 2,
         "row": 7
       },
-      "name": null,
+      "name": "چهارراه سرو و دانش",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -3817,7 +3938,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_05"
-      ]
+      ],
+      "name_en": "Intersection of Sarv Street and Danesh Boulevard"
     },
     {
       "id": "paradise_j_123",
@@ -3827,7 +3949,7 @@
         "column": 3,
         "row": 7
       },
-      "name": null,
+      "name": "چهارراه سرو و بهار",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -3839,7 +3961,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_05"
-      ]
+      ],
+      "name_en": "Intersection of Sarv Street and Bahar Boulevard"
     },
     {
       "id": "paradise_j_124",
@@ -3849,7 +3972,7 @@
         "column": 4,
         "row": 7
       },
-      "name": null,
+      "name": "چهارراه سرو و آزادی",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -3862,7 +3985,8 @@
       "district_ids": [
         "paradise_district_02",
         "paradise_district_05"
-      ]
+      ],
+      "name_en": "Intersection of Sarv Street and Azadi Boulevard"
     },
     {
       "id": "paradise_j_125",
@@ -3884,7 +4008,8 @@
       "control": "signalized_with_pedestrian_phase",
       "district_ids": [
         "paradise_district_02"
-      ]
+      ],
+      "name_en": "Intersection of Sarv Street and Farhang Boulevard"
     },
     {
       "id": "paradise_j_126",
@@ -3894,7 +4019,7 @@
         "column": 6,
         "row": 7
       },
-      "name": null,
+      "name": "چهارراه سرو و سپهر",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -3906,7 +4031,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_02"
-      ]
+      ],
+      "name_en": "Intersection of Sarv Street and Sepehr Boulevard"
     },
     {
       "id": "paradise_j_127",
@@ -3916,7 +4042,7 @@
         "column": 7,
         "row": 7
       },
-      "name": null,
+      "name": "چهارراه سرو و پارک",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -3928,7 +4054,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_02"
-      ]
+      ],
+      "name_en": "Intersection of Sarv Street and Park Boulevard"
     },
     {
       "id": "paradise_j_128",
@@ -3938,7 +4065,7 @@
         "column": 8,
         "row": 7
       },
-      "name": null,
+      "name": "چهارراه سرو و کارآفرین",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -3951,7 +4078,8 @@
       "district_ids": [
         "paradise_district_02",
         "paradise_district_07"
-      ]
+      ],
+      "name_en": "Intersection of Sarv Street and Karafarin Boulevard"
     },
     {
       "id": "paradise_j_129",
@@ -3973,7 +4101,8 @@
       "control": "signalized_with_pedestrian_phase",
       "district_ids": [
         "paradise_district_07"
-      ]
+      ],
+      "name_en": "Intersection of Sarv Street and Rudaki Boulevard"
     },
     {
       "id": "paradise_j_130",
@@ -3983,7 +4112,7 @@
         "column": 10,
         "row": 7
       },
-      "name": null,
+      "name": "چهارراه سرو و اندیشه",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -3995,7 +4124,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_07"
-      ]
+      ],
+      "name_en": "Intersection of Sarv Street and Andisheh Boulevard"
     },
     {
       "id": "paradise_j_131",
@@ -4005,7 +4135,7 @@
         "column": 11,
         "row": 7
       },
-      "name": null,
+      "name": "چهارراه سرو و آفتاب",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -4017,7 +4147,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_07"
-      ]
+      ],
+      "name_en": "Intersection of Sarv Street and Aftab Boulevard"
     },
     {
       "id": "paradise_j_132",
@@ -4027,7 +4158,7 @@
         "column": 12,
         "row": 7
       },
-      "name": null,
+      "name": "چهارراه سرو و شهرداری",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -4040,7 +4171,8 @@
       "district_ids": [
         "paradise_district_07",
         "paradise_district_11"
-      ]
+      ],
+      "name_en": "Intersection of Sarv Street and Municipality Boulevard"
     },
     {
       "id": "paradise_j_133",
@@ -4050,7 +4182,7 @@
         "column": 13,
         "row": 7
       },
-      "name": null,
+      "name": "چهارراه سرو و آسمان",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -4062,7 +4194,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_11"
-      ]
+      ],
+      "name_en": "Intersection of Sarv Street and Aseman Boulevard"
     },
     {
       "id": "paradise_j_134",
@@ -4072,7 +4205,7 @@
         "column": 14,
         "row": 7
       },
-      "name": null,
+      "name": "چهارراه سرو و سروستان",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -4084,7 +4217,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_11"
-      ]
+      ],
+      "name_en": "Intersection of Sarv Street and Sarvestan Boulevard"
     },
     {
       "id": "paradise_j_135",
@@ -4094,7 +4228,7 @@
         "column": 15,
         "row": 7
       },
-      "name": null,
+      "name": "چهارراه سرو و ورزش",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -4106,7 +4240,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_11"
-      ]
+      ],
+      "name_en": "Intersection of Sarv Street and Varzesh Boulevard"
     },
     {
       "id": "paradise_j_136",
@@ -4116,7 +4251,7 @@
         "column": 16,
         "row": 7
       },
-      "name": null,
+      "name": "سه‌راه سرو و فرودگاه",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -4127,7 +4262,8 @@
       "control": "priority_control",
       "district_ids": [
         "paradise_district_11"
-      ]
+      ],
+      "name_en": "Three-way junction of Sarv Street and Airport Boulevard"
     },
     {
       "id": "paradise_j_137",
@@ -4137,7 +4273,7 @@
         "column": 0,
         "row": 8
       },
-      "name": null,
+      "name": "سه‌راه سپیدار و استقلال",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -4149,7 +4285,8 @@
       "district_ids": [
         "paradise_district_04",
         "paradise_district_05"
-      ]
+      ],
+      "name_en": "Three-way junction of Sepidar Street and Esteghlal Boulevard"
     },
     {
       "id": "paradise_j_138",
@@ -4159,7 +4296,7 @@
         "column": 1,
         "row": 8
       },
-      "name": null,
+      "name": "چهارراه سپیدار و فردوسی",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -4172,7 +4309,8 @@
       "district_ids": [
         "paradise_district_04",
         "paradise_district_05"
-      ]
+      ],
+      "name_en": "Intersection of Sepidar Street and Ferdowsi Boulevard"
     },
     {
       "id": "paradise_j_139",
@@ -4182,7 +4320,7 @@
         "column": 2,
         "row": 8
       },
-      "name": null,
+      "name": "چهارراه سپیدار و دانش",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -4195,7 +4333,8 @@
       "district_ids": [
         "paradise_district_04",
         "paradise_district_05"
-      ]
+      ],
+      "name_en": "Intersection of Sepidar Street and Danesh Boulevard"
     },
     {
       "id": "paradise_j_140",
@@ -4205,7 +4344,7 @@
         "column": 3,
         "row": 8
       },
-      "name": null,
+      "name": "چهارراه سپیدار و بهار",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -4218,7 +4357,8 @@
       "district_ids": [
         "paradise_district_04",
         "paradise_district_05"
-      ]
+      ],
+      "name_en": "Intersection of Sepidar Street and Bahar Boulevard"
     },
     {
       "id": "paradise_j_141",
@@ -4228,7 +4368,7 @@
         "column": 4,
         "row": 8
       },
-      "name": null,
+      "name": "چهارراه سپیدار و آزادی",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -4243,7 +4383,8 @@
         "paradise_district_02",
         "paradise_district_04",
         "paradise_district_05"
-      ]
+      ],
+      "name_en": "Intersection of Sepidar Street and Azadi Boulevard"
     },
     {
       "id": "paradise_j_142",
@@ -4253,7 +4394,7 @@
         "column": 5,
         "row": 8
       },
-      "name": null,
+      "name": "چهارراه سپیدار و فرهنگ",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -4266,7 +4407,8 @@
       "district_ids": [
         "paradise_district_01",
         "paradise_district_02"
-      ]
+      ],
+      "name_en": "Intersection of Sepidar Street and Farhang Boulevard"
     },
     {
       "id": "paradise_j_143",
@@ -4289,7 +4431,8 @@
       "district_ids": [
         "paradise_district_01",
         "paradise_district_02"
-      ]
+      ],
+      "name_en": "Intersection of Sepidar Street and Sepehr Boulevard"
     },
     {
       "id": "paradise_j_144",
@@ -4299,7 +4442,7 @@
         "column": 7,
         "row": 8
       },
-      "name": null,
+      "name": "چهارراه سپیدار و پارک",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -4312,7 +4455,8 @@
       "district_ids": [
         "paradise_district_01",
         "paradise_district_02"
-      ]
+      ],
+      "name_en": "Intersection of Sepidar Street and Park Boulevard"
     },
     {
       "id": "paradise_j_145",
@@ -4322,7 +4466,7 @@
         "column": 8,
         "row": 8
       },
-      "name": null,
+      "name": "چهارراه سپیدار و کارآفرین",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -4337,7 +4481,8 @@
         "paradise_district_02",
         "paradise_district_03",
         "paradise_district_07"
-      ]
+      ],
+      "name_en": "Intersection of Sepidar Street and Karafarin Boulevard"
     },
     {
       "id": "paradise_j_146",
@@ -4347,7 +4492,7 @@
         "column": 9,
         "row": 8
       },
-      "name": null,
+      "name": "چهارراه سپیدار و رودکی",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -4360,7 +4505,8 @@
       "district_ids": [
         "paradise_district_03",
         "paradise_district_07"
-      ]
+      ],
+      "name_en": "Intersection of Sepidar Street and Rudaki Boulevard"
     },
     {
       "id": "paradise_j_147",
@@ -4383,7 +4529,8 @@
       "district_ids": [
         "paradise_district_03",
         "paradise_district_07"
-      ]
+      ],
+      "name_en": "Intersection of Sepidar Street and Andisheh Boulevard"
     },
     {
       "id": "paradise_j_148",
@@ -4393,7 +4540,7 @@
         "column": 11,
         "row": 8
       },
-      "name": null,
+      "name": "چهارراه سپیدار و آفتاب",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -4406,7 +4553,8 @@
       "district_ids": [
         "paradise_district_03",
         "paradise_district_07"
-      ]
+      ],
+      "name_en": "Intersection of Sepidar Street and Aftab Boulevard"
     },
     {
       "id": "paradise_j_149",
@@ -4416,7 +4564,7 @@
         "column": 12,
         "row": 8
       },
-      "name": null,
+      "name": "چهارراه سپیدار و شهرداری",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -4431,7 +4579,8 @@
         "paradise_district_07",
         "paradise_district_09",
         "paradise_district_11"
-      ]
+      ],
+      "name_en": "Intersection of Sepidar Street and Municipality Boulevard"
     },
     {
       "id": "paradise_j_150",
@@ -4441,7 +4590,7 @@
         "column": 13,
         "row": 8
       },
-      "name": null,
+      "name": "چهارراه سپیدار و آسمان",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -4454,7 +4603,8 @@
       "district_ids": [
         "paradise_district_09",
         "paradise_district_11"
-      ]
+      ],
+      "name_en": "Intersection of Sepidar Street and Aseman Boulevard"
     },
     {
       "id": "paradise_j_151",
@@ -4464,7 +4614,7 @@
         "column": 14,
         "row": 8
       },
-      "name": null,
+      "name": "چهارراه سپیدار و سروستان",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -4477,7 +4627,8 @@
       "district_ids": [
         "paradise_district_09",
         "paradise_district_11"
-      ]
+      ],
+      "name_en": "Intersection of Sepidar Street and Sarvestan Boulevard"
     },
     {
       "id": "paradise_j_152",
@@ -4487,7 +4638,7 @@
         "column": 15,
         "row": 8
       },
-      "name": null,
+      "name": "چهارراه سپیدار و ورزش",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -4500,7 +4651,8 @@
       "district_ids": [
         "paradise_district_09",
         "paradise_district_11"
-      ]
+      ],
+      "name_en": "Intersection of Sepidar Street and Varzesh Boulevard"
     },
     {
       "id": "paradise_j_153",
@@ -4510,7 +4662,7 @@
         "column": 16,
         "row": 8
       },
-      "name": null,
+      "name": "سه‌راه سپیدار و فرودگاه",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -4522,7 +4674,8 @@
       "district_ids": [
         "paradise_district_09",
         "paradise_district_11"
-      ]
+      ],
+      "name_en": "Three-way junction of Sepidar Street and Airport Boulevard"
     },
     {
       "id": "paradise_j_154",
@@ -4532,7 +4685,7 @@
         "column": 0,
         "row": 9
       },
-      "name": null,
+      "name": "سه‌راه نیلوفر و استقلال",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -4543,7 +4696,8 @@
       "control": "priority_control",
       "district_ids": [
         "paradise_district_04"
-      ]
+      ],
+      "name_en": "Three-way junction of Nilufar Street and Esteghlal Boulevard"
     },
     {
       "id": "paradise_j_155",
@@ -4553,7 +4707,7 @@
         "column": 1,
         "row": 9
       },
-      "name": null,
+      "name": "چهارراه نیلوفر و فردوسی",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -4565,7 +4719,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_04"
-      ]
+      ],
+      "name_en": "Intersection of Nilufar Street and Ferdowsi Boulevard"
     },
     {
       "id": "paradise_j_156",
@@ -4575,7 +4730,7 @@
         "column": 2,
         "row": 9
       },
-      "name": null,
+      "name": "چهارراه نیلوفر و دانش",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -4587,7 +4742,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_04"
-      ]
+      ],
+      "name_en": "Intersection of Nilufar Street and Danesh Boulevard"
     },
     {
       "id": "paradise_j_157",
@@ -4597,7 +4753,7 @@
         "column": 3,
         "row": 9
       },
-      "name": null,
+      "name": "چهارراه نیلوفر و بهار",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -4609,7 +4765,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_04"
-      ]
+      ],
+      "name_en": "Intersection of Nilufar Street and Bahar Boulevard"
     },
     {
       "id": "paradise_j_158",
@@ -4619,7 +4776,7 @@
         "column": 4,
         "row": 9
       },
-      "name": null,
+      "name": "چهارراه نیلوفر و آزادی",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -4632,7 +4789,8 @@
       "district_ids": [
         "paradise_district_01",
         "paradise_district_04"
-      ]
+      ],
+      "name_en": "Intersection of Nilufar Street and Azadi Boulevard"
     },
     {
       "id": "paradise_j_159",
@@ -4642,7 +4800,7 @@
         "column": 5,
         "row": 9
       },
-      "name": null,
+      "name": "چهارراه نیلوفر و فرهنگ",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -4654,7 +4812,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_01"
-      ]
+      ],
+      "name_en": "Intersection of Nilufar Street and Farhang Boulevard"
     },
     {
       "id": "paradise_j_160",
@@ -4664,7 +4823,7 @@
         "column": 6,
         "row": 9
       },
-      "name": null,
+      "name": "چهارراه نیلوفر و سپهر",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -4676,7 +4835,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_01"
-      ]
+      ],
+      "name_en": "Intersection of Nilufar Street and Sepehr Boulevard"
     },
     {
       "id": "paradise_j_161",
@@ -4686,7 +4846,7 @@
         "column": 7,
         "row": 9
       },
-      "name": null,
+      "name": "چهارراه نیلوفر و پارک",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -4698,7 +4858,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_01"
-      ]
+      ],
+      "name_en": "Intersection of Nilufar Street and Park Boulevard"
     },
     {
       "id": "paradise_j_162",
@@ -4708,7 +4869,7 @@
         "column": 8,
         "row": 9
       },
-      "name": null,
+      "name": "چهارراه نیلوفر و کارآفرین",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -4721,7 +4882,8 @@
       "district_ids": [
         "paradise_district_01",
         "paradise_district_03"
-      ]
+      ],
+      "name_en": "Intersection of Nilufar Street and Karafarin Boulevard"
     },
     {
       "id": "paradise_j_163",
@@ -4731,7 +4893,7 @@
         "column": 9,
         "row": 9
       },
-      "name": null,
+      "name": "چهارراه نیلوفر و رودکی",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -4743,7 +4905,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_03"
-      ]
+      ],
+      "name_en": "Intersection of Nilufar Street and Rudaki Boulevard"
     },
     {
       "id": "paradise_j_164",
@@ -4753,7 +4916,7 @@
         "column": 10,
         "row": 9
       },
-      "name": null,
+      "name": "چهارراه نیلوفر و اندیشه",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -4765,7 +4928,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_03"
-      ]
+      ],
+      "name_en": "Intersection of Nilufar Street and Andisheh Boulevard"
     },
     {
       "id": "paradise_j_165",
@@ -4775,7 +4939,7 @@
         "column": 11,
         "row": 9
       },
-      "name": null,
+      "name": "چهارراه نیلوفر و آفتاب",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -4787,7 +4951,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_03"
-      ]
+      ],
+      "name_en": "Intersection of Nilufar Street and Aftab Boulevard"
     },
     {
       "id": "paradise_j_166",
@@ -4810,7 +4975,8 @@
       "district_ids": [
         "paradise_district_03",
         "paradise_district_09"
-      ]
+      ],
+      "name_en": "Intersection of Nilufar Street and Municipality Boulevard"
     },
     {
       "id": "paradise_j_167",
@@ -4820,7 +4986,7 @@
         "column": 13,
         "row": 9
       },
-      "name": null,
+      "name": "چهارراه نیلوفر و آسمان",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -4832,7 +4998,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_09"
-      ]
+      ],
+      "name_en": "Intersection of Nilufar Street and Aseman Boulevard"
     },
     {
       "id": "paradise_j_168",
@@ -4842,7 +5009,7 @@
         "column": 14,
         "row": 9
       },
-      "name": null,
+      "name": "چهارراه نیلوفر و سروستان",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -4854,7 +5021,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_09"
-      ]
+      ],
+      "name_en": "Intersection of Nilufar Street and Sarvestan Boulevard"
     },
     {
       "id": "paradise_j_169",
@@ -4864,7 +5032,7 @@
         "column": 15,
         "row": 9
       },
-      "name": null,
+      "name": "چهارراه نیلوفر و ورزش",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -4876,7 +5044,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_09"
-      ]
+      ],
+      "name_en": "Intersection of Nilufar Street and Varzesh Boulevard"
     },
     {
       "id": "paradise_j_170",
@@ -4886,7 +5055,7 @@
         "column": 16,
         "row": 9
       },
-      "name": null,
+      "name": "سه‌راه نیلوفر و فرودگاه",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -4897,7 +5066,8 @@
       "control": "priority_control",
       "district_ids": [
         "paradise_district_09"
-      ]
+      ],
+      "name_en": "Three-way junction of Nilufar Street and Airport Boulevard"
     },
     {
       "id": "paradise_j_171",
@@ -4907,7 +5077,7 @@
         "column": 0,
         "row": 10
       },
-      "name": null,
+      "name": "سه‌راه باران و استقلال",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -4918,7 +5088,8 @@
       "control": "priority_control",
       "district_ids": [
         "paradise_district_04"
-      ]
+      ],
+      "name_en": "Three-way junction of Baran Street and Esteghlal Boulevard"
     },
     {
       "id": "paradise_j_172",
@@ -4928,7 +5099,7 @@
         "column": 1,
         "row": 10
       },
-      "name": null,
+      "name": "چهارراه باران و فردوسی",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -4940,7 +5111,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_04"
-      ]
+      ],
+      "name_en": "Intersection of Baran Street and Ferdowsi Boulevard"
     },
     {
       "id": "paradise_j_173",
@@ -4950,7 +5122,7 @@
         "column": 2,
         "row": 10
       },
-      "name": null,
+      "name": "چهارراه باران و دانش",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -4962,7 +5134,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_04"
-      ]
+      ],
+      "name_en": "Intersection of Baran Street and Danesh Boulevard"
     },
     {
       "id": "paradise_j_174",
@@ -4972,7 +5145,7 @@
         "column": 3,
         "row": 10
       },
-      "name": null,
+      "name": "چهارراه باران و بهار",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -4984,7 +5157,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_04"
-      ]
+      ],
+      "name_en": "Intersection of Baran Street and Bahar Boulevard"
     },
     {
       "id": "paradise_j_175",
@@ -4994,7 +5168,7 @@
         "column": 4,
         "row": 10
       },
-      "name": null,
+      "name": "چهارراه باران و آزادی",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -5007,7 +5181,8 @@
       "district_ids": [
         "paradise_district_01",
         "paradise_district_04"
-      ]
+      ],
+      "name_en": "Intersection of Baran Street and Azadi Boulevard"
     },
     {
       "id": "paradise_j_176",
@@ -5017,7 +5192,7 @@
         "column": 5,
         "row": 10
       },
-      "name": null,
+      "name": "چهارراه باران و فرهنگ",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -5029,7 +5204,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_01"
-      ]
+      ],
+      "name_en": "Intersection of Baran Street and Farhang Boulevard"
     },
     {
       "id": "paradise_j_177",
@@ -5039,7 +5215,7 @@
         "column": 6,
         "row": 10
       },
-      "name": null,
+      "name": "چهارراه باران و سپهر",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -5051,7 +5227,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_01"
-      ]
+      ],
+      "name_en": "Intersection of Baran Street and Sepehr Boulevard"
     },
     {
       "id": "paradise_j_178",
@@ -5061,7 +5238,7 @@
         "column": 7,
         "row": 10
       },
-      "name": null,
+      "name": "چهارراه باران و پارک",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -5073,7 +5250,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_01"
-      ]
+      ],
+      "name_en": "Intersection of Baran Street and Park Boulevard"
     },
     {
       "id": "paradise_j_179",
@@ -5083,7 +5261,7 @@
         "column": 8,
         "row": 10
       },
-      "name": null,
+      "name": "چهارراه باران و کارآفرین",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -5096,7 +5274,8 @@
       "district_ids": [
         "paradise_district_01",
         "paradise_district_03"
-      ]
+      ],
+      "name_en": "Intersection of Baran Street and Karafarin Boulevard"
     },
     {
       "id": "paradise_j_180",
@@ -5106,7 +5285,7 @@
         "column": 9,
         "row": 10
       },
-      "name": null,
+      "name": "چهارراه باران و رودکی",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -5118,7 +5297,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_03"
-      ]
+      ],
+      "name_en": "Intersection of Baran Street and Rudaki Boulevard"
     },
     {
       "id": "paradise_j_181",
@@ -5128,7 +5308,7 @@
         "column": 10,
         "row": 10
       },
-      "name": null,
+      "name": "چهارراه باران و اندیشه",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -5140,7 +5320,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_03"
-      ]
+      ],
+      "name_en": "Intersection of Baran Street and Andisheh Boulevard"
     },
     {
       "id": "paradise_j_182",
@@ -5150,7 +5331,7 @@
         "column": 11,
         "row": 10
       },
-      "name": null,
+      "name": "چهارراه باران و آفتاب",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -5162,7 +5343,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_03"
-      ]
+      ],
+      "name_en": "Intersection of Baran Street and Aftab Boulevard"
     },
     {
       "id": "paradise_j_183",
@@ -5172,7 +5354,7 @@
         "column": 12,
         "row": 10
       },
-      "name": null,
+      "name": "چهارراه باران و شهرداری",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -5185,7 +5367,8 @@
       "district_ids": [
         "paradise_district_03",
         "paradise_district_09"
-      ]
+      ],
+      "name_en": "Intersection of Baran Street and Municipality Boulevard"
     },
     {
       "id": "paradise_j_184",
@@ -5195,7 +5378,7 @@
         "column": 13,
         "row": 10
       },
-      "name": null,
+      "name": "چهارراه باران و آسمان",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -5207,7 +5390,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_09"
-      ]
+      ],
+      "name_en": "Intersection of Baran Street and Aseman Boulevard"
     },
     {
       "id": "paradise_j_185",
@@ -5217,7 +5401,7 @@
         "column": 14,
         "row": 10
       },
-      "name": null,
+      "name": "چهارراه باران و سروستان",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -5229,7 +5413,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_09"
-      ]
+      ],
+      "name_en": "Intersection of Baran Street and Sarvestan Boulevard"
     },
     {
       "id": "paradise_j_186",
@@ -5239,7 +5424,7 @@
         "column": 15,
         "row": 10
       },
-      "name": null,
+      "name": "چهارراه باران و ورزش",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -5251,7 +5436,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_09"
-      ]
+      ],
+      "name_en": "Intersection of Baran Street and Varzesh Boulevard"
     },
     {
       "id": "paradise_j_187",
@@ -5261,7 +5447,7 @@
         "column": 16,
         "row": 10
       },
-      "name": null,
+      "name": "سه‌راه باران و فرودگاه",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -5272,7 +5458,8 @@
       "control": "priority_control",
       "district_ids": [
         "paradise_district_09"
-      ]
+      ],
+      "name_en": "Three-way junction of Baran Street and Airport Boulevard"
     },
     {
       "id": "paradise_j_188",
@@ -5282,7 +5469,7 @@
         "column": 0,
         "row": 11
       },
-      "name": null,
+      "name": "سه‌راه آذر و استقلال",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -5293,7 +5480,8 @@
       "control": "priority_control",
       "district_ids": [
         "paradise_district_04"
-      ]
+      ],
+      "name_en": "Three-way junction of Azar Street and Esteghlal Boulevard"
     },
     {
       "id": "paradise_j_189",
@@ -5303,7 +5491,7 @@
         "column": 1,
         "row": 11
       },
-      "name": null,
+      "name": "چهارراه آذر و فردوسی",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -5315,7 +5503,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_04"
-      ]
+      ],
+      "name_en": "Intersection of Azar Street and Ferdowsi Boulevard"
     },
     {
       "id": "paradise_j_190",
@@ -5325,7 +5514,7 @@
         "column": 2,
         "row": 11
       },
-      "name": null,
+      "name": "چهارراه آذر و دانش",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -5337,7 +5526,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_04"
-      ]
+      ],
+      "name_en": "Intersection of Azar Street and Danesh Boulevard"
     },
     {
       "id": "paradise_j_191",
@@ -5347,7 +5537,7 @@
         "column": 3,
         "row": 11
       },
-      "name": null,
+      "name": "چهارراه آذر و بهار",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -5359,7 +5549,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_04"
-      ]
+      ],
+      "name_en": "Intersection of Azar Street and Bahar Boulevard"
     },
     {
       "id": "paradise_j_192",
@@ -5369,7 +5560,7 @@
         "column": 4,
         "row": 11
       },
-      "name": null,
+      "name": "چهارراه آذر و آزادی",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -5382,7 +5573,8 @@
       "district_ids": [
         "paradise_district_01",
         "paradise_district_04"
-      ]
+      ],
+      "name_en": "Intersection of Azar Street and Azadi Boulevard"
     },
     {
       "id": "paradise_j_193",
@@ -5392,7 +5584,7 @@
         "column": 5,
         "row": 11
       },
-      "name": null,
+      "name": "چهارراه آذر و فرهنگ",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -5404,7 +5596,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_01"
-      ]
+      ],
+      "name_en": "Intersection of Azar Street and Farhang Boulevard"
     },
     {
       "id": "paradise_j_194",
@@ -5414,7 +5607,7 @@
         "column": 6,
         "row": 11
       },
-      "name": null,
+      "name": "چهارراه آذر و سپهر",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -5426,7 +5619,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_01"
-      ]
+      ],
+      "name_en": "Intersection of Azar Street and Sepehr Boulevard"
     },
     {
       "id": "paradise_j_195",
@@ -5436,7 +5630,7 @@
         "column": 7,
         "row": 11
       },
-      "name": null,
+      "name": "چهارراه آذر و پارک",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -5448,7 +5642,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_01"
-      ]
+      ],
+      "name_en": "Intersection of Azar Street and Park Boulevard"
     },
     {
       "id": "paradise_j_196",
@@ -5458,7 +5653,7 @@
         "column": 8,
         "row": 11
       },
-      "name": null,
+      "name": "چهارراه آذر و کارآفرین",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -5471,7 +5666,8 @@
       "district_ids": [
         "paradise_district_01",
         "paradise_district_03"
-      ]
+      ],
+      "name_en": "Intersection of Azar Street and Karafarin Boulevard"
     },
     {
       "id": "paradise_j_197",
@@ -5481,7 +5677,7 @@
         "column": 9,
         "row": 11
       },
-      "name": null,
+      "name": "چهارراه آذر و رودکی",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -5493,7 +5689,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_03"
-      ]
+      ],
+      "name_en": "Intersection of Azar Street and Rudaki Boulevard"
     },
     {
       "id": "paradise_j_198",
@@ -5503,7 +5700,7 @@
         "column": 10,
         "row": 11
       },
-      "name": null,
+      "name": "چهارراه آذر و اندیشه",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -5515,7 +5712,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_03"
-      ]
+      ],
+      "name_en": "Intersection of Azar Street and Andisheh Boulevard"
     },
     {
       "id": "paradise_j_199",
@@ -5525,7 +5723,7 @@
         "column": 11,
         "row": 11
       },
-      "name": null,
+      "name": "چهارراه آذر و آفتاب",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -5537,7 +5735,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_03"
-      ]
+      ],
+      "name_en": "Intersection of Azar Street and Aftab Boulevard"
     },
     {
       "id": "paradise_j_200",
@@ -5547,7 +5746,7 @@
         "column": 12,
         "row": 11
       },
-      "name": null,
+      "name": "چهارراه آذر و شهرداری",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -5560,7 +5759,8 @@
       "district_ids": [
         "paradise_district_03",
         "paradise_district_09"
-      ]
+      ],
+      "name_en": "Intersection of Azar Street and Municipality Boulevard"
     },
     {
       "id": "paradise_j_201",
@@ -5570,7 +5770,7 @@
         "column": 13,
         "row": 11
       },
-      "name": null,
+      "name": "چهارراه آذر و آسمان",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -5582,7 +5782,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_09"
-      ]
+      ],
+      "name_en": "Intersection of Azar Street and Aseman Boulevard"
     },
     {
       "id": "paradise_j_202",
@@ -5592,7 +5793,7 @@
         "column": 14,
         "row": 11
       },
-      "name": null,
+      "name": "چهارراه آذر و سروستان",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -5604,7 +5805,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_09"
-      ]
+      ],
+      "name_en": "Intersection of Azar Street and Sarvestan Boulevard"
     },
     {
       "id": "paradise_j_203",
@@ -5614,7 +5816,7 @@
         "column": 15,
         "row": 11
       },
-      "name": null,
+      "name": "چهارراه آذر و ورزش",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -5626,7 +5828,8 @@
       "control": "signalized",
       "district_ids": [
         "paradise_district_09"
-      ]
+      ],
+      "name_en": "Intersection of Azar Street and Varzesh Boulevard"
     },
     {
       "id": "paradise_j_204",
@@ -5636,7 +5839,7 @@
         "column": 16,
         "row": 11
       },
-      "name": null,
+      "name": "سه‌راه آذر و فرودگاه",
       "node_type": "street_intersection",
       "arms": [
         "north",
@@ -5647,7 +5850,8 @@
       "control": "priority_control",
       "district_ids": [
         "paradise_district_09"
-      ]
+      ],
+      "name_en": "Three-way junction of Azar Street and Airport Boulevard"
     },
     {
       "id": "paradise_j_205",
@@ -5657,7 +5861,7 @@
         "column": 0,
         "row": 12
       },
-      "name": null,
+      "name": "تقاطع مهر و استقلال",
       "node_type": "street_intersection",
       "arms": [
         "south",
@@ -5667,7 +5871,8 @@
       "control": "priority_control",
       "district_ids": [
         "paradise_district_04"
-      ]
+      ],
+      "name_en": "Perimeter junction of Mehr Street and Esteghlal Boulevard"
     },
     {
       "id": "paradise_j_206",
@@ -5677,7 +5882,7 @@
         "column": 1,
         "row": 12
       },
-      "name": null,
+      "name": "سه‌راه مهر و فردوسی",
       "node_type": "street_intersection",
       "arms": [
         "south",
@@ -5688,7 +5893,8 @@
       "control": "priority_control",
       "district_ids": [
         "paradise_district_04"
-      ]
+      ],
+      "name_en": "Three-way junction of Mehr Street and Ferdowsi Boulevard"
     },
     {
       "id": "paradise_j_207",
@@ -5698,7 +5904,7 @@
         "column": 2,
         "row": 12
       },
-      "name": null,
+      "name": "سه‌راه مهر و دانش",
       "node_type": "street_intersection",
       "arms": [
         "south",
@@ -5709,7 +5915,8 @@
       "control": "priority_control",
       "district_ids": [
         "paradise_district_04"
-      ]
+      ],
+      "name_en": "Three-way junction of Mehr Street and Danesh Boulevard"
     },
     {
       "id": "paradise_j_208",
@@ -5719,7 +5926,7 @@
         "column": 3,
         "row": 12
       },
-      "name": null,
+      "name": "سه‌راه مهر و بهار",
       "node_type": "street_intersection",
       "arms": [
         "south",
@@ -5730,7 +5937,8 @@
       "control": "priority_control",
       "district_ids": [
         "paradise_district_04"
-      ]
+      ],
+      "name_en": "Three-way junction of Mehr Street and Bahar Boulevard"
     },
     {
       "id": "paradise_j_209",
@@ -5740,7 +5948,7 @@
         "column": 4,
         "row": 12
       },
-      "name": null,
+      "name": "سه‌راه مهر و آزادی",
       "node_type": "street_intersection",
       "arms": [
         "south",
@@ -5752,7 +5960,8 @@
       "district_ids": [
         "paradise_district_01",
         "paradise_district_04"
-      ]
+      ],
+      "name_en": "Three-way junction of Mehr Street and Azadi Boulevard"
     },
     {
       "id": "paradise_j_210",
@@ -5762,7 +5971,7 @@
         "column": 5,
         "row": 12
       },
-      "name": null,
+      "name": "سه‌راه مهر و فرهنگ",
       "node_type": "street_intersection",
       "arms": [
         "south",
@@ -5773,7 +5982,8 @@
       "control": "priority_control",
       "district_ids": [
         "paradise_district_01"
-      ]
+      ],
+      "name_en": "Three-way junction of Mehr Street and Farhang Boulevard"
     },
     {
       "id": "paradise_j_211",
@@ -5783,7 +5993,7 @@
         "column": 6,
         "row": 12
       },
-      "name": null,
+      "name": "سه‌راه مهر و سپهر",
       "node_type": "street_intersection",
       "arms": [
         "south",
@@ -5794,7 +6004,8 @@
       "control": "priority_control",
       "district_ids": [
         "paradise_district_01"
-      ]
+      ],
+      "name_en": "Three-way junction of Mehr Street and Sepehr Boulevard"
     },
     {
       "id": "paradise_j_212",
@@ -5804,7 +6015,7 @@
         "column": 7,
         "row": 12
       },
-      "name": null,
+      "name": "سه‌راه مهر و پارک",
       "node_type": "street_intersection",
       "arms": [
         "south",
@@ -5815,7 +6026,8 @@
       "control": "priority_control",
       "district_ids": [
         "paradise_district_01"
-      ]
+      ],
+      "name_en": "Three-way junction of Mehr Street and Park Boulevard"
     },
     {
       "id": "paradise_j_213",
@@ -5825,7 +6037,7 @@
         "column": 8,
         "row": 12
       },
-      "name": null,
+      "name": "سه‌راه مهر و کارآفرین",
       "node_type": "street_intersection",
       "arms": [
         "south",
@@ -5837,7 +6049,8 @@
       "district_ids": [
         "paradise_district_01",
         "paradise_district_03"
-      ]
+      ],
+      "name_en": "Three-way junction of Mehr Street and Karafarin Boulevard"
     },
     {
       "id": "paradise_j_214",
@@ -5847,7 +6060,7 @@
         "column": 9,
         "row": 12
       },
-      "name": null,
+      "name": "سه‌راه مهر و رودکی",
       "node_type": "street_intersection",
       "arms": [
         "south",
@@ -5858,7 +6071,8 @@
       "control": "priority_control",
       "district_ids": [
         "paradise_district_03"
-      ]
+      ],
+      "name_en": "Three-way junction of Mehr Street and Rudaki Boulevard"
     },
     {
       "id": "paradise_j_215",
@@ -5868,7 +6082,7 @@
         "column": 10,
         "row": 12
       },
-      "name": null,
+      "name": "سه‌راه مهر و اندیشه",
       "node_type": "street_intersection",
       "arms": [
         "south",
@@ -5879,7 +6093,8 @@
       "control": "priority_control",
       "district_ids": [
         "paradise_district_03"
-      ]
+      ],
+      "name_en": "Three-way junction of Mehr Street and Andisheh Boulevard"
     },
     {
       "id": "paradise_j_216",
@@ -5889,7 +6104,7 @@
         "column": 11,
         "row": 12
       },
-      "name": null,
+      "name": "سه‌راه مهر و آفتاب",
       "node_type": "street_intersection",
       "arms": [
         "south",
@@ -5900,7 +6115,8 @@
       "control": "priority_control",
       "district_ids": [
         "paradise_district_03"
-      ]
+      ],
+      "name_en": "Three-way junction of Mehr Street and Aftab Boulevard"
     },
     {
       "id": "paradise_j_217",
@@ -5910,7 +6126,7 @@
         "column": 12,
         "row": 12
       },
-      "name": null,
+      "name": "سه‌راه مهر و شهرداری",
       "node_type": "street_intersection",
       "arms": [
         "south",
@@ -5922,7 +6138,8 @@
       "district_ids": [
         "paradise_district_03",
         "paradise_district_09"
-      ]
+      ],
+      "name_en": "Three-way junction of Mehr Street and Municipality Boulevard"
     },
     {
       "id": "paradise_j_218",
@@ -5932,7 +6149,7 @@
         "column": 13,
         "row": 12
       },
-      "name": null,
+      "name": "سه‌راه مهر و آسمان",
       "node_type": "street_intersection",
       "arms": [
         "south",
@@ -5943,7 +6160,8 @@
       "control": "priority_control",
       "district_ids": [
         "paradise_district_09"
-      ]
+      ],
+      "name_en": "Three-way junction of Mehr Street and Aseman Boulevard"
     },
     {
       "id": "paradise_j_219",
@@ -5953,7 +6171,7 @@
         "column": 14,
         "row": 12
       },
-      "name": null,
+      "name": "سه‌راه مهر و سروستان",
       "node_type": "street_intersection",
       "arms": [
         "south",
@@ -5964,7 +6182,8 @@
       "control": "priority_control",
       "district_ids": [
         "paradise_district_09"
-      ]
+      ],
+      "name_en": "Three-way junction of Mehr Street and Sarvestan Boulevard"
     },
     {
       "id": "paradise_j_220",
@@ -5974,7 +6193,7 @@
         "column": 15,
         "row": 12
       },
-      "name": null,
+      "name": "سه‌راه مهر و ورزش",
       "node_type": "street_intersection",
       "arms": [
         "south",
@@ -5985,7 +6204,8 @@
       "control": "priority_control",
       "district_ids": [
         "paradise_district_09"
-      ]
+      ],
+      "name_en": "Three-way junction of Mehr Street and Varzesh Boulevard"
     },
     {
       "id": "paradise_j_221",
@@ -5995,7 +6215,7 @@
         "column": 16,
         "row": 12
       },
-      "name": null,
+      "name": "تقاطع مهر و فرودگاه",
       "node_type": "street_intersection",
       "arms": [
         "south",
@@ -6005,7 +6225,8 @@
       "control": "priority_control",
       "district_ids": [
         "paradise_district_09"
-      ]
+      ],
+      "name_en": "Perimeter junction of Mehr Street and Airport Boulevard"
     }
   ],
   "road_segments": [
@@ -23172,6 +23393,8 @@
     "street_count": 30,
     "all_internal_junctions_have_four_arms": true,
     "all_segments_reference_existing_junctions": true,
-    "all_blocks_reference_four_existing_corner_junctions": true
+    "all_blocks_reference_four_existing_corner_junctions": true,
+    "named_junction_count": 221,
+    "every_junction_has_a_name": true
   }
 }
