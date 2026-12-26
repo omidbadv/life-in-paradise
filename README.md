@@ -1,0 +1,45 @@
+# Life in Paradise
+
+**A Fully Accessible, Audio-Driven Life Simulation**  
+*A Living World. An Endless Life.*
+
+Life in Paradise is an ambitious, independent life-and-world simulation built with Python. Its player experience is designed to be fully playable without sight: audio-first, keyboard-driven, and compatible with screen readers.
+
+The world itself is not a world about blindness. People living inside it are sighted characters with ordinary, diverse lives. Accessibility belongs to the game's interface and presentation—not to the identity or limitations of the player's in-world character.
+
+## Project principles
+
+- **A living simulation:** systems interact instead of behaving like disconnected mini-games.
+- **Audio as the primary interface:** meaningful sound, speech, spatial cues, and nonvisual feedback.
+- **Keyboard-first interaction:** every essential action must be available without a mouse.
+- **Screen-reader compatibility:** clear, predictable text output and accessible menus.
+- **A coherent fictional world:** geography, history, culture, institutions, economy, and everyday life.
+- **Bilingual foundation:** Persian and English are planned as supported game languages.
+- **Independent identity:** this project is separate from Puerto Bravo.
+
+## Current status
+
+The repository is in its foundation and design phase. The first milestone is to define the simulation's principles, world model, architecture, and accessibility contract before expanding into gameplay systems.
+
+## Documentation
+
+- [Vision and design principles](docs/VISION.md)
+- [World bible](docs/WORLD_BIBLE.md)
+- [Architecture](docs/ARCHITECTURE.md)
+- [Audio and accessibility](docs/AUDIO_ACCESSIBILITY.md)
+- [Development roadmap](docs/ROADMAP.md)
+
+## Development
+
+The project targets modern Python 3.11+ initially. Runtime dependencies will be kept minimal; optional audio backends will be isolated behind interfaces so the simulation can be tested without audio hardware.
+
+No claim of production readiness is made at this stage. The architecture and content will evolve through small, testable milestones.
+
+## Languages
+
+- Persian (fa)
+- English (en)
+
+## License
+
+No license has been selected yet. Until a license is added, all rights are reserved by the repository owner.
