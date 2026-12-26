@@ -293,7 +293,7 @@ def load_paradise_periphery_geometry(repository_root: str | Path) -> dict[str, A
     blueprint_by_id = {row["settlement_id"]: row for row in facility_data["settlement_blueprints"]}
     facilities_by_settlement: dict[str, list[dict[str, Any]]] = defaultdict(list)
     for row in facility_data["facilities"]:
-        facilities_by_settlement[row["settlement_id"]].append(dict(row))
+        facilities_by_settlement[row["settlement_id"]].append(row)
     regional_nodes = {row["id"]: row for row in regional["node_registry"]}
     hubs = list(city_graph["district_hubs"])
     settlements: list[dict[str, Any]] = []
