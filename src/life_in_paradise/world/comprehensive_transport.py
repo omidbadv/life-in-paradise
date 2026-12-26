@@ -151,6 +151,7 @@ def load_paradise_comprehensive_transport(repository_root: str | Path) -> dict[s
     city_master = _read(root / "data/world/cities/paradise_metropolis_masterplan.json")
     urban_roads = _read(root / "data/world/cities/paradise_metropolitan_street_graph.json")
     transit_master = _read(root / "data/world/cities/paradise_transit_network.json")
+    transport_master = _read(root / "data/world/cities/paradise_transport_masterplan.json")
     atlas = _read(root / "data/world/atlas.json")
     periphery = load_paradise_metropolitan_periphery(root)
     periphery_network = load_paradise_metropolitan_periphery_network(root)
@@ -824,7 +825,7 @@ def load_paradise_comprehensive_transport(repository_root: str | Path) -> dict[s
         "vapur": {
             "routes": transit_master["vapur_routes"],
             "route_count": len(transit_master["vapur_routes"]),
-            "piers": transit_master["station_registry_count"].get("vapur_piers", 20),
+            "piers": len(transport_master.get("systems", {}).get("vapur", {}).get("piers", [])),
         },
         "preservation": {
             "municipal_districts": len(districts),
