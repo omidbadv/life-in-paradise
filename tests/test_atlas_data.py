@@ -1,0 +1,86 @@
+import json
+from collections import deque
+from pathlib import Path
+
+
+ROOT = Path(__file__).resolve().parents[1]
+ATLAS_PATH = ROOT / "data" / "world" / "atlas.json"
+PARADISE_GRAPH_PATH = ROOT / "data" / "world" / "cities" / "paradise_street_graph.json"
+
+
+def load_json(path: Path):
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def test_initial_country_atlas_counts_and_references():
+    atlas = load_json(ATLAS_PATH)
+    assert len(atlas["cities"]) == 10
+    assert len(atlas["villages"]) == 50
+    assert len(atlas["islands"]) == 30
+    assert len(atlas["city_plans"]) == 10
+
+    city_ids = {city["id"] for city in atlas["cities"]}
+    assert len(city_ids) == 10
+    assert all(village["parent_city_id"] in city_ids for village in atlas["villages"])
+
+
+def test_paradise_street_graph_has_expected_scale():
+    graph = load_json(PARADISE_GRAPH_PATH)
+    assert len(graph["districts"]) == 12
+    assert len(graph["blocks"]) == 192
+    assert len(graph["junctions"]) == 221
+    assert len(graph["road_segments"]) == 412
+    assert len(graph["street_registry"]) == 30
+    assert len(graph["public_squares"]) == 10
+
+
+def test_paradise_graph_references_and_degrees_are_valid():
+    graph = load_json(PARADISE_GRAPH_PATH)
+    nodes = {node["id"]: node for node in graph["junctions"]}
+    assert len(nodes) == len(graph["junctions"])
+
+    segment_ids = {segment["id"] for segment in graph["road_segments"]}
+    assert len(segment_ids) == len(graph["road_segments"])
+
+    degree = {node_id: 0 for node_id in nodes}
+    adjacency = {node_id: set() for node_id in nodes}
+    for segment in graph["road_segments"]:
+        start, end = segment["from"], segment["to"]
+        assert start in nodes
+        assert end in nodes
+        assert start != end
+        degree[start] += 1
+        degree[end] += 1
+        adjacency[start].add(end)
+        adjacency[end].add(start)
+
+    for node_id, node in nodes.items():
+        assert degree[node_id] == node["degree"]
+        assert node["degree"] == len(node["arms"])
+        assert 2 <= node["degree"] <= 4
+
+    visited = {next(iter(nodes))}
+    queue = deque(visited)
+    while queue:
+        current = queue.popleft()
+        for neighbour in adjacency[current] - visited:
+            visited.add(neighbour)
+            queue.append(neighbour)
+    assert visited == set(nodes)
+
+
+def test_paradise_blocks_have_four_valid_corners_and_known_frontages():
+    graph = load_json(PARADISE_GRAPH_PATH)
+    node_ids = {node["id"] for node in graph["junctions"]}
+    street_ids = {street["id"] for street in graph["street_registry"]}
+    block_ids = {block["id"] for block in graph["blocks"]}
+
+    assert len(block_ids) == len(graph["blocks"])
+    for block in graph["blocks"]:
+        assert len(block["corner_junctions"]) == 4
+        assert set(block["corner_junctions"]) <= node_ids
+        assert len(block["frontages"]) == 4
+        for frontage in block["frontages"]:
+            assert frontage["street_id"] in street_ids
+            assert frontage["from_number"] <= frontage["to_number"]
+            assert frontage["parity"] in {"odd", "even"}
