@@ -14,12 +14,14 @@ def load_json(path: Path):
 
 def test_initial_country_atlas_counts_and_references():
     atlas = load_json(ATLAS_PATH)
-    assert len(atlas["cities"]) == 10
+    assert len(atlas["cities"]) == 60
     assert len(atlas["villages"]) == 50
     assert len(atlas["islands"]) == 30
     assert len(atlas["city_plans"]) == 10
+    assert len(atlas["provinces"]) == 6
+    assert any(province["id"] == "province_pardis" for province in atlas["provinces"])
     city_ids = {city["id"] for city in atlas["cities"]}
-    assert len(city_ids) == 10
+    assert len(city_ids) == 60
     assert all(village["parent_city_id"] in city_ids for village in atlas["villages"])
 
 
