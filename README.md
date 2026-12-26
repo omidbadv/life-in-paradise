@@ -51,3 +51,5 @@ No claim of production readiness is made at this stage. The architecture and con
 ## License
 
 No license has been selected yet. Until a license is added, all rights are reserved by the repository owner.
+
+The Python world package provides a sharded local-street loader and a unified metropolitan street graph with mode-aware shortest-path routing. See `src/life_in_paradise/world/`.
