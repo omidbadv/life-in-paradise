@@ -60,6 +60,7 @@ def test_multimodal_transport_masterplan_has_all_required_modes():
     plan = load(TRANSPORT)
     systems = plan["systems"]
     assert len(systems["metro"]["lines"]) == 12
+    assert sum(line["corridor_side"] == "cross_bank" for line in systems["metro"]["lines"]) == plan["network_targets"]["metro"]["cross_strait_lines"]
     assert len(systems["tram"]["lines"]) == 8
     assert len(systems["brt"]["lines"]) == 12
     assert len(systems["commuter_rail"]["lines"]) == 6
