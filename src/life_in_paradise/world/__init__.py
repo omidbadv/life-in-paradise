@@ -4,6 +4,7 @@ from .street_network import RouteNotFoundError, find_shortest_path, load_paradis
 from .multimodal_network import load_paradise_multimodal_network
 from .periphery import MetropolitanPeripheryDataError, load_paradise_metropolitan_periphery, load_paradise_metropolitan_periphery_network
 from .province import PardisProvinceDataError, load_pardis_province
+from .capital_facilities import CapitalFacilitiesDataError, load_paradise_capital_facilities
 
 __all__ = [
     "LocalStreetDataError",
@@ -17,4 +18,6 @@ __all__ = [
     "load_paradise_metropolitan_periphery_network",
     "PardisProvinceDataError",
     "load_pardis_province",
+    "CapitalFacilitiesDataError",
+    "load_paradise_capital_facilities",
 ]

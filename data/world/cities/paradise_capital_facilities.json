@@ -1,0 +1,1485 @@
+{
+  "schema_version": 1,
+  "city_id": "city_paradise",
+  "name": "طرح جامع مراکز و خدمات کلان‌شهر پردیس",
+  "en": "Paradise Capital Citywide Facilities Master Plan",
+  "status": "procedural_citywide_facilities_design_v1",
+  "scale": {
+    "population_target": 17000000,
+    "built_up_urban_area_km2": 1800,
+    "metropolitan_region_area_km2": 5300,
+    "municipal_district_count": 48,
+    "existing_central_neighborhood_count": 50,
+    "existing_core_places": 1000,
+    "new_citywide_facilities": 14183,
+    "total_named_capital_destinations": 15183
+  },
+  "preservation": {
+    "legacy_places_file": "data/world/cities/paradise_places.json",
+    "legacy_places_count": 1000,
+    "do_not_modify": true,
+    "municipal_districts": 48,
+    "central_neighborhoods": 50,
+    "existing_core_graph": "data/world/cities/paradise_street_graph.json",
+    "local_street_network": "data/world/cities/paradise_metropolitan_local_streets.json",
+    "existing_transit_network": "data/world/cities/paradise_transit_network.json"
+  },
+  "totals": {
+    "new_facilities": 14183,
+    "existing_core_places": 1000,
+    "total_named_capital_destinations": 15183,
+    "facility_categories": 138,
+    "municipal_districts": 48,
+    "west_bank_districts": 24,
+    "east_bank_districts": 24,
+    "group_counts": {
+      "government_and_diplomacy": 629,
+      "justice_safety_emergency": 512,
+      "healthcare": 1752,
+      "education_research": 2346,
+      "culture_media_worship": 636,
+      "sport_and_open_space": 1006,
+      "commerce_finance": 2813,
+      "mobility_and_logistics": 3347,
+      "urban_utilities_environment": 518,
+      "tourism_and_social_support": 624
+    }
+  },
+  "transport_reference": {
+    "high_capacity_routes": 38,
+    "high_capacity_stations": 722,
+    "vapur_routes": 14,
+    "vapur_piers": 20,
+    "bus_interchanges": 48,
+    "planned_city_bus_stops": 2600,
+    "planned_taxi_stands": 450,
+    "planned_bus_routes": 300
+  },
+  "facility_catalog": [
+    {
+      "category_id": "presidential_complex",
+      "group": "government_and_diplomacy",
+      "target_count": 1,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "parliament_complex",
+      "group": "government_and_diplomacy",
+      "target_count": 1,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "cabinet_headquarters",
+      "group": "government_and_diplomacy",
+      "target_count": 1,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "ministry_headquarters",
+      "group": "government_and_diplomacy",
+      "target_count": 24,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": [
+        "وزارت امور داخلی و مدیریت شهری",
+        "وزارت امور خارجه و دیپلماسی",
+        "وزارت اقتصاد و دارایی",
+        "وزارت دادگستری",
+        "وزارت آموزش و پرورش",
+        "وزارت علوم و پژوهش",
+        "وزارت سلامت و درمان",
+        "وزارت راه و پیوندهای ملی",
+        "وزارت حمل‌ونقل و ترابری",
+        "وزارت صنعت و تولید",
+        "وزارت انرژی و منابع",
+        "وزارت آب و محیط زیست",
+        "وزارت فرهنگ و رسانه",
+        "وزارت ورزش و جوانان",
+        "وزارت کشاورزی و امنیت غذایی",
+        "وزارت کار و رفاه اجتماعی",
+        "وزارت ارتباطات و فناوری",
+        "وزارت مسکن و توسعه شهری",
+        "وزارت گردشگری و میراث فرهنگی",
+        "وزارت بازرگانی و صادرات",
+        "وزارت خانواده و امور اجتماعی",
+        "وزارت زیرساخت دیجیتال",
+        "وزارت مدیریت بحران و تاب‌آوری",
+        "وزارت امور دریایی و بندری"
+      ]
+    },
+    {
+      "category_id": "national_agency",
+      "group": "government_and_diplomacy",
+      "target_count": 72,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "supreme_court",
+      "group": "government_and_diplomacy",
+      "target_count": 1,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "constitutional_court",
+      "group": "government_and_diplomacy",
+      "target_count": 1,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "appellate_court",
+      "group": "government_and_diplomacy",
+      "target_count": 12,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "municipal_district_hall",
+      "group": "government_and_diplomacy",
+      "target_count": 48,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "citizen_service_center",
+      "group": "government_and_diplomacy",
+      "target_count": 144,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "civil_registry_office",
+      "group": "government_and_diplomacy",
+      "target_count": 48,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "tax_revenue_office",
+      "group": "government_and_diplomacy",
+      "target_count": 48,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "election_service_center",
+      "group": "government_and_diplomacy",
+      "target_count": 12,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "embassy",
+      "group": "government_and_diplomacy",
+      "target_count": 120,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "consulate",
+      "group": "government_and_diplomacy",
+      "target_count": 60,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "international_organization",
+      "group": "government_and_diplomacy",
+      "target_count": 24,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "national_archive_branch",
+      "group": "government_and_diplomacy",
+      "target_count": 12,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "police_district_headquarters",
+      "group": "justice_safety_emergency",
+      "target_count": 48,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "police_station",
+      "group": "justice_safety_emergency",
+      "target_count": 120,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "fire_station",
+      "group": "justice_safety_emergency",
+      "target_count": 72,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "ambulance_station",
+      "group": "justice_safety_emergency",
+      "target_count": 96,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "disaster_response_depot",
+      "group": "justice_safety_emergency",
+      "target_count": 24,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "urban_rescue_unit",
+      "group": "justice_safety_emergency",
+      "target_count": 24,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "coast_guard_station",
+      "group": "justice_safety_emergency",
+      "target_count": 12,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "traffic_management_center",
+      "group": "justice_safety_emergency",
+      "target_count": 12,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "detention_and_rehabilitation_center",
+      "group": "justice_safety_emergency",
+      "target_count": 8,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "legal_aid_center",
+      "group": "justice_safety_emergency",
+      "target_count": 96,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "general_hospital",
+      "group": "healthcare",
+      "target_count": 72,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "specialist_hospital",
+      "group": "healthcare",
+      "target_count": 24,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "polyclinic",
+      "group": "healthcare",
+      "target_count": 240,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "community_health_center",
+      "group": "healthcare",
+      "target_count": 240,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "diagnostic_imaging_lab",
+      "group": "healthcare",
+      "target_count": 144,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "pharmacy",
+      "group": "healthcare",
+      "target_count": 720,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "dental_center",
+      "group": "healthcare",
+      "target_count": 120,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "rehabilitation_center",
+      "group": "healthcare",
+      "target_count": 48,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "mental_health_center",
+      "group": "healthcare",
+      "target_count": 24,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "elder_care_center",
+      "group": "healthcare",
+      "target_count": 36,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "maternal_child_health_center",
+      "group": "healthcare",
+      "target_count": 36,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "blood_donation_center",
+      "group": "healthcare",
+      "target_count": 12,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "trauma_emergency_center",
+      "group": "healthcare",
+      "target_count": 24,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "transplant_and_infectious_center",
+      "group": "healthcare",
+      "target_count": 12,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "university_campus",
+      "group": "education_research",
+      "target_count": 60,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "higher_education_institute",
+      "group": "education_research",
+      "target_count": 72,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "technical_college",
+      "group": "education_research",
+      "target_count": 120,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "primary_school",
+      "group": "education_research",
+      "target_count": 900,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "secondary_school",
+      "group": "education_research",
+      "target_count": 600,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "special_education_school",
+      "group": "education_research",
+      "target_count": 90,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "early_childhood_center",
+      "group": "education_research",
+      "target_count": 420,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "teacher_training_center",
+      "group": "education_research",
+      "target_count": 36,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "adult_learning_center",
+      "group": "education_research",
+      "target_count": 48,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "museum",
+      "group": "culture_media_worship",
+      "target_count": 30,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "theatre",
+      "group": "culture_media_worship",
+      "target_count": 24,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "concert_hall",
+      "group": "culture_media_worship",
+      "target_count": 18,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "cinema_complex",
+      "group": "culture_media_worship",
+      "target_count": 84,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "cultural_center",
+      "group": "culture_media_worship",
+      "target_count": 96,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "public_library",
+      "group": "culture_media_worship",
+      "target_count": 120,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "art_gallery",
+      "group": "culture_media_worship",
+      "target_count": 48,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "science_discovery_center",
+      "group": "culture_media_worship",
+      "target_count": 12,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "city_archive",
+      "group": "culture_media_worship",
+      "target_count": 12,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "exhibition_convention_hall",
+      "group": "culture_media_worship",
+      "target_count": 24,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "broadcast_media_studio",
+      "group": "culture_media_worship",
+      "target_count": 24,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "worship_and_community_hall",
+      "group": "culture_media_worship",
+      "target_count": 144,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "national_stadium",
+      "group": "sport_and_open_space",
+      "target_count": 8,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "indoor_arena",
+      "group": "sport_and_open_space",
+      "target_count": 18,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "municipal_sports_complex",
+      "group": "sport_and_open_space",
+      "target_count": 96,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "indoor_sports_hall",
+      "group": "sport_and_open_space",
+      "target_count": 120,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "public_swimming_pool",
+      "group": "sport_and_open_space",
+      "target_count": 120,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "fitness_and_recreation_center",
+      "group": "sport_and_open_space",
+      "target_count": 180,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "community_sports_field",
+      "group": "sport_and_open_space",
+      "target_count": 144,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "public_park",
+      "group": "sport_and_open_space",
+      "target_count": 240,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "waterfront_park",
+      "group": "sport_and_open_space",
+      "target_count": 36,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "botanical_garden",
+      "group": "sport_and_open_space",
+      "target_count": 12,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "ecology_and_wildlife_center",
+      "group": "sport_and_open_space",
+      "target_count": 8,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "public_civic_square",
+      "group": "sport_and_open_space",
+      "target_count": 24,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "central_bank",
+      "group": "commerce_finance",
+      "target_count": 1,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "commercial_bank_headquarters",
+      "group": "commerce_finance",
+      "target_count": 24,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "bank_branch",
+      "group": "commerce_finance",
+      "target_count": 240,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "securities_and_commodities_exchange",
+      "group": "commerce_finance",
+      "target_count": 12,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "wholesale_market",
+      "group": "commerce_finance",
+      "target_count": 16,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "district_market",
+      "group": "commerce_finance",
+      "target_count": 48,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "neighborhood_daily_market",
+      "group": "commerce_finance",
+      "target_count": 144,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "shopping_mall",
+      "group": "commerce_finance",
+      "target_count": 48,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "commercial_center",
+      "group": "commerce_finance",
+      "target_count": 120,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "supermarket",
+      "group": "commerce_finance",
+      "target_count": 480,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "neighborhood_retail_cluster",
+      "group": "commerce_finance",
+      "target_count": 600,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "restaurant_and_food_court",
+      "group": "commerce_finance",
+      "target_count": 540,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "cafe_and_social_cafe",
+      "group": "commerce_finance",
+      "target_count": 240,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "post_and_parcel_center",
+      "group": "commerce_finance",
+      "target_count": 96,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "small_business_support_hub",
+      "group": "commerce_finance",
+      "target_count": 120,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "industrial_and_production_park",
+      "group": "commerce_finance",
+      "target_count": 36,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "innovation_incubator",
+      "group": "commerce_finance",
+      "target_count": 48,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "international_airport",
+      "group": "mobility_and_logistics",
+      "target_count": 1,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "regional_airport",
+      "group": "mobility_and_logistics",
+      "target_count": 1,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "cargo_airport",
+      "group": "mobility_and_logistics",
+      "target_count": 1,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "intercity_rail_terminal",
+      "group": "mobility_and_logistics",
+      "target_count": 6,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "intercity_coach_terminal",
+      "group": "mobility_and_logistics",
+      "target_count": 12,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "municipal_bus_depot",
+      "group": "mobility_and_logistics",
+      "target_count": 24,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "park_and_ride_hub",
+      "group": "mobility_and_logistics",
+      "target_count": 24,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "taxi_fleet_depot",
+      "group": "mobility_and_logistics",
+      "target_count": 24,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "accessible_taxi_dispatch_hub",
+      "group": "mobility_and_logistics",
+      "target_count": 24,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "freight_logistics_depot",
+      "group": "mobility_and_logistics",
+      "target_count": 36,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "intermodal_cargo_center",
+      "group": "mobility_and_logistics",
+      "target_count": 24,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "vehicle_inspection_center",
+      "group": "mobility_and_logistics",
+      "target_count": 24,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "multistorey_parking_hub",
+      "group": "mobility_and_logistics",
+      "target_count": 60,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "electric_vehicle_service_yard",
+      "group": "mobility_and_logistics",
+      "target_count": 36,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "city_bus_stop",
+      "group": "mobility_and_logistics",
+      "target_count": 2600,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "taxi_stand",
+      "group": "mobility_and_logistics",
+      "target_count": 450,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "water_treatment_plant",
+      "group": "urban_utilities_environment",
+      "target_count": 24,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "wastewater_treatment_plant",
+      "group": "urban_utilities_environment",
+      "target_count": 40,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "electricity_substation",
+      "group": "urban_utilities_environment",
+      "target_count": 48,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "district_energy_plant",
+      "group": "urban_utilities_environment",
+      "target_count": 12,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "waste_transfer_station",
+      "group": "urban_utilities_environment",
+      "target_count": 24,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "recycling_center",
+      "group": "urban_utilities_environment",
+      "target_count": 16,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "waste_processing_plant",
+      "group": "urban_utilities_environment",
+      "target_count": 24,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "data_center",
+      "group": "urban_utilities_environment",
+      "target_count": 12,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "telecommunications_exchange",
+      "group": "urban_utilities_environment",
+      "target_count": 48,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "municipal_maintenance_depot",
+      "group": "urban_utilities_environment",
+      "target_count": 48,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "water_reservoir_pump_station",
+      "group": "urban_utilities_environment",
+      "target_count": 24,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "public_sanitation_hub",
+      "group": "urban_utilities_environment",
+      "target_count": 36,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "animal_welfare_center",
+      "group": "urban_utilities_environment",
+      "target_count": 24,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "cemetery",
+      "group": "urban_utilities_environment",
+      "target_count": 12,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "funeral_service_center",
+      "group": "urban_utilities_environment",
+      "target_count": 6,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "emergency_supply_depot",
+      "group": "urban_utilities_environment",
+      "target_count": 24,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "public_toilet_and_access_hub",
+      "group": "urban_utilities_environment",
+      "target_count": 48,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "stormwater_pump_station",
+      "group": "urban_utilities_environment",
+      "target_count": 24,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "environment_monitoring_station",
+      "group": "urban_utilities_environment",
+      "target_count": 24,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "hotel",
+      "group": "tourism_and_social_support",
+      "target_count": 120,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "guesthouse",
+      "group": "tourism_and_social_support",
+      "target_count": 72,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "conference_center",
+      "group": "tourism_and_social_support",
+      "target_count": 24,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "tourist_information_center",
+      "group": "tourism_and_social_support",
+      "target_count": 36,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "heritage_tourism_site",
+      "group": "tourism_and_social_support",
+      "target_count": 24,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "marina_and_boat_service_center",
+      "group": "tourism_and_social_support",
+      "target_count": 48,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "family_support_center",
+      "group": "tourism_and_social_support",
+      "target_count": 48,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "youth_center",
+      "group": "tourism_and_social_support",
+      "target_count": 48,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "senior_activity_center",
+      "group": "tourism_and_social_support",
+      "target_count": 48,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "disability_support_center",
+      "group": "tourism_and_social_support",
+      "target_count": 48,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "shelter_and_housing_support",
+      "group": "tourism_and_social_support",
+      "target_count": 48,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    },
+    {
+      "category_id": "employment_and_workforce_center",
+      "group": "tourism_and_social_support",
+      "target_count": 60,
+      "capacity_range": [
+        null,
+        null
+      ],
+      "explicit_names": null
+    }
+  ],
+  "accessibility_contract": {
+    "step_free_entrance": true,
+    "accessible_restroom": true,
+    "tactile_wayfinding": true,
+    "audio_wayfinding": true,
+    "audible_public_announcements": true,
+    "screen_reader_information": true,
+    "emergency_audio_alerts": true,
+    "status": "design_requirement_not_a_claim_of_physical_construction"
+  },
+  "spatial_policy": {
+    "coordinate_system": "paradise_metropolitan_street_graph_km",
+    "preserve_existing_district_polygons": true,
+    "preserve_existing_streets_and_blocks": true,
+    "central_host_districts": [
+      15,
+      16
+    ],
+    "all_48_districts_receive_basic_services": true
+  }
+}

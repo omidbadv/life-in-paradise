@@ -2922,5 +2922,20 @@
     "regional_transit_route_count": 216,
     "regional_network_status": "connected_schematic_network_not_final_alignment"
   },
-  "periphery_network_file": "data/world/cities/paradise_periphery_network.json"
+  "periphery_network_file": "data/world/cities/paradise_periphery_network.json",
+  "capital_facilities_file": "data/world/cities/paradise_capital_facilities.json",
+  "capital_facilities_summary": {
+    "file": "data/world/cities/paradise_capital_facilities.json",
+    "new_facility_count": 14183,
+    "legacy_central_core_place_count": 1000,
+    "total_named_capital_destinations": 15183,
+    "facility_category_count": 138,
+    "municipal_district_count": 48,
+    "west_bank_district_count": 24,
+    "east_bank_district_count": 24,
+    "bus_stop_count": 2600,
+    "taxi_stand_count": 450,
+    "bus_route_corridor_count": 300,
+    "preservation_note": "Existing 50 central neighborhoods, 1,000 central places, 48 districts, street/block networks and 722 high-capacity stations remain unchanged."
+  }
 }
