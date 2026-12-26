@@ -66,19 +66,27 @@ def _connected_components(
     node_ids: set[str],
     road_segments: list[dict[str, Any]],
     mode: str = "road",
-) -> tuple[int, int]:
-    adjacency = {node_id: set() for node_id in node_ids}
+) -> tuple[int, int, int]:
+    """Count components using only nodes that participate in the selected mode.
+
+    Dedicated-rail-only portals remain in the full node registry, but must not
+    be misclassified as disconnected road-network components.
+    """
+    adjacency: dict[str, set[str]] = {}
     for edge in road_segments:
         if mode not in edge.get("allowed_modes", []):
             continue
         first, second = edge["from"], edge["to"]
+        adjacency.setdefault(first, set())
+        adjacency.setdefault(second, set())
         adjacency[first].add(second)
         if not edge.get("one_way", False):
             adjacency[second].add(first)
+    road_node_ids = set(adjacency).intersection(node_ids)
     visited: set[str] = set()
     components = 0
     largest = 0
-    for node_id in node_ids:
+    for node_id in road_node_ids:
         if node_id in visited:
             continue
         components += 1
@@ -92,7 +100,7 @@ def _connected_components(
                 visited.add(neighbour)
                 pending.append(neighbour)
         largest = max(largest, size)
-    return components, largest
+    return components, largest, len(road_node_ids)
 
 
 def _normalise_modes(mode: str | list[str]) -> tuple[set[str], str]:
@@ -380,11 +388,17 @@ def load_paradise_integrated_metropolitan_network(repository_root: str | Path) -
             raise IntegratedMetropolitanNetworkError(f"Road {edge['id']} has a negative length")
 
     road_segments = list(roads.values())
-    road_components, largest_component = _connected_components(set(nodes), road_segments)
+    road_components, largest_component, road_node_count = _connected_components(
+        set(nodes), road_segments, "road"
+    )
+    road_only_excluded_nodes = sorted(set(nodes) - {
+        node_id for edge in road_segments if "road" in edge.get("allowed_modes", [])
+        for node_id in (edge["from"], edge["to"])
+    })
     if road_components != 1:
         raise IntegratedMetropolitanNetworkError(
-            f"City-to-periphery road graph has {road_components} connected components; "
-            f"largest has {largest_component} of {len(nodes)} nodes"
+            f"Road-permitted graph has {road_components} connected components; "
+            f"largest has {largest_component} of {road_node_count} road-enabled nodes"
         )
 
     source_edges_by_pair: dict[frozenset[str], dict[str, Any]] = {}
@@ -504,6 +518,9 @@ def load_paradise_integrated_metropolitan_network(repository_root: str | Path) -
             "total_road_segment_count": len(road_segments),
             "road_connected_component_count": road_components,
             "largest_road_component_node_count": largest_component,
+            "road_enabled_node_count": road_node_count,
+            "non_road_transit_node_count": len(road_only_excluded_nodes),
+            "non_road_transit_node_ids": road_only_excluded_nodes,
             "settlement_count": len(geometry["settlements"]),
             "satellite_city_count": geometry["settlement_counts"]["satellite_cities"],
             "township_count": geometry["settlement_counts"]["townships"],

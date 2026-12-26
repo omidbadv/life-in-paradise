@@ -34,6 +34,11 @@ def test_integrated_graph_contains_all_sources_and_preserves_the_plan(network):
     assert summary["local_settlement_road_segment_count"] == 40855
     assert summary["regional_transit_line_count"] == 216
     assert summary["road_connected_component_count"] == 1
+    assert summary["non_road_transit_node_count"] == 2
+    assert set(summary["non_road_transit_node_ids"]) == {
+        "paradise_portal_3_west",
+        "paradise_portal_3_east",
+    }
     assert summary["metropolitan_area_km2_preserved"] == 5300
     assert summary["outer_periphery_area_km2_preserved"] == 3500
     assert summary["main_city_area_km2_preserved"] == 1800
