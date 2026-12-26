@@ -271,6 +271,16 @@ def load_paradise_periphery_facilities(repository_root: str | Path) -> dict[str,
         if tier == "village":
             role = settlement.get("village_profile", role)
         profile = dict(profiles[tier])
+        if tier == "satellite_city":
+            for source_service in settlement.get("municipality_services", []):
+                category = policy.get("city_service_mapping", {}).get(source_service)
+                if category:
+                    profile[category] = max(profile.get(category, 0), 1)
+        if tier == "township":
+            for source_service in settlement.get("services", []):
+                category = policy.get("township_service_mapping", {}).get(source_service)
+                if category:
+                    profile[category] = max(profile.get(category, 0), 1)
         if tier == "village" and not settlement.get("legacy"):
             for source_service in settlement.get("local_services", []):
                 category = aliases.get(source_service)
