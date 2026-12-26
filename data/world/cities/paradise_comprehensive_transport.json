@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "city_id": "city_paradise",
+  "name": "طرح جامع یکپارچه حمل‌ونقل پردیس",
+  "en": "Paradise Comprehensive Integrated Transport Plan",
+  "status": "planned_network_with_existing_georeferenced_anchors",
+  "coordinate_system": {
+    "unit": "km",
+    "projection": "fictional_local_cartesian",
+    "origin": {"x": 0, "y": 0},
+    "x_axis": "east",
+    "y_axis": "north"
+  },
+  "preservation_contract": {
+    "municipal_districts": 48,
+    "districts_per_bank": 24,
+    "central_neighborhoods": 50,
+    "satellite_cities": 60,
+    "townships": 100,
+    "new_villages": 600,
+    "legacy_paradise_villages": 5,
+    "existing_high_capacity_lines": 38,
+    "existing_high_capacity_stations": 722,
+    "existing_vapur_routes": 14,
+    "existing_vapur_piers": 20,
+    "existing_city_bus_interchanges": 48,
+    "existing_periphery_road_edges": 828,
+    "existing_periphery_transit_routes": 216,
+    "rule": "Add transport services and facility layers. Never delete or renumber existing districts, neighborhoods, settlements, streets, transit lines, stations, places or facilities."
+  },
+  "metropolitan_area": {
+    "city_built_up_km2": 1800,
+    "periphery_planning_area_km2": 3500,
+    "total_metropolitan_area_km2": 5300,
+    "outer_radius_km": 41.1,
+    "area_expansion_required": false,
+    "reason": "The established 1,800 km2 city and 3,500 km2 periphery already balance to 5,300 km2 and contain the existing 60-city, 100-township and 600-village hierarchy. New road and rail layers use reserved corridors inside this envelope."
+  },
+  "urban_expressway_design": {
+    "design_standard": "access_controlled_divided_urban_expressway",
+    "grade_separated_interchanges": true,
+    "design_speed_kmh": 90,
+    "rings": [
+      {
+        "id": "UR01",
+        "name": "کمربندی درونی کرانه باختری",
+        "en": "Western Inner Orbital",
+        "district_hub_sequence": [1,2,3,4,8,12,16,20,24,23,22,21,17,13,9,5,1]
+      },
+      {
+        "id": "UR02",
+        "name": "کمربندی درونی کرانه خاوری",
+        "en": "Eastern Inner Orbital",
+        "district_hub_sequence": [25,26,27,28,32,36,40,44,48,47,46,45,41,37,33,29,25]
+      },
+      {
+        "id": "UR03",
+        "name": "کمربندی یکپارچه دوکرانه",
+        "en": "Twin-Bank Metropolitan Ring",
+        "node_sequence": [
+          "paradise_hub_01","paradise_hub_02","paradise_hub_03","paradise_hub_04",
+          "paradise_portal_1_west","paradise_portal_1_east",
+          "paradise_hub_25","paradise_hub_26","paradise_hub_27","paradise_hub_28",
+          "paradise_hub_32","paradise_hub_36","paradise_hub_40","paradise_hub_44",
+          "paradise_hub_48","paradise_hub_47","paradise_hub_46","paradise_hub_45",
+          "paradise_portal_6_east","paradise_portal_6_west",
+          "paradise_hub_24","paradise_hub_23","paradise_hub_22","paradise_hub_21",
+          "paradise_hub_17","paradise_hub_13","paradise_hub_09","paradise_hub_05","paradise_hub_01"
+        ]
+      }
+    ],
+    "radial_gateway_links": [
+      {"sector": "northwest", "outer_gate_id": "paradise_outer_gate_northwest", "city_hub_id": "paradise_hub_21"},
+      {"sector": "north", "outer_gate_id": "paradise_outer_gate_north", "city_hub_id": "paradise_hub_45"},
+      {"sector": "northeast", "outer_gate_id": "paradise_outer_gate_northeast", "city_hub_id": "paradise_hub_48"},
+      {"sector": "east", "outer_gate_id": "paradise_outer_gate_east", "city_hub_id": "paradise_hub_40"},
+      {"sector": "southeast", "outer_gate_id": "paradise_outer_gate_southeast", "city_hub_id": "paradise_hub_28"},
+      {"sector": "south", "outer_gate_id": "paradise_outer_gate_south", "city_hub_id": "paradise_hub_04"},
+      {"sector": "southwest", "outer_gate_id": "paradise_outer_gate_southwest", "city_hub_id": "paradise_hub_01"},
+      {"sector": "west", "outer_gate_id": "paradise_outer_gate_west", "city_hub_id": "paradise_hub_13"}
+    ],
+    "lanes_each_direction": 3,
+    "status": "corridor_overlay_on_existing_48_district_street_backbone"
+  },
+  "regional_road_design": {
+    "radial_corridors": 8,
+    "outer_orbital_ring": {
+      "id": "ORBITAL_01",
+      "name": "کمربندی حلقوی پیرامونی پردیس",
+      "en": "Pardis Metropolitan Outer Orbital",
+      "source_road_class": "outer_orbital_arterial",
+      "lanes_each_direction": 3,
+      "design_speed_kmh": 110
+    },
+    "corridor_rule": "Each sector corridor follows existing regional arterial, regional collector and rural connector edge IDs. Every city, township and village keeps its existing parent hierarchy and receives a named access gate anchored to its existing settlement node."
+  },
+  "settlement_area_policy": {
+    "area_basis": "settlement_built_up_footprint_km2",
+    "preserved_total_area_km2": {
+      "satellite_cities": 900,
+      "townships": 300,
+      "villages": 180,
+      "combined": 1380
+    },
+    "ranges_km2": {
+      "satellite_city": [12.0, 18.0],
+      "township": [2.0, 4.0],
+      "village": [0.2, 0.4]
+    },
+    "allocation_method": "deterministic_population_and_sector_weighted_distribution_then_round_to_0_01_km2_and_adjust_last_record_to_exact_existing_budget",
+    "preserve_all_persian_names": true
+  },
+  "settlement_access_design": {
+    "satellite_city_entry_exit_gates": 60,
+    "township_entry_exit_gates": 100,
+    "new_village_entry_exit_gates": 600,
+    "legacy_paradise_village_access_gates": 5,
+    "total_named_access_gates": 765,
+    "gate_anchor_method": "short_access_spur_from_existing_parent_road_edge_toward_settlement_centroid",
+    "accessibility": ["step_free_pickup_area","audible_wayfinding","screen_reader_address","emergency_vehicle_access"]
+  },
+  "urban_high_capacity_network": {
+    "metro_lines": 12,
+    "tram_lines": 8,
+    "brt_lines": 12,
+    "existing_urban_commuter_rail_lines": 6,
+    "existing_stations": 722,
+    "station_naming_rule": "Name each existing station from its municipal district, service mode, line code and sequence. Preserve each existing station ID, coordinate, district and route reference."
+  },
+  "regional_rail_design": {
+    "radial_lines": 8,
+    "orbital_lines": 2,
+    "radial_service": "One gate-to-satellite-city line per metropolitan sector, with a station in every satellite city (60 city stations plus 8 gateway stations).",
+    "orbital_service": "Two directional services around the eight-city outer orbital ring.",
+    "township_and_village_feeders": "Existing 100 regional township feeder routes and 100 rural minibus routes remain and connect to the new rail stations.",
+    "track_standard": "double_track_electrified_standard_gauge",
+    "headway_peak_min": 12,
+    "headway_offpeak_min": 20
+  },
+  "city_bus_design": {
+    "routes": 300,
+    "existing_stop_facilities": 2600,
+    "stop_category_id": "city_bus_stop",
+    "source_route_prefix": "PB",
+    "service_classes": ["district_feeder","cross_district_trunk","cross_shore","express","night"],
+    "rule": "Reuse the 2,600 stops generated by the existing capital facility catalogue; do not create duplicate stop IDs."
+  },
+  "electric_bus_design": {
+    "routes": 36,
+    "source_city_bus_routes": "PB001-PB300",
+    "vehicle": "12m_battery_electric_bus",
+    "charging_strategy": "overnight_depot_charging_plus_terminal_opportunity_charging"
+  },
+  "minibus_design": {
+    "urban_district_routes": 48,
+    "regional_township_feeders": 100,
+    "rural_village_routes": 100,
+    "vehicle": "accessible_low_floor_minibus"
+  },
+  "tourist_bus_design": {
+    "routes": 12,
+    "vehicle": "panoramic_accessible_tour_coach",
+    "themes": ["heritage_and_bazaar","western_waterfront","eastern_waterfront","arts_and_live_music","universities_and_gardens","parks_and_family_leisure","museums_and_science","stadiums_and_events","shopping_and_new_city","urban_nature","airport_and_gateways","nightlife_and_live_music"]
+  },
+  "fuel_and_charging_design": {
+    "city_fuel_stations": 180,
+    "regional_highway_fuel_stations": 80,
+    "city_public_ev_charging_hubs": 240,
+    "regional_ev_charging_hubs": 40,
+    "city_bus_electric_charging_depots": 48,
+    "regional_bus_charging_depots": 8,
+    "city_fuel_station_distribution": "3_or_4_per_municipal_district",
+    "city_public_ev_charging_distribution": "5_per_municipal_district",
+    "regional_fuel_distribution": "10_per_sector",
+    "regional_ev_distribution": "5_per_sector",
+    "charging_accessibility": ["step_free_bays","accessible_payment_terminal","audible_location_guidance","screen_reader_service_information"]
+  },
+  "vapur_preservation": {
+    "routes": 14,
+    "piers": 20,
+    "rule": "All existing ferry/vapur routes and piers remain unchanged and are integrated as transfer services."
+  },
+  "validation_expectations": {
+    "total_area_km2": 5300,
+    "city_bus_routes": 300,
+    "city_bus_stops": 2600,
+    "regional_rail_radial_lines": 8,
+    "regional_rail_orbital_lines": 2,
+    "named_settlement_gates": 765,
+    "urban_minibus_routes": 48,
+    "electric_bus_routes": 36,
+    "tourist_bus_routes": 12,
+    "city_fuel_stations": 180,
+    "regional_fuel_stations": 80,
+    "city_ev_charging_hubs": 240,
+    "regional_ev_charging_hubs": 40,
+    "city_electric_bus_depots": 48,
+    "regional_electric_bus_depots": 8,
+    "urban_expressway_rings": 3,
+    "urban_radial_expressways": 8,
+    "regional_highway_corridors": 8
+  }
+}
