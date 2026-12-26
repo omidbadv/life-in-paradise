@@ -253,7 +253,8 @@ def _residential_profile(tier: str, parcel_index: int, policy: dict[str, Any], p
     seed = parcel_index * 31 + sum(tier.encode("utf-8")) * 13
     floor_range = profile["residential_building_floors"]
     floors = int(floor_range[0]) + seed % (int(floor_range[1]) - int(floor_range[0]) + 1)
-    unit_range = policy["buildings"]["residential_unit_counts_by_tier"][tier]
+    unit_tier = "village" if tier == "legacy_village" else tier
+    unit_range = policy["buildings"]["residential_unit_counts_by_tier"][unit_tier]
     units = int(unit_range[0]) + (seed * 7) % (int(unit_range[1]) - int(unit_range[0]) + 1)
     return floors, units, 0.62
 
