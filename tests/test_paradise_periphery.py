@@ -54,3 +54,19 @@ def test_regional_network_is_connected_and_routes_have_road_access():
     assert modes.count("rural_minibus") == 100
     assert network["network_summary"]["connected_components"] == 1
     assert all(route["status"] == "planned_not_operational" for route in network["transit_routes"])
+
+
+def test_periphery_names_do_not_duplicate_the_ten_main_cities_or_each_other():
+    atlas = read(ATLAS)
+    data = load_paradise_metropolitan_periphery(ROOT)
+    main_names = {city["name"] for city in atlas["cities"]}
+    satellite_names = {city["name"] for city in data["satellite_cities"]}
+    township_names = {town["name"] for town in data["townships"]}
+    assert satellite_names.isdisjoint(main_names)
+    assert township_names.isdisjoint(main_names)
+    assert satellite_names.isdisjoint(township_names)
+    assert "نوبهار" in main_names
+    assert "سپیدرود" in main_names
+    assert "نیک‌شهر" in satellite_names
+    assert "هیرادشهر" in satellite_names
+    assert "سبزینه‌دشت" in township_names
