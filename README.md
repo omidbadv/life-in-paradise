@@ -67,7 +67,7 @@ The Python world package provides a sharded local-street loader and a unified me
 The multimodal network loader connects all 722 rail/BRT stations and 20 ferry piers to the walkable street graph, adds transfers between nearby stations, and models metro, tram, BRT, commuter rail, and vapur service edges.
 
 
-Paradise has a dedicated citywide facilities layer with 15,643 additional destinations across all 48 municipal districts, preserving the original 1,000 central-core places. See [Paradise Capital Facilities](docs/PARADISE_CAPITAL_FACILITIES.md).
+Paradise has a dedicated citywide facilities layer with 16,939 additional destinations across all 48 municipal districts and 158 categories, preserving the original 1,000 central-core places (17,939 named destinations in total). See [Paradise Capital Facilities](docs/PARADISE_CAPITAL_FACILITIES.md).
 
 
 A world-wide social venue layer ensures coffeehouses, bars/pubs, casinos, mosques and churches in every city and satellite city, with scaled community venues in townships and villages. See [Settlement Social Venues](docs/SETTLEMENT_SOCIAL_VENUES.md).
