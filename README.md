@@ -53,3 +53,5 @@ No claim of production readiness is made at this stage. The architecture and con
 No license has been selected yet. Until a license is added, all rights are reserved by the repository owner.
 
 The Python world package provides a sharded local-street loader and a unified metropolitan street graph with mode-aware shortest-path routing. See `src/life_in_paradise/world/`.
+
+The multimodal network loader connects all 722 rail/BRT stations and 20 ferry piers to the walkable street graph, adds transfers between nearby stations, and models metro, tram, BRT, commuter rail, and vapur service edges.

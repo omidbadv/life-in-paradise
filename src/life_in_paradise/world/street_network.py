@@ -151,7 +151,7 @@ def find_shortest_path(
     start_node_id: str,
     end_node_id: str,
     *,
-    mode: str = "walk",
+    mode: str | list[str] = "walk",
 ) -> dict[str, Any]:
     """Find the shortest permitted path using Dijkstra's algorithm.
 
@@ -163,12 +163,13 @@ def find_shortest_path(
         raise KeyError(f"Unknown start node: {start_node_id}")
     if end_node_id not in nodes:
         raise KeyError(f"Unknown destination node: {end_node_id}")
-    if not mode:
-        raise ValueError("Travel mode must be a non-empty string")
+    selected_modes = {mode} if isinstance(mode, str) else set(mode)
+    if not selected_modes or any(not item for item in selected_modes):
+        raise ValueError("Travel mode must be a non-empty string or non-empty list")
     adjacency: dict[str, list[tuple[str, dict[str, Any]]]] = {node_id: [] for node_id in nodes}
-    for edge in network.get("road_segments", []):
+    for edge in network.get("edges", network.get("road_segments", [])):
         allowed = set(edge.get("allowed_modes", []))
-        permitted = mode in allowed or (mode == "walk" and "pedestrian" in allowed)
+        permitted = bool(selected_modes & allowed) or ("walk" in selected_modes and "pedestrian" in allowed)
         if not permitted:
             continue
         start, end = edge["from"], edge["to"]
