@@ -27,6 +27,8 @@ The repository is in its foundation and design phase. Paradise is now planned as
 - [World bible](docs/WORLD_BIBLE.md)
 - [Geographic atlas](docs/ATLAS.md)
 - [Paradise metropolitan master plan — 48 districts, two shores](data/world/cities/paradise_metropolis_masterplan.json)
+- [Pardis Province — 50 major cities, 2,000 satellite cities, 3,500 townships and 10,500 villages](data/world/provinces/pardis_province.json)
+- [Pardis Province settlement catalogue — 50 independent city shards](data/world/provinces/pardis/)
 - [Paradise metropolitan periphery — 60 satellite cities, 100 townships and 600 villages](data/world/cities/paradise_metropolitan_periphery.json)
 - [Paradise periphery regional roads and transit network — 776 nodes, 828 road edges, 216 planned services](data/world/cities/paradise_periphery_network.json)
 - [Detailed Paradise periphery design](docs/PARADISE_PERIPHERY.md)
