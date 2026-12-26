@@ -7,7 +7,7 @@ def test_capital_layer_preserves_original_places_and_adds_complete_facility_inve
     d=data()
     assert len(d["legacy_core_places"])==1000
     assert len(d["facilities"])==16939
-    assert d["master"]["totals"]["total_named_capital_destinations"]==16643
+    assert d["master"]["totals"]["total_named_capital_destinations"]==17939
 def test_all_48_municipal_districts_are_covered_on_both_banks():
     d=data()
     assert len(d["district_counts"])==48
