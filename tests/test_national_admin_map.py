@@ -31,7 +31,7 @@ def test_ten_original_metropolises_are_capitals_of_ten_provinces():
     expected={"city_paradise":"پردیس","city_mehrgan":"مهرگان","city_azarkuh":"آذرکوه","city_nobahar":"نوبهار",
       "city_sepidrud":"سپیدرود","city_bandare_nilgun":"بندر نیلگون","city_kuhsar":"کوهسار",
       "city_dashtan":"دشتان","city_sarvestan":"سروستان","city_barandash":"باران‌دشت"}
-    got={p["capital_city_id"]:p["capital_city_name"] for p in data["master"]["legacy_capital_provinces"]}
+    got={p["capital_city_id"]:p["name"] for p in data["master"]["legacy_capital_provinces"]}
     assert got==expected
     pops=[p["population_target"] for p in data["master"]["legacy_capital_provinces"]]
     assert min(pops)<17_000_000<max(pops)
