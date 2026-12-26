@@ -71,8 +71,17 @@
       "province": "province_central",
       "x": 0,
       "y": 0,
-      "population_band": "very_large",
-      "area_km2": 1850
+      "population_band": "megacity",
+      "area_km2": 1800,
+      "metropolitan_area_km2": 5300,
+      "population_target": 17000000,
+      "population_target_range": [
+        15000000,
+        18000000
+      ],
+      "administrative_district_count": 48,
+      "central_neighborhood_count": 50,
+      "geographic_identity": "fictional_two_bank_megacity"
     },
     {
       "id": "city_mehrgan",
@@ -5628,7 +5637,18 @@
     "block_count": 192,
     "junction_count": 221,
     "road_segment_count": 412,
-    "design_note": "The 50 named districts describe the currently mapped 57.6 km2 urban core. The full metropolitan municipality is 1,850 km2 and requires later suburban, satellite-town and peripheral-road mapping."
+    "design_note": "Paradise is designed as a 1,800 km2 two-bank megacity within a 5,300 km2 metropolitan region, with a 17 million population target. The existing 50 named districts remain central neighborhoods inside the 57.6 km2 first detailed core; they are not the 48 citywide municipal districts.",
+    "built_up_urban_area_km2": 1800,
+    "metropolitan_region_area_km2": 5300,
+    "population_target": 17000000,
+    "population_target_range": [
+      15000000,
+      18000000
+    ],
+    "municipal_district_count": 48,
+    "central_neighborhood_count": 50,
+    "metropolis_masterplan_file": "data/world/cities/paradise_metropolis_masterplan.json",
+    "transport_masterplan_file": "data/world/cities/paradise_transport_masterplan.json"
   },
   "port_city_plan": {
     "city_id": "city_bandare_nilgun",

@@ -1,0 +1,1069 @@
+{
+  "schema_version": 1,
+  "city_id": "city_paradise",
+  "name": "طرح جامع حمل‌ونقل کلان‌شهر پردیس",
+  "en": "Paradise Metropolitan Multimodal Transport Master Plan",
+  "status": "planned_network_not_yet_routable",
+  "design_principles": [
+    "Every municipal district must connect to at least two high-capacity transit modes.",
+    "The two banks must have multiple independent cross-strait links.",
+    "Northern waterfront neighborhoods must be directly reachable by vapur.",
+    "Bus stops, station access and transfers must be usable without sight and by screen readers.",
+    "All routes, stop identifiers, schedules and transfer edges will later be attached to one routable transport graph."
+  ],
+  "network_targets": {
+    "metro": {
+      "lines": 12,
+      "route_length_km": [
+        450,
+        500
+      ],
+      "stations": [
+        300,
+        340
+      ],
+      "cross_strait_lines": 4
+    },
+    "tram": {
+      "lines": 8,
+      "route_length_km": [
+        170,
+        210
+      ],
+      "stops": [
+        130,
+        160
+      ]
+    },
+    "brt": {
+      "lines": 12,
+      "route_length_km": [
+        320,
+        380
+      ],
+      "stations": [
+        170,
+        220
+      ]
+    },
+    "commuter_rail": {
+      "lines": 6,
+      "route_length_km": [
+        400,
+        460
+      ],
+      "stations": [
+        55,
+        80
+      ]
+    },
+    "city_bus": {
+      "routes": 300,
+      "stops": [
+        2400,
+        2800
+      ],
+      "coverage": "all 48 municipal districts and major local facilities"
+    },
+    "vapur": {
+      "routes": 14,
+      "passenger_piers": 20,
+      "service": "north-south strait, cross-shore and island connections"
+    },
+    "taxi_and_shared_mobility": {
+      "taxi_stands": 450,
+      "accessible_pickup_zones": 180
+    }
+  },
+  "systems": {
+    "metro": {
+      "description": "High-capacity underground, elevated and surface rapid transit.",
+      "lines": [
+        {
+          "id": "M1",
+          "name": "خط یک؛ قلب غربی",
+          "en": "Western Core Line",
+          "service": "metro",
+          "corridor_side": "west_bank",
+          "from": "مرکز حکومتی غرب",
+          "to": "باغستان شمالی غرب",
+          "planned_length_km": 42,
+          "planned_station_count": 28,
+          "status": "planned_corridor"
+        },
+        {
+          "id": "M2",
+          "name": "خط دو؛ بازار تا فرودگاه",
+          "en": "Bazaar–Airport Line",
+          "service": "metro",
+          "corridor_side": "cross_bank",
+          "from": "بازارهای تاریخی",
+          "to": "دروازهٔ فرودگاه شرق",
+          "planned_length_km": 38,
+          "planned_station_count": 26,
+          "status": "planned_corridor"
+        },
+        {
+          "id": "M3",
+          "name": "خط سه؛ بندر تا دانشگاه شمال",
+          "en": "Harbor–Northern University Line",
+          "service": "metro",
+          "corridor_side": "west_bank",
+          "from": "بندر کهن غربی",
+          "to": "شهرک دانشگاهی شمال‌غرب",
+          "planned_length_km": 45,
+          "planned_station_count": 30,
+          "status": "planned_corridor"
+        },
+        {
+          "id": "M4",
+          "name": "خط چهار؛ حلقهٔ مرکزی",
+          "en": "Central Ring Line",
+          "service": "metro",
+          "corridor_side": "cross_bank",
+          "from": "قلب مالی غرب",
+          "to": "مرکز مالی شرق",
+          "planned_length_km": 36,
+          "planned_station_count": 30,
+          "status": "planned_corridor"
+        },
+        {
+          "id": "M5",
+          "name": "خط پنج؛ محور شمالی–جنوبی غرب",
+          "en": "Western North–South Spine",
+          "service": "metro",
+          "corridor_side": "west_bank",
+          "from": "ساحل شمالی غرب",
+          "to": "جنوب‌غرب مسکونی",
+          "planned_length_km": 52,
+          "planned_station_count": 34,
+          "status": "planned_corridor"
+        },
+        {
+          "id": "M6",
+          "name": "خط شش؛ محور شمالی–جنوبی شرق",
+          "en": "Eastern North–South Spine",
+          "service": "metro",
+          "corridor_side": "east_bank",
+          "from": "ساحل شمال‌شرقی",
+          "to": "جنوب خاوری شهری",
+          "planned_length_km": 48,
+          "planned_station_count": 32,
+          "status": "planned_corridor"
+        },
+        {
+          "id": "M7",
+          "name": "خط هفت؛ پل سپهر",
+          "en": "Sepehr Cross-Strait Line",
+          "service": "metro",
+          "corridor_side": "cross_bank",
+          "from": "هلال مرکزی غرب",
+          "to": "شهر نو خاوری",
+          "planned_length_km": 31,
+          "planned_station_count": 20,
+          "status": "planned_corridor"
+        },
+        {
+          "id": "M8",
+          "name": "خط هشت؛ پل آزادی",
+          "en": "Azadi Cross-Strait Line",
+          "service": "metro",
+          "corridor_side": "cross_bank",
+          "from": "فرهنگ و هنر غرب",
+          "to": "محله‌های فرهنگی شرق",
+          "planned_length_km": 29,
+          "planned_station_count": 19,
+          "status": "planned_corridor"
+        },
+        {
+          "id": "M9",
+          "name": "خط نه؛ فرودگاه بین‌المللی",
+          "en": "International Airport Line",
+          "service": "metro",
+          "corridor_side": "cross_bank",
+          "from": "مرکز حکمرانی",
+          "to": "دروازهٔ فرودگاه غرب",
+          "planned_length_km": 33,
+          "planned_station_count": 22,
+          "status": "planned_corridor"
+        },
+        {
+          "id": "M10",
+          "name": "خط ده؛ کمربند شمالی",
+          "en": "Northern Belt Line",
+          "service": "metro",
+          "corridor_side": "cross_bank",
+          "from": "بندرگاه شمال",
+          "to": "بندر شمالی شرق",
+          "planned_length_km": 44,
+          "planned_station_count": 28,
+          "status": "planned_corridor"
+        },
+        {
+          "id": "M11",
+          "name": "خط یازده؛ کمربند جنوب‌شرق",
+          "en": "Southeastern Belt Line",
+          "service": "metro",
+          "corridor_side": "east_bank",
+          "from": "مرکز صنعتی شرق",
+          "to": "کمربند مسکونی جنوب‌شرق",
+          "planned_length_km": 40,
+          "planned_station_count": 26,
+          "status": "planned_corridor"
+        },
+        {
+          "id": "M12",
+          "name": "خط دوازده؛ بندر و لجستیک",
+          "en": "Port and Logistics Line",
+          "service": "metro",
+          "corridor_side": "west_bank",
+          "from": "بندر کهن غربی",
+          "to": "پایانه‌های لجستیک غرب",
+          "planned_length_km": 37,
+          "planned_station_count": 24,
+          "status": "planned_corridor"
+        }
+      ]
+    },
+    "tram": {
+      "description": "Street-running and reserved-track light rail, including historic and waterfront corridors.",
+      "lines": [
+        {
+          "id": "T1",
+          "name": "تراموای بافت تاریخی",
+          "en": "Historic Core Tram",
+          "service": "tram",
+          "from": "بازارهای تاریخی",
+          "to": "بندر کهن غربی",
+          "planned_length_km": 18,
+          "planned_stop_count": 15,
+          "status": "planned_corridor"
+        },
+        {
+          "id": "T2",
+          "name": "تراموای ساحل غربی",
+          "en": "Western Waterfront Tram",
+          "service": "tram",
+          "from": "ساحل شمالی غرب",
+          "to": "شهرک‌های ساحلی غرب",
+          "planned_length_km": 24,
+          "planned_stop_count": 18,
+          "status": "planned_corridor"
+        },
+        {
+          "id": "T3",
+          "name": "تراموای ساحل شرقی",
+          "en": "Eastern Waterfront Tram",
+          "service": "tram",
+          "from": "ساحل شمال‌شرقی",
+          "to": "بندر مسافری شرقی",
+          "planned_length_km": 26,
+          "planned_stop_count": 20,
+          "status": "planned_corridor"
+        },
+        {
+          "id": "T4",
+          "name": "تراموای فرهنگی",
+          "en": "Culture Tram",
+          "service": "tram",
+          "from": "فرهنگ و هنر غرب",
+          "to": "محله‌های فرهنگی شرق",
+          "planned_length_km": 21,
+          "planned_stop_count": 17,
+          "status": "planned_corridor"
+        },
+        {
+          "id": "T5",
+          "name": "تراموای دانشگاهی شمال",
+          "en": "Northern University Tram",
+          "service": "tram",
+          "from": "شهرک دانشگاهی شمال‌غرب",
+          "to": "شهرک دانشگاهی شرق",
+          "planned_length_km": 22,
+          "planned_stop_count": 18,
+          "status": "planned_corridor"
+        },
+        {
+          "id": "T6",
+          "name": "تراموای مرکز مالی",
+          "en": "Financial District Tram",
+          "service": "tram",
+          "from": "قلب مالی غرب",
+          "to": "مرکز مالی شرق",
+          "planned_length_km": 17,
+          "planned_stop_count": 14,
+          "status": "planned_corridor"
+        },
+        {
+          "id": "T7",
+          "name": "تراموای پارک‌ها",
+          "en": "Metropolitan Parks Tram",
+          "service": "tram",
+          "from": "پارک‌های رودکنار غرب",
+          "to": "پارک‌های بزرگ شرق",
+          "planned_length_km": 28,
+          "planned_stop_count": 20,
+          "status": "planned_corridor"
+        },
+        {
+          "id": "T8",
+          "name": "تراموای بندر جنوبی",
+          "en": "Southern Port Tram",
+          "service": "tram",
+          "from": "پایانه‌های لجستیک غرب",
+          "to": "مرکز صنعتی شرق",
+          "planned_length_km": 25,
+          "planned_stop_count": 18,
+          "status": "planned_corridor"
+        }
+      ]
+    },
+    "brt": {
+      "description": "Physically segregated bus rapid transit with level boarding and passing lanes at major stations.",
+      "lines": [
+        {
+          "id": "B1",
+          "name": "بی‌آرتی شمالی غرب",
+          "en": "West North BRT",
+          "service": "brt",
+          "from": "بندرگاه شمال",
+          "to": "هلال مرکزی غرب",
+          "planned_length_km": 28,
+          "status": "planned_corridor"
+        },
+        {
+          "id": "B2",
+          "name": "بی‌آرتی شمالی شرق",
+          "en": "East North BRT",
+          "service": "brt",
+          "from": "بندر شمالی شرق",
+          "to": "شهر نو خاوری",
+          "planned_length_km": 30,
+          "status": "planned_corridor"
+        },
+        {
+          "id": "B3",
+          "name": "بی‌آرتی محور حکومتی",
+          "en": "Civic Axis BRT",
+          "service": "brt",
+          "from": "مرکز حکمرانی",
+          "to": "جنوب‌غرب مسکونی",
+          "planned_length_km": 24,
+          "status": "planned_corridor"
+        },
+        {
+          "id": "B4",
+          "name": "بی‌آرتی محور دانشگاهی",
+          "en": "Academic Axis BRT",
+          "service": "brt",
+          "from": "دانشگاه کهن",
+          "to": "شهرک دانشگاهی شرق",
+          "planned_length_km": 31,
+          "status": "planned_corridor"
+        },
+        {
+          "id": "B5",
+          "name": "بی‌آرتی ساحلی غرب",
+          "en": "West Shore BRT",
+          "service": "brt",
+          "from": "بندر کهن غربی",
+          "to": "شهرک‌های ساحلی غرب",
+          "planned_length_km": 25,
+          "status": "planned_corridor"
+        },
+        {
+          "id": "B6",
+          "name": "بی‌آرتی ساحلی شرق",
+          "en": "East Shore BRT",
+          "service": "brt",
+          "from": "بندرگاه شرقی",
+          "to": "بندر مسافری شرقی",
+          "planned_length_km": 27,
+          "status": "planned_corridor"
+        },
+        {
+          "id": "B7",
+          "name": "بی‌آرتی صنعتی",
+          "en": "Industrial BRT",
+          "service": "brt",
+          "from": "شهرک‌های صنعتی غرب",
+          "to": "مرکز صنعتی شرق",
+          "planned_length_km": 34,
+          "status": "planned_corridor"
+        },
+        {
+          "id": "B8",
+          "name": "بی‌آرتی فرودگاهی",
+          "en": "Airport BRT",
+          "service": "brt",
+          "from": "دروازهٔ فرودگاه غرب",
+          "to": "دروازهٔ فرودگاه شرق",
+          "planned_length_km": 39,
+          "status": "planned_corridor"
+        },
+        {
+          "id": "B9",
+          "name": "بی‌آرتی حلقهٔ میانی",
+          "en": "Middle Ring BRT",
+          "service": "brt",
+          "from": "هلال مرکزی غرب",
+          "to": "شهر نو خاوری",
+          "planned_length_km": 32,
+          "status": "planned_corridor"
+        },
+        {
+          "id": "B10",
+          "name": "بی‌آرتی جنوب",
+          "en": "Southern BRT",
+          "service": "brt",
+          "from": "پایانه‌های لجستیک غرب",
+          "to": "جنوب خاوری شهری",
+          "planned_length_km": 36,
+          "status": "planned_corridor"
+        },
+        {
+          "id": "B11",
+          "name": "بی‌آرتی باغستان",
+          "en": "Garden Suburbs BRT",
+          "service": "brt",
+          "from": "باغستان شمالی غرب",
+          "to": "حومهٔ باغی شرق",
+          "planned_length_km": 33,
+          "status": "planned_corridor"
+        },
+        {
+          "id": "B12",
+          "name": "بی‌آرتی نمایشگاهی",
+          "en": "Exhibition BRT",
+          "service": "brt",
+          "from": "فرهنگ و هنر غرب",
+          "to": "ورزشگاه‌های شرق",
+          "planned_length_km": 22,
+          "status": "planned_corridor"
+        }
+      ]
+    },
+    "commuter_rail": {
+      "description": "Regional and metropolitan rail connecting satellite towns, airports, ports and outer districts.",
+      "lines": [
+        {
+          "id": "R1",
+          "name": "قطار حومه‌ای شمال‌غرب",
+          "en": "Northwest Commuter Rail",
+          "service": "commuter_rail",
+          "from": "شهرک دانشگاهی شمال‌غرب",
+          "to": "حومهٔ باغی غرب",
+          "planned_length_km": 68,
+          "status": "planned_corridor"
+        },
+        {
+          "id": "R2",
+          "name": "قطار حومه‌ای شمال‌شرق",
+          "en": "Northeast Commuter Rail",
+          "service": "commuter_rail",
+          "from": "شهرک دانشگاهی شرق",
+          "to": "حومهٔ باغی شرق",
+          "planned_length_km": 72,
+          "status": "planned_corridor"
+        },
+        {
+          "id": "R3",
+          "name": "قطار حومه‌ای جنوب‌غرب",
+          "en": "Southwest Commuter Rail",
+          "service": "commuter_rail",
+          "from": "پایانه‌های لجستیک غرب",
+          "to": "روستاهای پیرامونی جنوب‌غرب",
+          "planned_length_km": 64,
+          "status": "planned_corridor"
+        },
+        {
+          "id": "R4",
+          "name": "قطار حومه‌ای جنوب‌شرق",
+          "en": "Southeast Commuter Rail",
+          "service": "commuter_rail",
+          "from": "جنوب خاوری شهری",
+          "to": "شهرهای اقماری جنوب‌شرق",
+          "planned_length_km": 75,
+          "status": "planned_corridor"
+        },
+        {
+          "id": "R5",
+          "name": "قطار حلقهٔ کلان‌شهری",
+          "en": "Metropolitan Orbital Rail",
+          "service": "commuter_rail",
+          "from": "دروازهٔ فرودگاه غرب",
+          "to": "دروازهٔ فرودگاه شرق",
+          "planned_length_km": 96,
+          "status": "planned_corridor"
+        },
+        {
+          "id": "R6",
+          "name": "قطار بندری",
+          "en": "Port Commuter Rail",
+          "service": "commuter_rail",
+          "from": "بندر کهن غربی",
+          "to": "بندر مسافری شرقی",
+          "planned_length_km": 54,
+          "status": "planned_corridor"
+        }
+      ]
+    },
+    "city_bus": {
+      "description": "A dense feeder and cross-district network linking neighborhoods to metro, tram, BRT, rail and ferry.",
+      "route_count_target": 300,
+      "stop_count_target": 2600,
+      "stop_design": [
+        "step_free_boarding",
+        "audible_stop_announcement",
+        "tactile_platform_edge",
+        "spoken_route_and_destination",
+        "screen_reader_accessible_schedule"
+      ]
+    },
+    "vapur": {
+      "description": "Passenger vapur and ferry service across the strait and along the northern and southern waterfronts.",
+      "routes": [
+        {
+          "id": "V01",
+          "name": "واپور ساحل شمالی غرب",
+          "en": "West North Shore Vapur",
+          "service": "vapur_passenger_ferry",
+          "pier_ids": [
+            "P01",
+            "P04",
+            "P05",
+            "P06",
+            "P07"
+          ],
+          "planned_route_length_km": 34,
+          "status": "planned_route"
+        },
+        {
+          "id": "V02",
+          "name": "واپور ساحل شمالی شرق",
+          "en": "East North Shore Vapur",
+          "service": "vapur_passenger_ferry",
+          "pier_ids": [
+            "P10",
+            "P13",
+            "P14",
+            "P15"
+          ],
+          "planned_route_length_km": 31,
+          "status": "planned_route"
+        },
+        {
+          "id": "V03",
+          "name": "واپور مرکزی دو کرانه",
+          "en": "Central Cross-Strait Vapur",
+          "service": "vapur_passenger_ferry",
+          "pier_ids": [
+            "P02",
+            "P01",
+            "P10",
+            "P11"
+          ],
+          "planned_route_length_km": 18,
+          "status": "planned_route"
+        },
+        {
+          "id": "V04",
+          "name": "واپور بازارها",
+          "en": "Bazaar Ferry",
+          "service": "vapur_passenger_ferry",
+          "pier_ids": [
+            "P02",
+            "P03",
+            "P11",
+            "P12"
+          ],
+          "planned_route_length_km": 22,
+          "status": "planned_route"
+        },
+        {
+          "id": "V05",
+          "name": "واپور دانشگاه‌ها",
+          "en": "University Ferry",
+          "service": "vapur_passenger_ferry",
+          "pier_ids": [
+            "P06",
+            "P07",
+            "P15",
+            "P14"
+          ],
+          "planned_route_length_km": 27,
+          "status": "planned_route"
+        },
+        {
+          "id": "V06",
+          "name": "واپور بندرهای جنوبی",
+          "en": "Southern Ports Ferry",
+          "service": "vapur_passenger_ferry",
+          "pier_ids": [
+            "P08",
+            "P09",
+            "P17",
+            "P18"
+          ],
+          "planned_route_length_km": 36,
+          "status": "planned_route"
+        },
+        {
+          "id": "V07",
+          "name": "واپور جزیرهٔ مهتاب",
+          "en": "Mahtab Island Ferry",
+          "service": "vapur_passenger_ferry",
+          "pier_ids": [
+            "P01",
+            "P16",
+            "P07"
+          ],
+          "planned_route_length_km": 29,
+          "status": "planned_route"
+        },
+        {
+          "id": "V08",
+          "name": "واپور جزیرهٔ مرجان",
+          "en": "Marjan Island Ferry",
+          "service": "vapur_passenger_ferry",
+          "pier_ids": [
+            "P10",
+            "P19",
+            "P12"
+          ],
+          "planned_route_length_km": 24,
+          "status": "planned_route"
+        },
+        {
+          "id": "V09",
+          "name": "واپور حلقهٔ شمالی",
+          "en": "Northern Strait Loop",
+          "service": "vapur_passenger_ferry",
+          "pier_ids": [
+            "P04",
+            "P07",
+            "P14",
+            "P13"
+          ],
+          "planned_route_length_km": 42,
+          "status": "planned_route"
+        },
+        {
+          "id": "V10",
+          "name": "واپور حلقهٔ مرکزی",
+          "en": "Central Strait Loop",
+          "service": "vapur_passenger_ferry",
+          "pier_ids": [
+            "P02",
+            "P03",
+            "P10",
+            "P11",
+            "P12"
+          ],
+          "planned_route_length_km": 25,
+          "status": "planned_route"
+        },
+        {
+          "id": "V11",
+          "name": "واپور حلقهٔ جنوبی",
+          "en": "Southern Strait Loop",
+          "service": "vapur_passenger_ferry",
+          "pier_ids": [
+            "P08",
+            "P09",
+            "P17",
+            "P20"
+          ],
+          "planned_route_length_km": 39,
+          "status": "planned_route"
+        },
+        {
+          "id": "V12",
+          "name": "واپور مسیر تفریحی",
+          "en": "Leisure Waterfront Ferry",
+          "service": "vapur_passenger_ferry",
+          "pier_ids": [
+            "P03",
+            "P01",
+            "P10",
+            "P19"
+          ],
+          "planned_route_length_km": 21,
+          "status": "planned_route"
+        },
+        {
+          "id": "V13",
+          "name": "واپور سریع شمال به مرکز",
+          "en": "North-to-Centre Express Vapur",
+          "service": "vapur_passenger_ferry",
+          "pier_ids": [
+            "P07",
+            "P01",
+            "P10",
+            "P14"
+          ],
+          "planned_route_length_km": 33,
+          "status": "planned_route"
+        },
+        {
+          "id": "V14",
+          "name": "واپور سریع جنوب به مرکز",
+          "en": "South-to-Centre Express Vapur",
+          "service": "vapur_passenger_ferry",
+          "pier_ids": [
+            "P09",
+            "P02",
+            "P11",
+            "P18"
+          ],
+          "planned_route_length_km": 35,
+          "status": "planned_route"
+        }
+      ],
+      "piers": [
+        {
+          "id": "P01",
+          "name": "اسکلهٔ مرکزی پردیس",
+          "en": "Paradise Central Pier",
+          "shore": "west_bank",
+          "sector": "central",
+          "accessibility": [
+            "step_free_pier_access",
+            "audible_departure_announcements",
+            "tactile_wayfinding",
+            "screen_reader_friendly_ticketing"
+          ],
+          "status": "planned_terminal"
+        },
+        {
+          "id": "P02",
+          "name": "اسکلهٔ بندر کهن",
+          "en": "Old Harbor Pier",
+          "shore": "west_bank",
+          "sector": "central",
+          "accessibility": [
+            "step_free_pier_access",
+            "audible_departure_announcements",
+            "tactile_wayfinding",
+            "screen_reader_friendly_ticketing"
+          ],
+          "status": "planned_terminal"
+        },
+        {
+          "id": "P03",
+          "name": "اسکلهٔ ساحل فرهنگ",
+          "en": "Culture Shore Pier",
+          "shore": "west_bank",
+          "sector": "central",
+          "accessibility": [
+            "step_free_pier_access",
+            "audible_departure_announcements",
+            "tactile_wayfinding",
+            "screen_reader_friendly_ticketing"
+          ],
+          "status": "planned_terminal"
+        },
+        {
+          "id": "P04",
+          "name": "اسکلهٔ شمال غرب",
+          "en": "Northwest Pier",
+          "shore": "west_bank",
+          "sector": "north",
+          "accessibility": [
+            "step_free_pier_access",
+            "audible_departure_announcements",
+            "tactile_wayfinding",
+            "screen_reader_friendly_ticketing"
+          ],
+          "status": "planned_terminal"
+        },
+        {
+          "id": "P05",
+          "name": "اسکلهٔ باغستان",
+          "en": "Garden Quarter Pier",
+          "shore": "west_bank",
+          "sector": "north",
+          "accessibility": [
+            "step_free_pier_access",
+            "audible_departure_announcements",
+            "tactile_wayfinding",
+            "screen_reader_friendly_ticketing"
+          ],
+          "status": "planned_terminal"
+        },
+        {
+          "id": "P06",
+          "name": "اسکلهٔ دانشگاه شمال",
+          "en": "Northern University Pier",
+          "shore": "west_bank",
+          "sector": "north",
+          "accessibility": [
+            "step_free_pier_access",
+            "audible_departure_announcements",
+            "tactile_wayfinding",
+            "screen_reader_friendly_ticketing"
+          ],
+          "status": "planned_terminal"
+        },
+        {
+          "id": "P07",
+          "name": "اسکلهٔ خلیج سپیده",
+          "en": "Sepideh Gulf Pier",
+          "shore": "west_bank",
+          "sector": "north",
+          "accessibility": [
+            "step_free_pier_access",
+            "audible_departure_announcements",
+            "tactile_wayfinding",
+            "screen_reader_friendly_ticketing"
+          ],
+          "status": "planned_terminal"
+        },
+        {
+          "id": "P08",
+          "name": "اسکلهٔ جنوب غرب",
+          "en": "Southwest Pier",
+          "shore": "west_bank",
+          "sector": "south",
+          "accessibility": [
+            "step_free_pier_access",
+            "audible_departure_announcements",
+            "tactile_wayfinding",
+            "screen_reader_friendly_ticketing"
+          ],
+          "status": "planned_terminal"
+        },
+        {
+          "id": "P09",
+          "name": "اسکلهٔ بارانداز غرب",
+          "en": "Western Freight Quay",
+          "shore": "west_bank",
+          "sector": "south",
+          "accessibility": [
+            "step_free_pier_access",
+            "audible_departure_announcements",
+            "tactile_wayfinding",
+            "screen_reader_friendly_ticketing"
+          ],
+          "status": "planned_terminal"
+        },
+        {
+          "id": "P10",
+          "name": "اسکلهٔ مرکزی شرق",
+          "en": "Eastern Central Pier",
+          "shore": "east_bank",
+          "sector": "central",
+          "accessibility": [
+            "step_free_pier_access",
+            "audible_departure_announcements",
+            "tactile_wayfinding",
+            "screen_reader_friendly_ticketing"
+          ],
+          "status": "planned_terminal"
+        },
+        {
+          "id": "P11",
+          "name": "اسکلهٔ بازار شرق",
+          "en": "Eastern Bazaar Pier",
+          "shore": "east_bank",
+          "sector": "central",
+          "accessibility": [
+            "step_free_pier_access",
+            "audible_departure_announcements",
+            "tactile_wayfinding",
+            "screen_reader_friendly_ticketing"
+          ],
+          "status": "planned_terminal"
+        },
+        {
+          "id": "P12",
+          "name": "اسکلهٔ ساحل شرقی",
+          "en": "Eastern Shore Pier",
+          "shore": "east_bank",
+          "sector": "central",
+          "accessibility": [
+            "step_free_pier_access",
+            "audible_departure_announcements",
+            "tactile_wayfinding",
+            "screen_reader_friendly_ticketing"
+          ],
+          "status": "planned_terminal"
+        },
+        {
+          "id": "P13",
+          "name": "اسکلهٔ شمال شرق",
+          "en": "Northeast Pier",
+          "shore": "east_bank",
+          "sector": "north",
+          "accessibility": [
+            "step_free_pier_access",
+            "audible_departure_announcements",
+            "tactile_wayfinding",
+            "screen_reader_friendly_ticketing"
+          ],
+          "status": "planned_terminal"
+        },
+        {
+          "id": "P14",
+          "name": "اسکلهٔ بندر شمالی",
+          "en": "Northern Eastern Harbor Pier",
+          "shore": "east_bank",
+          "sector": "north",
+          "accessibility": [
+            "step_free_pier_access",
+            "audible_departure_announcements",
+            "tactile_wayfinding",
+            "screen_reader_friendly_ticketing"
+          ],
+          "status": "planned_terminal"
+        },
+        {
+          "id": "P15",
+          "name": "اسکلهٔ دانشگاه شرق",
+          "en": "Eastern University Pier",
+          "shore": "east_bank",
+          "sector": "north",
+          "accessibility": [
+            "step_free_pier_access",
+            "audible_departure_announcements",
+            "tactile_wayfinding",
+            "screen_reader_friendly_ticketing"
+          ],
+          "status": "planned_terminal"
+        },
+        {
+          "id": "P16",
+          "name": "اسکلهٔ جزیرهٔ مهتاب",
+          "en": "Mahtab Island Pier",
+          "shore": "island",
+          "sector": "north",
+          "accessibility": [
+            "step_free_pier_access",
+            "audible_departure_announcements",
+            "tactile_wayfinding",
+            "screen_reader_friendly_ticketing"
+          ],
+          "status": "planned_terminal"
+        },
+        {
+          "id": "P17",
+          "name": "اسکلهٔ جنوب شرق",
+          "en": "Southeast Pier",
+          "shore": "east_bank",
+          "sector": "south",
+          "accessibility": [
+            "step_free_pier_access",
+            "audible_departure_announcements",
+            "tactile_wayfinding",
+            "screen_reader_friendly_ticketing"
+          ],
+          "status": "planned_terminal"
+        },
+        {
+          "id": "P18",
+          "name": "اسکلهٔ بندر مسافری شرق",
+          "en": "Eastern Passenger Port Pier",
+          "shore": "east_bank",
+          "sector": "south",
+          "accessibility": [
+            "step_free_pier_access",
+            "audible_departure_announcements",
+            "tactile_wayfinding",
+            "screen_reader_friendly_ticketing"
+          ],
+          "status": "planned_terminal"
+        },
+        {
+          "id": "P19",
+          "name": "اسکلهٔ جزیرهٔ مرجان",
+          "en": "Marjan Island Pier",
+          "shore": "island",
+          "sector": "central",
+          "accessibility": [
+            "step_free_pier_access",
+            "audible_departure_announcements",
+            "tactile_wayfinding",
+            "screen_reader_friendly_ticketing"
+          ],
+          "status": "planned_terminal"
+        },
+        {
+          "id": "P20",
+          "name": "اسکلهٔ خلیج جنوبی",
+          "en": "Southern Gulf Pier",
+          "shore": "east_bank",
+          "sector": "south",
+          "accessibility": [
+            "step_free_pier_access",
+            "audible_departure_announcements",
+            "tactile_wayfinding",
+            "screen_reader_friendly_ticketing"
+          ],
+          "status": "planned_terminal"
+        }
+      ]
+    },
+    "taxi": {
+      "description": "Licensed taxi ranks, street-hail zones, accessible vehicle dispatch and door-to-door service.",
+      "taxi_stand_target": 450
+    }
+  },
+  "bridges_and_tunnels": [
+    {
+      "id": "paradise_bridge_sepehr",
+      "name": "پل سپهر",
+      "en": "Sepehr Bridge",
+      "mode": [
+        "road",
+        "bus",
+        "pedestrian"
+      ]
+    },
+    {
+      "id": "paradise_bridge_azadi",
+      "name": "پل آزادی",
+      "en": "Azadi Bridge",
+      "mode": [
+        "road",
+        "tram",
+        "pedestrian"
+      ]
+    },
+    {
+      "id": "paradise_bridge_north",
+      "name": "پل شمالی",
+      "en": "Northern Bridge",
+      "mode": [
+        "road",
+        "metro",
+        "pedestrian"
+      ]
+    },
+    {
+      "id": "paradise_rail_tunnel",
+      "name": "تونل ریلی پیوند",
+      "en": "Payvand Rail Tunnel",
+      "mode": [
+        "metro",
+        "commuter_rail"
+      ]
+    },
+    {
+      "id": "paradise_road_tunnel",
+      "name": "تونل ساحلی",
+      "en": "Coastal Road Tunnel",
+      "mode": [
+        "road",
+        "bus"
+      ]
+    }
+  ],
+  "transfer_policy": {
+    "target_interchange_nodes": 85,
+    "maximum_planned_walk_between_modes_m": 250,
+    "fare_integration": true,
+    "timed_transfers": true,
+    "audible_platform_and_pier_announcements": true
+  },
+  "implementation_boundary": "This file defines the approved network structure and route corridors. It does not yet contain surveyed stop coordinates, platform geometry, timetables, vehicle fleets, track topology or a fully routable passenger graph."
+}

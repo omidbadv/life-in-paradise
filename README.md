@@ -19,13 +19,15 @@ The world itself is not a world about blindness. People living inside it are sig
 
 ## Current status
 
-The repository is in its foundation and design phase. The first milestone is to define the simulation's principles, world model, architecture, and accessibility contract before expanding into gameplay systems.
+The repository is in its foundation and design phase. Paradise is now planned as a fictional two-bank megacity: 1,800 km2 of built-up urban area, a 5,300 km2 metropolitan region, a 17 million population target, 48 municipal districts, and a multimodal transit master plan. The existing 57.6 km2 central core remains the first detailed street-graph area; the wider city is not yet fully mapped or routable.
 
 ## Documentation
 
 - [Vision and design principles](docs/VISION.md)
 - [World bible](docs/WORLD_BIBLE.md)
 - [Geographic atlas](docs/ATLAS.md)
+- [Paradise metropolitan master plan — 48 districts, two shores](data/world/cities/paradise_metropolis_masterplan.json)
+- [Paradise multimodal transport master plan](data/world/cities/paradise_transport_masterplan.json)
 - [Paradise street graph data — 50 urban districts](data/world/cities/paradise_street_graph.json)
 - [Paradise destinations — 1,000 named places](data/world/cities/paradise_places.json)
 - [Architecture](docs/ARCHITECTURE.md)

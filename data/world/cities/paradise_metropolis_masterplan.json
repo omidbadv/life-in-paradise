@@ -1,0 +1,1329 @@
+{
+  "schema_version": 1,
+  "city_id": "city_paradise",
+  "name": "طرح جامع کلان‌شهر پردیس",
+  "en": "Paradise Metropolitan Master Plan",
+  "status": "approved_masterplan_design",
+  "scale": {
+    "built_up_urban_area_km2": 1800,
+    "metropolitan_region_area_km2": 5300,
+    "population_target": 17000000,
+    "population_target_range": [
+      15000000,
+      18000000
+    ],
+    "municipal_district_count": 48,
+    "municipal_districts_per_bank": 24,
+    "central_neighborhood_count": 50,
+    "mapped_central_core_area_km2": 57.6,
+    "current_detailed_road_graph_area_km2": 57.6,
+    "current_detailed_road_graph_is_complete_city": false
+  },
+  "geography": {
+    "inspiration": "A fictional megacity combining the metropolitan scale and layered urban intensity of Tehran with the two-shore maritime geography and ferry culture associated with Istanbul.",
+    "originality_rule": "All street names, district names, landmarks, station names, and coordinates are fictional. Real cities are inspiration only; no real street map is copied.",
+    "primary_landforms": [
+      {
+        "id": "land_west_bank",
+        "name": "کرانهٔ باختری",
+        "en": "Western Bank",
+        "role": "historic_and_civic_metropolitan_side"
+      },
+      {
+        "id": "land_east_bank",
+        "name": "کرانهٔ خاوری",
+        "en": "Eastern Bank",
+        "role": "new_growth_financial_and_residential_side"
+      }
+    ],
+    "waterway": {
+      "id": "paradise_strait",
+      "name": "تنگهٔ پردیس",
+      "en": "Paradise Strait",
+      "type": "navigable_urban_strait",
+      "orientation": "north_south",
+      "approximate_length_km": 64,
+      "width_range_km": [
+        1.2,
+        4.5
+      ],
+      "northern_connection": "خلیج سپیده",
+      "southern_connection": "دریای لاجورد",
+      "separates_banks": [
+        "western_bank",
+        "eastern_bank"
+      ],
+      "supports": [
+        "vapur",
+        "passenger_ferry",
+        "water_taxi",
+        "harbor_service",
+        "coastal_navigation"
+      ],
+      "geometry_status": "conceptual_corridor_not_yet_polygonized"
+    },
+    "urban_form": {
+      "northern_sector": "waterfront neighborhoods, forested hills, universities, garden suburbs, northern ferry piers",
+      "central_sector": "historic core, civic institutions, dense commercial districts, bridges, interchange hubs and older waterfronts",
+      "southern_sector": "ports, logistics, industrial districts, dense residential belts, coastal promenades and regional rail terminals",
+      "terrain": "fictional hills, plateaus, valleys, coastal flats, islands and river-mouth parks",
+      "shoreline_character": "irregular bays, headlands, coves, ferry inlets and public waterfront promenades"
+    },
+    "crossings": [
+      {
+        "id": "paradise_bridge_sepehr",
+        "name": "پل سپهر",
+        "en": "Sepehr Bridge",
+        "mode": [
+          "road",
+          "bus",
+          "pedestrian"
+        ]
+      },
+      {
+        "id": "paradise_bridge_azadi",
+        "name": "پل آزادی",
+        "en": "Azadi Bridge",
+        "mode": [
+          "road",
+          "tram",
+          "pedestrian"
+        ]
+      },
+      {
+        "id": "paradise_bridge_north",
+        "name": "پل شمالی",
+        "en": "Northern Bridge",
+        "mode": [
+          "road",
+          "metro",
+          "pedestrian"
+        ]
+      },
+      {
+        "id": "paradise_rail_tunnel",
+        "name": "تونل ریلی پیوند",
+        "en": "Payvand Rail Tunnel",
+        "mode": [
+          "metro",
+          "commuter_rail"
+        ]
+      },
+      {
+        "id": "paradise_road_tunnel",
+        "name": "تونل ساحلی",
+        "en": "Coastal Road Tunnel",
+        "mode": [
+          "road",
+          "bus"
+        ]
+      }
+    ]
+  },
+  "municipal_districts": [
+    {
+      "id": "paradise_municipal_district_01",
+      "name": "بندر کهن غربی",
+      "en": "Old Western Harbor",
+      "side": "western_bank",
+      "kind": "port_mixed",
+      "planning_band": "northern",
+      "grid": {
+        "side_row": 0,
+        "side_column": 0
+      },
+      "centroid_km": {
+        "x": -34,
+        "y": -42
+      },
+      "area_km2": 24,
+      "spatial_status": "planned_centroid_only",
+      "density_profile": "waterfront_mixed"
+    },
+    {
+      "id": "paradise_municipal_district_02",
+      "name": "ارگ سپهر",
+      "en": "Sepehr Citadel",
+      "side": "western_bank",
+      "kind": "historic_government",
+      "planning_band": "northern",
+      "grid": {
+        "side_row": 0,
+        "side_column": 1
+      },
+      "centroid_km": {
+        "x": -26,
+        "y": -42
+      },
+      "area_km2": 28,
+      "spatial_status": "planned_centroid_only",
+      "density_profile": "high_density_mixed"
+    },
+    {
+      "id": "paradise_municipal_district_03",
+      "name": "مرکز حکمرانی",
+      "en": "Civic Capital Core",
+      "side": "western_bank",
+      "kind": "government_civic",
+      "planning_band": "northern",
+      "grid": {
+        "side_row": 0,
+        "side_column": 2
+      },
+      "centroid_km": {
+        "x": -18,
+        "y": -42
+      },
+      "area_km2": 32,
+      "spatial_status": "planned_centroid_only",
+      "density_profile": "high_density_mixed"
+    },
+    {
+      "id": "paradise_municipal_district_04",
+      "name": "بازارهای تاریخی",
+      "en": "Historic Bazaars",
+      "side": "western_bank",
+      "kind": "historic_commercial",
+      "planning_band": "northern",
+      "grid": {
+        "side_row": 0,
+        "side_column": 3
+      },
+      "centroid_km": {
+        "x": -10,
+        "y": -42
+      },
+      "area_km2": 36,
+      "spatial_status": "planned_centroid_only",
+      "density_profile": "high_density_mixed"
+    },
+    {
+      "id": "paradise_municipal_district_05",
+      "name": "قلب مالی غرب",
+      "en": "Western Financial Core",
+      "side": "western_bank",
+      "kind": "financial",
+      "planning_band": "northern",
+      "grid": {
+        "side_row": 1,
+        "side_column": 0
+      },
+      "centroid_km": {
+        "x": -34,
+        "y": -25
+      },
+      "area_km2": 40,
+      "spatial_status": "planned_centroid_only",
+      "density_profile": "high_density_mixed"
+    },
+    {
+      "id": "paradise_municipal_district_06",
+      "name": "فرهنگ و هنر غرب",
+      "en": "Western Arts and Culture",
+      "side": "western_bank",
+      "kind": "culture",
+      "planning_band": "northern",
+      "grid": {
+        "side_row": 1,
+        "side_column": 1
+      },
+      "centroid_km": {
+        "x": -26,
+        "y": -25
+      },
+      "area_km2": 44,
+      "spatial_status": "planned_centroid_only",
+      "density_profile": "mixed_urban"
+    },
+    {
+      "id": "paradise_municipal_district_07",
+      "name": "دانشگاه کهن",
+      "en": "Old University Quarter",
+      "side": "western_bank",
+      "kind": "education",
+      "planning_band": "northern",
+      "grid": {
+        "side_row": 1,
+        "side_column": 2
+      },
+      "centroid_km": {
+        "x": -18,
+        "y": -25
+      },
+      "area_km2": 48,
+      "spatial_status": "planned_centroid_only",
+      "density_profile": "mixed_urban"
+    },
+    {
+      "id": "paradise_municipal_district_08",
+      "name": "پارک فناوری غرب",
+      "en": "Western Technology Park",
+      "side": "western_bank",
+      "kind": "technology",
+      "planning_band": "northern",
+      "grid": {
+        "side_row": 1,
+        "side_column": 3
+      },
+      "centroid_km": {
+        "x": -10,
+        "y": -25
+      },
+      "area_km2": 48,
+      "spatial_status": "planned_centroid_only",
+      "density_profile": "mixed_urban"
+    },
+    {
+      "id": "paradise_municipal_district_09",
+      "name": "هلال مرکزی غرب",
+      "en": "Western Central Crescent",
+      "side": "western_bank",
+      "kind": "mixed_urban",
+      "planning_band": "central",
+      "grid": {
+        "side_row": 2,
+        "side_column": 0
+      },
+      "centroid_km": {
+        "x": -34,
+        "y": -8
+      },
+      "area_km2": 24,
+      "spatial_status": "planned_centroid_only",
+      "density_profile": "mixed_urban"
+    },
+    {
+      "id": "paradise_municipal_district_10",
+      "name": "محله‌های شمال‌غرب",
+      "en": "Northwest Neighborhoods",
+      "side": "western_bank",
+      "kind": "residential",
+      "planning_band": "central",
+      "grid": {
+        "side_row": 2,
+        "side_column": 1
+      },
+      "centroid_km": {
+        "x": -26,
+        "y": -8
+      },
+      "area_km2": 28,
+      "spatial_status": "planned_centroid_only",
+      "density_profile": "mixed_urban"
+    },
+    {
+      "id": "paradise_municipal_district_11",
+      "name": "باغستان شمالی غرب",
+      "en": "Western Northern Gardens",
+      "side": "western_bank",
+      "kind": "green_residential",
+      "planning_band": "central",
+      "grid": {
+        "side_row": 2,
+        "side_column": 2
+      },
+      "centroid_km": {
+        "x": -18,
+        "y": -8
+      },
+      "area_km2": 32,
+      "spatial_status": "planned_centroid_only",
+      "density_profile": "mixed_urban"
+    },
+    {
+      "id": "paradise_municipal_district_12",
+      "name": "ارتفاعات شمال‌غرب",
+      "en": "Northwest Highlands",
+      "side": "western_bank",
+      "kind": "low_density_residential",
+      "planning_band": "central",
+      "grid": {
+        "side_row": 2,
+        "side_column": 3
+      },
+      "centroid_km": {
+        "x": -10,
+        "y": -8
+      },
+      "area_km2": 36,
+      "spatial_status": "planned_centroid_only",
+      "density_profile": "low_density"
+    },
+    {
+      "id": "paradise_municipal_district_13",
+      "name": "ساحل شمالی غرب",
+      "en": "Western North Shore",
+      "side": "western_bank",
+      "kind": "waterfront",
+      "planning_band": "central",
+      "grid": {
+        "side_row": 3,
+        "side_column": 0
+      },
+      "centroid_km": {
+        "x": -34,
+        "y": 9
+      },
+      "area_km2": 40,
+      "spatial_status": "planned_centroid_only",
+      "density_profile": "waterfront_mixed"
+    },
+    {
+      "id": "paradise_municipal_district_14",
+      "name": "بندرگاه شمال",
+      "en": "Northern Harbor",
+      "side": "western_bank",
+      "kind": "port_passenger",
+      "planning_band": "central",
+      "grid": {
+        "side_row": 3,
+        "side_column": 1
+      },
+      "centroid_km": {
+        "x": -26,
+        "y": 9
+      },
+      "area_km2": 44,
+      "spatial_status": "planned_centroid_only",
+      "density_profile": "waterfront_mixed"
+    },
+    {
+      "id": "paradise_municipal_district_15",
+      "name": "شهرک دانشگاهی شمال‌غرب",
+      "en": "Northwest Academic City",
+      "side": "western_bank",
+      "kind": "education",
+      "planning_band": "central",
+      "grid": {
+        "side_row": 3,
+        "side_column": 2
+      },
+      "centroid_km": {
+        "x": -18,
+        "y": 9
+      },
+      "area_km2": 48,
+      "spatial_status": "planned_centroid_only",
+      "density_profile": "mixed_urban"
+    },
+    {
+      "id": "paradise_municipal_district_16",
+      "name": "دروازهٔ فرودگاه غرب",
+      "en": "Western Airport Gateway",
+      "side": "western_bank",
+      "kind": "airport",
+      "planning_band": "central",
+      "grid": {
+        "side_row": 3,
+        "side_column": 3
+      },
+      "centroid_km": {
+        "x": -10,
+        "y": 9
+      },
+      "area_km2": 48,
+      "spatial_status": "planned_centroid_only",
+      "density_profile": "waterfront_mixed"
+    },
+    {
+      "id": "paradise_municipal_district_17",
+      "name": "جنوب‌غرب مسکونی",
+      "en": "Southwest Residential",
+      "side": "western_bank",
+      "kind": "residential",
+      "planning_band": "southern",
+      "grid": {
+        "side_row": 4,
+        "side_column": 0
+      },
+      "centroid_km": {
+        "x": -34,
+        "y": 26
+      },
+      "area_km2": 24,
+      "spatial_status": "planned_centroid_only",
+      "density_profile": "mixed_urban"
+    },
+    {
+      "id": "paradise_municipal_district_18",
+      "name": "شهرک‌های صنعتی غرب",
+      "en": "Western Industrial Estates",
+      "side": "western_bank",
+      "kind": "industrial",
+      "planning_band": "southern",
+      "grid": {
+        "side_row": 4,
+        "side_column": 1
+      },
+      "centroid_km": {
+        "x": -26,
+        "y": 26
+      },
+      "area_km2": 28,
+      "spatial_status": "planned_centroid_only",
+      "density_profile": "employment_and_logistics"
+    },
+    {
+      "id": "paradise_municipal_district_19",
+      "name": "پایانه‌های لجستیک غرب",
+      "en": "Western Logistics Hub",
+      "side": "western_bank",
+      "kind": "logistics",
+      "planning_band": "southern",
+      "grid": {
+        "side_row": 4,
+        "side_column": 2
+      },
+      "centroid_km": {
+        "x": -18,
+        "y": 26
+      },
+      "area_km2": 32,
+      "spatial_status": "planned_centroid_only",
+      "density_profile": "employment_and_logistics"
+    },
+    {
+      "id": "paradise_municipal_district_20",
+      "name": "پارک‌های رودکنار غرب",
+      "en": "Western Riverfront Parks",
+      "side": "western_bank",
+      "kind": "recreation",
+      "planning_band": "southern",
+      "grid": {
+        "side_row": 4,
+        "side_column": 3
+      },
+      "centroid_km": {
+        "x": -10,
+        "y": 26
+      },
+      "area_km2": 36,
+      "spatial_status": "planned_centroid_only",
+      "density_profile": "mixed_urban"
+    },
+    {
+      "id": "paradise_municipal_district_21",
+      "name": "شهرک‌های ساحلی غرب",
+      "en": "Western Coastal New Towns",
+      "side": "western_bank",
+      "kind": "waterfront_residential",
+      "planning_band": "southern",
+      "grid": {
+        "side_row": 5,
+        "side_column": 0
+      },
+      "centroid_km": {
+        "x": -34,
+        "y": 43
+      },
+      "area_km2": 40,
+      "spatial_status": "planned_centroid_only",
+      "density_profile": "waterfront_mixed"
+    },
+    {
+      "id": "paradise_municipal_district_22",
+      "name": "مرکز درمانی غرب",
+      "en": "Western Medical Center",
+      "side": "western_bank",
+      "kind": "healthcare",
+      "planning_band": "southern",
+      "grid": {
+        "side_row": 5,
+        "side_column": 1
+      },
+      "centroid_km": {
+        "x": -26,
+        "y": 43
+      },
+      "area_km2": 44,
+      "spatial_status": "planned_centroid_only",
+      "density_profile": "mixed_urban"
+    },
+    {
+      "id": "paradise_municipal_district_23",
+      "name": "دهکدهٔ ورزشی غرب",
+      "en": "Western Sports Village",
+      "side": "western_bank",
+      "kind": "sports",
+      "planning_band": "southern",
+      "grid": {
+        "side_row": 5,
+        "side_column": 2
+      },
+      "centroid_km": {
+        "x": -18,
+        "y": 43
+      },
+      "area_km2": 48,
+      "spatial_status": "planned_centroid_only",
+      "density_profile": "waterfront_mixed"
+    },
+    {
+      "id": "paradise_municipal_district_24",
+      "name": "حومهٔ باغی غرب",
+      "en": "Western Garden Suburbs",
+      "side": "western_bank",
+      "kind": "suburban_green",
+      "planning_band": "southern",
+      "grid": {
+        "side_row": 5,
+        "side_column": 3
+      },
+      "centroid_km": {
+        "x": -10,
+        "y": 43
+      },
+      "area_km2": 48,
+      "spatial_status": "planned_centroid_only",
+      "density_profile": "mixed_urban"
+    },
+    {
+      "id": "paradise_municipal_district_25",
+      "name": "بندرگاه شرقی",
+      "en": "Eastern Harbor",
+      "side": "eastern_bank",
+      "kind": "port_mixed",
+      "planning_band": "northern",
+      "grid": {
+        "side_row": 0,
+        "side_column": 0
+      },
+      "centroid_km": {
+        "x": 10,
+        "y": -42
+      },
+      "area_km2": 24,
+      "spatial_status": "planned_centroid_only",
+      "density_profile": "waterfront_mixed"
+    },
+    {
+      "id": "paradise_municipal_district_26",
+      "name": "مرکز مالی شرق",
+      "en": "Eastern Financial Core",
+      "side": "eastern_bank",
+      "kind": "financial",
+      "planning_band": "northern",
+      "grid": {
+        "side_row": 0,
+        "side_column": 1
+      },
+      "centroid_km": {
+        "x": 18,
+        "y": -42
+      },
+      "area_km2": 28,
+      "spatial_status": "planned_centroid_only",
+      "density_profile": "high_density_mixed"
+    },
+    {
+      "id": "paradise_municipal_district_27",
+      "name": "شهر نو خاوری",
+      "en": "Eastern New City",
+      "side": "eastern_bank",
+      "kind": "mixed_urban",
+      "planning_band": "northern",
+      "grid": {
+        "side_row": 0,
+        "side_column": 2
+      },
+      "centroid_km": {
+        "x": 26,
+        "y": -42
+      },
+      "area_km2": 32,
+      "spatial_status": "planned_centroid_only",
+      "density_profile": "mixed_urban"
+    },
+    {
+      "id": "paradise_municipal_district_28",
+      "name": "دانشگاه شرق",
+      "en": "Eastern University Quarter",
+      "side": "eastern_bank",
+      "kind": "education",
+      "planning_band": "northern",
+      "grid": {
+        "side_row": 0,
+        "side_column": 3
+      },
+      "centroid_km": {
+        "x": 34,
+        "y": -42
+      },
+      "area_km2": 36,
+      "spatial_status": "planned_centroid_only",
+      "density_profile": "mixed_urban"
+    },
+    {
+      "id": "paradise_municipal_district_29",
+      "name": "پارک فناوری شرق",
+      "en": "Eastern Technology Park",
+      "side": "eastern_bank",
+      "kind": "technology",
+      "planning_band": "northern",
+      "grid": {
+        "side_row": 1,
+        "side_column": 0
+      },
+      "centroid_km": {
+        "x": 10,
+        "y": -25
+      },
+      "area_km2": 40,
+      "spatial_status": "planned_centroid_only",
+      "density_profile": "mixed_urban"
+    },
+    {
+      "id": "paradise_municipal_district_30",
+      "name": "بازارهای کرانهٔ خاوری",
+      "en": "Eastern Shore Markets",
+      "side": "eastern_bank",
+      "kind": "commercial",
+      "planning_band": "northern",
+      "grid": {
+        "side_row": 1,
+        "side_column": 1
+      },
+      "centroid_km": {
+        "x": 18,
+        "y": -25
+      },
+      "area_km2": 44,
+      "spatial_status": "planned_centroid_only",
+      "density_profile": "high_density_mixed"
+    },
+    {
+      "id": "paradise_municipal_district_31",
+      "name": "باغ‌های شمال‌شرق",
+      "en": "Northeast Gardens",
+      "side": "eastern_bank",
+      "kind": "green_residential",
+      "planning_band": "northern",
+      "grid": {
+        "side_row": 1,
+        "side_column": 2
+      },
+      "centroid_km": {
+        "x": 26,
+        "y": -25
+      },
+      "area_km2": 48,
+      "spatial_status": "planned_centroid_only",
+      "density_profile": "mixed_urban"
+    },
+    {
+      "id": "paradise_municipal_district_32",
+      "name": "تپه‌های شمال‌شرق",
+      "en": "Northeast Hills",
+      "side": "eastern_bank",
+      "kind": "low_density_residential",
+      "planning_band": "northern",
+      "grid": {
+        "side_row": 1,
+        "side_column": 3
+      },
+      "centroid_km": {
+        "x": 34,
+        "y": -25
+      },
+      "area_km2": 48,
+      "spatial_status": "planned_centroid_only",
+      "density_profile": "low_density"
+    },
+    {
+      "id": "paradise_municipal_district_33",
+      "name": "ساحل شمال‌شرقی",
+      "en": "Northeastern Shore",
+      "side": "eastern_bank",
+      "kind": "waterfront",
+      "planning_band": "central",
+      "grid": {
+        "side_row": 2,
+        "side_column": 0
+      },
+      "centroid_km": {
+        "x": 10,
+        "y": -8
+      },
+      "area_km2": 24,
+      "spatial_status": "planned_centroid_only",
+      "density_profile": "waterfront_mixed"
+    },
+    {
+      "id": "paradise_municipal_district_34",
+      "name": "بندر شمالی شرق",
+      "en": "Northeastern Harbor",
+      "side": "eastern_bank",
+      "kind": "port_passenger",
+      "planning_band": "central",
+      "grid": {
+        "side_row": 2,
+        "side_column": 1
+      },
+      "centroid_km": {
+        "x": 18,
+        "y": -8
+      },
+      "area_km2": 28,
+      "spatial_status": "planned_centroid_only",
+      "density_profile": "waterfront_mixed"
+    },
+    {
+      "id": "paradise_municipal_district_35",
+      "name": "شهرک دانشگاهی شرق",
+      "en": "Eastern Academic City",
+      "side": "eastern_bank",
+      "kind": "education",
+      "planning_band": "central",
+      "grid": {
+        "side_row": 2,
+        "side_column": 2
+      },
+      "centroid_km": {
+        "x": 26,
+        "y": -8
+      },
+      "area_km2": 32,
+      "spatial_status": "planned_centroid_only",
+      "density_profile": "mixed_urban"
+    },
+    {
+      "id": "paradise_municipal_district_36",
+      "name": "دروازهٔ فرودگاه شرق",
+      "en": "Eastern Airport Gateway",
+      "side": "eastern_bank",
+      "kind": "airport",
+      "planning_band": "central",
+      "grid": {
+        "side_row": 2,
+        "side_column": 3
+      },
+      "centroid_km": {
+        "x": 34,
+        "y": -8
+      },
+      "area_km2": 36,
+      "spatial_status": "planned_centroid_only",
+      "density_profile": "waterfront_mixed"
+    },
+    {
+      "id": "paradise_municipal_district_37",
+      "name": "شهرک مسکونی شمال‌شرق",
+      "en": "Northeast Residential Estates",
+      "side": "eastern_bank",
+      "kind": "residential",
+      "planning_band": "central",
+      "grid": {
+        "side_row": 3,
+        "side_column": 0
+      },
+      "centroid_km": {
+        "x": 10,
+        "y": 9
+      },
+      "area_km2": 40,
+      "spatial_status": "planned_centroid_only",
+      "density_profile": "mixed_urban"
+    },
+    {
+      "id": "paradise_municipal_district_38",
+      "name": "مرکز صنعتی شرق",
+      "en": "Eastern Industrial Center",
+      "side": "eastern_bank",
+      "kind": "industrial",
+      "planning_band": "central",
+      "grid": {
+        "side_row": 3,
+        "side_column": 1
+      },
+      "centroid_km": {
+        "x": 18,
+        "y": 9
+      },
+      "area_km2": 44,
+      "spatial_status": "planned_centroid_only",
+      "density_profile": "employment_and_logistics"
+    },
+    {
+      "id": "paradise_municipal_district_39",
+      "name": "پایانهٔ لجستیک شرق",
+      "en": "Eastern Logistics Terminal",
+      "side": "eastern_bank",
+      "kind": "logistics",
+      "planning_band": "central",
+      "grid": {
+        "side_row": 3,
+        "side_column": 2
+      },
+      "centroid_km": {
+        "x": 26,
+        "y": 9
+      },
+      "area_km2": 48,
+      "spatial_status": "planned_centroid_only",
+      "density_profile": "employment_and_logistics"
+    },
+    {
+      "id": "paradise_municipal_district_40",
+      "name": "محله‌های فرهنگی شرق",
+      "en": "Eastern Cultural Quarter",
+      "side": "eastern_bank",
+      "kind": "culture",
+      "planning_band": "central",
+      "grid": {
+        "side_row": 3,
+        "side_column": 3
+      },
+      "centroid_km": {
+        "x": 34,
+        "y": 9
+      },
+      "area_km2": 48,
+      "spatial_status": "planned_centroid_only",
+      "density_profile": "mixed_urban"
+    },
+    {
+      "id": "paradise_municipal_district_41",
+      "name": "ورزشگاه‌های شرق",
+      "en": "Eastern Sports District",
+      "side": "eastern_bank",
+      "kind": "sports",
+      "planning_band": "southern",
+      "grid": {
+        "side_row": 4,
+        "side_column": 0
+      },
+      "centroid_km": {
+        "x": 10,
+        "y": 26
+      },
+      "area_km2": 24,
+      "spatial_status": "planned_centroid_only",
+      "density_profile": "waterfront_mixed"
+    },
+    {
+      "id": "paradise_municipal_district_42",
+      "name": "بیمارستان‌های شرق",
+      "en": "Eastern Medical District",
+      "side": "eastern_bank",
+      "kind": "healthcare",
+      "planning_band": "southern",
+      "grid": {
+        "side_row": 4,
+        "side_column": 1
+      },
+      "centroid_km": {
+        "x": 18,
+        "y": 26
+      },
+      "area_km2": 28,
+      "spatial_status": "planned_centroid_only",
+      "density_profile": "mixed_urban"
+    },
+    {
+      "id": "paradise_municipal_district_43",
+      "name": "شهرک‌های ساحلی شرق",
+      "en": "Eastern Waterfront New Towns",
+      "side": "eastern_bank",
+      "kind": "waterfront_residential",
+      "planning_band": "southern",
+      "grid": {
+        "side_row": 4,
+        "side_column": 2
+      },
+      "centroid_km": {
+        "x": 26,
+        "y": 26
+      },
+      "area_km2": 32,
+      "spatial_status": "planned_centroid_only",
+      "density_profile": "waterfront_mixed"
+    },
+    {
+      "id": "paradise_municipal_district_44",
+      "name": "کمربند مسکونی جنوب‌شرق",
+      "en": "Southeast Residential Belt",
+      "side": "eastern_bank",
+      "kind": "residential",
+      "planning_band": "southern",
+      "grid": {
+        "side_row": 4,
+        "side_column": 3
+      },
+      "centroid_km": {
+        "x": 34,
+        "y": 26
+      },
+      "area_km2": 36,
+      "spatial_status": "planned_centroid_only",
+      "density_profile": "mixed_urban"
+    },
+    {
+      "id": "paradise_municipal_district_45",
+      "name": "پارک‌های بزرگ شرق",
+      "en": "Eastern Metropolitan Parks",
+      "side": "eastern_bank",
+      "kind": "recreation",
+      "planning_band": "southern",
+      "grid": {
+        "side_row": 5,
+        "side_column": 0
+      },
+      "centroid_km": {
+        "x": 10,
+        "y": 43
+      },
+      "area_km2": 40,
+      "spatial_status": "planned_centroid_only",
+      "density_profile": "mixed_urban"
+    },
+    {
+      "id": "paradise_municipal_district_46",
+      "name": "حومهٔ باغی شرق",
+      "en": "Eastern Garden Suburbs",
+      "side": "eastern_bank",
+      "kind": "suburban_green",
+      "planning_band": "southern",
+      "grid": {
+        "side_row": 5,
+        "side_column": 1
+      },
+      "centroid_km": {
+        "x": 18,
+        "y": 43
+      },
+      "area_km2": 44,
+      "spatial_status": "planned_centroid_only",
+      "density_profile": "mixed_urban"
+    },
+    {
+      "id": "paradise_municipal_district_47",
+      "name": "بندر مسافری شرقی",
+      "en": "Eastern Passenger Port",
+      "side": "eastern_bank",
+      "kind": "port_passenger",
+      "planning_band": "southern",
+      "grid": {
+        "side_row": 5,
+        "side_column": 2
+      },
+      "centroid_km": {
+        "x": 26,
+        "y": 43
+      },
+      "area_km2": 48,
+      "spatial_status": "planned_centroid_only",
+      "density_profile": "waterfront_mixed"
+    },
+    {
+      "id": "paradise_municipal_district_48",
+      "name": "جنوب خاوری شهری",
+      "en": "Southeastern Urban South",
+      "side": "eastern_bank",
+      "kind": "mixed_urban",
+      "planning_band": "southern",
+      "grid": {
+        "side_row": 5,
+        "side_column": 3
+      },
+      "centroid_km": {
+        "x": 34,
+        "y": 43
+      },
+      "area_km2": 48,
+      "spatial_status": "planned_centroid_only",
+      "density_profile": "mixed_urban"
+    }
+  ],
+  "central_core": {
+    "role": "first_detailed_inner_city_core",
+    "area_km2": 57.6,
+    "grid_extent_km": {
+      "width": 9.6,
+      "height": 6
+    },
+    "neighborhood_count": 50,
+    "neighborhood_ids": [
+      "paradise_district_01",
+      "paradise_district_02",
+      "paradise_district_03",
+      "paradise_district_04",
+      "paradise_district_05",
+      "paradise_district_06",
+      "paradise_district_07",
+      "paradise_district_08",
+      "paradise_district_09",
+      "paradise_district_10",
+      "paradise_district_11",
+      "paradise_district_12",
+      "paradise_district_13",
+      "paradise_district_14",
+      "paradise_district_15",
+      "paradise_district_16",
+      "paradise_district_17",
+      "paradise_district_18",
+      "paradise_district_19",
+      "paradise_district_20",
+      "paradise_district_21",
+      "paradise_district_22",
+      "paradise_district_23",
+      "paradise_district_24",
+      "paradise_district_25",
+      "paradise_district_26",
+      "paradise_district_27",
+      "paradise_district_28",
+      "paradise_district_29",
+      "paradise_district_30",
+      "paradise_district_31",
+      "paradise_district_32",
+      "paradise_district_33",
+      "paradise_district_34",
+      "paradise_district_35",
+      "paradise_district_36",
+      "paradise_district_37",
+      "paradise_district_38",
+      "paradise_district_39",
+      "paradise_district_40",
+      "paradise_district_41",
+      "paradise_district_42",
+      "paradise_district_43",
+      "paradise_district_44",
+      "paradise_district_45",
+      "paradise_district_46",
+      "paradise_district_47",
+      "paradise_district_48",
+      "paradise_district_49",
+      "paradise_district_50"
+    ],
+    "host_municipal_district_ids": [
+      "paradise_municipal_district_05",
+      "paradise_municipal_district_06"
+    ],
+    "mapping": [
+      {
+        "neighborhood_id": "paradise_district_01",
+        "municipal_district_id": "paradise_municipal_district_05"
+      },
+      {
+        "neighborhood_id": "paradise_district_02",
+        "municipal_district_id": "paradise_municipal_district_05"
+      },
+      {
+        "neighborhood_id": "paradise_district_03",
+        "municipal_district_id": "paradise_municipal_district_05"
+      },
+      {
+        "neighborhood_id": "paradise_district_04",
+        "municipal_district_id": "paradise_municipal_district_05"
+      },
+      {
+        "neighborhood_id": "paradise_district_05",
+        "municipal_district_id": "paradise_municipal_district_05"
+      },
+      {
+        "neighborhood_id": "paradise_district_06",
+        "municipal_district_id": "paradise_municipal_district_06"
+      },
+      {
+        "neighborhood_id": "paradise_district_07",
+        "municipal_district_id": "paradise_municipal_district_06"
+      },
+      {
+        "neighborhood_id": "paradise_district_08",
+        "municipal_district_id": "paradise_municipal_district_06"
+      },
+      {
+        "neighborhood_id": "paradise_district_09",
+        "municipal_district_id": "paradise_municipal_district_06"
+      },
+      {
+        "neighborhood_id": "paradise_district_10",
+        "municipal_district_id": "paradise_municipal_district_06"
+      },
+      {
+        "neighborhood_id": "paradise_district_11",
+        "municipal_district_id": "paradise_municipal_district_05"
+      },
+      {
+        "neighborhood_id": "paradise_district_12",
+        "municipal_district_id": "paradise_municipal_district_05"
+      },
+      {
+        "neighborhood_id": "paradise_district_13",
+        "municipal_district_id": "paradise_municipal_district_05"
+      },
+      {
+        "neighborhood_id": "paradise_district_14",
+        "municipal_district_id": "paradise_municipal_district_05"
+      },
+      {
+        "neighborhood_id": "paradise_district_15",
+        "municipal_district_id": "paradise_municipal_district_05"
+      },
+      {
+        "neighborhood_id": "paradise_district_16",
+        "municipal_district_id": "paradise_municipal_district_06"
+      },
+      {
+        "neighborhood_id": "paradise_district_17",
+        "municipal_district_id": "paradise_municipal_district_06"
+      },
+      {
+        "neighborhood_id": "paradise_district_18",
+        "municipal_district_id": "paradise_municipal_district_06"
+      },
+      {
+        "neighborhood_id": "paradise_district_19",
+        "municipal_district_id": "paradise_municipal_district_06"
+      },
+      {
+        "neighborhood_id": "paradise_district_20",
+        "municipal_district_id": "paradise_municipal_district_06"
+      },
+      {
+        "neighborhood_id": "paradise_district_21",
+        "municipal_district_id": "paradise_municipal_district_05"
+      },
+      {
+        "neighborhood_id": "paradise_district_22",
+        "municipal_district_id": "paradise_municipal_district_05"
+      },
+      {
+        "neighborhood_id": "paradise_district_23",
+        "municipal_district_id": "paradise_municipal_district_05"
+      },
+      {
+        "neighborhood_id": "paradise_district_24",
+        "municipal_district_id": "paradise_municipal_district_05"
+      },
+      {
+        "neighborhood_id": "paradise_district_25",
+        "municipal_district_id": "paradise_municipal_district_05"
+      },
+      {
+        "neighborhood_id": "paradise_district_26",
+        "municipal_district_id": "paradise_municipal_district_06"
+      },
+      {
+        "neighborhood_id": "paradise_district_27",
+        "municipal_district_id": "paradise_municipal_district_06"
+      },
+      {
+        "neighborhood_id": "paradise_district_28",
+        "municipal_district_id": "paradise_municipal_district_06"
+      },
+      {
+        "neighborhood_id": "paradise_district_29",
+        "municipal_district_id": "paradise_municipal_district_06"
+      },
+      {
+        "neighborhood_id": "paradise_district_30",
+        "municipal_district_id": "paradise_municipal_district_06"
+      },
+      {
+        "neighborhood_id": "paradise_district_31",
+        "municipal_district_id": "paradise_municipal_district_05"
+      },
+      {
+        "neighborhood_id": "paradise_district_32",
+        "municipal_district_id": "paradise_municipal_district_05"
+      },
+      {
+        "neighborhood_id": "paradise_district_33",
+        "municipal_district_id": "paradise_municipal_district_05"
+      },
+      {
+        "neighborhood_id": "paradise_district_34",
+        "municipal_district_id": "paradise_municipal_district_05"
+      },
+      {
+        "neighborhood_id": "paradise_district_35",
+        "municipal_district_id": "paradise_municipal_district_05"
+      },
+      {
+        "neighborhood_id": "paradise_district_36",
+        "municipal_district_id": "paradise_municipal_district_06"
+      },
+      {
+        "neighborhood_id": "paradise_district_37",
+        "municipal_district_id": "paradise_municipal_district_06"
+      },
+      {
+        "neighborhood_id": "paradise_district_38",
+        "municipal_district_id": "paradise_municipal_district_06"
+      },
+      {
+        "neighborhood_id": "paradise_district_39",
+        "municipal_district_id": "paradise_municipal_district_06"
+      },
+      {
+        "neighborhood_id": "paradise_district_40",
+        "municipal_district_id": "paradise_municipal_district_06"
+      },
+      {
+        "neighborhood_id": "paradise_district_41",
+        "municipal_district_id": "paradise_municipal_district_05"
+      },
+      {
+        "neighborhood_id": "paradise_district_42",
+        "municipal_district_id": "paradise_municipal_district_05"
+      },
+      {
+        "neighborhood_id": "paradise_district_43",
+        "municipal_district_id": "paradise_municipal_district_05"
+      },
+      {
+        "neighborhood_id": "paradise_district_44",
+        "municipal_district_id": "paradise_municipal_district_05"
+      },
+      {
+        "neighborhood_id": "paradise_district_45",
+        "municipal_district_id": "paradise_municipal_district_05"
+      },
+      {
+        "neighborhood_id": "paradise_district_46",
+        "municipal_district_id": "paradise_municipal_district_06"
+      },
+      {
+        "neighborhood_id": "paradise_district_47",
+        "municipal_district_id": "paradise_municipal_district_06"
+      },
+      {
+        "neighborhood_id": "paradise_district_48",
+        "municipal_district_id": "paradise_municipal_district_06"
+      },
+      {
+        "neighborhood_id": "paradise_district_49",
+        "municipal_district_id": "paradise_municipal_district_06"
+      },
+      {
+        "neighborhood_id": "paradise_district_50",
+        "municipal_district_id": "paradise_municipal_district_06"
+      }
+    ],
+    "existing_blocks": 192,
+    "existing_junctions": 221,
+    "existing_road_segments": 412,
+    "existing_places": 1000,
+    "expansion_rule": "Preserve the original central-core identifiers. Extend outward in new geographic tiles; do not stretch the 9.6 by 6 km core grid to represent the entire metropolis."
+  },
+  "population_model": {
+    "target_total": 17000000,
+    "distribution_note": "Population is a design target, not an initial live simulation. Future population allocation must vary by density, land use, housing capacity, employment and day/night movement.",
+    "density_profiles": [
+      "historic_dense",
+      "high_density_mixed",
+      "mid_density_residential",
+      "low_density_suburban",
+      "industrial_employment",
+      "green_and_protected"
+    ]
+  },
+  "geographic_data_policy": {
+    "coordinate_unit": "km",
+    "projection": "fictional_local_kilometre_grid",
+    "municipal_district_shape_status": "centroids_only",
+    "exact_boundaries_required": true,
+    "roads_must_follow_land_and_water": true,
+    "avoid_regular_citywide_grid": true
+  }
+}

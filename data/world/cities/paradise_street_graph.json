@@ -24,7 +24,7 @@
       "district_height_km": 1.2
     }
   },
-  "design_note": "The 9.6 km by 6 km mapped urban core is divided into 50 named districts arranged as a 10 by 5 planning grid. The wider metropolitan municipality remains larger; this street graph is the first mapped core, not the full 1,850 km2 metropolitan territory. District boundaries are planning geometry and can later become irregular.",
+  "design_note": "This file contains the first detailed 57.6 km2 central-core street graph, with 50 named neighborhood sectors. The full fictional two-bank metropolis is planned at 1,800 km2 and 17 million people across 48 municipal districts; the wider metropolitan region is 5,300 km2. Do not treat this core graph as the full city. See the metropolis and transport masterplans for the geographic and transit framework.",
   "districts": [
     {
       "id": "paradise_district_01",
@@ -47,7 +47,9 @@
         "paradise_block_08_02",
         "paradise_block_08_05",
         "paradise_block_08_06"
-      ]
+      ],
+      "role": "central_neighborhood",
+      "municipal_district_id": "paradise_municipal_district_05"
     },
     {
       "id": "paradise_district_02",
@@ -68,7 +70,9 @@
       "block_ids": [
         "paradise_block_08_03",
         "paradise_block_08_07"
-      ]
+      ],
+      "role": "central_neighborhood",
+      "municipal_district_id": "paradise_municipal_district_05"
     },
     {
       "id": "paradise_district_03",
@@ -91,7 +95,9 @@
         "paradise_block_08_08",
         "paradise_block_12_01",
         "paradise_block_12_05"
-      ]
+      ],
+      "role": "central_neighborhood",
+      "municipal_district_id": "paradise_municipal_district_05"
     },
     {
       "id": "paradise_district_04",
@@ -112,7 +118,9 @@
       "block_ids": [
         "paradise_block_12_02",
         "paradise_block_12_06"
-      ]
+      ],
+      "role": "central_neighborhood",
+      "municipal_district_id": "paradise_municipal_district_05"
     },
     {
       "id": "paradise_district_05",
@@ -135,7 +143,9 @@
         "paradise_block_12_04",
         "paradise_block_12_07",
         "paradise_block_12_08"
-      ]
+      ],
+      "role": "central_neighborhood",
+      "municipal_district_id": "paradise_municipal_district_05"
     },
     {
       "id": "paradise_district_06",
@@ -158,7 +168,9 @@
         "paradise_block_10_02",
         "paradise_block_10_05",
         "paradise_block_10_06"
-      ]
+      ],
+      "role": "central_neighborhood",
+      "municipal_district_id": "paradise_municipal_district_06"
     },
     {
       "id": "paradise_district_07",
@@ -179,7 +191,9 @@
       "block_ids": [
         "paradise_block_10_03",
         "paradise_block_10_07"
-      ]
+      ],
+      "role": "central_neighborhood",
+      "municipal_district_id": "paradise_municipal_district_06"
     },
     {
       "id": "paradise_district_08",
@@ -202,7 +216,9 @@
         "paradise_block_10_08",
         "paradise_block_06_01",
         "paradise_block_06_05"
-      ]
+      ],
+      "role": "central_neighborhood",
+      "municipal_district_id": "paradise_municipal_district_06"
     },
     {
       "id": "paradise_district_09",
@@ -223,7 +239,9 @@
       "block_ids": [
         "paradise_block_06_02",
         "paradise_block_06_06"
-      ]
+      ],
+      "role": "central_neighborhood",
+      "municipal_district_id": "paradise_municipal_district_06"
     },
     {
       "id": "paradise_district_10",
@@ -246,7 +264,9 @@
         "paradise_block_06_04",
         "paradise_block_06_07",
         "paradise_block_06_08"
-      ]
+      ],
+      "role": "central_neighborhood",
+      "municipal_district_id": "paradise_municipal_district_06"
     },
     {
       "id": "paradise_district_11",
@@ -271,7 +291,9 @@
         "paradise_block_08_14",
         "paradise_block_05_01",
         "paradise_block_05_02"
-      ]
+      ],
+      "role": "central_neighborhood",
+      "municipal_district_id": "paradise_municipal_district_05"
     },
     {
       "id": "paradise_district_12",
@@ -293,7 +315,9 @@
         "paradise_block_08_11",
         "paradise_block_08_15",
         "paradise_block_05_03"
-      ]
+      ],
+      "role": "central_neighborhood",
+      "municipal_district_id": "paradise_municipal_district_05"
     },
     {
       "id": "paradise_district_13",
@@ -318,7 +342,9 @@
         "paradise_block_12_13",
         "paradise_block_05_04",
         "paradise_block_02_01"
-      ]
+      ],
+      "role": "central_neighborhood",
+      "municipal_district_id": "paradise_municipal_district_05"
     },
     {
       "id": "paradise_district_14",
@@ -340,7 +366,9 @@
         "paradise_block_12_10",
         "paradise_block_12_14",
         "paradise_block_02_02"
-      ]
+      ],
+      "role": "central_neighborhood",
+      "municipal_district_id": "paradise_municipal_district_05"
     },
     {
       "id": "paradise_district_15",
@@ -365,7 +393,9 @@
         "paradise_block_12_16",
         "paradise_block_02_03",
         "paradise_block_02_04"
-      ]
+      ],
+      "role": "central_neighborhood",
+      "municipal_district_id": "paradise_municipal_district_05"
     },
     {
       "id": "paradise_district_16",
@@ -390,7 +420,9 @@
         "paradise_block_10_14",
         "paradise_block_07_01",
         "paradise_block_07_02"
-      ]
+      ],
+      "role": "central_neighborhood",
+      "municipal_district_id": "paradise_municipal_district_06"
     },
     {
       "id": "paradise_district_17",
@@ -412,7 +444,9 @@
         "paradise_block_10_11",
         "paradise_block_10_15",
         "paradise_block_07_03"
-      ]
+      ],
+      "role": "central_neighborhood",
+      "municipal_district_id": "paradise_municipal_district_06"
     },
     {
       "id": "paradise_district_18",
@@ -437,7 +471,9 @@
         "paradise_block_06_13",
         "paradise_block_07_04",
         "paradise_block_11_01"
-      ]
+      ],
+      "role": "central_neighborhood",
+      "municipal_district_id": "paradise_municipal_district_06"
     },
     {
       "id": "paradise_district_19",
@@ -459,7 +495,9 @@
         "paradise_block_06_10",
         "paradise_block_06_14",
         "paradise_block_11_02"
-      ]
+      ],
+      "role": "central_neighborhood",
+      "municipal_district_id": "paradise_municipal_district_06"
     },
     {
       "id": "paradise_district_20",
@@ -484,7 +522,9 @@
         "paradise_block_06_16",
         "paradise_block_11_03",
         "paradise_block_11_04"
-      ]
+      ],
+      "role": "central_neighborhood",
+      "municipal_district_id": "paradise_municipal_district_06"
     },
     {
       "id": "paradise_district_21",
@@ -507,7 +547,9 @@
         "paradise_block_05_06",
         "paradise_block_05_09",
         "paradise_block_05_10"
-      ]
+      ],
+      "role": "central_neighborhood",
+      "municipal_district_id": "paradise_municipal_district_05"
     },
     {
       "id": "paradise_district_22",
@@ -528,7 +570,9 @@
       "block_ids": [
         "paradise_block_05_07",
         "paradise_block_05_11"
-      ]
+      ],
+      "role": "central_neighborhood",
+      "municipal_district_id": "paradise_municipal_district_05"
     },
     {
       "id": "paradise_district_23",
@@ -551,7 +595,9 @@
         "paradise_block_05_12",
         "paradise_block_02_05",
         "paradise_block_02_09"
-      ]
+      ],
+      "role": "central_neighborhood",
+      "municipal_district_id": "paradise_municipal_district_05"
     },
     {
       "id": "paradise_district_24",
@@ -572,7 +618,9 @@
       "block_ids": [
         "paradise_block_02_06",
         "paradise_block_02_10"
-      ]
+      ],
+      "role": "central_neighborhood",
+      "municipal_district_id": "paradise_municipal_district_05"
     },
     {
       "id": "paradise_district_25",
@@ -595,7 +643,9 @@
         "paradise_block_02_08",
         "paradise_block_02_11",
         "paradise_block_02_12"
-      ]
+      ],
+      "role": "central_neighborhood",
+      "municipal_district_id": "paradise_municipal_district_05"
     },
     {
       "id": "paradise_district_26",
@@ -618,7 +668,9 @@
         "paradise_block_07_06",
         "paradise_block_07_09",
         "paradise_block_07_10"
-      ]
+      ],
+      "role": "central_neighborhood",
+      "municipal_district_id": "paradise_municipal_district_06"
     },
     {
       "id": "paradise_district_27",
@@ -639,7 +691,9 @@
       "block_ids": [
         "paradise_block_07_07",
         "paradise_block_07_11"
-      ]
+      ],
+      "role": "central_neighborhood",
+      "municipal_district_id": "paradise_municipal_district_06"
     },
     {
       "id": "paradise_district_28",
@@ -662,7 +716,9 @@
         "paradise_block_07_12",
         "paradise_block_11_05",
         "paradise_block_11_09"
-      ]
+      ],
+      "role": "central_neighborhood",
+      "municipal_district_id": "paradise_municipal_district_06"
     },
     {
       "id": "paradise_district_29",
@@ -683,7 +739,9 @@
       "block_ids": [
         "paradise_block_11_06",
         "paradise_block_11_10"
-      ]
+      ],
+      "role": "central_neighborhood",
+      "municipal_district_id": "paradise_municipal_district_06"
     },
     {
       "id": "paradise_district_30",
@@ -706,7 +764,9 @@
         "paradise_block_11_08",
         "paradise_block_11_11",
         "paradise_block_11_12"
-      ]
+      ],
+      "role": "central_neighborhood",
+      "municipal_district_id": "paradise_municipal_district_06"
     },
     {
       "id": "paradise_district_31",
@@ -731,7 +791,9 @@
         "paradise_block_04_02",
         "paradise_block_04_05",
         "paradise_block_04_06"
-      ]
+      ],
+      "role": "central_neighborhood",
+      "municipal_district_id": "paradise_municipal_district_05"
     },
     {
       "id": "paradise_district_32",
@@ -753,7 +815,9 @@
         "paradise_block_05_15",
         "paradise_block_04_03",
         "paradise_block_04_07"
-      ]
+      ],
+      "role": "central_neighborhood",
+      "municipal_district_id": "paradise_municipal_district_05"
     },
     {
       "id": "paradise_district_33",
@@ -778,7 +842,9 @@
         "paradise_block_04_08",
         "paradise_block_01_01",
         "paradise_block_01_05"
-      ]
+      ],
+      "role": "central_neighborhood",
+      "municipal_district_id": "paradise_municipal_district_05"
     },
     {
       "id": "paradise_district_34",
@@ -800,7 +866,9 @@
         "paradise_block_02_14",
         "paradise_block_01_02",
         "paradise_block_01_06"
-      ]
+      ],
+      "role": "central_neighborhood",
+      "municipal_district_id": "paradise_municipal_district_05"
     },
     {
       "id": "paradise_district_35",
@@ -825,7 +893,9 @@
         "paradise_block_01_04",
         "paradise_block_01_07",
         "paradise_block_01_08"
-      ]
+      ],
+      "role": "central_neighborhood",
+      "municipal_district_id": "paradise_municipal_district_05"
     },
     {
       "id": "paradise_district_36",
@@ -850,7 +920,9 @@
         "paradise_block_03_02",
         "paradise_block_03_05",
         "paradise_block_03_06"
-      ]
+      ],
+      "role": "central_neighborhood",
+      "municipal_district_id": "paradise_municipal_district_06"
     },
     {
       "id": "paradise_district_37",
@@ -872,7 +944,9 @@
         "paradise_block_07_15",
         "paradise_block_03_03",
         "paradise_block_03_07"
-      ]
+      ],
+      "role": "central_neighborhood",
+      "municipal_district_id": "paradise_municipal_district_06"
     },
     {
       "id": "paradise_district_38",
@@ -897,7 +971,9 @@
         "paradise_block_03_08",
         "paradise_block_09_01",
         "paradise_block_09_05"
-      ]
+      ],
+      "role": "central_neighborhood",
+      "municipal_district_id": "paradise_municipal_district_06"
     },
     {
       "id": "paradise_district_39",
@@ -919,7 +995,9 @@
         "paradise_block_11_14",
         "paradise_block_09_02",
         "paradise_block_09_06"
-      ]
+      ],
+      "role": "central_neighborhood",
+      "municipal_district_id": "paradise_municipal_district_06"
     },
     {
       "id": "paradise_district_40",
@@ -944,7 +1022,9 @@
         "paradise_block_09_04",
         "paradise_block_09_07",
         "paradise_block_09_08"
-      ]
+      ],
+      "role": "central_neighborhood",
+      "municipal_district_id": "paradise_municipal_district_06"
     },
     {
       "id": "paradise_district_41",
@@ -967,7 +1047,9 @@
         "paradise_block_04_10",
         "paradise_block_04_13",
         "paradise_block_04_14"
-      ]
+      ],
+      "role": "central_neighborhood",
+      "municipal_district_id": "paradise_municipal_district_05"
     },
     {
       "id": "paradise_district_42",
@@ -988,7 +1070,9 @@
       "block_ids": [
         "paradise_block_04_11",
         "paradise_block_04_15"
-      ]
+      ],
+      "role": "central_neighborhood",
+      "municipal_district_id": "paradise_municipal_district_05"
     },
     {
       "id": "paradise_district_43",
@@ -1011,7 +1095,9 @@
         "paradise_block_04_16",
         "paradise_block_01_09",
         "paradise_block_01_13"
-      ]
+      ],
+      "role": "central_neighborhood",
+      "municipal_district_id": "paradise_municipal_district_05"
     },
     {
       "id": "paradise_district_44",
@@ -1032,7 +1118,9 @@
       "block_ids": [
         "paradise_block_01_10",
         "paradise_block_01_14"
-      ]
+      ],
+      "role": "central_neighborhood",
+      "municipal_district_id": "paradise_municipal_district_05"
     },
     {
       "id": "paradise_district_45",
@@ -1055,7 +1143,9 @@
         "paradise_block_01_12",
         "paradise_block_01_15",
         "paradise_block_01_16"
-      ]
+      ],
+      "role": "central_neighborhood",
+      "municipal_district_id": "paradise_municipal_district_05"
     },
     {
       "id": "paradise_district_46",
@@ -1078,7 +1168,9 @@
         "paradise_block_03_10",
         "paradise_block_03_13",
         "paradise_block_03_14"
-      ]
+      ],
+      "role": "central_neighborhood",
+      "municipal_district_id": "paradise_municipal_district_06"
     },
     {
       "id": "paradise_district_47",
@@ -1099,7 +1191,9 @@
       "block_ids": [
         "paradise_block_03_11",
         "paradise_block_03_15"
-      ]
+      ],
+      "role": "central_neighborhood",
+      "municipal_district_id": "paradise_municipal_district_06"
     },
     {
       "id": "paradise_district_48",
@@ -1122,7 +1216,9 @@
         "paradise_block_03_16",
         "paradise_block_09_09",
         "paradise_block_09_13"
-      ]
+      ],
+      "role": "central_neighborhood",
+      "municipal_district_id": "paradise_municipal_district_06"
     },
     {
       "id": "paradise_district_49",
@@ -1143,7 +1239,9 @@
       "block_ids": [
         "paradise_block_09_10",
         "paradise_block_09_14"
-      ]
+      ],
+      "role": "central_neighborhood",
+      "municipal_district_id": "paradise_municipal_district_06"
     },
     {
       "id": "paradise_district_50",
@@ -1166,7 +1264,9 @@
         "paradise_block_09_12",
         "paradise_block_09_15",
         "paradise_block_09_16"
-      ]
+      ],
+      "role": "central_neighborhood",
+      "municipal_district_id": "paradise_municipal_district_06"
     }
   ],
   "street_registry": [
@@ -63640,5 +63740,14 @@
       "status": "planned_not_yet_routable",
       "purpose": "future_local_street"
     }
-  ]
+  ],
+  "metropolis_context": {
+    "masterplan_file": "data/world/cities/paradise_metropolis_masterplan.json",
+    "mapped_core_area_km2": 57.6,
+    "planned_built_up_urban_area_km2": 1800,
+    "planned_metropolitan_region_area_km2": 5300,
+    "municipal_district_count": 48,
+    "population_target": 17000000,
+    "current_graph_scope": "central_core_only"
+  }
 }
