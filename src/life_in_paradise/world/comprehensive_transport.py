@@ -8,9 +8,7 @@ from pathlib import Path
 from typing import Any
 
 from .capital_facilities import load_paradise_capital_facilities
-from .local_streets import load_paradise_local_street_network
 from .periphery import load_paradise_metropolitan_periphery, load_paradise_metropolitan_periphery_network
-from .street_network import load_paradise_street_network
 
 
 class ComprehensiveTransportDataError(ValueError):
@@ -156,8 +154,6 @@ def load_paradise_comprehensive_transport(repository_root: str | Path) -> dict[s
     periphery = load_paradise_metropolitan_periphery(root)
     periphery_network = load_paradise_metropolitan_periphery_network(root)
     capital = load_paradise_capital_facilities(root)
-    local = load_paradise_local_street_network(root)
-    city_graph = load_paradise_street_network(root)
 
     districts = {row["id"]: row for row in city_master["municipal_districts"]}
     if len(districts) != 48:
