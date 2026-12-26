@@ -1,0 +1,1571 @@
+{
+  "schema_version": 1,
+  "city_id": "city_paradise",
+  "name": "اماکن و خدمات هستهٔ شهری پردیس",
+  "en": "Paradise Urban Core Places and Services",
+  "status": "initial_place_registry",
+  "design_note": "This registry adds named, addressable destinations to the existing street graph. Coordinates are block-centroid anchors for navigation prototypes; individual building footprints and entrances remain future work.",
+  "count": 60,
+  "facilities": [
+    {
+      "id": "paradise_poi_01_01",
+      "name": "ساختمان شهرداری پردیس",
+      "en": "Paradise City Hall",
+      "category": "government",
+      "district_id": "paradise_district_01",
+      "block_id": "paradise_block_01_02",
+      "location": {
+        "x": 3.3,
+        "y": 4.25
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "مرکز حکومتی",
+        "street_id": "paradise_street_h_09",
+        "street_name": "خیابان سپیدار",
+        "building_number": 21,
+        "postal_code": "P-01-01"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    },
+    {
+      "id": "paradise_poi_01_02",
+      "name": "دادگستری مرکزی",
+      "en": "Central Courthouse",
+      "category": "justice",
+      "district_id": "paradise_district_01",
+      "block_id": "paradise_block_01_05",
+      "location": {
+        "x": 2.7,
+        "y": 4.75
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "مرکز حکومتی",
+        "street_id": "paradise_street_h_11",
+        "street_name": "خیابان باران",
+        "building_number": 2,
+        "postal_code": "P-01-02"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    },
+    {
+      "id": "paradise_poi_01_03",
+      "name": "ادارهٔ ثبت شهروندی",
+      "en": "Civil Registry Office",
+      "category": "public_service",
+      "district_id": "paradise_district_01",
+      "block_id": "paradise_block_01_08",
+      "location": {
+        "x": 4.5,
+        "y": 4.75
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "مرکز حکومتی",
+        "street_id": "paradise_avenue_v_08",
+        "street_name": "بلوار پارک",
+        "building_number": 21,
+        "postal_code": "P-01-03"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    },
+    {
+      "id": "paradise_poi_01_04",
+      "name": "کتابخانهٔ ملی پردیس",
+      "en": "Paradise National Library",
+      "category": "library",
+      "district_id": "paradise_district_01",
+      "block_id": "paradise_block_01_11",
+      "location": {
+        "x": 3.9,
+        "y": 5.25
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "مرکز حکومتی",
+        "street_id": "paradise_avenue_v_08",
+        "street_name": "بلوار پارک",
+        "building_number": 42,
+        "postal_code": "P-01-04"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    },
+    {
+      "id": "paradise_poi_01_05",
+      "name": "درمانگاه شبانه‌روزی مرکز",
+      "en": "Central 24-Hour Clinic",
+      "category": "healthcare",
+      "district_id": "paradise_district_01",
+      "block_id": "paradise_block_01_14",
+      "location": {
+        "x": 3.3,
+        "y": 5.75
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "مرکز حکومتی",
+        "street_id": "paradise_street_h_12",
+        "street_name": "خیابان آذر",
+        "building_number": 21,
+        "postal_code": "P-01-05"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    },
+    {
+      "id": "paradise_poi_02_01",
+      "name": "بازار بزرگ قیصریه",
+      "en": "Qeysarieh Grand Bazaar",
+      "category": "market",
+      "district_id": "paradise_district_02",
+      "block_id": "paradise_block_02_02",
+      "location": {
+        "x": 3.3,
+        "y": 2.25
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "بازار کهن",
+        "street_id": "paradise_street_h_05",
+        "street_name": "خیابان یاس",
+        "building_number": 21,
+        "postal_code": "P-02-01"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    },
+    {
+      "id": "paradise_poi_02_02",
+      "name": "سرای فرش‌فروشان",
+      "en": "Carpet Merchants Caravanserai",
+      "category": "shopping",
+      "district_id": "paradise_district_02",
+      "block_id": "paradise_block_02_05",
+      "location": {
+        "x": 2.7,
+        "y": 2.75
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "بازار کهن",
+        "street_id": "paradise_street_h_07",
+        "street_name": "خیابان لاله",
+        "building_number": 2,
+        "postal_code": "P-02-02"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    },
+    {
+      "id": "paradise_poi_02_03",
+      "name": "مسجد جامع بازار",
+      "en": "Grand Bazaar Mosque",
+      "category": "place_of_worship",
+      "district_id": "paradise_district_02",
+      "block_id": "paradise_block_02_08",
+      "location": {
+        "x": 4.5,
+        "y": 2.75
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "بازار کهن",
+        "street_id": "paradise_avenue_v_08",
+        "street_name": "بلوار پارک",
+        "building_number": 21,
+        "postal_code": "P-02-03"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    },
+    {
+      "id": "paradise_poi_02_04",
+      "name": "موزهٔ تاریخ شهر",
+      "en": "City History Museum",
+      "category": "museum",
+      "district_id": "paradise_district_02",
+      "block_id": "paradise_block_02_11",
+      "location": {
+        "x": 3.9,
+        "y": 3.25
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "بازار کهن",
+        "street_id": "paradise_avenue_v_08",
+        "street_name": "بلوار پارک",
+        "building_number": 42,
+        "postal_code": "P-02-04"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    },
+    {
+      "id": "paradise_poi_02_05",
+      "name": "میدانچهٔ مسگران",
+      "en": "Coppersmiths Square",
+      "category": "public_space",
+      "district_id": "paradise_district_02",
+      "block_id": "paradise_block_02_14",
+      "location": {
+        "x": 3.3,
+        "y": 3.75
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "بازار کهن",
+        "street_id": "paradise_street_h_08",
+        "street_name": "خیابان سرو",
+        "building_number": 21,
+        "postal_code": "P-02-05"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    },
+    {
+      "id": "paradise_poi_03_01",
+      "name": "دانشگاه ملی پردیس",
+      "en": "Paradise National University",
+      "category": "university",
+      "district_id": "paradise_district_03",
+      "block_id": "paradise_block_03_02",
+      "location": {
+        "x": 5.7,
+        "y": 4.25
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "دانشگاه",
+        "street_id": "paradise_street_h_09",
+        "street_name": "خیابان سپیدار",
+        "building_number": 21,
+        "postal_code": "P-03-01"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    },
+    {
+      "id": "paradise_poi_03_02",
+      "name": "کتابخانهٔ مرکزی دانشگاه",
+      "en": "University Central Library",
+      "category": "library",
+      "district_id": "paradise_district_03",
+      "block_id": "paradise_block_03_05",
+      "location": {
+        "x": 5.1,
+        "y": 4.75
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "دانشگاه",
+        "street_id": "paradise_street_h_11",
+        "street_name": "خیابان باران",
+        "building_number": 2,
+        "postal_code": "P-03-02"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    },
+    {
+      "id": "paradise_poi_03_03",
+      "name": "مرکز پژوهش‌های علوم پایه",
+      "en": "Basic Sciences Research Center",
+      "category": "research",
+      "district_id": "paradise_district_03",
+      "block_id": "paradise_block_03_08",
+      "location": {
+        "x": 6.9,
+        "y": 4.75
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "دانشگاه",
+        "street_id": "paradise_avenue_v_12",
+        "street_name": "بلوار آفتاب",
+        "building_number": 21,
+        "postal_code": "P-03-03"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    },
+    {
+      "id": "paradise_poi_03_04",
+      "name": "خوابگاه دانشجویان شمالی",
+      "en": "Northern Student Residence",
+      "category": "residence",
+      "district_id": "paradise_district_03",
+      "block_id": "paradise_block_03_11",
+      "location": {
+        "x": 6.3,
+        "y": 5.25
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "دانشگاه",
+        "street_id": "paradise_avenue_v_12",
+        "street_name": "بلوار آفتاب",
+        "building_number": 42,
+        "postal_code": "P-03-04"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    },
+    {
+      "id": "paradise_poi_03_05",
+      "name": "درمانگاه دانشگاه",
+      "en": "University Health Clinic",
+      "category": "healthcare",
+      "district_id": "paradise_district_03",
+      "block_id": "paradise_block_03_14",
+      "location": {
+        "x": 5.7,
+        "y": 5.75
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "دانشگاه",
+        "street_id": "paradise_street_h_12",
+        "street_name": "خیابان آذر",
+        "building_number": 21,
+        "postal_code": "P-03-05"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    },
+    {
+      "id": "paradise_poi_04_01",
+      "name": "پارک بزرگ باغ‌های شمالی",
+      "en": "Northern Gardens Grand Park",
+      "category": "park",
+      "district_id": "paradise_district_04",
+      "block_id": "paradise_block_04_02",
+      "location": {
+        "x": 0.9,
+        "y": 4.25
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "باغ‌های شمالی",
+        "street_id": "paradise_street_h_09",
+        "street_name": "خیابان سپیدار",
+        "building_number": 21,
+        "postal_code": "P-04-01"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    },
+    {
+      "id": "paradise_poi_04_02",
+      "name": "مدرسهٔ ابتدایی سرو",
+      "en": "Sarv Primary School",
+      "category": "school",
+      "district_id": "paradise_district_04",
+      "block_id": "paradise_block_04_05",
+      "location": {
+        "x": 0.3,
+        "y": 4.75
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "باغ‌های شمالی",
+        "street_id": "paradise_street_h_11",
+        "street_name": "خیابان باران",
+        "building_number": 2,
+        "postal_code": "P-04-02"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    },
+    {
+      "id": "paradise_poi_04_03",
+      "name": "مرکز سلامت خانواده",
+      "en": "Family Health Center",
+      "category": "healthcare",
+      "district_id": "paradise_district_04",
+      "block_id": "paradise_block_04_08",
+      "location": {
+        "x": 2.1,
+        "y": 4.75
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "باغ‌های شمالی",
+        "street_id": "paradise_avenue_v_04",
+        "street_name": "بلوار بهار",
+        "building_number": 21,
+        "postal_code": "P-04-03"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    },
+    {
+      "id": "paradise_poi_04_04",
+      "name": "بازار روز باغستان",
+      "en": "Baghestan Daily Market",
+      "category": "market",
+      "district_id": "paradise_district_04",
+      "block_id": "paradise_block_04_11",
+      "location": {
+        "x": 1.5,
+        "y": 5.25
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "باغ‌های شمالی",
+        "street_id": "paradise_avenue_v_04",
+        "street_name": "بلوار بهار",
+        "building_number": 42,
+        "postal_code": "P-04-04"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    },
+    {
+      "id": "paradise_poi_04_05",
+      "name": "کتابخانهٔ محلهٔ باغ‌ها",
+      "en": "Gardens District Library",
+      "category": "library",
+      "district_id": "paradise_district_04",
+      "block_id": "paradise_block_04_14",
+      "location": {
+        "x": 0.9,
+        "y": 5.75
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "باغ‌های شمالی",
+        "street_id": "paradise_street_h_12",
+        "street_name": "خیابان آذر",
+        "building_number": 21,
+        "postal_code": "P-04-05"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    },
+    {
+      "id": "paradise_poi_05_01",
+      "name": "پارک ساحلی سپید",
+      "en": "Sepid Riverside Park",
+      "category": "park",
+      "district_id": "paradise_district_05",
+      "block_id": "paradise_block_05_02",
+      "location": {
+        "x": 0.9,
+        "y": 2.25
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "ساحل رود",
+        "street_id": "paradise_street_h_05",
+        "street_name": "خیابان یاس",
+        "building_number": 21,
+        "postal_code": "P-05-01"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    },
+    {
+      "id": "paradise_poi_05_02",
+      "name": "اسکلهٔ قایق‌های شهری",
+      "en": "City Boat Pier",
+      "category": "transport",
+      "district_id": "paradise_district_05",
+      "block_id": "paradise_block_05_05",
+      "location": {
+        "x": 0.3,
+        "y": 2.75
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "ساحل رود",
+        "street_id": "paradise_street_h_07",
+        "street_name": "خیابان لاله",
+        "building_number": 2,
+        "postal_code": "P-05-02"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    },
+    {
+      "id": "paradise_poi_05_03",
+      "name": "موزهٔ آب و رودخانه",
+      "en": "Water and River Museum",
+      "category": "museum",
+      "district_id": "paradise_district_05",
+      "block_id": "paradise_block_05_08",
+      "location": {
+        "x": 2.1,
+        "y": 2.75
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "ساحل رود",
+        "street_id": "paradise_avenue_v_04",
+        "street_name": "بلوار بهار",
+        "building_number": 21,
+        "postal_code": "P-05-03"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    },
+    {
+      "id": "paradise_poi_05_04",
+      "name": "بازارچهٔ خوراک ساحلی",
+      "en": "Riverside Food Market",
+      "category": "market",
+      "district_id": "paradise_district_05",
+      "block_id": "paradise_block_05_11",
+      "location": {
+        "x": 1.5,
+        "y": 3.25
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "ساحل رود",
+        "street_id": "paradise_avenue_v_04",
+        "street_name": "بلوار بهار",
+        "building_number": 42,
+        "postal_code": "P-05-04"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    },
+    {
+      "id": "paradise_poi_05_05",
+      "name": "مرکز امداد ساحلی",
+      "en": "Riverside Rescue Station",
+      "category": "emergency_service",
+      "district_id": "paradise_district_05",
+      "block_id": "paradise_block_05_14",
+      "location": {
+        "x": 0.9,
+        "y": 3.75
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "ساحل رود",
+        "street_id": "paradise_street_h_08",
+        "street_name": "خیابان سرو",
+        "building_number": 21,
+        "postal_code": "P-05-05"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    },
+    {
+      "id": "paradise_poi_06_01",
+      "name": "کارخانهٔ ماشین‌سازی پردیس",
+      "en": "Paradise Machinery Works",
+      "category": "industry",
+      "district_id": "paradise_district_06",
+      "block_id": "paradise_block_06_02",
+      "location": {
+        "x": 8.1,
+        "y": 0.25
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "شهرک صنعتی",
+        "street_id": "paradise_street_h_01",
+        "street_name": "خیابان حافظ",
+        "building_number": 21,
+        "postal_code": "P-06-01"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    },
+    {
+      "id": "paradise_poi_06_02",
+      "name": "مرکز ایمنی و آتش‌نشانی صنعتی",
+      "en": "Industrial Fire and Safety Station",
+      "category": "emergency_service",
+      "district_id": "paradise_district_06",
+      "block_id": "paradise_block_06_05",
+      "location": {
+        "x": 7.5,
+        "y": 0.75
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "شهرک صنعتی",
+        "street_id": "paradise_street_h_03",
+        "street_name": "خیابان بهار",
+        "building_number": 2,
+        "postal_code": "P-06-02"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    },
+    {
+      "id": "paradise_poi_06_03",
+      "name": "انبار مرکزی کالا",
+      "en": "Central Freight Warehouse",
+      "category": "logistics",
+      "district_id": "paradise_district_06",
+      "block_id": "paradise_block_06_08",
+      "location": {
+        "x": 9.3,
+        "y": 0.75
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "شهرک صنعتی",
+        "street_id": "paradise_avenue_v_16",
+        "street_name": "بلوار ورزش",
+        "building_number": 21,
+        "postal_code": "P-06-03"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    },
+    {
+      "id": "paradise_poi_06_04",
+      "name": "درمانگاه کارگران",
+      "en": "Workers Health Clinic",
+      "category": "healthcare",
+      "district_id": "paradise_district_06",
+      "block_id": "paradise_block_06_11",
+      "location": {
+        "x": 8.7,
+        "y": 1.25
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "شهرک صنعتی",
+        "street_id": "paradise_avenue_v_16",
+        "street_name": "بلوار ورزش",
+        "building_number": 42,
+        "postal_code": "P-06-04"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    },
+    {
+      "id": "paradise_poi_06_05",
+      "name": "مرکز آموزش فنی",
+      "en": "Technical Training Center",
+      "category": "education",
+      "district_id": "paradise_district_06",
+      "block_id": "paradise_block_06_14",
+      "location": {
+        "x": 8.1,
+        "y": 1.75
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "شهرک صنعتی",
+        "street_id": "paradise_street_h_04",
+        "street_name": "خیابان نسترن",
+        "building_number": 21,
+        "postal_code": "P-06-05"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    },
+    {
+      "id": "paradise_poi_07_01",
+      "name": "مرکز فرهنگی بهارستان",
+      "en": "Baharestan Cultural Center",
+      "category": "culture",
+      "district_id": "paradise_district_07",
+      "block_id": "paradise_block_07_02",
+      "location": {
+        "x": 5.7,
+        "y": 2.25
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "بهارستان",
+        "street_id": "paradise_street_h_05",
+        "street_name": "خیابان یاس",
+        "building_number": 21,
+        "postal_code": "P-07-01"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    },
+    {
+      "id": "paradise_poi_07_02",
+      "name": "مدرسهٔ راهنمایی بهار",
+      "en": "Bahar Middle School",
+      "category": "school",
+      "district_id": "paradise_district_07",
+      "block_id": "paradise_block_07_05",
+      "location": {
+        "x": 5.1,
+        "y": 2.75
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "بهارستان",
+        "street_id": "paradise_street_h_07",
+        "street_name": "خیابان لاله",
+        "building_number": 2,
+        "postal_code": "P-07-02"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    },
+    {
+      "id": "paradise_poi_07_03",
+      "name": "بوستان خانواده",
+      "en": "Family Garden Park",
+      "category": "park",
+      "district_id": "paradise_district_07",
+      "block_id": "paradise_block_07_08",
+      "location": {
+        "x": 6.9,
+        "y": 2.75
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "بهارستان",
+        "street_id": "paradise_avenue_v_12",
+        "street_name": "بلوار آفتاب",
+        "building_number": 21,
+        "postal_code": "P-07-03"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    },
+    {
+      "id": "paradise_poi_07_04",
+      "name": "بازار محلی بهارستان",
+      "en": "Baharestan Local Market",
+      "category": "market",
+      "district_id": "paradise_district_07",
+      "block_id": "paradise_block_07_11",
+      "location": {
+        "x": 6.3,
+        "y": 3.25
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "بهارستان",
+        "street_id": "paradise_avenue_v_12",
+        "street_name": "بلوار آفتاب",
+        "building_number": 42,
+        "postal_code": "P-07-04"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    },
+    {
+      "id": "paradise_poi_07_05",
+      "name": "پایگاه خدمات اجتماعی",
+      "en": "Community Services Office",
+      "category": "public_service",
+      "district_id": "paradise_district_07",
+      "block_id": "paradise_block_07_14",
+      "location": {
+        "x": 5.7,
+        "y": 3.75
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "بهارستان",
+        "street_id": "paradise_street_h_08",
+        "street_name": "خیابان سرو",
+        "building_number": 21,
+        "postal_code": "P-07-05"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    },
+    {
+      "id": "paradise_poi_08_01",
+      "name": "فرودگاه بین‌المللی پردیس",
+      "en": "Paradise International Airport",
+      "category": "airport",
+      "district_id": "paradise_district_08",
+      "block_id": "paradise_block_08_02",
+      "location": {
+        "x": 0.9,
+        "y": 0.25
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "فرودگاه",
+        "street_id": "paradise_street_h_01",
+        "street_name": "خیابان حافظ",
+        "building_number": 21,
+        "postal_code": "P-08-01"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    },
+    {
+      "id": "paradise_poi_08_02",
+      "name": "ایستگاه قطار فرودگاه",
+      "en": "Airport Rail Station",
+      "category": "railway_station",
+      "district_id": "paradise_district_08",
+      "block_id": "paradise_block_08_05",
+      "location": {
+        "x": 0.3,
+        "y": 0.75
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "فرودگاه",
+        "street_id": "paradise_street_h_03",
+        "street_name": "خیابان بهار",
+        "building_number": 2,
+        "postal_code": "P-08-02"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    },
+    {
+      "id": "paradise_poi_08_03",
+      "name": "هتل ترمینال",
+      "en": "Terminal Hotel",
+      "category": "hotel",
+      "district_id": "paradise_district_08",
+      "block_id": "paradise_block_08_08",
+      "location": {
+        "x": 2.1,
+        "y": 0.75
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "فرودگاه",
+        "street_id": "paradise_avenue_v_04",
+        "street_name": "بلوار بهار",
+        "building_number": 21,
+        "postal_code": "P-08-03"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    },
+    {
+      "id": "paradise_poi_08_04",
+      "name": "مرکز اجارهٔ خودرو",
+      "en": "Car Rental Center",
+      "category": "car_rental",
+      "district_id": "paradise_district_08",
+      "block_id": "paradise_block_08_11",
+      "location": {
+        "x": 1.5,
+        "y": 1.25
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "فرودگاه",
+        "street_id": "paradise_avenue_v_04",
+        "street_name": "بلوار بهار",
+        "building_number": 42,
+        "postal_code": "P-08-04"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    },
+    {
+      "id": "paradise_poi_08_05",
+      "name": "ایستگاه آتش‌نشانی فرودگاه",
+      "en": "Airport Fire Station",
+      "category": "emergency_service",
+      "district_id": "paradise_district_08",
+      "block_id": "paradise_block_08_14",
+      "location": {
+        "x": 0.9,
+        "y": 1.75
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "فرودگاه",
+        "street_id": "paradise_street_h_04",
+        "street_name": "خیابان نسترن",
+        "building_number": 21,
+        "postal_code": "P-08-05"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    },
+    {
+      "id": "paradise_poi_09_01",
+      "name": "مرکز خرید آسمان",
+      "en": "Aseman Shopping Center",
+      "category": "shopping",
+      "district_id": "paradise_district_09",
+      "block_id": "paradise_block_09_02",
+      "location": {
+        "x": 8.1,
+        "y": 4.25
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "شهر نو",
+        "street_id": "paradise_street_h_09",
+        "street_name": "خیابان سپیدار",
+        "building_number": 21,
+        "postal_code": "P-09-01"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    },
+    {
+      "id": "paradise_poi_09_02",
+      "name": "بیمارستان شهر نو",
+      "en": "New Town Hospital",
+      "category": "hospital",
+      "district_id": "paradise_district_09",
+      "block_id": "paradise_block_09_05",
+      "location": {
+        "x": 7.5,
+        "y": 4.75
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "شهر نو",
+        "street_id": "paradise_street_h_11",
+        "street_name": "خیابان باران",
+        "building_number": 2,
+        "postal_code": "P-09-02"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    },
+    {
+      "id": "paradise_poi_09_03",
+      "name": "مدرسهٔ نوآوران",
+      "en": "Nowavaran School",
+      "category": "school",
+      "district_id": "paradise_district_09",
+      "block_id": "paradise_block_09_08",
+      "location": {
+        "x": 9.3,
+        "y": 4.75
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "شهر نو",
+        "street_id": "paradise_avenue_v_16",
+        "street_name": "بلوار ورزش",
+        "building_number": 21,
+        "postal_code": "P-09-03"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    },
+    {
+      "id": "paradise_poi_09_04",
+      "name": "بوستان آفتاب",
+      "en": "Aftab Park",
+      "category": "park",
+      "district_id": "paradise_district_09",
+      "block_id": "paradise_block_09_11",
+      "location": {
+        "x": 8.7,
+        "y": 5.25
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "شهر نو",
+        "street_id": "paradise_avenue_v_16",
+        "street_name": "بلوار ورزش",
+        "building_number": 42,
+        "postal_code": "P-09-04"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    },
+    {
+      "id": "paradise_poi_09_05",
+      "name": "ایستگاه اتوبوسرانی شهر نو",
+      "en": "New Town Bus Terminal",
+      "category": "bus_station",
+      "district_id": "paradise_district_09",
+      "block_id": "paradise_block_09_14",
+      "location": {
+        "x": 8.1,
+        "y": 5.75
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "شهر نو",
+        "street_id": "paradise_street_h_12",
+        "street_name": "خیابان آذر",
+        "building_number": 21,
+        "postal_code": "P-09-05"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    },
+    {
+      "id": "paradise_poi_10_01",
+      "name": "پایانهٔ بار ریلی پردیس",
+      "en": "Paradise Rail Freight Terminal",
+      "category": "logistics",
+      "district_id": "paradise_district_10",
+      "block_id": "paradise_block_10_02",
+      "location": {
+        "x": 5.7,
+        "y": 0.25
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "بندر خشک و پایانه‌های بار",
+        "street_id": "paradise_street_h_01",
+        "street_name": "خیابان حافظ",
+        "building_number": 21,
+        "postal_code": "P-10-01"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    },
+    {
+      "id": "paradise_poi_10_02",
+      "name": "گمرک داخلی",
+      "en": "Inland Customs Office",
+      "category": "government",
+      "district_id": "paradise_district_10",
+      "block_id": "paradise_block_10_05",
+      "location": {
+        "x": 5.1,
+        "y": 0.75
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "بندر خشک و پایانه‌های بار",
+        "street_id": "paradise_street_h_03",
+        "street_name": "خیابان بهار",
+        "building_number": 2,
+        "postal_code": "P-10-02"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    },
+    {
+      "id": "paradise_poi_10_03",
+      "name": "مرکز توزیع کالا",
+      "en": "Goods Distribution Center",
+      "category": "warehouse",
+      "district_id": "paradise_district_10",
+      "block_id": "paradise_block_10_08",
+      "location": {
+        "x": 6.9,
+        "y": 0.75
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "بندر خشک و پایانه‌های بار",
+        "street_id": "paradise_avenue_v_12",
+        "street_name": "بلوار آفتاب",
+        "building_number": 21,
+        "postal_code": "P-10-03"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    },
+    {
+      "id": "paradise_poi_10_04",
+      "name": "پارکینگ ناوگان سنگین",
+      "en": "Heavy Vehicle Depot",
+      "category": "parking",
+      "district_id": "paradise_district_10",
+      "block_id": "paradise_block_10_11",
+      "location": {
+        "x": 6.3,
+        "y": 1.25
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "بندر خشک و پایانه‌های بار",
+        "street_id": "paradise_avenue_v_12",
+        "street_name": "بلوار آفتاب",
+        "building_number": 42,
+        "postal_code": "P-10-04"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    },
+    {
+      "id": "paradise_poi_10_05",
+      "name": "مرکز بازرسی ایمنی بار",
+      "en": "Freight Safety Inspection Center",
+      "category": "public_service",
+      "district_id": "paradise_district_10",
+      "block_id": "paradise_block_10_14",
+      "location": {
+        "x": 5.7,
+        "y": 1.75
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "بندر خشک و پایانه‌های بار",
+        "street_id": "paradise_street_h_04",
+        "street_name": "خیابان نسترن",
+        "building_number": 21,
+        "postal_code": "P-10-05"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    },
+    {
+      "id": "paradise_poi_11_01",
+      "name": "پارک جنگلی تپه‌های شرقی",
+      "en": "Eastern Hills Forest Park",
+      "category": "park",
+      "district_id": "paradise_district_11",
+      "block_id": "paradise_block_11_02",
+      "location": {
+        "x": 8.1,
+        "y": 2.25
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "تپه‌های شرقی",
+        "street_id": "paradise_street_h_05",
+        "street_name": "خیابان یاس",
+        "building_number": 21,
+        "postal_code": "P-11-01"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    },
+    {
+      "id": "paradise_poi_11_02",
+      "name": "مرکز گردشگری تپه‌ها",
+      "en": "Hills Visitor Center",
+      "category": "tourism",
+      "district_id": "paradise_district_11",
+      "block_id": "paradise_block_11_05",
+      "location": {
+        "x": 7.5,
+        "y": 2.75
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "تپه‌های شرقی",
+        "street_id": "paradise_street_h_07",
+        "street_name": "خیابان لاله",
+        "building_number": 2,
+        "postal_code": "P-11-02"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    },
+    {
+      "id": "paradise_poi_11_03",
+      "name": "مدرسهٔ چشمه",
+      "en": "Cheshmeh School",
+      "category": "school",
+      "district_id": "paradise_district_11",
+      "block_id": "paradise_block_11_08",
+      "location": {
+        "x": 9.3,
+        "y": 2.75
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "تپه‌های شرقی",
+        "street_id": "paradise_avenue_v_16",
+        "street_name": "بلوار ورزش",
+        "building_number": 21,
+        "postal_code": "P-11-03"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    },
+    {
+      "id": "paradise_poi_11_04",
+      "name": "درمانگاه تپه‌های شرقی",
+      "en": "Eastern Hills Clinic",
+      "category": "healthcare",
+      "district_id": "paradise_district_11",
+      "block_id": "paradise_block_11_11",
+      "location": {
+        "x": 8.7,
+        "y": 3.25
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "تپه‌های شرقی",
+        "street_id": "paradise_avenue_v_16",
+        "street_name": "بلوار ورزش",
+        "building_number": 42,
+        "postal_code": "P-11-04"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    },
+    {
+      "id": "paradise_poi_11_05",
+      "name": "بازارچهٔ صنایع دستی",
+      "en": "Handicrafts Market",
+      "category": "market",
+      "district_id": "paradise_district_11",
+      "block_id": "paradise_block_11_14",
+      "location": {
+        "x": 8.1,
+        "y": 3.75
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "تپه‌های شرقی",
+        "street_id": "paradise_street_h_08",
+        "street_name": "خیابان سرو",
+        "building_number": 21,
+        "postal_code": "P-11-05"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    },
+    {
+      "id": "paradise_poi_12_01",
+      "name": "بیمارستان جنوب پردیس",
+      "en": "South Paradise Hospital",
+      "category": "hospital",
+      "district_id": "paradise_district_12",
+      "block_id": "paradise_block_12_02",
+      "location": {
+        "x": 3.3,
+        "y": 0.25
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "منطقهٔ مسکونی جنوبی",
+        "street_id": "paradise_street_h_01",
+        "street_name": "خیابان حافظ",
+        "building_number": 21,
+        "postal_code": "P-12-01"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    },
+    {
+      "id": "paradise_poi_12_02",
+      "name": "دبیرستان اندیشه",
+      "en": "Andisheh High School",
+      "category": "school",
+      "district_id": "paradise_district_12",
+      "block_id": "paradise_block_12_05",
+      "location": {
+        "x": 2.7,
+        "y": 0.75
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "منطقهٔ مسکونی جنوبی",
+        "street_id": "paradise_street_h_03",
+        "street_name": "خیابان بهار",
+        "building_number": 2,
+        "postal_code": "P-12-02"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    },
+    {
+      "id": "paradise_poi_12_03",
+      "name": "مرکز ورزشی جنوب",
+      "en": "Southern Sports Center",
+      "category": "sports",
+      "district_id": "paradise_district_12",
+      "block_id": "paradise_block_12_08",
+      "location": {
+        "x": 4.5,
+        "y": 0.75
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "منطقهٔ مسکونی جنوبی",
+        "street_id": "paradise_avenue_v_08",
+        "street_name": "بلوار پارک",
+        "building_number": 21,
+        "postal_code": "P-12-03"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    },
+    {
+      "id": "paradise_poi_12_04",
+      "name": "بوستان مهر",
+      "en": "Mehr Park",
+      "category": "park",
+      "district_id": "paradise_district_12",
+      "block_id": "paradise_block_12_11",
+      "location": {
+        "x": 3.9,
+        "y": 1.25
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "منطقهٔ مسکونی جنوبی",
+        "street_id": "paradise_avenue_v_08",
+        "street_name": "بلوار پارک",
+        "building_number": 42,
+        "postal_code": "P-12-04"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    },
+    {
+      "id": "paradise_poi_12_05",
+      "name": "مرکز خدمات شهروندی جنوب",
+      "en": "Southern Citizen Service Center",
+      "category": "public_service",
+      "district_id": "paradise_district_12",
+      "block_id": "paradise_block_12_14",
+      "location": {
+        "x": 3.3,
+        "y": 1.75
+      },
+      "address": {
+        "city_id": "city_paradise",
+        "district": "منطقهٔ مسکونی جنوبی",
+        "street_id": "paradise_street_h_04",
+        "street_name": "خیابان نسترن",
+        "building_number": 21,
+        "postal_code": "P-12-05"
+      },
+      "access_design": {
+        "step_free_entrance": true,
+        "tactile_wayfinding": "planned",
+        "audio_beacon": "planned",
+        "notes": "Accessibility features are design requirements for implementation, not a claim that a simulated facility has been individually audited."
+      }
+    }
+  ]
+}
