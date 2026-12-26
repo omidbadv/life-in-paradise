@@ -32,7 +32,10 @@ def test_sectors_cover_all_settlements():
  assert sum(x["counts"]["villages"] for x in d["sectors"])==600
 def test_existing_world_atlas_and_core_are_preserved():
  a=read(ATLAS); m=read(MASTER)
- assert len(a["cities"])==10 and len(a["villages"])==50
+ assert len(a["cities"])==60 and len(a["villages"])==50
+ original_ids = {city["id"] for city in a["cities"] if city["province"] != "province_pardis"}
+ assert original_ids == {"city_paradise", "city_mehrgan", "city_azarkuh", "city_nobahar", "city_sepidrud", "city_bandare_nilgun", "city_kuhsar", "city_dashtan", "city_sarvestan", "city_barandash"}
+ assert len(a["city_plans"])==10
  assert m["scale"]["built_up_urban_area_km2"]==1800 and m["scale"]["metropolitan_region_area_km2"]==5300
  assert m["scale"]["municipal_district_count"]==48 and m["scale"]["central_neighborhood_count"]==50
 def test_invalid_parent_is_rejected(tmp_path):
@@ -59,7 +62,7 @@ def test_regional_network_is_connected_and_routes_have_road_access():
 def test_periphery_names_do_not_duplicate_the_ten_main_cities_or_each_other():
     atlas = read(ATLAS)
     data = load_paradise_metropolitan_periphery(ROOT)
-    main_names = {city["name"] for city in atlas["cities"]}
+    main_names = {city["name"] for city in atlas["cities"] if city["province"] != "province_pardis"}
     satellite_names = {city["name"] for city in data["satellite_cities"]}
     township_names = {town["name"] for town in data["townships"]}
     assert satellite_names.isdisjoint(main_names)
