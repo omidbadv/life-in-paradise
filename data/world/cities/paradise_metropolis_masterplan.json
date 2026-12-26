@@ -2916,6 +2916,11 @@
     "outer_periphery_area_km2": 3500,
     "population_allocation_total": 17000000,
     "status": "regional_anchor_design_v1_not_yet_routable",
-    "preservation_note": "Existing 48 municipal districts, 50 central neighbourhoods, 57.6 km2 detailed core graph, citywide street backbone and transport files are preserved."
-  }
+    "preservation_note": "Existing 48 municipal districts, 50 central neighbourhoods, 57.6 km2 detailed core graph, citywide street backbone and transport files are preserved.",
+    "regional_network_node_count": 776,
+    "regional_road_edge_count": 828,
+    "regional_transit_route_count": 216,
+    "regional_network_status": "connected_schematic_network_not_final_alignment"
+  },
+  "periphery_network_file": "data/world/cities/paradise_periphery_network.json"
 }
