@@ -330,6 +330,95 @@
     "sports_social": {
       "sports_complex": 2,
       "outdoor_recreation_center": 1
+    },
+    "administrative_services": {
+      "municipal_service_center": 2,
+      "post_office": 1
+    },
+    "administrative_technical": {
+      "city_hall": 1,
+      "research_institute": 1
+    },
+    "creative_industries": {
+      "arts_campus": 1,
+      "exhibition_center": 1
+    },
+    "cultural_residential": {
+      "heritage_museum": 1,
+      "cultural_center": 1
+    },
+    "culture_agriculture": {
+      "heritage_museum": 1,
+      "orchard_cooperative": 1
+    },
+    "energy_dryport": {
+      "advanced_energy_center": 1,
+      "freight_terminal": 1,
+      "warehouse_cluster": 1
+    },
+    "family_recreation": {
+      "sports_complex": 1,
+      "flower_garden": 1
+    },
+    "foothill_residential": {
+      "mountain_trailhead": 1,
+      "eco_lodge": 1
+    },
+    "high_density_residential": {
+      "public_park": 2,
+      "community_center": 1
+    },
+    "highland_services": {
+      "mountain_rescue_base": 1,
+      "outdoor_recreation_center": 1
+    },
+    "local_services": {
+      "municipal_service_center": 1,
+      "public_library": 1
+    },
+    "mining_tourism": {
+      "industrial_estate": 1,
+      "mountain_trailhead": 1
+    },
+    "mixed_city": {
+      "business_center": 1,
+      "cultural_center": 1
+    },
+    "mixed_residential": {
+      "public_park": 1,
+      "community_center": 1
+    },
+    "low_density_residential": {
+      "public_park": 2,
+      "orchard_cooperative": 1
+    },
+    "research_education": {
+      "research_institute": 2,
+      "university_campus": 1
+    },
+    "residential_commercial": {
+      "business_center": 1,
+      "shopping_center": 1
+    },
+    "residential_services": {
+      "municipal_service_center": 1,
+      "community_health_center": 1
+    },
+    "river_trade": {
+      "freight_terminal": 1,
+      "marina_and_boathouse": 1
+    },
+    "social_services": {
+      "specialty_hospital": 1,
+      "community_health_center": 2
+    },
+    "water_agriculture": {
+      "aquaculture_center": 1,
+      "agro_logistics_center": 1
+    },
+    "waterfall_tourism": {
+      "nature_interpretation_center": 1,
+      "mountain_trailhead": 2
     }
   },
   "facility_catalog": [
