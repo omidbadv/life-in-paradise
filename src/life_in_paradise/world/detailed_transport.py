@@ -154,10 +154,13 @@ def _build_bus_graph(
             "synthetic_type": "stop_position_to_street_node",
             **common,
         }
-        add_arc(anchor_id, edge["from"], to_start)
-        add_arc(anchor_id, edge["to"], to_end)
-        if not edge.get("one_way", False):
+        if edge.get("one_way", False):
             add_arc(edge["from"], anchor_id, to_start)
+            add_arc(anchor_id, edge["to"], to_end)
+        else:
+            add_arc(anchor_id, edge["from"], to_start)
+            add_arc(edge["from"], anchor_id, to_start)
+            add_arc(anchor_id, edge["to"], to_end)
             add_arc(edge["to"], anchor_id, to_end)
 
         snapped[stop_id] = {
@@ -503,7 +506,6 @@ def load_paradise_detailed_transport(repository_root: str | Path) -> dict[str, A
     base = load_paradise_comprehensive_transport(root)
     street_graph = load_paradise_street_network(root)
     local = load_paradise_local_street_network(root)
-    periphery = load_paradise_comprehensive_transport(root)
     periphery_graph = load_paradise_metropolitan_periphery_network(root)
 
     street_names: dict[str, dict[str, str]] = {}
@@ -790,7 +792,10 @@ def load_paradise_detailed_transport(repository_root: str | Path) -> dict[str, A
     ):
         for row in rows:
             segments = []
-            for edge_id in row.get(ids_key, []):
+            corridor_edge_ids = list(row.get(ids_key, []))
+            if collection == "urban_radial_expressway" and row.get("gateway_road_edge_id"):
+                corridor_edge_ids.append(row["gateway_road_edge_id"])
+            for edge_id in corridor_edge_ids:
                 edge = city_edges.get(edge_id) or periphery_edges.get(edge_id)
                 if edge is None:
                     raise DetailedTransportDataError(f"Road corridor {row.get('id')} references unknown edge {edge_id}")
@@ -805,7 +810,7 @@ def load_paradise_detailed_transport(repository_root: str | Path) -> dict[str, A
                 "id": row.get("id"), "name": row.get(name_key, row.get("name", row.get("id"))),
                 "corridor_type": collection, "segments": segments,
                 "segment_ids": [segment["segment_id"] for segment in segments],
-                "route_length_km": row.get("route_length_km", row.get("estimated_length_km")),
+                "route_length_km": row.get("route_length_km", row.get("estimated_network_km", row.get("estimated_length_km"))),
             })
     outer = road_system["outer_orbital_road"]
     outer_segments = []
