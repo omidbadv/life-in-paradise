@@ -2957,13 +2957,13 @@
   "social_venue_policy_file": "data/world/settlement_social_venues.json",
   "social_venue_policy_summary": {
     "file": "data/world/settlement_social_venues.json",
-    "settlement_count": 22870,
+    "settlement_count": 16870,
     "city_count_including_satellite_cities": 2120,
     "major_city_count": 59,
     "satellite_city_count": 2060,
     "township_count": 3600,
     "village_count": 11150,
-    "expected_social_venue_count": 71943,
+    "expected_social_venue_count": 72363,
     "mandatory_city_categories": [
       "traditional_coffeehouse",
       "cafe_and_social_cafe",
@@ -2971,6 +2971,14 @@
       "casino",
       "mosque",
       "church"
-    ]
+    ],
+    "capital_social_venue_count": 2264,
+    "settlement_count_components": {
+      "capital": 1,
+      "major_city": 59,
+      "satellite_city": 2060,
+      "township": 3600,
+      "village": 11150
+    }
   }
 }
