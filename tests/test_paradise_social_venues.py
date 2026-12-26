@@ -12,7 +12,8 @@ def data():
 def test_world_venue_network_covers_all_settlement_tiers(data):
     assert data["settlement_class_counts"]=={
         "capital":1,"major_city":59,"satellite_city":2060,"township":3600,"village":11150}
-    assert len(data["settlements"])==22870
+    assert len(data["settlements"])==16870
+    assert sum(data["settlement_class_counts"].values())==16870
 
 def test_every_city_and_satellite_city_has_coffee_bars_casinos_mosques_and_churches(data):
     required={"traditional_coffeehouse","cafe_and_social_cafe","bar_and_pub","casino","mosque","church"}
@@ -48,6 +49,10 @@ def test_capital_uses_detailed_social_and_religious_venue_counts(data):
     assert counts["temple_and_shrine"]==80
     assert counts["nightclub"]==80
     assert counts["interfaith_center"]==24
+    assert counts["shisha_lounge"]==240
+    assert counts["cabaret_live_music_venue"]==48
+    assert counts["traditional_restaurant_with_live_music"]==72
+    assert counts["live_music_stage"]==60
 
 def test_major_cities_include_other_faith_centres_and_nightclubs(data):
     major=next(x for x in data["settlements"] if x["settlement_class"]=="major_city")
@@ -59,7 +64,7 @@ def test_major_cities_include_other_faith_centres_and_nightclubs(data):
 
 def test_worldwide_social_venue_count_and_ids_are_consistent(data):
     venues=data["venues"]
-    assert len(venues)==71943
+    assert len(venues)==72363
     assert len({x["id"] for x in venues})==len(venues)
     counts=Counter(x["category"] for x in venues)
     assert counts["casino"]>=2000
@@ -85,3 +90,12 @@ def test_capital_coffeehouses_bars_mosques_and_churches_cover_all_48_districts(d
     for category in required:
         districts={x["municipal_district_id"] for x in capital if x["category"]==category}
         assert len(districts)==48, (category,len(districts))
+
+
+def test_capital_specialist_social_venues_cover_all_municipal_districts(data):
+    capital=[x for x in data["venues"] if x.get("settlement_id")=="city_paradise"]
+    for category in ("shisha_lounge","cabaret_live_music_venue","traditional_restaurant_with_live_music","live_music_stage"):
+        assert any(x["category"]==category for x in capital)
+    cabaret_districts={x["municipal_district_id"] for x in capital if x["category"]=="cabaret_live_music_venue"}
+    assert len(cabaret_districts)==48
+    assert len({x["id"] for x in capital})==len(capital)
