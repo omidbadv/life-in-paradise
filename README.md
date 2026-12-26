@@ -25,6 +25,7 @@ The repository is in its foundation and design phase. The first milestone is to 
 
 - [Vision and design principles](docs/VISION.md)
 - [World bible](docs/WORLD_BIBLE.md)
+- [Geographic atlas](docs/ATLAS.md)
 - [Architecture](docs/ARCHITECTURE.md)
 - [Audio and accessibility](docs/AUDIO_ACCESSIBILITY.md)
 - [Development roadmap](docs/ROADMAP.md)
