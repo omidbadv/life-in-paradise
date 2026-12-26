@@ -8,6 +8,7 @@ from .capital_facilities import CapitalFacilitiesDataError, load_paradise_capita
 from .social_venues import SocialVenueDataError, load_paradise_social_venues
 from .comprehensive_transport import ComprehensiveTransportDataError, load_paradise_comprehensive_transport
 from .detailed_transport import DetailedTransportDataError, load_paradise_detailed_transport
+from .periphery_facilities import PeripheryFacilitiesDataError, load_paradise_periphery_facilities
 
 __all__ = [
     "LocalStreetDataError",
@@ -29,4 +30,6 @@ __all__ = [
     "load_paradise_comprehensive_transport",
     "DetailedTransportDataError",
     "load_paradise_detailed_transport",
+    "PeripheryFacilitiesDataError",
+    "load_paradise_periphery_facilities",
 ]
