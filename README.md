@@ -26,6 +26,7 @@ The repository is in its foundation and design phase. The first milestone is to 
 - [Vision and design principles](docs/VISION.md)
 - [World bible](docs/WORLD_BIBLE.md)
 - [Geographic atlas](docs/ATLAS.md)
+- [Paradise street graph data](data/world/cities/paradise_street_graph.json)
 - [Architecture](docs/ARCHITECTURE.md)
 - [Audio and accessibility](docs/AUDIO_ACCESSIBILITY.md)
 - [Development roadmap](docs/ROADMAP.md)
