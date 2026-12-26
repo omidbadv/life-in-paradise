@@ -1174,84 +1174,156 @@
         "name": "چهارراه مرکزی",
         "road_a": "بلوار استقلال",
         "road_b": "خیابان حافظ",
-        "control": "signalized"
+        "control": "signalized",
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ]
       },
       {
         "id": "paradise_junction_02",
         "name": "چهارراه دانشگاه",
         "road_a": "بلوار دانش",
         "road_b": "خیابان فردوسی",
-        "control": "signalized"
+        "control": "signalized",
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ]
       },
       {
         "id": "paradise_junction_03",
         "name": "چهارراه بهار",
         "road_a": "بلوار بهار",
         "road_b": "خیابان سعدی",
-        "control": "signalized"
+        "control": "signalized",
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ]
       },
       {
         "id": "paradise_junction_04",
         "name": "چهارراه فرهنگ",
         "road_a": "بلوار فرهنگ",
         "road_b": "خیابان نسترن",
-        "control": "signalized"
+        "control": "signalized",
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ]
       },
       {
         "id": "paradise_junction_05",
         "name": "چهارراه آزادی",
         "road_a": "بلوار آزادی",
         "road_b": "خیابان یاس",
-        "control": "signalized"
+        "control": "signalized",
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ]
       },
       {
         "id": "paradise_junction_06",
         "name": "تقاطع سپهر",
         "road_a": "بلوار سپهر",
         "road_b": "خیابان ارغوان",
-        "control": "signalized"
+        "control": "signalized",
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ]
       },
       {
         "id": "paradise_junction_07",
         "name": "تقاطع رودکی",
         "road_a": "بلوار رودکی",
         "road_b": "خیابان سرو",
-        "control": "signalized"
+        "control": "signalized",
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ]
       },
       {
         "id": "paradise_junction_08",
         "name": "چهارراه آفتاب",
         "road_a": "بلوار آفتاب",
         "road_b": "خیابان باران",
-        "control": "signalized"
+        "control": "signalized",
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ]
       },
       {
         "id": "paradise_junction_09",
         "name": "تقاطع پارک",
         "road_a": "بلوار پارک",
         "road_b": "خیابان لاله",
-        "control": "signalized"
+        "control": "signalized",
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ]
       },
       {
         "id": "paradise_junction_10",
         "name": "چهارراه مهر",
         "road_a": "بلوار کارآفرین",
         "road_b": "خیابان مهر",
-        "control": "signalized"
+        "control": "signalized",
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ]
       },
       {
         "id": "paradise_junction_11",
         "name": "تقاطع نیلوفر",
         "road_a": "بلوار اندیشه",
         "road_b": "خیابان نیلوفر",
-        "control": "signalized"
+        "control": "signalized",
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ]
       },
       {
         "id": "paradise_junction_12",
         "name": "چهارراه فروردین",
         "road_a": "بلوار فردوسی",
         "road_b": "خیابان فروردین",
-        "control": "signalized"
+        "control": "signalized",
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ]
       }
     ]
   },
@@ -1269,12 +1341,30 @@
       "ایستگاه گارد ساحلی"
     ],
     "districts": [
-      "بافت قدیمی بندر",
-      "منطقهٔ اسکله‌ها",
-      "بازار ساحلی",
-      "شهرک دریانوردان",
-      "منطقهٔ صنعتی ساحلی",
-      "تپه‌های فانوس"
+      {
+        "id": "port_district_01",
+        "name": "بافت قدیمی بندر"
+      },
+      {
+        "id": "port_district_02",
+        "name": "منطقهٔ اسکله‌ها"
+      },
+      {
+        "id": "port_district_03",
+        "name": "بازار ساحلی"
+      },
+      {
+        "id": "port_district_04",
+        "name": "شهرک دریانوردان"
+      },
+      {
+        "id": "port_district_05",
+        "name": "منطقهٔ صنعتی ساحلی"
+      },
+      {
+        "id": "port_district_06",
+        "name": "تپه‌های فانوس"
+      }
     ]
   },
   "mapping_rules": {
@@ -1301,5 +1391,1211 @@
       "ferry_timetables",
       "building_parcels"
     ]
+  },
+  "city_plans": {
+    "city_paradise": {
+      "city_id": "city_paradise",
+      "districts": [
+        {
+          "id": "paradise_district_01",
+          "name": "مرکز حکومتی",
+          "en": "Government Quarter"
+        },
+        {
+          "id": "paradise_district_02",
+          "name": "بازار کهن",
+          "en": "Old Bazaar"
+        },
+        {
+          "id": "paradise_district_03",
+          "name": "دانشگاه",
+          "en": "University District"
+        },
+        {
+          "id": "paradise_district_04",
+          "name": "باغ‌های شمالی",
+          "en": "Northern Gardens"
+        },
+        {
+          "id": "paradise_district_05",
+          "name": "ساحل رود",
+          "en": "Riverfront"
+        },
+        {
+          "id": "paradise_district_06",
+          "name": "شهرک صنعتی",
+          "en": "Industrial Quarter"
+        },
+        {
+          "id": "paradise_district_07",
+          "name": "بهارستان",
+          "en": "Baharestan"
+        },
+        {
+          "id": "paradise_district_08",
+          "name": "فرودگاه",
+          "en": "Airport District"
+        },
+        {
+          "id": "paradise_district_09",
+          "name": "شهر نو",
+          "en": "New Town"
+        },
+        {
+          "id": "paradise_district_10",
+          "name": "بندر خشک",
+          "en": "Inland Logistics Quarter"
+        },
+        {
+          "id": "paradise_district_11",
+          "name": "تپه‌های شرقی",
+          "en": "Eastern Hills"
+        },
+        {
+          "id": "paradise_district_12",
+          "name": "مسکونی جنوبی",
+          "en": "Southern Residential"
+        }
+      ],
+      "avenues": [
+        "بلوار استقلال",
+        "بلوار فردوسی",
+        "بلوار دانش",
+        "بلوار بهار",
+        "بلوار آزادی",
+        "بلوار فرهنگ",
+        "بلوار سپهر",
+        "بلوار پارک",
+        "بلوار کارآفرین",
+        "بلوار رودکی",
+        "بلوار اندیشه",
+        "بلوار آفتاب"
+      ],
+      "streets": [
+        "خیابان حافظ",
+        "خیابان سعدی",
+        "خیابان بهار",
+        "خیابان نسترن",
+        "خیابان یاس",
+        "خیابان ارغوان",
+        "خیابان لاله",
+        "خیابان سرو",
+        "خیابان سپیدار",
+        "خیابان نیلوفر",
+        "خیابان باران",
+        "خیابان آذر",
+        "خیابان مهر",
+        "خیابان فروردین",
+        "خیابان اردیبهشت",
+        "خیابان خرداد",
+        "خیابان شهریور",
+        "خیابان آبان"
+      ],
+      "squares": [
+        "میدان مرکزی",
+        "میدان آزادی",
+        "میدان فرهنگ",
+        "میدان دانش",
+        "میدان بهارستان",
+        "میدان سپهر",
+        "میدان رودکی",
+        "میدان کارگر",
+        "میدان آفتاب",
+        "میدان باغ‌ملی"
+      ],
+      "junctions": [
+        {
+          "id": "paradise_junction_01",
+          "name": "چهارراه مرکزی",
+          "road_a": "بلوار استقلال",
+          "road_b": "خیابان حافظ",
+          "control": "signalized",
+          "arms": [
+            "north",
+            "south",
+            "east",
+            "west"
+          ]
+        },
+        {
+          "id": "paradise_junction_02",
+          "name": "چهارراه دانشگاه",
+          "road_a": "بلوار دانش",
+          "road_b": "خیابان فردوسی",
+          "control": "signalized",
+          "arms": [
+            "north",
+            "south",
+            "east",
+            "west"
+          ]
+        },
+        {
+          "id": "paradise_junction_03",
+          "name": "چهارراه بهار",
+          "road_a": "بلوار بهار",
+          "road_b": "خیابان سعدی",
+          "control": "signalized",
+          "arms": [
+            "north",
+            "south",
+            "east",
+            "west"
+          ]
+        },
+        {
+          "id": "paradise_junction_04",
+          "name": "چهارراه فرهنگ",
+          "road_a": "بلوار فرهنگ",
+          "road_b": "خیابان نسترن",
+          "control": "signalized",
+          "arms": [
+            "north",
+            "south",
+            "east",
+            "west"
+          ]
+        },
+        {
+          "id": "paradise_junction_05",
+          "name": "چهارراه آزادی",
+          "road_a": "بلوار آزادی",
+          "road_b": "خیابان یاس",
+          "control": "signalized",
+          "arms": [
+            "north",
+            "south",
+            "east",
+            "west"
+          ]
+        },
+        {
+          "id": "paradise_junction_06",
+          "name": "تقاطع سپهر",
+          "road_a": "بلوار سپهر",
+          "road_b": "خیابان ارغوان",
+          "control": "signalized",
+          "arms": [
+            "north",
+            "south",
+            "east",
+            "west"
+          ]
+        },
+        {
+          "id": "paradise_junction_07",
+          "name": "تقاطع رودکی",
+          "road_a": "بلوار رودکی",
+          "road_b": "خیابان سرو",
+          "control": "signalized",
+          "arms": [
+            "north",
+            "south",
+            "east",
+            "west"
+          ]
+        },
+        {
+          "id": "paradise_junction_08",
+          "name": "چهارراه آفتاب",
+          "road_a": "بلوار آفتاب",
+          "road_b": "خیابان باران",
+          "control": "signalized",
+          "arms": [
+            "north",
+            "south",
+            "east",
+            "west"
+          ]
+        },
+        {
+          "id": "paradise_junction_09",
+          "name": "تقاطع پارک",
+          "road_a": "بلوار پارک",
+          "road_b": "خیابان لاله",
+          "control": "signalized",
+          "arms": [
+            "north",
+            "south",
+            "east",
+            "west"
+          ]
+        },
+        {
+          "id": "paradise_junction_10",
+          "name": "چهارراه مهر",
+          "road_a": "بلوار کارآفرین",
+          "road_b": "خیابان مهر",
+          "control": "signalized",
+          "arms": [
+            "north",
+            "south",
+            "east",
+            "west"
+          ]
+        },
+        {
+          "id": "paradise_junction_11",
+          "name": "تقاطع نیلوفر",
+          "road_a": "بلوار اندیشه",
+          "road_b": "خیابان نیلوفر",
+          "control": "signalized",
+          "arms": [
+            "north",
+            "south",
+            "east",
+            "west"
+          ]
+        },
+        {
+          "id": "paradise_junction_12",
+          "name": "چهارراه فروردین",
+          "road_a": "بلوار فردوسی",
+          "road_b": "خیابان فروردین",
+          "control": "signalized",
+          "arms": [
+            "north",
+            "south",
+            "east",
+            "west"
+          ]
+        }
+      ]
+    },
+    "city_mehrgan": {
+      "city_id": "city_mehrgan",
+      "districts": [
+        {
+          "id": "city_mehrgan_district_01",
+          "name": "شهرک فولاد"
+        },
+        {
+          "id": "city_mehrgan_district_02",
+          "name": "بازار کار"
+        },
+        {
+          "id": "city_mehrgan_district_03",
+          "name": "مسکن کارگری"
+        },
+        {
+          "id": "city_mehrgan_district_04",
+          "name": "شهر نو"
+        }
+      ],
+      "avenues": [
+        "بلوار صنعت",
+        "بلوار کار",
+        "بلوار تلاش",
+        "بلوار بارآور"
+      ],
+      "streets": [
+        "خیابان کارخانه",
+        "خیابان کارگر",
+        "خیابان معدن",
+        "خیابان انبار",
+        "خیابان تلاش",
+        "خیابان تولید"
+      ],
+      "squares": [
+        {
+          "id": "city_mehrgan_square_01",
+          "name": "میدان صنعت"
+        },
+        {
+          "id": "city_mehrgan_square_02",
+          "name": "میدان کارگر"
+        },
+        {
+          "id": "city_mehrgan_square_03",
+          "name": "میدان تولید"
+        }
+      ],
+      "junctions": [
+        {
+          "id": "city_mehrgan_junction_01",
+          "name": "چهارراه صنعت",
+          "road_a": "بلوار صنعت",
+          "road_b": "خیابان کارخانه",
+          "arms": [
+            "north",
+            "south",
+            "east",
+            "west"
+          ],
+          "control": "signalized"
+        },
+        {
+          "id": "city_mehrgan_junction_02",
+          "name": "چهارراه کار",
+          "road_a": "بلوار کار",
+          "road_b": "خیابان کارگر",
+          "arms": [
+            "north",
+            "south",
+            "east",
+            "west"
+          ],
+          "control": "signalized"
+        },
+        {
+          "id": "city_mehrgan_junction_03",
+          "name": "تقاطع معدن",
+          "road_a": "بلوار تلاش",
+          "road_b": "خیابان معدن",
+          "arms": [
+            "north",
+            "south",
+            "east",
+            "west"
+          ],
+          "control": "signalized"
+        },
+        {
+          "id": "city_mehrgan_junction_04",
+          "name": "چهارراه بارآور",
+          "road_a": "بلوار بارآور",
+          "road_b": "خیابان تولید",
+          "arms": [
+            "north",
+            "south",
+            "east",
+            "west"
+          ],
+          "control": "signalized"
+        }
+      ]
+    },
+    "city_azarkuh": {
+      "city_id": "city_azarkuh",
+      "districts": [
+        {
+          "id": "city_azarkuh_district_01",
+          "name": "بافت سنگی"
+        },
+        {
+          "id": "city_azarkuh_district_02",
+          "name": "دامنهٔ شمالی"
+        },
+        {
+          "id": "city_azarkuh_district_03",
+          "name": "معدن‌دره"
+        },
+        {
+          "id": "city_azarkuh_district_04",
+          "name": "چشمه‌سار"
+        }
+      ],
+      "avenues": [
+        "بلوار کوهستان",
+        "بلوار چشمه",
+        "بلوار زاگرس",
+        "بلوار معدن"
+      ],
+      "streets": [
+        "خیابان برف",
+        "خیابان صخره",
+        "خیابان چنار",
+        "خیابان یخچال",
+        "خیابان کوهنورد",
+        "خیابان سنگ‌تراش"
+      ],
+      "squares": [
+        {
+          "id": "city_azarkuh_square_01",
+          "name": "میدان قله"
+        },
+        {
+          "id": "city_azarkuh_square_02",
+          "name": "میدان چشمه"
+        },
+        {
+          "id": "city_azarkuh_square_03",
+          "name": "میدان سنگ"
+        }
+      ],
+      "junctions": [
+        {
+          "id": "city_azarkuh_junction_01",
+          "name": "چهارراه قله",
+          "road_a": "بلوار کوهستان",
+          "road_b": "خیابان برف",
+          "arms": [
+            "north",
+            "south",
+            "east",
+            "west"
+          ],
+          "control": "signalized"
+        },
+        {
+          "id": "city_azarkuh_junction_02",
+          "name": "چهارراه چشمه",
+          "road_a": "بلوار چشمه",
+          "road_b": "خیابان چنار",
+          "arms": [
+            "north",
+            "south",
+            "east",
+            "west"
+          ],
+          "control": "signalized"
+        },
+        {
+          "id": "city_azarkuh_junction_03",
+          "name": "تقاطع زاگرس",
+          "road_a": "بلوار زاگرس",
+          "road_b": "خیابان صخره",
+          "arms": [
+            "north",
+            "south",
+            "east",
+            "west"
+          ],
+          "control": "signalized"
+        },
+        {
+          "id": "city_azarkuh_junction_04",
+          "name": "چهارراه معدن",
+          "road_a": "بلوار معدن",
+          "road_b": "خیابان سنگ‌تراش",
+          "arms": [
+            "north",
+            "south",
+            "east",
+            "west"
+          ],
+          "control": "signalized"
+        }
+      ]
+    },
+    "city_nobahar": {
+      "city_id": "city_nobahar",
+      "districts": [
+        {
+          "id": "city_nobahar_district_01",
+          "name": "دانشگاه مرکزی"
+        },
+        {
+          "id": "city_nobahar_district_02",
+          "name": "باغ دانش"
+        },
+        {
+          "id": "city_nobahar_district_03",
+          "name": "شهرک پژوهش"
+        },
+        {
+          "id": "city_nobahar_district_04",
+          "name": "بافت بهار"
+        }
+      ],
+      "avenues": [
+        "بلوار دانشگاه",
+        "بلوار دانشجو",
+        "بلوار پژوهش",
+        "بلوار بهار"
+      ],
+      "streets": [
+        "خیابان استاد",
+        "خیابان دانشجو",
+        "خیابان کتاب",
+        "خیابان آزمایشگاه",
+        "خیابان اندیشه",
+        "خیابان گلشن"
+      ],
+      "squares": [
+        {
+          "id": "city_nobahar_square_01",
+          "name": "میدان دانشجو"
+        },
+        {
+          "id": "city_nobahar_square_02",
+          "name": "میدان کتاب"
+        },
+        {
+          "id": "city_nobahar_square_03",
+          "name": "میدان پژوهش"
+        }
+      ],
+      "junctions": [
+        {
+          "id": "city_nobahar_junction_01",
+          "name": "چهارراه دانشگاه",
+          "road_a": "بلوار دانشگاه",
+          "road_b": "خیابان استاد",
+          "arms": [
+            "north",
+            "south",
+            "east",
+            "west"
+          ],
+          "control": "signalized"
+        },
+        {
+          "id": "city_nobahar_junction_02",
+          "name": "چهارراه دانشجو",
+          "road_a": "بلوار دانشجو",
+          "road_b": "خیابان دانشجو",
+          "arms": [
+            "north",
+            "south",
+            "east",
+            "west"
+          ],
+          "control": "signalized"
+        },
+        {
+          "id": "city_nobahar_junction_03",
+          "name": "تقاطع پژوهش",
+          "road_a": "بلوار پژوهش",
+          "road_b": "خیابان آزمایشگاه",
+          "arms": [
+            "north",
+            "south",
+            "east",
+            "west"
+          ],
+          "control": "signalized"
+        },
+        {
+          "id": "city_nobahar_junction_04",
+          "name": "چهارراه بهار",
+          "road_a": "بلوار بهار",
+          "road_b": "خیابان گلشن",
+          "arms": [
+            "north",
+            "south",
+            "east",
+            "west"
+          ],
+          "control": "signalized"
+        }
+      ]
+    },
+    "city_sepidrud": {
+      "city_id": "city_sepidrud",
+      "districts": [
+        {
+          "id": "city_sepidrud_district_01",
+          "name": "کناررود"
+        },
+        {
+          "id": "city_sepidrud_district_02",
+          "name": "بازار پل"
+        },
+        {
+          "id": "city_sepidrud_district_03",
+          "name": "بافت قدیم"
+        },
+        {
+          "id": "city_sepidrud_district_04",
+          "name": "باغ‌های غربی"
+        }
+      ],
+      "avenues": [
+        "بلوار رود",
+        "بلوار پل",
+        "بلوار ساحل رود",
+        "بلوار بازرگان"
+      ],
+      "streets": [
+        "خیابان قایق",
+        "خیابان آسیاب",
+        "خیابان پل‌سنگی",
+        "خیابان ماهیگیر",
+        "خیابان آبشار",
+        "خیابان کناره"
+      ],
+      "squares": [
+        {
+          "id": "city_sepidrud_square_01",
+          "name": "میدان رود"
+        },
+        {
+          "id": "city_sepidrud_square_02",
+          "name": "میدان پل"
+        },
+        {
+          "id": "city_sepidrud_square_03",
+          "name": "میدان ماهی"
+        }
+      ],
+      "junctions": [
+        {
+          "id": "city_sepidrud_junction_01",
+          "name": "چهارراه رود",
+          "road_a": "بلوار رود",
+          "road_b": "خیابان قایق",
+          "arms": [
+            "north",
+            "south",
+            "east",
+            "west"
+          ],
+          "control": "signalized"
+        },
+        {
+          "id": "city_sepidrud_junction_02",
+          "name": "چهارراه پل",
+          "road_a": "بلوار پل",
+          "road_b": "خیابان پل‌سنگی",
+          "arms": [
+            "north",
+            "south",
+            "east",
+            "west"
+          ],
+          "control": "signalized"
+        },
+        {
+          "id": "city_sepidrud_junction_03",
+          "name": "تقاطع آسیاب",
+          "road_a": "بلوار بازرگان",
+          "road_b": "خیابان آسیاب",
+          "arms": [
+            "north",
+            "south",
+            "east",
+            "west"
+          ],
+          "control": "signalized"
+        },
+        {
+          "id": "city_sepidrud_junction_04",
+          "name": "چهارراه کناره",
+          "road_a": "بلوار ساحل رود",
+          "road_b": "خیابان کناره",
+          "arms": [
+            "north",
+            "south",
+            "east",
+            "west"
+          ],
+          "control": "signalized"
+        }
+      ]
+    },
+    "city_bandare_nilgun": {
+      "city_id": "city_bandare_nilgun",
+      "districts": [
+        {
+          "id": "city_bandare_nilgun_district_01",
+          "name": "بافت قدیمی بندر"
+        },
+        {
+          "id": "city_bandare_nilgun_district_02",
+          "name": "منطقهٔ اسکله‌ها"
+        },
+        {
+          "id": "city_bandare_nilgun_district_03",
+          "name": "بازار ساحلی"
+        },
+        {
+          "id": "city_bandare_nilgun_district_04",
+          "name": "شهرک دریانوردان"
+        },
+        {
+          "id": "city_bandare_nilgun_district_05",
+          "name": "منطقهٔ صنعتی ساحلی"
+        },
+        {
+          "id": "city_bandare_nilgun_district_06",
+          "name": "تپه‌های فانوس"
+        }
+      ],
+      "avenues": [
+        "بلوار ساحل",
+        "بلوار دریانورد",
+        "بلوار اسکله",
+        "بلوار فانوس"
+      ],
+      "streets": [
+        "خیابان لنج",
+        "خیابان ملوان",
+        "خیابان گمرک",
+        "خیابان صدف",
+        "خیابان موج",
+        "خیابان کشتی‌ساز"
+      ],
+      "squares": [
+        {
+          "id": "city_bandare_nilgun_square_01",
+          "name": "میدان لنگر"
+        },
+        {
+          "id": "city_bandare_nilgun_square_02",
+          "name": "میدان ملوان"
+        },
+        {
+          "id": "city_bandare_nilgun_square_03",
+          "name": "میدان فانوس"
+        }
+      ],
+      "junctions": [
+        {
+          "id": "city_bandare_nilgun_junction_01",
+          "name": "چهارراه اسکله",
+          "road_a": "بلوار اسکله",
+          "road_b": "خیابان لنج",
+          "arms": [
+            "north",
+            "south",
+            "east",
+            "west"
+          ],
+          "control": "signalized"
+        },
+        {
+          "id": "city_bandare_nilgun_junction_02",
+          "name": "چهارراه ملوان",
+          "road_a": "بلوار دریانورد",
+          "road_b": "خیابان ملوان",
+          "arms": [
+            "north",
+            "south",
+            "east",
+            "west"
+          ],
+          "control": "signalized"
+        },
+        {
+          "id": "city_bandare_nilgun_junction_03",
+          "name": "تقاطع گمرک",
+          "road_a": "بلوار ساحل",
+          "road_b": "خیابان گمرک",
+          "arms": [
+            "north",
+            "south",
+            "east",
+            "west"
+          ],
+          "control": "signalized"
+        },
+        {
+          "id": "city_bandare_nilgun_junction_04",
+          "name": "چهارراه فانوس",
+          "road_a": "بلوار فانوس",
+          "road_b": "خیابان موج",
+          "arms": [
+            "north",
+            "south",
+            "east",
+            "west"
+          ],
+          "control": "signalized"
+        }
+      ]
+    },
+    "city_kuhsar": {
+      "city_id": "city_kuhsar",
+      "districts": [
+        {
+          "id": "city_kuhsar_district_01",
+          "name": "دامنه‌سرا"
+        },
+        {
+          "id": "city_kuhsar_district_02",
+          "name": "باغ‌های کوهپایه"
+        },
+        {
+          "id": "city_kuhsar_district_03",
+          "name": "پیست شمالی"
+        },
+        {
+          "id": "city_kuhsar_district_04",
+          "name": "بافت چشمه"
+        }
+      ],
+      "avenues": [
+        "بلوار کوهسار",
+        "بلوار درختان",
+        "بلوار برف",
+        "بلوار چشمه"
+      ],
+      "streets": [
+        "خیابان کاج",
+        "خیابان بلوط",
+        "خیابان برف‌پاک",
+        "خیابان سنگلاخ",
+        "خیابان تله‌کابین",
+        "خیابان چمن"
+      ],
+      "squares": [
+        {
+          "id": "city_kuhsar_square_01",
+          "name": "میدان کوهسار"
+        },
+        {
+          "id": "city_kuhsar_square_02",
+          "name": "میدان کاج"
+        },
+        {
+          "id": "city_kuhsar_square_03",
+          "name": "میدان چشمه"
+        }
+      ],
+      "junctions": [
+        {
+          "id": "city_kuhsar_junction_01",
+          "name": "چهارراه کوهسار",
+          "road_a": "بلوار کوهسار",
+          "road_b": "خیابان کاج",
+          "arms": [
+            "north",
+            "south",
+            "east",
+            "west"
+          ],
+          "control": "signalized"
+        },
+        {
+          "id": "city_kuhsar_junction_02",
+          "name": "چهارراه بلوط",
+          "road_a": "بلوار درختان",
+          "road_b": "خیابان بلوط",
+          "arms": [
+            "north",
+            "south",
+            "east",
+            "west"
+          ],
+          "control": "signalized"
+        },
+        {
+          "id": "city_kuhsar_junction_03",
+          "name": "تقاطع برف",
+          "road_a": "بلوار برف",
+          "road_b": "خیابان سنگلاخ",
+          "arms": [
+            "north",
+            "south",
+            "east",
+            "west"
+          ],
+          "control": "signalized"
+        },
+        {
+          "id": "city_kuhsar_junction_04",
+          "name": "چهارراه چشمه",
+          "road_a": "بلوار چشمه",
+          "road_b": "خیابان چمن",
+          "arms": [
+            "north",
+            "south",
+            "east",
+            "west"
+          ],
+          "control": "signalized"
+        }
+      ]
+    },
+    "city_dashtan": {
+      "city_id": "city_dashtan",
+      "districts": [
+        {
+          "id": "city_dashtan_district_01",
+          "name": "بازار غله"
+        },
+        {
+          "id": "city_dashtan_district_02",
+          "name": "دشت‌های شمالی"
+        },
+        {
+          "id": "city_dashtan_district_03",
+          "name": "شهرک صنایع غذایی"
+        },
+        {
+          "id": "city_dashtan_district_04",
+          "name": "باغستان جنوبی"
+        }
+      ],
+      "avenues": [
+        "بلوار گندم",
+        "بلوار کشاورز",
+        "بلوار باران",
+        "بلوار خرمن"
+      ],
+      "streets": [
+        "خیابان گندم",
+        "خیابان جو",
+        "خیابان تراکتور",
+        "خیابان انبار غله",
+        "خیابان باغ",
+        "خیابان کاریز"
+      ],
+      "squares": [
+        {
+          "id": "city_dashtan_square_01",
+          "name": "میدان خرمن"
+        },
+        {
+          "id": "city_dashtan_square_02",
+          "name": "میدان کشاورز"
+        },
+        {
+          "id": "city_dashtan_square_03",
+          "name": "میدان گندم"
+        }
+      ],
+      "junctions": [
+        {
+          "id": "city_dashtan_junction_01",
+          "name": "چهارراه گندم",
+          "road_a": "بلوار گندم",
+          "road_b": "خیابان گندم",
+          "arms": [
+            "north",
+            "south",
+            "east",
+            "west"
+          ],
+          "control": "signalized"
+        },
+        {
+          "id": "city_dashtan_junction_02",
+          "name": "چهارراه کشاورز",
+          "road_a": "بلوار کشاورز",
+          "road_b": "خیابان تراکتور",
+          "arms": [
+            "north",
+            "south",
+            "east",
+            "west"
+          ],
+          "control": "signalized"
+        },
+        {
+          "id": "city_dashtan_junction_03",
+          "name": "تقاطع باران",
+          "road_a": "بلوار باران",
+          "road_b": "خیابان باغ",
+          "arms": [
+            "north",
+            "south",
+            "east",
+            "west"
+          ],
+          "control": "signalized"
+        },
+        {
+          "id": "city_dashtan_junction_04",
+          "name": "چهارراه خرمن",
+          "road_a": "بلوار خرمن",
+          "road_b": "خیابان انبار غله",
+          "arms": [
+            "north",
+            "south",
+            "east",
+            "west"
+          ],
+          "control": "signalized"
+        }
+      ]
+    },
+    "city_sarvestan": {
+      "city_id": "city_sarvestan",
+      "districts": [
+        {
+          "id": "city_sarvestan_district_01",
+          "name": "بافت سروستان"
+        },
+        {
+          "id": "city_sarvestan_district_02",
+          "name": "هنر و فرهنگ"
+        },
+        {
+          "id": "city_sarvestan_district_03",
+          "name": "باغ‌های سرو"
+        },
+        {
+          "id": "city_sarvestan_district_04",
+          "name": "شهرک خدمات"
+        }
+      ],
+      "avenues": [
+        "بلوار سرو",
+        "بلوار هنر",
+        "بلوار نگارستان",
+        "بلوار فرهنگ"
+      ],
+      "streets": [
+        "خیابان نگار",
+        "خیابان موسیقی",
+        "خیابان نقش",
+        "خیابان سروکهن",
+        "خیابان نمایش",
+        "خیابان ارکیده"
+      ],
+      "squares": [
+        {
+          "id": "city_sarvestan_square_01",
+          "name": "میدان هنرمندان"
+        },
+        {
+          "id": "city_sarvestan_square_02",
+          "name": "میدان سرو"
+        },
+        {
+          "id": "city_sarvestan_square_03",
+          "name": "میدان نگارستان"
+        }
+      ],
+      "junctions": [
+        {
+          "id": "city_sarvestan_junction_01",
+          "name": "چهارراه هنر",
+          "road_a": "بلوار هنر",
+          "road_b": "خیابان موسیقی",
+          "arms": [
+            "north",
+            "south",
+            "east",
+            "west"
+          ],
+          "control": "signalized"
+        },
+        {
+          "id": "city_sarvestan_junction_02",
+          "name": "چهارراه سرو",
+          "road_a": "بلوار سرو",
+          "road_b": "خیابان سروکهن",
+          "arms": [
+            "north",
+            "south",
+            "east",
+            "west"
+          ],
+          "control": "signalized"
+        },
+        {
+          "id": "city_sarvestan_junction_03",
+          "name": "تقاطع نگار",
+          "road_a": "بلوار نگارستان",
+          "road_b": "خیابان نگار",
+          "arms": [
+            "north",
+            "south",
+            "east",
+            "west"
+          ],
+          "control": "signalized"
+        },
+        {
+          "id": "city_sarvestan_junction_04",
+          "name": "چهارراه فرهنگ",
+          "road_a": "بلوار فرهنگ",
+          "road_b": "خیابان نمایش",
+          "arms": [
+            "north",
+            "south",
+            "east",
+            "west"
+          ],
+          "control": "signalized"
+        }
+      ]
+    },
+    "city_barandash": {
+      "city_id": "city_barandash",
+      "districts": [
+        {
+          "id": "city_barandash_district_01",
+          "name": "تالاب مرکزی"
+        },
+        {
+          "id": "city_barandash_district_02",
+          "name": "بازار آبزیان"
+        },
+        {
+          "id": "city_barandash_district_03",
+          "name": "بافت بارانی"
+        },
+        {
+          "id": "city_barandash_district_04",
+          "name": "باغ‌های جنوبی"
+        }
+      ],
+      "avenues": [
+        "بلوار تالاب",
+        "بلوار باران",
+        "بلوار نیزار",
+        "بلوار ماهیگیر"
+      ],
+      "streets": [
+        "خیابان نی‌زار",
+        "خیابان پرندگان",
+        "خیابان آبگیر",
+        "خیابان صیاد",
+        "خیابان قایق",
+        "خیابان باران"
+      ],
+      "squares": [
+        {
+          "id": "city_barandash_square_01",
+          "name": "میدان تالاب"
+        },
+        {
+          "id": "city_barandash_square_02",
+          "name": "میدان پرندگان"
+        },
+        {
+          "id": "city_barandash_square_03",
+          "name": "میدان صیاد"
+        }
+      ],
+      "junctions": [
+        {
+          "id": "city_barandash_junction_01",
+          "name": "چهارراه تالاب",
+          "road_a": "بلوار تالاب",
+          "road_b": "خیابان آبگیر",
+          "arms": [
+            "north",
+            "south",
+            "east",
+            "west"
+          ],
+          "control": "signalized"
+        },
+        {
+          "id": "city_barandash_junction_02",
+          "name": "چهارراه باران",
+          "road_a": "بلوار باران",
+          "road_b": "خیابان باران",
+          "arms": [
+            "north",
+            "south",
+            "east",
+            "west"
+          ],
+          "control": "signalized"
+        },
+        {
+          "id": "city_barandash_junction_03",
+          "name": "تقاطع نیزار",
+          "road_a": "بلوار نیزار",
+          "road_b": "خیابان نی‌زار",
+          "arms": [
+            "north",
+            "south",
+            "east",
+            "west"
+          ],
+          "control": "signalized"
+        },
+        {
+          "id": "city_barandash_junction_04",
+          "name": "چهارراه صیاد",
+          "road_a": "بلوار ماهیگیر",
+          "road_b": "خیابان صیاد",
+          "arms": [
+            "north",
+            "south",
+            "east",
+            "west"
+          ],
+          "control": "signalized"
+        }
+      ]
+    }
   }
 }
