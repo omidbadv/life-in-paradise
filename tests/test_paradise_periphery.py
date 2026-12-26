@@ -1,0 +1,42 @@
+import json
+from pathlib import Path
+import pytest
+from life_in_paradise.world import MetropolitanPeripheryDataError, load_paradise_metropolitan_periphery
+ROOT=Path(__file__).resolve().parents[1]
+DATA=ROOT/"data/world/cities/paradise_metropolitan_periphery.json"
+ATLAS=ROOT/"data/world/atlas.json"
+MASTER=ROOT/"data/world/cities/paradise_metropolis_masterplan.json"
+def read(path): return json.loads(path.read_text(encoding="utf-8"))
+def test_counts_and_hierarchy():
+ d=load_paradise_metropolitan_periphery(ROOT)
+ assert len(d["satellite_cities"])==60 and len(d["townships"])==100 and len(d["villages"])==600
+ assert d["settlement_counts"]["total_villages_associated_with_paradise"]==605
+ assert len({x["id"] for k in ("satellite_cities","townships","villages") for x in d[k]})==760
+ assert all(len(x["village_ids"])==6 for x in d["townships"])
+ assert all(x["township_ids"] for x in d["satellite_cities"])
+def test_anchor_bounds():
+ d=load_paradise_metropolitan_periphery(ROOT); b=d["spatial_policy"]["main_city_exclusion_envelope_km"]; r=d["regional_scale"]["approximate_metropolitan_radius_km"]
+ for x in d["satellite_cities"]+d["townships"]+d["villages"]:
+  px,py=x["centroid_km"]["x"],x["centroid_km"]["y"]
+  assert not (b["min_x"]<=px<=b["max_x"] and b["min_y"]<=py<=b["max_y"])
+  assert (px*px+py*py)**.5<=r
+def test_area_and_population_budgets():
+ d=load_paradise_metropolitan_periphery(ROOT); p=d["population_allocation"]; a=d["land_area_budget"]
+ assert sum(v for k,v in p.items() if k!="total_metropolitan_target")==17_000_000
+ assert a["outer_periphery_budget_total_km2"]==3500 and a["total_metropolitan_region_accounted_km2"]==5300
+def test_sectors_cover_all_settlements():
+ d=load_paradise_metropolitan_periphery(ROOT)
+ assert len(d["sectors"])==8
+ assert sum(x["counts"]["satellite_cities"] for x in d["sectors"])==60
+ assert sum(x["counts"]["townships"] for x in d["sectors"])==100
+ assert sum(x["counts"]["villages"] for x in d["sectors"])==600
+def test_existing_world_atlas_and_core_are_preserved():
+ a=read(ATLAS); m=read(MASTER)
+ assert len(a["cities"])==10 and len(a["villages"])==50
+ assert m["scale"]["built_up_urban_area_km2"]==1800 and m["scale"]["metropolitan_region_area_km2"]==5300
+ assert m["scale"]["municipal_district_count"]==48 and m["scale"]["central_neighborhood_count"]==50
+def test_invalid_parent_is_rejected(tmp_path):
+ d=read(DATA); d["villages"][0]["parent_township_id"]="unknown"
+ target=tmp_path/"data/world/cities"; target.mkdir(parents=True)
+ (target/DATA.name).write_text(json.dumps(d,ensure_ascii=False),encoding="utf-8")
+ with pytest.raises(MetropolitanPeripheryDataError): load_paradise_metropolitan_periphery(tmp_path)
