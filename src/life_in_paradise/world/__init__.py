@@ -2,7 +2,7 @@
 from .local_streets import LocalStreetDataError, load_paradise_local_street_network
 from .street_network import RouteNotFoundError, find_shortest_path, load_paradise_street_network
 from .multimodal_network import load_paradise_multimodal_network
-from .periphery import MetropolitanPeripheryDataError, load_paradise_metropolitan_periphery
+from .periphery import MetropolitanPeripheryDataError, load_paradise_metropolitan_periphery, load_paradise_metropolitan_periphery_network
 
 __all__ = [
     "LocalStreetDataError",
@@ -13,4 +13,5 @@ __all__ = [
     "load_paradise_multimodal_network",
     "MetropolitanPeripheryDataError",
     "load_paradise_metropolitan_periphery",
+    "load_paradise_metropolitan_periphery_network",
 ]
