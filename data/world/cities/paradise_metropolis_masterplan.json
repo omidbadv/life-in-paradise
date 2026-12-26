@@ -2926,18 +2926,18 @@
   "capital_facilities_file": "data/world/cities/paradise_capital_facilities.json",
   "capital_facilities_summary": {
     "file": "data/world/cities/paradise_capital_facilities.json",
-    "new_facility_count": 15643,
+    "new_facility_count": 16939,
     "legacy_central_core_place_count": 1000,
-    "total_named_capital_destinations": 16643,
-    "facility_category_count": 147,
+    "total_named_capital_destinations": 17939,
+    "facility_category_count": 158,
     "municipal_district_count": 48,
     "west_bank_district_count": 24,
     "east_bank_district_count": 24,
     "bus_stop_count": 2600,
     "taxi_stand_count": 450,
     "bus_route_corridor_count": 300,
-    "preservation_note": "Existing 50 central neighborhoods, 1,000 central places, 48 districts, street/block networks and 722 high-capacity stations remain unchanged.",
-    "social_venue_additions": 1460,
+    "preservation_note": "The 48 municipal districts, 50 existing central neighborhoods, 1,000 legacy places, all street/block networks and 722 high-capacity stations remain unchanged.",
+    "social_venue_additions": 1880,
     "social_venue_counts": {
       "traditional_coffeehouse": 360,
       "bar_and_pub": 240,
@@ -2947,7 +2947,11 @@
       "church": 220,
       "synagogue": 60,
       "temple_and_shrine": 80,
-      "interfaith_center": 24
+      "interfaith_center": 24,
+      "shisha_lounge": 240,
+      "cabaret_live_music_venue": 48,
+      "traditional_restaurant_with_live_music": 72,
+      "live_music_stage": 60
     }
   },
   "social_venue_policy_file": "data/world/settlement_social_venues.json",
