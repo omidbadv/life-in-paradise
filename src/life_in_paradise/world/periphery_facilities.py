@@ -287,7 +287,7 @@ def load_paradise_periphery_facilities(repository_root: str | Path) -> dict[str,
                 if category:
                     profile[category] = max(profile.get(category, 0), 1)
         if tier == "village" and settlement.get("legacy"):
-            profile.update({"village_general_store": 1, "rural_health_post": 1, "rural_bus_stop": 1})
+            profile.update({"village_general_store": 1, "rural_health_post": 1, "rural_bus_stop": 1, "village_school": 1, "agricultural_cooperative": 1})
         if tier == "satellite_city":
             for category, count in specializations.get(role, {}).items():
                 if category not in definitions:
