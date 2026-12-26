@@ -100,3 +100,21 @@ def test_missing_or_corrupt_city_shard_is_rejected(tmp_path):
     (atlas_root / "atlas.json").write_text(json.dumps(atlas, ensure_ascii=False), encoding="utf-8")
     with pytest.raises(PardisProvinceDataError):
         load_pardis_province(tmp_path)
+
+
+def test_major_city_names_do_not_collide_with_existing_periphery_city_or_township_names():
+    atlas = read(ATLAS)
+    periphery = load_paradise_metropolitan_periphery(ROOT)
+    province_city_names = {
+        city["name"] for city in atlas["cities"]
+        if city.get("province") == "province_pardis"
+    }
+    periphery_city_names = {city["name"] for city in periphery["satellite_cities"]}
+    periphery_township_names = {town["name"] for town in periphery["townships"]}
+    existing_main_city_names = {
+        city["name"] for city in atlas["cities"]
+        if city.get("province") != "province_pardis"
+    }
+    assert province_city_names.isdisjoint(existing_main_city_names)
+    assert province_city_names.isdisjoint(periphery_city_names)
+    assert province_city_names.isdisjoint(periphery_township_names)
