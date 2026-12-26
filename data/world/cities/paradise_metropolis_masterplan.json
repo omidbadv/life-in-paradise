@@ -42,10 +42,10 @@
       "en": "Paradise Strait",
       "type": "navigable_urban_strait",
       "orientation": "north_south",
-      "approximate_length_km": 64,
+      "approximate_length_km": 45,
       "width_range_km": [
-        1.2,
-        4.5
+        2.7,
+        3.25
       ],
       "northern_connection": "خلیج سپیده",
       "southern_connection": "دریای لاجورد",
@@ -60,7 +60,13 @@
         "harbor_service",
         "coastal_navigation"
       ],
-      "geometry_status": "conceptual_corridor_not_yet_polygonized"
+      "geometry_status": "irregular_shoreline_corridor_v1",
+      "bounds_km": {
+        "min_x": -1.65,
+        "max_x": 1.6,
+        "min_y": -22.5,
+        "max_y": 22.5
+      }
     },
     "urban_form": {
       "northern_sector": "waterfront neighborhoods, forested hills, universities, garden suburbs, northern ferry piers",
@@ -77,8 +83,12 @@
         "mode": [
           "road",
           "bus",
-          "pedestrian"
-        ]
+          "brt",
+          "pedestrian",
+          "cycle",
+          "emergency"
+        ],
+        "type": "bridge"
       },
       {
         "id": "paradise_bridge_azadi",
@@ -86,19 +96,13 @@
         "en": "Azadi Bridge",
         "mode": [
           "road",
+          "bus",
           "tram",
-          "pedestrian"
-        ]
-      },
-      {
-        "id": "paradise_bridge_north",
-        "name": "پل شمالی",
-        "en": "Northern Bridge",
-        "mode": [
-          "road",
-          "metro",
-          "pedestrian"
-        ]
+          "pedestrian",
+          "cycle",
+          "emergency"
+        ],
+        "type": "bridge"
       },
       {
         "id": "paradise_rail_tunnel",
@@ -107,7 +111,22 @@
         "mode": [
           "metro",
           "commuter_rail"
-        ]
+        ],
+        "type": "rail_tunnel"
+      },
+      {
+        "id": "paradise_bridge_north",
+        "name": "پل شمالی",
+        "en": "Northern Bridge",
+        "mode": [
+          "road",
+          "bus",
+          "metro",
+          "pedestrian",
+          "cycle",
+          "emergency"
+        ],
+        "type": "bridge"
       },
       {
         "id": "paradise_road_tunnel",
@@ -115,10 +134,34 @@
         "en": "Coastal Road Tunnel",
         "mode": [
           "road",
-          "bus"
-        ]
+          "bus",
+          "brt",
+          "emergency"
+        ],
+        "type": "road_tunnel"
+      },
+      {
+        "id": "paradise_bridge_south_shore",
+        "name": "پل کرانهٔ جنوبی",
+        "en": "South Shore Bridge",
+        "mode": [
+          "road",
+          "bus",
+          "tram",
+          "brt",
+          "pedestrian",
+          "cycle",
+          "emergency"
+        ],
+        "type": "bridge"
       }
-    ]
+    ],
+    "city_bounds_km": {
+      "min_x": -21.483216,
+      "max_x": 21.483216,
+      "min_y": -22.5,
+      "max_y": 22.5
+    }
   },
   "municipal_districts": [
     {
@@ -127,18 +170,43 @@
       "en": "Old Western Harbor",
       "side": "western_bank",
       "kind": "port_mixed",
-      "planning_band": "northern",
+      "planning_band": "southern",
       "grid": {
         "side_row": 0,
         "side_column": 0
       },
       "centroid_km": {
-        "x": -34,
-        "y": -42
+        "x": -19.043146,
+        "y": -18.88457
       },
-      "area_km2": 24,
+      "area_km2": 35.461245,
       "spatial_status": "planned_centroid_only",
-      "density_profile": "waterfront_mixed"
+      "density_profile": "waterfront_mixed",
+      "bounds_km": {
+        "min_x": -21.483216,
+        "max_x": -16.5,
+        "min_y": -22.5,
+        "max_y": -15.14
+      },
+      "polygon_km": [
+        [
+          -21.483216,
+          -22.5
+        ],
+        [
+          -16.5,
+          -22.5
+        ],
+        [
+          -16.74,
+          -15.14
+        ],
+        [
+          -21.483216,
+          -15.28
+        ]
+      ],
+      "boundary_status": "schematic_irregular_polygon_shared_with_adjacent_districts"
     },
     {
       "id": "paradise_municipal_district_02",
@@ -146,18 +214,43 @@
       "en": "Sepehr Citadel",
       "side": "western_bank",
       "kind": "historic_government",
-      "planning_band": "northern",
+      "planning_band": "southern",
       "grid": {
         "side_row": 0,
         "side_column": 1
       },
       "centroid_km": {
-        "x": -26,
-        "y": -42
+        "x": -13.991793,
+        "y": -18.784356
       },
-      "area_km2": 28,
+      "area_km2": 38.95,
       "spatial_status": "planned_centroid_only",
-      "density_profile": "high_density_mixed"
+      "density_profile": "high_density_mixed",
+      "bounds_km": {
+        "min_x": -16.74,
+        "max_x": -11.26,
+        "min_y": -22.5,
+        "max_y": -15
+      },
+      "polygon_km": [
+        [
+          -16.5,
+          -22.5
+        ],
+        [
+          -11.26,
+          -22.5
+        ],
+        [
+          -11.5,
+          -15
+        ],
+        [
+          -16.74,
+          -15.14
+        ]
+      ],
+      "boundary_status": "schematic_irregular_polygon_shared_with_adjacent_districts"
     },
     {
       "id": "paradise_municipal_district_03",
@@ -165,18 +258,43 @@
       "en": "Civic Capital Core",
       "side": "western_bank",
       "kind": "government_civic",
-      "planning_band": "northern",
+      "planning_band": "southern",
       "grid": {
         "side_row": 0,
         "side_column": 2
       },
       "centroid_km": {
-        "x": -18,
-        "y": -42
+        "x": -8.902242,
+        "y": -18.638412
       },
-      "area_km2": 32,
+      "area_km2": 37.3916,
       "spatial_status": "planned_centroid_only",
-      "density_profile": "high_density_mixed"
+      "density_profile": "high_density_mixed",
+      "bounds_km": {
+        "min_x": -11.5,
+        "max_x": -6.26,
+        "min_y": -22.5,
+        "max_y": -14.86
+      },
+      "polygon_km": [
+        [
+          -11.26,
+          -22.5
+        ],
+        [
+          -6.62,
+          -22.5
+        ],
+        [
+          -6.26,
+          -14.86
+        ],
+        [
+          -11.5,
+          -15
+        ]
+      ],
+      "boundary_status": "schematic_irregular_polygon_shared_with_adjacent_districts"
     },
     {
       "id": "paradise_municipal_district_04",
@@ -184,18 +302,43 @@
       "en": "Historic Bazaars",
       "side": "western_bank",
       "kind": "historic_commercial",
-      "planning_band": "northern",
+      "planning_band": "southern",
       "grid": {
         "side_row": 0,
         "side_column": 3
       },
       "centroid_km": {
-        "x": -10,
-        "y": -42
+        "x": -3.925659,
+        "y": -18.672402
       },
-      "area_km2": 36,
+      "area_km2": 38.6478,
       "spatial_status": "planned_centroid_only",
-      "density_profile": "high_density_mixed"
+      "density_profile": "high_density_mixed",
+      "bounds_km": {
+        "min_x": -6.62,
+        "max_x": -1.35,
+        "min_y": -22.5,
+        "max_y": -14.72
+      },
+      "polygon_km": [
+        [
+          -6.62,
+          -22.5
+        ],
+        [
+          -1.5,
+          -22.5
+        ],
+        [
+          -1.35,
+          -14.72
+        ],
+        [
+          -6.26,
+          -14.86
+        ]
+      ],
+      "boundary_status": "schematic_irregular_polygon_shared_with_adjacent_districts"
     },
     {
       "id": "paradise_municipal_district_05",
@@ -203,18 +346,43 @@
       "en": "Western Financial Core",
       "side": "western_bank",
       "kind": "financial",
-      "planning_band": "northern",
+      "planning_band": "southern",
       "grid": {
         "side_row": 1,
         "side_column": 0
       },
       "centroid_km": {
-        "x": -34,
-        "y": -25
+        "x": -19.021071,
+        "y": -11.414283
       },
-      "area_km2": 40,
+      "area_km2": 36.89892,
       "spatial_status": "planned_centroid_only",
-      "density_profile": "high_density_mixed"
+      "density_profile": "high_density_mixed",
+      "bounds_km": {
+        "min_x": -21.483216,
+        "max_x": -16.38,
+        "min_y": -15.28,
+        "max_y": -7.64
+      },
+      "polygon_km": [
+        [
+          -21.483216,
+          -15.28
+        ],
+        [
+          -16.74,
+          -15.14
+        ],
+        [
+          -16.38,
+          -7.64
+        ],
+        [
+          -21.483216,
+          -7.78
+        ]
+      ],
+      "boundary_status": "schematic_irregular_polygon_shared_with_adjacent_districts"
     },
     {
       "id": "paradise_municipal_district_06",
@@ -222,18 +390,43 @@
       "en": "Western Arts and Culture",
       "side": "western_bank",
       "kind": "culture",
-      "planning_band": "northern",
+      "planning_band": "southern",
       "grid": {
         "side_row": 1,
         "side_column": 1
       },
       "centroid_km": {
-        "x": -26,
-        "y": -25
+        "x": -14.089674,
+        "y": -11.395902
       },
-      "area_km2": 44,
+      "area_km2": 37.0416,
       "spatial_status": "planned_centroid_only",
-      "density_profile": "mixed_urban"
+      "density_profile": "mixed_urban",
+      "bounds_km": {
+        "min_x": -16.74,
+        "max_x": -11.5,
+        "min_y": -15.14,
+        "max_y": -7.5
+      },
+      "polygon_km": [
+        [
+          -16.74,
+          -15.14
+        ],
+        [
+          -11.5,
+          -15
+        ],
+        [
+          -11.74,
+          -7.5
+        ],
+        [
+          -16.38,
+          -7.64
+        ]
+      ],
+      "boundary_status": "schematic_irregular_polygon_shared_with_adjacent_districts"
     },
     {
       "id": "paradise_municipal_district_07",
@@ -241,18 +434,43 @@
       "en": "Old University Quarter",
       "side": "western_bank",
       "kind": "education",
-      "planning_band": "northern",
+      "planning_band": "southern",
       "grid": {
         "side_row": 1,
         "side_column": 2
       },
       "centroid_km": {
-        "x": -18,
-        "y": -25
+        "x": -9,
+        "y": -11.18
       },
-      "area_km2": 48,
+      "area_km2": 39.3336,
       "spatial_status": "planned_centroid_only",
-      "density_profile": "mixed_urban"
+      "density_profile": "mixed_urban",
+      "bounds_km": {
+        "min_x": -11.74,
+        "max_x": -6.26,
+        "min_y": -15,
+        "max_y": -7.36
+      },
+      "polygon_km": [
+        [
+          -11.5,
+          -15
+        ],
+        [
+          -6.26,
+          -14.86
+        ],
+        [
+          -6.5,
+          -7.36
+        ],
+        [
+          -11.74,
+          -7.5
+        ]
+      ],
+      "boundary_status": "schematic_irregular_polygon_shared_with_adjacent_districts"
     },
     {
       "id": "paradise_municipal_district_08",
@@ -260,18 +478,43 @@
       "en": "Western Technology Park",
       "side": "western_bank",
       "kind": "technology",
-      "planning_band": "northern",
+      "planning_band": "southern",
       "grid": {
         "side_row": 1,
         "side_column": 3
       },
       "centroid_km": {
-        "x": -10,
-        "y": -25
+        "x": -3.927443,
+        "y": -11.041273
       },
-      "area_km2": 48,
+      "area_km2": 36.8218,
       "spatial_status": "planned_centroid_only",
-      "density_profile": "mixed_urban"
+      "density_profile": "mixed_urban",
+      "bounds_km": {
+        "min_x": -6.5,
+        "max_x": -1.35,
+        "min_y": -14.86,
+        "max_y": -7.22
+      },
+      "polygon_km": [
+        [
+          -6.26,
+          -14.86
+        ],
+        [
+          -1.35,
+          -14.72
+        ],
+        [
+          -1.6,
+          -7.22
+        ],
+        [
+          -6.5,
+          -7.36
+        ]
+      ],
+      "boundary_status": "schematic_irregular_polygon_shared_with_adjacent_districts"
     },
     {
       "id": "paradise_municipal_district_09",
@@ -285,12 +528,37 @@
         "side_column": 0
       },
       "centroid_km": {
-        "x": -34,
-        "y": -8
+        "x": -18.990753,
+        "y": -3.990077
       },
-      "area_km2": 24,
+      "area_km2": 37.39092,
       "spatial_status": "planned_centroid_only",
-      "density_profile": "mixed_urban"
+      "density_profile": "mixed_urban",
+      "bounds_km": {
+        "min_x": -21.483216,
+        "max_x": -16.38,
+        "min_y": -7.78,
+        "max_y": -0.14
+      },
+      "polygon_km": [
+        [
+          -21.483216,
+          -7.78
+        ],
+        [
+          -16.38,
+          -7.64
+        ],
+        [
+          -16.62,
+          -0.14
+        ],
+        [
+          -21.483216,
+          -0.28
+        ]
+      ],
+      "boundary_status": "schematic_irregular_polygon_shared_with_adjacent_districts"
     },
     {
       "id": "paradise_municipal_district_10",
@@ -304,12 +572,37 @@
         "side_column": 1
       },
       "centroid_km": {
-        "x": -26,
-        "y": -8
+        "x": -14.030326,
+        "y": -3.744098
       },
-      "area_km2": 28,
+      "area_km2": 37.0416,
       "spatial_status": "planned_centroid_only",
-      "density_profile": "mixed_urban"
+      "density_profile": "mixed_urban",
+      "bounds_km": {
+        "min_x": -16.62,
+        "max_x": -11.38,
+        "min_y": -7.64,
+        "max_y": 0
+      },
+      "polygon_km": [
+        [
+          -16.38,
+          -7.64
+        ],
+        [
+          -11.74,
+          -7.5
+        ],
+        [
+          -11.38,
+          0
+        ],
+        [
+          -16.62,
+          -0.14
+        ]
+      ],
+      "boundary_status": "schematic_irregular_polygon_shared_with_adjacent_districts"
     },
     {
       "id": "paradise_municipal_district_11",
@@ -323,12 +616,37 @@
         "side_column": 2
       },
       "centroid_km": {
-        "x": -18,
-        "y": -8
+        "x": -9.089674,
+        "y": -3.755902
       },
-      "area_km2": 32,
+      "area_km2": 37.0416,
       "spatial_status": "planned_centroid_only",
-      "density_profile": "mixed_urban"
+      "density_profile": "mixed_urban",
+      "bounds_km": {
+        "min_x": -11.74,
+        "max_x": -6.5,
+        "min_y": -7.5,
+        "max_y": 0.14
+      },
+      "polygon_km": [
+        [
+          -11.74,
+          -7.5
+        ],
+        [
+          -6.5,
+          -7.36
+        ],
+        [
+          -6.74,
+          0.14
+        ],
+        [
+          -11.38,
+          0
+        ]
+      ],
+      "boundary_status": "schematic_irregular_polygon_shared_with_adjacent_districts"
     },
     {
       "id": "paradise_municipal_district_12",
@@ -342,12 +660,37 @@
         "side_column": 3
       },
       "centroid_km": {
-        "x": -10,
-        "y": -8
+        "x": -4.060828,
+        "y": -3.486312
       },
-      "area_km2": 36,
+      "area_km2": 38.4028,
       "spatial_status": "planned_centroid_only",
-      "density_profile": "low_density"
+      "density_profile": "low_density",
+      "bounds_km": {
+        "min_x": -6.74,
+        "max_x": -1.4,
+        "min_y": -7.36,
+        "max_y": 0.28
+      },
+      "polygon_km": [
+        [
+          -6.5,
+          -7.36
+        ],
+        [
+          -1.6,
+          -7.22
+        ],
+        [
+          -1.4,
+          0.28
+        ],
+        [
+          -6.74,
+          0.14
+        ]
+      ],
+      "boundary_status": "schematic_irregular_polygon_shared_with_adjacent_districts"
     },
     {
       "id": "paradise_municipal_district_13",
@@ -361,12 +704,37 @@
         "side_column": 0
       },
       "centroid_km": {
-        "x": -34,
-        "y": 9
+        "x": -18.961097,
+        "y": 3.584629
       },
-      "area_km2": 40,
+      "area_km2": 37.79892,
       "spatial_status": "planned_centroid_only",
-      "density_profile": "waterfront_mixed"
+      "density_profile": "waterfront_mixed",
+      "bounds_km": {
+        "min_x": -21.483216,
+        "max_x": -16.26,
+        "min_y": -0.28,
+        "max_y": 7.36
+      },
+      "polygon_km": [
+        [
+          -21.483216,
+          -0.28
+        ],
+        [
+          -16.62,
+          -0.14
+        ],
+        [
+          -16.26,
+          7.36
+        ],
+        [
+          -21.483216,
+          7.22
+        ]
+      ],
+      "boundary_status": "schematic_irregular_polygon_shared_with_adjacent_districts"
     },
     {
       "id": "paradise_municipal_district_14",
@@ -380,12 +748,37 @@
         "side_column": 1
       },
       "centroid_km": {
-        "x": -26,
-        "y": 9
+        "x": -13.969674,
+        "y": 3.604098
       },
-      "area_km2": 44,
+      "area_km2": 37.0416,
       "spatial_status": "planned_centroid_only",
-      "density_profile": "waterfront_mixed"
+      "density_profile": "waterfront_mixed",
+      "bounds_km": {
+        "min_x": -16.62,
+        "max_x": -11.38,
+        "min_y": -0.14,
+        "max_y": 7.5
+      },
+      "polygon_km": [
+        [
+          -16.62,
+          -0.14
+        ],
+        [
+          -11.38,
+          0
+        ],
+        [
+          -11.62,
+          7.5
+        ],
+        [
+          -16.26,
+          7.36
+        ]
+      ],
+      "boundary_status": "schematic_irregular_polygon_shared_with_adjacent_districts"
     },
     {
       "id": "paradise_municipal_district_15",
@@ -399,12 +792,37 @@
         "side_column": 2
       },
       "centroid_km": {
-        "x": -18,
-        "y": 9
+        "x": -9.030326,
+        "y": 3.895902
       },
-      "area_km2": 48,
+      "area_km2": 37.0416,
       "spatial_status": "planned_centroid_only",
-      "density_profile": "mixed_urban"
+      "density_profile": "mixed_urban",
+      "bounds_km": {
+        "min_x": -11.62,
+        "max_x": -6.38,
+        "min_y": 0,
+        "max_y": 7.64
+      },
+      "polygon_km": [
+        [
+          -11.38,
+          0
+        ],
+        [
+          -6.74,
+          0.14
+        ],
+        [
+          -6.38,
+          7.64
+        ],
+        [
+          -11.62,
+          7.5
+        ]
+      ],
+      "boundary_status": "schematic_irregular_polygon_shared_with_adjacent_districts"
     },
     {
       "id": "paradise_municipal_district_16",
@@ -418,12 +836,37 @@
         "side_column": 3
       },
       "centroid_km": {
-        "x": -10,
-        "y": 9
+        "x": -4.042106,
+        "y": 3.884291
       },
-      "area_km2": 48,
+      "area_km2": 37.7548,
       "spatial_status": "planned_centroid_only",
-      "density_profile": "waterfront_mixed"
+      "density_profile": "waterfront_mixed",
+      "bounds_km": {
+        "min_x": -6.74,
+        "max_x": -1.4,
+        "min_y": 0.14,
+        "max_y": 7.78
+      },
+      "polygon_km": [
+        [
+          -6.74,
+          0.14
+        ],
+        [
+          -1.4,
+          0.28
+        ],
+        [
+          -1.65,
+          7.78
+        ],
+        [
+          -6.38,
+          7.64
+        ]
+      ],
+      "boundary_status": "schematic_irregular_polygon_shared_with_adjacent_districts"
     },
     {
       "id": "paradise_municipal_district_17",
@@ -431,18 +874,43 @@
       "en": "Southwest Residential",
       "side": "western_bank",
       "kind": "residential",
-      "planning_band": "southern",
+      "planning_band": "northern",
       "grid": {
         "side_row": 4,
         "side_column": 0
       },
       "centroid_km": {
-        "x": -34,
-        "y": 26
+        "x": -18.930765,
+        "y": 11.01063
       },
-      "area_km2": 24,
+      "area_km2": 38.29092,
       "spatial_status": "planned_centroid_only",
-      "density_profile": "mixed_urban"
+      "density_profile": "mixed_urban",
+      "bounds_km": {
+        "min_x": -21.483216,
+        "max_x": -16.26,
+        "min_y": 7.22,
+        "max_y": 14.86
+      },
+      "polygon_km": [
+        [
+          -21.483216,
+          7.22
+        ],
+        [
+          -16.26,
+          7.36
+        ],
+        [
+          -16.5,
+          14.86
+        ],
+        [
+          -21.483216,
+          14.72
+        ]
+      ],
+      "boundary_status": "schematic_irregular_polygon_shared_with_adjacent_districts"
     },
     {
       "id": "paradise_municipal_district_18",
@@ -450,18 +918,43 @@
       "en": "Western Industrial Estates",
       "side": "western_bank",
       "kind": "industrial",
-      "planning_band": "southern",
+      "planning_band": "northern",
       "grid": {
         "side_row": 4,
         "side_column": 1
       },
       "centroid_km": {
-        "x": -26,
-        "y": 26
+        "x": -13.910326,
+        "y": 11.255902
       },
-      "area_km2": 28,
+      "area_km2": 37.0416,
       "spatial_status": "planned_centroid_only",
-      "density_profile": "employment_and_logistics"
+      "density_profile": "employment_and_logistics",
+      "bounds_km": {
+        "min_x": -16.5,
+        "max_x": -11.26,
+        "min_y": 7.36,
+        "max_y": 15
+      },
+      "polygon_km": [
+        [
+          -16.26,
+          7.36
+        ],
+        [
+          -11.62,
+          7.5
+        ],
+        [
+          -11.26,
+          15
+        ],
+        [
+          -16.5,
+          14.86
+        ]
+      ],
+      "boundary_status": "schematic_irregular_polygon_shared_with_adjacent_districts"
     },
     {
       "id": "paradise_municipal_district_19",
@@ -469,18 +962,43 @@
       "en": "Western Logistics Hub",
       "side": "western_bank",
       "kind": "logistics",
-      "planning_band": "southern",
+      "planning_band": "northern",
       "grid": {
         "side_row": 4,
         "side_column": 2
       },
       "centroid_km": {
-        "x": -18,
-        "y": 26
+        "x": -8.969674,
+        "y": 11.244098
       },
-      "area_km2": 32,
+      "area_km2": 37.0416,
       "spatial_status": "planned_centroid_only",
-      "density_profile": "employment_and_logistics"
+      "density_profile": "employment_and_logistics",
+      "bounds_km": {
+        "min_x": -11.62,
+        "max_x": -6.38,
+        "min_y": 7.5,
+        "max_y": 15.14
+      },
+      "polygon_km": [
+        [
+          -11.62,
+          7.5
+        ],
+        [
+          -6.38,
+          7.64
+        ],
+        [
+          -6.62,
+          15.14
+        ],
+        [
+          -11.26,
+          15
+        ]
+      ],
+      "boundary_status": "schematic_irregular_polygon_shared_with_adjacent_districts"
     },
     {
       "id": "paradise_municipal_district_20",
@@ -488,18 +1006,43 @@
       "en": "Western Riverfront Parks",
       "side": "western_bank",
       "kind": "recreation",
-      "planning_band": "southern",
+      "planning_band": "northern",
       "grid": {
         "side_row": 4,
         "side_column": 3
       },
       "centroid_km": {
-        "x": -10,
-        "y": 26
+        "x": -4.025833,
+        "y": 11.515532
       },
-      "area_km2": 36,
+      "area_km2": 37.1278,
       "spatial_status": "planned_centroid_only",
-      "density_profile": "mixed_urban"
+      "density_profile": "mixed_urban",
+      "bounds_km": {
+        "min_x": -6.62,
+        "max_x": -1.45,
+        "min_y": 7.64,
+        "max_y": 15.28
+      },
+      "polygon_km": [
+        [
+          -6.38,
+          7.64
+        ],
+        [
+          -1.65,
+          7.78
+        ],
+        [
+          -1.45,
+          15.28
+        ],
+        [
+          -6.62,
+          15.14
+        ]
+      ],
+      "boundary_status": "schematic_irregular_polygon_shared_with_adjacent_districts"
     },
     {
       "id": "paradise_municipal_district_21",
@@ -507,18 +1050,43 @@
       "en": "Western Coastal New Towns",
       "side": "western_bank",
       "kind": "waterfront_residential",
-      "planning_band": "southern",
+      "planning_band": "northern",
       "grid": {
         "side_row": 5,
         "side_column": 0
       },
       "centroid_km": {
-        "x": -34,
-        "y": 43
+        "x": -19.058286,
+        "y": 18.612909
       },
-      "area_km2": 40,
+      "area_km2": 37.503795,
       "spatial_status": "planned_centroid_only",
-      "density_profile": "waterfront_mixed"
+      "density_profile": "waterfront_mixed",
+      "bounds_km": {
+        "min_x": -21.483216,
+        "max_x": -16.5,
+        "min_y": 14.72,
+        "max_y": 22.5
+      },
+      "polygon_km": [
+        [
+          -21.483216,
+          14.72
+        ],
+        [
+          -16.5,
+          14.86
+        ],
+        [
+          -16.74,
+          22.5
+        ],
+        [
+          -21.483216,
+          22.5
+        ]
+      ],
+      "boundary_status": "schematic_irregular_polygon_shared_with_adjacent_districts"
     },
     {
       "id": "paradise_municipal_district_22",
@@ -526,18 +1094,43 @@
       "en": "Western Medical Center",
       "side": "western_bank",
       "kind": "healthcare",
-      "planning_band": "southern",
+      "planning_band": "northern",
       "grid": {
         "side_row": 5,
         "side_column": 1
       },
       "centroid_km": {
-        "x": -26,
-        "y": 43
+        "x": -14.008055,
+        "y": 18.714358
       },
-      "area_km2": 44,
+      "area_km2": 39.6836,
       "spatial_status": "planned_centroid_only",
-      "density_profile": "mixed_urban"
+      "density_profile": "mixed_urban",
+      "bounds_km": {
+        "min_x": -16.74,
+        "max_x": -11.26,
+        "min_y": 14.86,
+        "max_y": 22.5
+      },
+      "polygon_km": [
+        [
+          -16.5,
+          14.86
+        ],
+        [
+          -11.26,
+          15
+        ],
+        [
+          -11.5,
+          22.5
+        ],
+        [
+          -16.74,
+          22.5
+        ]
+      ],
+      "boundary_status": "schematic_irregular_polygon_shared_with_adjacent_districts"
     },
     {
       "id": "paradise_municipal_district_23",
@@ -545,18 +1138,43 @@
       "en": "Western Sports Village",
       "side": "western_bank",
       "kind": "sports",
-      "planning_band": "southern",
+      "planning_band": "northern",
       "grid": {
         "side_row": 5,
         "side_column": 2
       },
       "centroid_km": {
-        "x": -18,
-        "y": 43
+        "x": -8.91762,
+        "y": 18.860236
       },
-      "area_km2": 48,
+      "area_km2": 36.7,
       "spatial_status": "planned_centroid_only",
-      "density_profile": "waterfront_mixed"
+      "density_profile": "waterfront_mixed",
+      "bounds_km": {
+        "min_x": -11.5,
+        "max_x": -6.26,
+        "min_y": 15,
+        "max_y": 22.5
+      },
+      "polygon_km": [
+        [
+          -11.26,
+          15
+        ],
+        [
+          -6.62,
+          15.14
+        ],
+        [
+          -6.26,
+          22.5
+        ],
+        [
+          -11.5,
+          22.5
+        ]
+      ],
+      "boundary_status": "schematic_irregular_polygon_shared_with_adjacent_districts"
     },
     {
       "id": "paradise_municipal_district_24",
@@ -564,18 +1182,43 @@
       "en": "Western Garden Suburbs",
       "side": "western_bank",
       "kind": "suburban_green",
-      "planning_band": "southern",
+      "planning_band": "northern",
       "grid": {
         "side_row": 5,
         "side_column": 3
       },
       "centroid_km": {
-        "x": -10,
-        "y": 43
+        "x": -3.966179,
+        "y": 18.805076
       },
-      "area_km2": 48,
+      "area_km2": 36.184,
       "spatial_status": "planned_centroid_only",
-      "density_profile": "mixed_urban"
+      "density_profile": "mixed_urban",
+      "bounds_km": {
+        "min_x": -6.62,
+        "max_x": -1.45,
+        "min_y": 15.14,
+        "max_y": 22.5
+      },
+      "polygon_km": [
+        [
+          -6.62,
+          15.14
+        ],
+        [
+          -1.45,
+          15.28
+        ],
+        [
+          -1.5,
+          22.5
+        ],
+        [
+          -6.26,
+          22.5
+        ]
+      ],
+      "boundary_status": "schematic_irregular_polygon_shared_with_adjacent_districts"
     },
     {
       "id": "paradise_municipal_district_25",
@@ -583,18 +1226,43 @@
       "en": "Eastern Harbor",
       "side": "eastern_bank",
       "kind": "port_mixed",
-      "planning_band": "northern",
+      "planning_band": "southern",
       "grid": {
         "side_row": 0,
         "side_column": 0
       },
       "centroid_km": {
-        "x": 10,
-        "y": -42
+        "x": 3.995696,
+        "y": -18.668843
       },
-      "area_km2": 24,
+      "area_km2": 38.7529,
       "spatial_status": "planned_centroid_only",
-      "density_profile": "waterfront_mixed"
+      "density_profile": "waterfront_mixed",
+      "bounds_km": {
+        "min_x": 1.45,
+        "max_x": 6.62,
+        "min_y": -22.5,
+        "max_y": -14.72
+      },
+      "polygon_km": [
+        [
+          1.5,
+          -22.5
+        ],
+        [
+          6.62,
+          -22.5
+        ],
+        [
+          6.38,
+          -14.72
+        ],
+        [
+          1.45,
+          -14.86
+        ]
+      ],
+      "boundary_status": "schematic_irregular_polygon_shared_with_adjacent_districts"
     },
     {
       "id": "paradise_municipal_district_26",
@@ -602,18 +1270,43 @@
       "en": "Eastern Financial Core",
       "side": "eastern_bank",
       "kind": "financial",
-      "planning_band": "northern",
+      "planning_band": "southern",
       "grid": {
         "side_row": 0,
         "side_column": 1
       },
       "centroid_km": {
-        "x": 18,
-        "y": -42
+        "x": 8.941754,
+        "y": -18.671921
       },
-      "area_km2": 28,
+      "area_km2": 37.0668,
       "spatial_status": "planned_centroid_only",
-      "density_profile": "high_density_mixed"
+      "density_profile": "high_density_mixed",
+      "bounds_km": {
+        "min_x": 6.38,
+        "max_x": 11.62,
+        "min_y": -22.5,
+        "max_y": -14.72
+      },
+      "polygon_km": [
+        [
+          6.62,
+          -22.5
+        ],
+        [
+          11.26,
+          -22.5
+        ],
+        [
+          11.62,
+          -15.28
+        ],
+        [
+          6.38,
+          -14.72
+        ]
+      ],
+      "boundary_status": "schematic_irregular_polygon_shared_with_adjacent_districts"
     },
     {
       "id": "paradise_municipal_district_27",
@@ -621,18 +1314,43 @@
       "en": "Eastern New City",
       "side": "eastern_bank",
       "kind": "mixed_urban",
-      "planning_band": "northern",
+      "planning_band": "southern",
       "grid": {
         "side_row": 0,
         "side_column": 2
       },
       "centroid_km": {
-        "x": 26,
-        "y": -42
+        "x": 13.917778,
+        "y": -18.928817
       },
-      "area_km2": 32,
+      "area_km2": 36.0084,
       "spatial_status": "planned_centroid_only",
-      "density_profile": "mixed_urban"
+      "density_profile": "mixed_urban",
+      "bounds_km": {
+        "min_x": 11.26,
+        "max_x": 16.5,
+        "min_y": -22.5,
+        "max_y": -15.14
+      },
+      "polygon_km": [
+        [
+          11.26,
+          -22.5
+        ],
+        [
+          16.5,
+          -22.5
+        ],
+        [
+          16.26,
+          -15.14
+        ],
+        [
+          11.62,
+          -15.28
+        ]
+      ],
+      "boundary_status": "schematic_irregular_polygon_shared_with_adjacent_districts"
     },
     {
       "id": "paradise_municipal_district_28",
@@ -640,18 +1358,43 @@
       "en": "Eastern University Quarter",
       "side": "eastern_bank",
       "kind": "education",
-      "planning_band": "northern",
+      "planning_band": "southern",
       "grid": {
         "side_row": 0,
         "side_column": 3
       },
       "centroid_km": {
-        "x": 34,
-        "y": -42
+        "x": 18.938956,
+        "y": -18.755506
       },
-      "area_km2": 36,
+      "area_km2": 37.925295,
       "spatial_status": "planned_centroid_only",
-      "density_profile": "mixed_urban"
+      "density_profile": "mixed_urban",
+      "bounds_km": {
+        "min_x": 16.26,
+        "max_x": 21.483216,
+        "min_y": -22.5,
+        "max_y": -15
+      },
+      "polygon_km": [
+        [
+          16.5,
+          -22.5
+        ],
+        [
+          21.483216,
+          -22.5
+        ],
+        [
+          21.483216,
+          -15
+        ],
+        [
+          16.26,
+          -15.14
+        ]
+      ],
+      "boundary_status": "schematic_irregular_polygon_shared_with_adjacent_districts"
     },
     {
       "id": "paradise_municipal_district_29",
@@ -659,18 +1402,43 @@
       "en": "Eastern Technology Park",
       "side": "eastern_bank",
       "kind": "technology",
-      "planning_band": "northern",
+      "planning_band": "southern",
       "grid": {
         "side_row": 1,
         "side_column": 0
       },
       "centroid_km": {
-        "x": 10,
-        "y": -25
+        "x": 4.04306,
+        "y": -11.013917
       },
-      "area_km2": 40,
+      "area_km2": 37.7268,
       "spatial_status": "planned_centroid_only",
-      "density_profile": "mixed_urban"
+      "density_profile": "mixed_urban",
+      "bounds_km": {
+        "min_x": 1.45,
+        "max_x": 6.74,
+        "min_y": -14.86,
+        "max_y": -7.22
+      },
+      "polygon_km": [
+        [
+          1.45,
+          -14.86
+        ],
+        [
+          6.38,
+          -14.72
+        ],
+        [
+          6.74,
+          -7.22
+        ],
+        [
+          1.6,
+          -7.36
+        ]
+      ],
+      "boundary_status": "schematic_irregular_polygon_shared_with_adjacent_districts"
     },
     {
       "id": "paradise_municipal_district_30",
@@ -678,18 +1446,43 @@
       "en": "Eastern Shore Markets",
       "side": "eastern_bank",
       "kind": "commercial",
-      "planning_band": "northern",
+      "planning_band": "southern",
       "grid": {
         "side_row": 1,
         "side_column": 1
       },
       "centroid_km": {
-        "x": 18,
-        "y": -25
+        "x": 9.025663,
+        "y": -11.325419
       },
-      "area_km2": 44,
+      "area_km2": 37.0836,
       "spatial_status": "planned_centroid_only",
-      "density_profile": "high_density_mixed"
+      "density_profile": "high_density_mixed",
+      "bounds_km": {
+        "min_x": 6.38,
+        "max_x": 11.62,
+        "min_y": -15.28,
+        "max_y": -7.22
+      },
+      "polygon_km": [
+        [
+          6.38,
+          -14.72
+        ],
+        [
+          11.62,
+          -15.28
+        ],
+        [
+          11.38,
+          -7.78
+        ],
+        [
+          6.74,
+          -7.22
+        ]
+      ],
+      "boundary_status": "schematic_irregular_polygon_shared_with_adjacent_districts"
     },
     {
       "id": "paradise_municipal_district_31",
@@ -697,18 +1490,43 @@
       "en": "Northeast Gardens",
       "side": "eastern_bank",
       "kind": "green_residential",
-      "planning_band": "northern",
+      "planning_band": "southern",
       "grid": {
         "side_row": 1,
         "side_column": 2
       },
       "centroid_km": {
-        "x": 26,
-        "y": -25
+        "x": 13.969674,
+        "y": -11.384098
       },
-      "area_km2": 48,
+      "area_km2": 37.0416,
       "spatial_status": "planned_centroid_only",
-      "density_profile": "mixed_urban"
+      "density_profile": "mixed_urban",
+      "bounds_km": {
+        "min_x": 11.38,
+        "max_x": 16.62,
+        "min_y": -15.28,
+        "max_y": -7.64
+      },
+      "polygon_km": [
+        [
+          11.62,
+          -15.28
+        ],
+        [
+          16.26,
+          -15.14
+        ],
+        [
+          16.62,
+          -7.64
+        ],
+        [
+          11.38,
+          -7.78
+        ]
+      ],
+      "boundary_status": "schematic_irregular_polygon_shared_with_adjacent_districts"
     },
     {
       "id": "paradise_municipal_district_32",
@@ -716,18 +1534,43 @@
       "en": "Northeast Hills",
       "side": "eastern_bank",
       "kind": "low_density_residential",
-      "planning_band": "northern",
+      "planning_band": "southern",
       "grid": {
         "side_row": 1,
         "side_column": 3
       },
       "centroid_km": {
-        "x": 34,
-        "y": -25
+        "x": 18.961097,
+        "y": -11.364629
       },
-      "area_km2": 48,
+      "area_km2": 37.79892,
       "spatial_status": "planned_centroid_only",
-      "density_profile": "low_density"
+      "density_profile": "low_density",
+      "bounds_km": {
+        "min_x": 16.26,
+        "max_x": 21.483216,
+        "min_y": -15.14,
+        "max_y": -7.5
+      },
+      "polygon_km": [
+        [
+          16.26,
+          -15.14
+        ],
+        [
+          21.483216,
+          -15
+        ],
+        [
+          21.483216,
+          -7.5
+        ],
+        [
+          16.62,
+          -7.64
+        ]
+      ],
+      "boundary_status": "schematic_irregular_polygon_shared_with_adjacent_districts"
     },
     {
       "id": "paradise_municipal_district_33",
@@ -741,12 +1584,37 @@
         "side_column": 0
       },
       "centroid_km": {
-        "x": 10,
-        "y": -8
+        "x": 4.047445,
+        "y": -3.538787
       },
-      "area_km2": 24,
+      "area_km2": 38.6218,
       "spatial_status": "planned_centroid_only",
-      "density_profile": "waterfront_mixed"
+      "density_profile": "waterfront_mixed",
+      "bounds_km": {
+        "min_x": 1.35,
+        "max_x": 6.74,
+        "min_y": -7.36,
+        "max_y": 0.28
+      },
+      "polygon_km": [
+        [
+          1.6,
+          -7.36
+        ],
+        [
+          6.74,
+          -7.22
+        ],
+        [
+          6.5,
+          0.28
+        ],
+        [
+          1.35,
+          0.14
+        ]
+      ],
+      "boundary_status": "schematic_irregular_polygon_shared_with_adjacent_districts"
     },
     {
       "id": "paradise_municipal_district_34",
@@ -760,12 +1628,37 @@
         "side_column": 1
       },
       "centroid_km": {
-        "x": 18,
-        "y": -8
+        "x": 9.094337,
+        "y": -3.674581
       },
-      "area_km2": 28,
+      "area_km2": 37.0836,
       "spatial_status": "planned_centroid_only",
-      "density_profile": "waterfront_mixed"
+      "density_profile": "waterfront_mixed",
+      "bounds_km": {
+        "min_x": 6.5,
+        "max_x": 11.74,
+        "min_y": -7.78,
+        "max_y": 0.28
+      },
+      "polygon_km": [
+        [
+          6.74,
+          -7.22
+        ],
+        [
+          11.38,
+          -7.78
+        ],
+        [
+          11.74,
+          -0.28
+        ],
+        [
+          6.5,
+          0.28
+        ]
+      ],
+      "boundary_status": "schematic_irregular_polygon_shared_with_adjacent_districts"
     },
     {
       "id": "paradise_municipal_district_35",
@@ -779,12 +1672,37 @@
         "side_column": 2
       },
       "centroid_km": {
-        "x": 26,
-        "y": -8
+        "x": 14.030326,
+        "y": -4.035902
       },
-      "area_km2": 32,
+      "area_km2": 37.0416,
       "spatial_status": "planned_centroid_only",
-      "density_profile": "mixed_urban"
+      "density_profile": "mixed_urban",
+      "bounds_km": {
+        "min_x": 11.38,
+        "max_x": 16.62,
+        "min_y": -7.78,
+        "max_y": -0.14
+      },
+      "polygon_km": [
+        [
+          11.38,
+          -7.78
+        ],
+        [
+          16.62,
+          -7.64
+        ],
+        [
+          16.38,
+          -0.14
+        ],
+        [
+          11.74,
+          -0.28
+        ]
+      ],
+      "boundary_status": "schematic_irregular_polygon_shared_with_adjacent_districts"
     },
     {
       "id": "paradise_municipal_district_36",
@@ -798,12 +1716,37 @@
         "side_column": 3
       },
       "centroid_km": {
-        "x": 34,
-        "y": -8
+        "x": 18.990753,
+        "y": -3.789923
       },
-      "area_km2": 36,
+      "area_km2": 37.39092,
       "spatial_status": "planned_centroid_only",
-      "density_profile": "waterfront_mixed"
+      "density_profile": "waterfront_mixed",
+      "bounds_km": {
+        "min_x": 16.38,
+        "max_x": 21.483216,
+        "min_y": -7.64,
+        "max_y": 0
+      },
+      "polygon_km": [
+        [
+          16.62,
+          -7.64
+        ],
+        [
+          21.483216,
+          -7.5
+        ],
+        [
+          21.483216,
+          0
+        ],
+        [
+          16.38,
+          -0.14
+        ]
+      ],
+      "boundary_status": "schematic_irregular_polygon_shared_with_adjacent_districts"
     },
     {
       "id": "paradise_municipal_district_37",
@@ -817,12 +1760,37 @@
         "side_column": 0
       },
       "centroid_km": {
-        "x": 10,
-        "y": 9
+        "x": 3.915833,
+        "y": 3.904243
       },
-      "area_km2": 40,
+      "area_km2": 36.9778,
       "spatial_status": "planned_centroid_only",
-      "density_profile": "mixed_urban"
+      "density_profile": "mixed_urban",
+      "bounds_km": {
+        "min_x": 1.35,
+        "max_x": 6.5,
+        "min_y": 0.14,
+        "max_y": 7.78
+      },
+      "polygon_km": [
+        [
+          1.35,
+          0.14
+        ],
+        [
+          6.5,
+          0.28
+        ],
+        [
+          6.26,
+          7.78
+        ],
+        [
+          1.55,
+          7.64
+        ]
+      ],
+      "boundary_status": "schematic_irregular_polygon_shared_with_adjacent_districts"
     },
     {
       "id": "paradise_municipal_district_38",
@@ -836,12 +1804,37 @@
         "side_column": 1
       },
       "centroid_km": {
-        "x": 18,
-        "y": 9
+        "x": 9,
+        "y": 3.75
       },
-      "area_km2": 44,
+      "area_km2": 39.1656,
       "spatial_status": "planned_centroid_only",
-      "density_profile": "employment_and_logistics"
+      "density_profile": "employment_and_logistics",
+      "bounds_km": {
+        "min_x": 6.26,
+        "max_x": 11.74,
+        "min_y": -0.28,
+        "max_y": 7.78
+      },
+      "polygon_km": [
+        [
+          6.5,
+          0.28
+        ],
+        [
+          11.74,
+          -0.28
+        ],
+        [
+          11.5,
+          7.22
+        ],
+        [
+          6.26,
+          7.78
+        ]
+      ],
+      "boundary_status": "schematic_irregular_polygon_shared_with_adjacent_districts"
     },
     {
       "id": "paradise_municipal_district_39",
@@ -855,12 +1848,37 @@
         "side_column": 2
       },
       "centroid_km": {
-        "x": 26,
-        "y": 9
+        "x": 14.089674,
+        "y": 3.615902
       },
-      "area_km2": 48,
+      "area_km2": 37.0416,
       "spatial_status": "planned_centroid_only",
-      "density_profile": "employment_and_logistics"
+      "density_profile": "employment_and_logistics",
+      "bounds_km": {
+        "min_x": 11.5,
+        "max_x": 16.74,
+        "min_y": -0.28,
+        "max_y": 7.36
+      },
+      "polygon_km": [
+        [
+          11.74,
+          -0.28
+        ],
+        [
+          16.38,
+          -0.14
+        ],
+        [
+          16.74,
+          7.36
+        ],
+        [
+          11.5,
+          7.22
+        ]
+      ],
+      "boundary_status": "schematic_irregular_polygon_shared_with_adjacent_districts"
     },
     {
       "id": "paradise_municipal_district_40",
@@ -874,12 +1892,37 @@
         "side_column": 3
       },
       "centroid_km": {
-        "x": 34,
-        "y": 9
+        "x": 19.021071,
+        "y": 3.634283
       },
-      "area_km2": 48,
+      "area_km2": 36.89892,
       "spatial_status": "planned_centroid_only",
-      "density_profile": "mixed_urban"
+      "density_profile": "mixed_urban",
+      "bounds_km": {
+        "min_x": 16.38,
+        "max_x": 21.483216,
+        "min_y": -0.14,
+        "max_y": 7.5
+      },
+      "polygon_km": [
+        [
+          16.38,
+          -0.14
+        ],
+        [
+          21.483216,
+          0
+        ],
+        [
+          21.483216,
+          7.5
+        ],
+        [
+          16.74,
+          7.36
+        ]
+      ],
+      "boundary_status": "schematic_irregular_polygon_shared_with_adjacent_districts"
     },
     {
       "id": "paradise_municipal_district_41",
@@ -887,18 +1930,43 @@
       "en": "Eastern Sports District",
       "side": "eastern_bank",
       "kind": "sports",
-      "planning_band": "southern",
+      "planning_band": "northern",
       "grid": {
         "side_row": 4,
         "side_column": 0
       },
       "centroid_km": {
-        "x": 10,
-        "y": 26
+        "x": 3.957605,
+        "y": 11.524202
       },
-      "area_km2": 24,
+      "area_km2": 37.2228,
       "spatial_status": "planned_centroid_only",
-      "density_profile": "waterfront_mixed"
+      "density_profile": "waterfront_mixed",
+      "bounds_km": {
+        "min_x": 1.4,
+        "max_x": 6.62,
+        "min_y": 7.64,
+        "max_y": 15.28
+      },
+      "polygon_km": [
+        [
+          1.55,
+          7.64
+        ],
+        [
+          6.26,
+          7.78
+        ],
+        [
+          6.62,
+          15.28
+        ],
+        [
+          1.4,
+          15.14
+        ]
+      ],
+      "boundary_status": "schematic_irregular_polygon_shared_with_adjacent_districts"
     },
     {
       "id": "paradise_municipal_district_42",
@@ -906,18 +1974,43 @@
       "en": "Eastern Medical District",
       "side": "eastern_bank",
       "kind": "healthcare",
-      "planning_band": "southern",
+      "planning_band": "northern",
       "grid": {
         "side_row": 4,
         "side_column": 1
       },
       "centroid_km": {
-        "x": 18,
-        "y": 26
+        "x": 8.905663,
+        "y": 11.174581
       },
-      "area_km2": 28,
+      "area_km2": 37.0836,
       "spatial_status": "planned_centroid_only",
-      "density_profile": "mixed_urban"
+      "density_profile": "mixed_urban",
+      "bounds_km": {
+        "min_x": 6.26,
+        "max_x": 11.5,
+        "min_y": 7.22,
+        "max_y": 15.28
+      },
+      "polygon_km": [
+        [
+          6.26,
+          7.78
+        ],
+        [
+          11.5,
+          7.22
+        ],
+        [
+          11.26,
+          14.72
+        ],
+        [
+          6.62,
+          15.28
+        ]
+      ],
+      "boundary_status": "schematic_irregular_polygon_shared_with_adjacent_districts"
     },
     {
       "id": "paradise_municipal_district_43",
@@ -925,18 +2018,43 @@
       "en": "Eastern Waterfront New Towns",
       "side": "eastern_bank",
       "kind": "waterfront_residential",
-      "planning_band": "southern",
+      "planning_band": "northern",
       "grid": {
         "side_row": 4,
         "side_column": 2
       },
       "centroid_km": {
-        "x": 26,
-        "y": 26
+        "x": 14,
+        "y": 11.04
       },
-      "area_km2": 32,
+      "area_km2": 39.3336,
       "spatial_status": "planned_centroid_only",
-      "density_profile": "waterfront_mixed"
+      "density_profile": "waterfront_mixed",
+      "bounds_km": {
+        "min_x": 11.26,
+        "max_x": 16.74,
+        "min_y": 7.22,
+        "max_y": 14.86
+      },
+      "polygon_km": [
+        [
+          11.5,
+          7.22
+        ],
+        [
+          16.74,
+          7.36
+        ],
+        [
+          16.5,
+          14.86
+        ],
+        [
+          11.26,
+          14.72
+        ]
+      ],
+      "boundary_status": "schematic_irregular_polygon_shared_with_adjacent_districts"
     },
     {
       "id": "paradise_municipal_district_44",
@@ -944,18 +2062,43 @@
       "en": "Southeast Residential Belt",
       "side": "eastern_bank",
       "kind": "residential",
-      "planning_band": "southern",
+      "planning_band": "northern",
       "grid": {
         "side_row": 4,
         "side_column": 3
       },
       "centroid_km": {
-        "x": 34,
-        "y": 26
+        "x": 19.050742,
+        "y": 11.210819
       },
-      "area_km2": 36,
+      "area_km2": 36.49092,
       "spatial_status": "planned_centroid_only",
-      "density_profile": "mixed_urban"
+      "density_profile": "mixed_urban",
+      "bounds_km": {
+        "min_x": 16.5,
+        "max_x": 21.483216,
+        "min_y": 7.36,
+        "max_y": 15
+      },
+      "polygon_km": [
+        [
+          16.74,
+          7.36
+        ],
+        [
+          21.483216,
+          7.5
+        ],
+        [
+          21.483216,
+          15
+        ],
+        [
+          16.5,
+          14.86
+        ]
+      ],
+      "boundary_status": "schematic_irregular_polygon_shared_with_adjacent_districts"
     },
     {
       "id": "paradise_municipal_district_45",
@@ -963,18 +2106,43 @@
       "en": "Eastern Metropolitan Parks",
       "side": "eastern_bank",
       "kind": "recreation",
-      "planning_band": "southern",
+      "planning_band": "northern",
       "grid": {
         "side_row": 5,
         "side_column": 0
       },
       "centroid_km": {
-        "x": 10,
-        "y": 43
+        "x": 3.967585,
+        "y": 18.813835
       },
-      "area_km2": 40,
+      "area_km2": 36.8194,
       "spatial_status": "planned_centroid_only",
-      "density_profile": "mixed_urban"
+      "density_profile": "mixed_urban",
+      "bounds_km": {
+        "min_x": 1.4,
+        "max_x": 6.62,
+        "min_y": 15.14,
+        "max_y": 22.5
+      },
+      "polygon_km": [
+        [
+          1.4,
+          15.14
+        ],
+        [
+          6.62,
+          15.28
+        ],
+        [
+          6.38,
+          22.5
+        ],
+        [
+          1.5,
+          22.5
+        ]
+      ],
+      "boundary_status": "schematic_irregular_polygon_shared_with_adjacent_districts"
     },
     {
       "id": "paradise_municipal_district_46",
@@ -982,18 +2150,43 @@
       "en": "Eastern Garden Suburbs",
       "side": "eastern_bank",
       "kind": "suburban_green",
-      "planning_band": "southern",
+      "planning_band": "northern",
       "grid": {
         "side_row": 5,
         "side_column": 1
       },
       "centroid_km": {
-        "x": 18,
-        "y": 43
+        "x": 9.003192,
+        "y": 18.823463
       },
-      "area_km2": 44,
+      "area_km2": 37.0668,
       "spatial_status": "planned_centroid_only",
-      "density_profile": "mixed_urban"
+      "density_profile": "mixed_urban",
+      "bounds_km": {
+        "min_x": 6.38,
+        "max_x": 11.62,
+        "min_y": 14.72,
+        "max_y": 22.5
+      },
+      "polygon_km": [
+        [
+          6.62,
+          15.28
+        ],
+        [
+          11.26,
+          14.72
+        ],
+        [
+          11.62,
+          22.5
+        ],
+        [
+          6.38,
+          22.5
+        ]
+      ],
+      "boundary_status": "schematic_irregular_polygon_shared_with_adjacent_districts"
     },
     {
       "id": "paradise_municipal_district_47",
@@ -1001,18 +2194,43 @@
       "en": "Eastern Passenger Port",
       "side": "eastern_bank",
       "kind": "port_passenger",
-      "planning_band": "southern",
+      "planning_band": "northern",
       "grid": {
         "side_row": 5,
         "side_column": 2
       },
       "centroid_km": {
-        "x": 26,
-        "y": 43
+        "x": 13.902372,
+        "y": 18.566997
       },
-      "area_km2": 48,
+      "area_km2": 38.0832,
       "spatial_status": "planned_centroid_only",
-      "density_profile": "waterfront_mixed"
+      "density_profile": "waterfront_mixed",
+      "bounds_km": {
+        "min_x": 11.26,
+        "max_x": 16.5,
+        "min_y": 14.72,
+        "max_y": 22.5
+      },
+      "polygon_km": [
+        [
+          11.26,
+          14.72
+        ],
+        [
+          16.5,
+          14.86
+        ],
+        [
+          16.26,
+          22.5
+        ],
+        [
+          11.62,
+          22.5
+        ]
+      ],
+      "boundary_status": "schematic_irregular_polygon_shared_with_adjacent_districts"
     },
     {
       "id": "paradise_municipal_district_48",
@@ -1020,18 +2238,43 @@
       "en": "Southeastern Urban South",
       "side": "eastern_bank",
       "kind": "mixed_urban",
-      "planning_band": "southern",
+      "planning_band": "northern",
       "grid": {
         "side_row": 5,
         "side_column": 3
       },
       "centroid_km": {
-        "x": 34,
-        "y": 43
+        "x": 18.923094,
+        "y": 18.744276
       },
-      "area_km2": 48,
+      "area_km2": 38.639745,
       "spatial_status": "planned_centroid_only",
-      "density_profile": "mixed_urban"
+      "density_profile": "mixed_urban",
+      "bounds_km": {
+        "min_x": 16.26,
+        "max_x": 21.483216,
+        "min_y": 14.86,
+        "max_y": 22.5
+      },
+      "polygon_km": [
+        [
+          16.5,
+          14.86
+        ],
+        [
+          21.483216,
+          15
+        ],
+        [
+          21.483216,
+          22.5
+        ],
+        [
+          16.26,
+          22.5
+        ]
+      ],
+      "boundary_status": "schematic_irregular_polygon_shared_with_adjacent_districts"
     }
   ],
   "central_core": {
@@ -1095,216 +2338,232 @@
       "paradise_district_50"
     ],
     "host_municipal_district_ids": [
-      "paradise_municipal_district_05",
-      "paradise_municipal_district_06"
+      "paradise_municipal_district_15",
+      "paradise_municipal_district_16"
     ],
     "mapping": [
       {
         "neighborhood_id": "paradise_district_01",
-        "municipal_district_id": "paradise_municipal_district_05"
+        "municipal_district_id": "paradise_municipal_district_15"
       },
       {
         "neighborhood_id": "paradise_district_02",
-        "municipal_district_id": "paradise_municipal_district_05"
+        "municipal_district_id": "paradise_municipal_district_15"
       },
       {
         "neighborhood_id": "paradise_district_03",
-        "municipal_district_id": "paradise_municipal_district_05"
+        "municipal_district_id": "paradise_municipal_district_15"
       },
       {
         "neighborhood_id": "paradise_district_04",
-        "municipal_district_id": "paradise_municipal_district_05"
+        "municipal_district_id": "paradise_municipal_district_15"
       },
       {
         "neighborhood_id": "paradise_district_05",
-        "municipal_district_id": "paradise_municipal_district_05"
+        "municipal_district_id": "paradise_municipal_district_15"
       },
       {
         "neighborhood_id": "paradise_district_06",
-        "municipal_district_id": "paradise_municipal_district_06"
+        "municipal_district_id": "paradise_municipal_district_16"
       },
       {
         "neighborhood_id": "paradise_district_07",
-        "municipal_district_id": "paradise_municipal_district_06"
+        "municipal_district_id": "paradise_municipal_district_16"
       },
       {
         "neighborhood_id": "paradise_district_08",
-        "municipal_district_id": "paradise_municipal_district_06"
+        "municipal_district_id": "paradise_municipal_district_16"
       },
       {
         "neighborhood_id": "paradise_district_09",
-        "municipal_district_id": "paradise_municipal_district_06"
+        "municipal_district_id": "paradise_municipal_district_16"
       },
       {
         "neighborhood_id": "paradise_district_10",
-        "municipal_district_id": "paradise_municipal_district_06"
+        "municipal_district_id": "paradise_municipal_district_16"
       },
       {
         "neighborhood_id": "paradise_district_11",
-        "municipal_district_id": "paradise_municipal_district_05"
+        "municipal_district_id": "paradise_municipal_district_15"
       },
       {
         "neighborhood_id": "paradise_district_12",
-        "municipal_district_id": "paradise_municipal_district_05"
+        "municipal_district_id": "paradise_municipal_district_15"
       },
       {
         "neighborhood_id": "paradise_district_13",
-        "municipal_district_id": "paradise_municipal_district_05"
+        "municipal_district_id": "paradise_municipal_district_15"
       },
       {
         "neighborhood_id": "paradise_district_14",
-        "municipal_district_id": "paradise_municipal_district_05"
+        "municipal_district_id": "paradise_municipal_district_15"
       },
       {
         "neighborhood_id": "paradise_district_15",
-        "municipal_district_id": "paradise_municipal_district_05"
+        "municipal_district_id": "paradise_municipal_district_15"
       },
       {
         "neighborhood_id": "paradise_district_16",
-        "municipal_district_id": "paradise_municipal_district_06"
+        "municipal_district_id": "paradise_municipal_district_16"
       },
       {
         "neighborhood_id": "paradise_district_17",
-        "municipal_district_id": "paradise_municipal_district_06"
+        "municipal_district_id": "paradise_municipal_district_16"
       },
       {
         "neighborhood_id": "paradise_district_18",
-        "municipal_district_id": "paradise_municipal_district_06"
+        "municipal_district_id": "paradise_municipal_district_16"
       },
       {
         "neighborhood_id": "paradise_district_19",
-        "municipal_district_id": "paradise_municipal_district_06"
+        "municipal_district_id": "paradise_municipal_district_16"
       },
       {
         "neighborhood_id": "paradise_district_20",
-        "municipal_district_id": "paradise_municipal_district_06"
+        "municipal_district_id": "paradise_municipal_district_16"
       },
       {
         "neighborhood_id": "paradise_district_21",
-        "municipal_district_id": "paradise_municipal_district_05"
+        "municipal_district_id": "paradise_municipal_district_15"
       },
       {
         "neighborhood_id": "paradise_district_22",
-        "municipal_district_id": "paradise_municipal_district_05"
+        "municipal_district_id": "paradise_municipal_district_15"
       },
       {
         "neighborhood_id": "paradise_district_23",
-        "municipal_district_id": "paradise_municipal_district_05"
+        "municipal_district_id": "paradise_municipal_district_15"
       },
       {
         "neighborhood_id": "paradise_district_24",
-        "municipal_district_id": "paradise_municipal_district_05"
+        "municipal_district_id": "paradise_municipal_district_15"
       },
       {
         "neighborhood_id": "paradise_district_25",
-        "municipal_district_id": "paradise_municipal_district_05"
+        "municipal_district_id": "paradise_municipal_district_15"
       },
       {
         "neighborhood_id": "paradise_district_26",
-        "municipal_district_id": "paradise_municipal_district_06"
+        "municipal_district_id": "paradise_municipal_district_16"
       },
       {
         "neighborhood_id": "paradise_district_27",
-        "municipal_district_id": "paradise_municipal_district_06"
+        "municipal_district_id": "paradise_municipal_district_16"
       },
       {
         "neighborhood_id": "paradise_district_28",
-        "municipal_district_id": "paradise_municipal_district_06"
+        "municipal_district_id": "paradise_municipal_district_16"
       },
       {
         "neighborhood_id": "paradise_district_29",
-        "municipal_district_id": "paradise_municipal_district_06"
+        "municipal_district_id": "paradise_municipal_district_16"
       },
       {
         "neighborhood_id": "paradise_district_30",
-        "municipal_district_id": "paradise_municipal_district_06"
+        "municipal_district_id": "paradise_municipal_district_16"
       },
       {
         "neighborhood_id": "paradise_district_31",
-        "municipal_district_id": "paradise_municipal_district_05"
+        "municipal_district_id": "paradise_municipal_district_15"
       },
       {
         "neighborhood_id": "paradise_district_32",
-        "municipal_district_id": "paradise_municipal_district_05"
+        "municipal_district_id": "paradise_municipal_district_15"
       },
       {
         "neighborhood_id": "paradise_district_33",
-        "municipal_district_id": "paradise_municipal_district_05"
+        "municipal_district_id": "paradise_municipal_district_15"
       },
       {
         "neighborhood_id": "paradise_district_34",
-        "municipal_district_id": "paradise_municipal_district_05"
+        "municipal_district_id": "paradise_municipal_district_15"
       },
       {
         "neighborhood_id": "paradise_district_35",
-        "municipal_district_id": "paradise_municipal_district_05"
+        "municipal_district_id": "paradise_municipal_district_15"
       },
       {
         "neighborhood_id": "paradise_district_36",
-        "municipal_district_id": "paradise_municipal_district_06"
+        "municipal_district_id": "paradise_municipal_district_16"
       },
       {
         "neighborhood_id": "paradise_district_37",
-        "municipal_district_id": "paradise_municipal_district_06"
+        "municipal_district_id": "paradise_municipal_district_16"
       },
       {
         "neighborhood_id": "paradise_district_38",
-        "municipal_district_id": "paradise_municipal_district_06"
+        "municipal_district_id": "paradise_municipal_district_16"
       },
       {
         "neighborhood_id": "paradise_district_39",
-        "municipal_district_id": "paradise_municipal_district_06"
+        "municipal_district_id": "paradise_municipal_district_16"
       },
       {
         "neighborhood_id": "paradise_district_40",
-        "municipal_district_id": "paradise_municipal_district_06"
+        "municipal_district_id": "paradise_municipal_district_16"
       },
       {
         "neighborhood_id": "paradise_district_41",
-        "municipal_district_id": "paradise_municipal_district_05"
+        "municipal_district_id": "paradise_municipal_district_15"
       },
       {
         "neighborhood_id": "paradise_district_42",
-        "municipal_district_id": "paradise_municipal_district_05"
+        "municipal_district_id": "paradise_municipal_district_15"
       },
       {
         "neighborhood_id": "paradise_district_43",
-        "municipal_district_id": "paradise_municipal_district_05"
+        "municipal_district_id": "paradise_municipal_district_15"
       },
       {
         "neighborhood_id": "paradise_district_44",
-        "municipal_district_id": "paradise_municipal_district_05"
+        "municipal_district_id": "paradise_municipal_district_15"
       },
       {
         "neighborhood_id": "paradise_district_45",
-        "municipal_district_id": "paradise_municipal_district_05"
+        "municipal_district_id": "paradise_municipal_district_15"
       },
       {
         "neighborhood_id": "paradise_district_46",
-        "municipal_district_id": "paradise_municipal_district_06"
+        "municipal_district_id": "paradise_municipal_district_16"
       },
       {
         "neighborhood_id": "paradise_district_47",
-        "municipal_district_id": "paradise_municipal_district_06"
+        "municipal_district_id": "paradise_municipal_district_16"
       },
       {
         "neighborhood_id": "paradise_district_48",
-        "municipal_district_id": "paradise_municipal_district_06"
+        "municipal_district_id": "paradise_municipal_district_16"
       },
       {
         "neighborhood_id": "paradise_district_49",
-        "municipal_district_id": "paradise_municipal_district_06"
+        "municipal_district_id": "paradise_municipal_district_16"
       },
       {
         "neighborhood_id": "paradise_district_50",
-        "municipal_district_id": "paradise_municipal_district_06"
+        "municipal_district_id": "paradise_municipal_district_16"
       }
     ],
     "existing_blocks": 192,
     "existing_junctions": 221,
     "existing_road_segments": 412,
     "existing_places": 1000,
-    "expansion_rule": "Preserve the original central-core identifiers. Extend outward in new geographic tiles; do not stretch the 9.6 by 6 km core grid to represent the entire metropolis."
+    "expansion_rule": "Preserve all local core node, block, road and place identifiers. Use the explicit frame transform to connect this detailed inner-core graph to the citywide backbone; never stretch the local coordinate grid across the metropolis.",
+    "frame_transform": {
+      "source_graph": "data/world/cities/paradise_street_graph.json",
+      "source_origin": "south_west_corner_of_planned_urban_core",
+      "target_coordinate_system": "paradise_metropolitan_street_graph.json",
+      "transform": {
+        "scale": 1,
+        "translate_x_km": -11.3,
+        "translate_y_km": 0
+      },
+      "mapped_bounds_km": {
+        "min_x": -11.3,
+        "max_x": -1.7,
+        "min_y": 0,
+        "max_y": 6
+      }
+    }
   },
   "population_model": {
     "target_total": 17000000,
@@ -1324,6 +2583,22 @@
     "municipal_district_shape_status": "centroids_only",
     "exact_boundaries_required": true,
     "roads_must_follow_land_and_water": true,
-    "avoid_regular_citywide_grid": true
+    "avoid_regular_citywide_grid": true,
+    "district_shape_status": "irregular_shared_vertex_polygons_v1"
+  },
+  "street_network_file": "data/world/cities/paradise_metropolitan_street_graph.json",
+  "street_network_summary": {
+    "file": "data/world/cities/paradise_metropolitan_street_graph.json",
+    "municipal_districts": 48,
+    "district_hubs": 48,
+    "junctions": 60,
+    "road_segments": 94,
+    "same_bank_arterial_segments": 76,
+    "crossing_approach_and_span_segments": 18,
+    "cross_strait_crossings": 6,
+    "detailed_core_area_km2": 57.6,
+    "detailed_core_graph_file": "data/world/cities/paradise_street_graph.json",
+    "core_access_connectors": 2,
+    "citywide_backbone_status": "connected_schematic_backbone"
   }
 }

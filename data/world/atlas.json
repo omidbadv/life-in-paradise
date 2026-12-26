@@ -81,7 +81,8 @@
       ],
       "administrative_district_count": 48,
       "central_neighborhood_count": 50,
-      "geographic_identity": "fictional_two_bank_megacity"
+      "geographic_identity": "fictional_two_bank_megacity",
+      "metropolitan_street_graph_file": "data/world/cities/paradise_metropolitan_street_graph.json"
     },
     {
       "id": "city_mehrgan",
@@ -5637,7 +5638,7 @@
     "block_count": 192,
     "junction_count": 221,
     "road_segment_count": 412,
-    "design_note": "Paradise is designed as a 1,800 km2 two-bank megacity within a 5,300 km2 metropolitan region, with a 17 million population target. The existing 50 named districts remain central neighborhoods inside the 57.6 km2 first detailed core; they are not the 48 citywide municipal districts.",
+    "design_note": "Paradise is a fictional two-bank megacity planned at 1,800 km2 inside a 5,300 km2 metropolitan region, with a 17 million population target and 48 municipal districts. A connected schematic arterial backbone now links all districts and six cross-strait structures; the 57.6 km2 central core remains the first detailed local street graph.",
     "built_up_urban_area_km2": 1800,
     "metropolitan_region_area_km2": 5300,
     "population_target": 17000000,
@@ -5648,7 +5649,22 @@
     "municipal_district_count": 48,
     "central_neighborhood_count": 50,
     "metropolis_masterplan_file": "data/world/cities/paradise_metropolis_masterplan.json",
-    "transport_masterplan_file": "data/world/cities/paradise_transport_masterplan.json"
+    "transport_masterplan_file": "data/world/cities/paradise_transport_masterplan.json",
+    "metropolitan_street_graph_file": "data/world/cities/paradise_metropolitan_street_graph.json",
+    "street_network_summary": {
+      "file": "data/world/cities/paradise_metropolitan_street_graph.json",
+      "municipal_districts": 48,
+      "district_hubs": 48,
+      "junctions": 60,
+      "road_segments": 94,
+      "same_bank_arterial_segments": 76,
+      "crossing_approach_and_span_segments": 18,
+      "cross_strait_crossings": 6,
+      "detailed_core_area_km2": 57.6,
+      "detailed_core_graph_file": "data/world/cities/paradise_street_graph.json",
+      "core_access_connectors": 2,
+      "citywide_backbone_status": "connected_schematic_backbone"
+    }
   },
   "port_city_plan": {
     "city_id": "city_bandare_nilgun",

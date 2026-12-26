@@ -3,7 +3,7 @@
   "city_id": "city_paradise",
   "name": "طرح جامع حمل‌ونقل کلان‌شهر پردیس",
   "en": "Paradise Metropolitan Multimodal Transport Master Plan",
-  "status": "planned_network_not_yet_routable",
+  "status": "citywide_street_backbone_connected_transit_corridors_planned",
   "design_principles": [
     "Every municipal district must connect to at least two high-capacity transit modes.",
     "The two banks must have multiple independent cross-strait links.",
@@ -518,6 +518,393 @@
         "tactile_platform_edge",
         "spoken_route_and_destination",
         "screen_reader_accessible_schedule"
+      ],
+      "district_hub_node_prefix": "paradise_hub_",
+      "district_coverage": [
+        {
+          "district_id": "paradise_municipal_district_01",
+          "hub_node_id": "paradise_hub_01",
+          "coordinates_km": {
+            "x": -19.043146,
+            "y": -18.88457
+          }
+        },
+        {
+          "district_id": "paradise_municipal_district_02",
+          "hub_node_id": "paradise_hub_02",
+          "coordinates_km": {
+            "x": -13.991793,
+            "y": -18.784356
+          }
+        },
+        {
+          "district_id": "paradise_municipal_district_03",
+          "hub_node_id": "paradise_hub_03",
+          "coordinates_km": {
+            "x": -8.902242,
+            "y": -18.638412
+          }
+        },
+        {
+          "district_id": "paradise_municipal_district_04",
+          "hub_node_id": "paradise_hub_04",
+          "coordinates_km": {
+            "x": -3.925659,
+            "y": -18.672402
+          }
+        },
+        {
+          "district_id": "paradise_municipal_district_05",
+          "hub_node_id": "paradise_hub_05",
+          "coordinates_km": {
+            "x": -19.021071,
+            "y": -11.414283
+          }
+        },
+        {
+          "district_id": "paradise_municipal_district_06",
+          "hub_node_id": "paradise_hub_06",
+          "coordinates_km": {
+            "x": -14.089674,
+            "y": -11.395902
+          }
+        },
+        {
+          "district_id": "paradise_municipal_district_07",
+          "hub_node_id": "paradise_hub_07",
+          "coordinates_km": {
+            "x": -9,
+            "y": -11.18
+          }
+        },
+        {
+          "district_id": "paradise_municipal_district_08",
+          "hub_node_id": "paradise_hub_08",
+          "coordinates_km": {
+            "x": -3.927443,
+            "y": -11.041273
+          }
+        },
+        {
+          "district_id": "paradise_municipal_district_09",
+          "hub_node_id": "paradise_hub_09",
+          "coordinates_km": {
+            "x": -18.990753,
+            "y": -3.990077
+          }
+        },
+        {
+          "district_id": "paradise_municipal_district_10",
+          "hub_node_id": "paradise_hub_10",
+          "coordinates_km": {
+            "x": -14.030326,
+            "y": -3.744098
+          }
+        },
+        {
+          "district_id": "paradise_municipal_district_11",
+          "hub_node_id": "paradise_hub_11",
+          "coordinates_km": {
+            "x": -9.089674,
+            "y": -3.755902
+          }
+        },
+        {
+          "district_id": "paradise_municipal_district_12",
+          "hub_node_id": "paradise_hub_12",
+          "coordinates_km": {
+            "x": -4.060828,
+            "y": -3.486312
+          }
+        },
+        {
+          "district_id": "paradise_municipal_district_13",
+          "hub_node_id": "paradise_hub_13",
+          "coordinates_km": {
+            "x": -18.961097,
+            "y": 3.584629
+          }
+        },
+        {
+          "district_id": "paradise_municipal_district_14",
+          "hub_node_id": "paradise_hub_14",
+          "coordinates_km": {
+            "x": -13.969674,
+            "y": 3.604098
+          }
+        },
+        {
+          "district_id": "paradise_municipal_district_15",
+          "hub_node_id": "paradise_hub_15",
+          "coordinates_km": {
+            "x": -9.030326,
+            "y": 3.895902
+          }
+        },
+        {
+          "district_id": "paradise_municipal_district_16",
+          "hub_node_id": "paradise_hub_16",
+          "coordinates_km": {
+            "x": -4.042106,
+            "y": 3.884291
+          }
+        },
+        {
+          "district_id": "paradise_municipal_district_17",
+          "hub_node_id": "paradise_hub_17",
+          "coordinates_km": {
+            "x": -18.930765,
+            "y": 11.01063
+          }
+        },
+        {
+          "district_id": "paradise_municipal_district_18",
+          "hub_node_id": "paradise_hub_18",
+          "coordinates_km": {
+            "x": -13.910326,
+            "y": 11.255902
+          }
+        },
+        {
+          "district_id": "paradise_municipal_district_19",
+          "hub_node_id": "paradise_hub_19",
+          "coordinates_km": {
+            "x": -8.969674,
+            "y": 11.244098
+          }
+        },
+        {
+          "district_id": "paradise_municipal_district_20",
+          "hub_node_id": "paradise_hub_20",
+          "coordinates_km": {
+            "x": -4.025833,
+            "y": 11.515532
+          }
+        },
+        {
+          "district_id": "paradise_municipal_district_21",
+          "hub_node_id": "paradise_hub_21",
+          "coordinates_km": {
+            "x": -19.058286,
+            "y": 18.612909
+          }
+        },
+        {
+          "district_id": "paradise_municipal_district_22",
+          "hub_node_id": "paradise_hub_22",
+          "coordinates_km": {
+            "x": -14.008055,
+            "y": 18.714358
+          }
+        },
+        {
+          "district_id": "paradise_municipal_district_23",
+          "hub_node_id": "paradise_hub_23",
+          "coordinates_km": {
+            "x": -8.91762,
+            "y": 18.860236
+          }
+        },
+        {
+          "district_id": "paradise_municipal_district_24",
+          "hub_node_id": "paradise_hub_24",
+          "coordinates_km": {
+            "x": -3.966179,
+            "y": 18.805076
+          }
+        },
+        {
+          "district_id": "paradise_municipal_district_25",
+          "hub_node_id": "paradise_hub_25",
+          "coordinates_km": {
+            "x": 3.995696,
+            "y": -18.668843
+          }
+        },
+        {
+          "district_id": "paradise_municipal_district_26",
+          "hub_node_id": "paradise_hub_26",
+          "coordinates_km": {
+            "x": 8.941754,
+            "y": -18.671921
+          }
+        },
+        {
+          "district_id": "paradise_municipal_district_27",
+          "hub_node_id": "paradise_hub_27",
+          "coordinates_km": {
+            "x": 13.917778,
+            "y": -18.928817
+          }
+        },
+        {
+          "district_id": "paradise_municipal_district_28",
+          "hub_node_id": "paradise_hub_28",
+          "coordinates_km": {
+            "x": 18.938956,
+            "y": -18.755506
+          }
+        },
+        {
+          "district_id": "paradise_municipal_district_29",
+          "hub_node_id": "paradise_hub_29",
+          "coordinates_km": {
+            "x": 4.04306,
+            "y": -11.013917
+          }
+        },
+        {
+          "district_id": "paradise_municipal_district_30",
+          "hub_node_id": "paradise_hub_30",
+          "coordinates_km": {
+            "x": 9.025663,
+            "y": -11.325419
+          }
+        },
+        {
+          "district_id": "paradise_municipal_district_31",
+          "hub_node_id": "paradise_hub_31",
+          "coordinates_km": {
+            "x": 13.969674,
+            "y": -11.384098
+          }
+        },
+        {
+          "district_id": "paradise_municipal_district_32",
+          "hub_node_id": "paradise_hub_32",
+          "coordinates_km": {
+            "x": 18.961097,
+            "y": -11.364629
+          }
+        },
+        {
+          "district_id": "paradise_municipal_district_33",
+          "hub_node_id": "paradise_hub_33",
+          "coordinates_km": {
+            "x": 4.047445,
+            "y": -3.538787
+          }
+        },
+        {
+          "district_id": "paradise_municipal_district_34",
+          "hub_node_id": "paradise_hub_34",
+          "coordinates_km": {
+            "x": 9.094337,
+            "y": -3.674581
+          }
+        },
+        {
+          "district_id": "paradise_municipal_district_35",
+          "hub_node_id": "paradise_hub_35",
+          "coordinates_km": {
+            "x": 14.030326,
+            "y": -4.035902
+          }
+        },
+        {
+          "district_id": "paradise_municipal_district_36",
+          "hub_node_id": "paradise_hub_36",
+          "coordinates_km": {
+            "x": 18.990753,
+            "y": -3.789923
+          }
+        },
+        {
+          "district_id": "paradise_municipal_district_37",
+          "hub_node_id": "paradise_hub_37",
+          "coordinates_km": {
+            "x": 3.915833,
+            "y": 3.904243
+          }
+        },
+        {
+          "district_id": "paradise_municipal_district_38",
+          "hub_node_id": "paradise_hub_38",
+          "coordinates_km": {
+            "x": 9,
+            "y": 3.75
+          }
+        },
+        {
+          "district_id": "paradise_municipal_district_39",
+          "hub_node_id": "paradise_hub_39",
+          "coordinates_km": {
+            "x": 14.089674,
+            "y": 3.615902
+          }
+        },
+        {
+          "district_id": "paradise_municipal_district_40",
+          "hub_node_id": "paradise_hub_40",
+          "coordinates_km": {
+            "x": 19.021071,
+            "y": 3.634283
+          }
+        },
+        {
+          "district_id": "paradise_municipal_district_41",
+          "hub_node_id": "paradise_hub_41",
+          "coordinates_km": {
+            "x": 3.957605,
+            "y": 11.524202
+          }
+        },
+        {
+          "district_id": "paradise_municipal_district_42",
+          "hub_node_id": "paradise_hub_42",
+          "coordinates_km": {
+            "x": 8.905663,
+            "y": 11.174581
+          }
+        },
+        {
+          "district_id": "paradise_municipal_district_43",
+          "hub_node_id": "paradise_hub_43",
+          "coordinates_km": {
+            "x": 14,
+            "y": 11.04
+          }
+        },
+        {
+          "district_id": "paradise_municipal_district_44",
+          "hub_node_id": "paradise_hub_44",
+          "coordinates_km": {
+            "x": 19.050742,
+            "y": 11.210819
+          }
+        },
+        {
+          "district_id": "paradise_municipal_district_45",
+          "hub_node_id": "paradise_hub_45",
+          "coordinates_km": {
+            "x": 3.967585,
+            "y": 18.813835
+          }
+        },
+        {
+          "district_id": "paradise_municipal_district_46",
+          "hub_node_id": "paradise_hub_46",
+          "coordinates_km": {
+            "x": 9.003192,
+            "y": 18.823463
+          }
+        },
+        {
+          "district_id": "paradise_municipal_district_47",
+          "hub_node_id": "paradise_hub_47",
+          "coordinates_km": {
+            "x": 13.902372,
+            "y": 18.566997
+          }
+        },
+        {
+          "district_id": "paradise_municipal_district_48",
+          "hub_node_id": "paradise_hub_48",
+          "coordinates_km": {
+            "x": 18.923094,
+            "y": 18.744276
+          }
+        }
       ]
     },
     "vapur": {
@@ -733,7 +1120,13 @@
             "tactile_wayfinding",
             "screen_reader_friendly_ticketing"
           ],
-          "status": "planned_terminal"
+          "status": "planned_terminal",
+          "district_id": "paradise_municipal_district_15",
+          "coordinates_km": {
+            "x": -9.030326,
+            "y": 3.895902
+          },
+          "coordinates_status": "district_hub_anchor"
         },
         {
           "id": "P02",
@@ -747,7 +1140,13 @@
             "tactile_wayfinding",
             "screen_reader_friendly_ticketing"
           ],
-          "status": "planned_terminal"
+          "status": "planned_terminal",
+          "district_id": "paradise_municipal_district_01",
+          "coordinates_km": {
+            "x": -19.043146,
+            "y": -18.88457
+          },
+          "coordinates_status": "district_hub_anchor"
         },
         {
           "id": "P03",
@@ -761,7 +1160,13 @@
             "tactile_wayfinding",
             "screen_reader_friendly_ticketing"
           ],
-          "status": "planned_terminal"
+          "status": "planned_terminal",
+          "district_id": "paradise_municipal_district_06",
+          "coordinates_km": {
+            "x": -14.089674,
+            "y": -11.395902
+          },
+          "coordinates_status": "district_hub_anchor"
         },
         {
           "id": "P04",
@@ -775,7 +1180,13 @@
             "tactile_wayfinding",
             "screen_reader_friendly_ticketing"
           ],
-          "status": "planned_terminal"
+          "status": "planned_terminal",
+          "district_id": "paradise_municipal_district_21",
+          "coordinates_km": {
+            "x": -19.058286,
+            "y": 18.612909
+          },
+          "coordinates_status": "district_hub_anchor"
         },
         {
           "id": "P05",
@@ -789,7 +1200,13 @@
             "tactile_wayfinding",
             "screen_reader_friendly_ticketing"
           ],
-          "status": "planned_terminal"
+          "status": "planned_terminal",
+          "district_id": "paradise_municipal_district_22",
+          "coordinates_km": {
+            "x": -14.008055,
+            "y": 18.714358
+          },
+          "coordinates_status": "district_hub_anchor"
         },
         {
           "id": "P06",
@@ -803,7 +1220,13 @@
             "tactile_wayfinding",
             "screen_reader_friendly_ticketing"
           ],
-          "status": "planned_terminal"
+          "status": "planned_terminal",
+          "district_id": "paradise_municipal_district_23",
+          "coordinates_km": {
+            "x": -8.91762,
+            "y": 18.860236
+          },
+          "coordinates_status": "district_hub_anchor"
         },
         {
           "id": "P07",
@@ -817,7 +1240,13 @@
             "tactile_wayfinding",
             "screen_reader_friendly_ticketing"
           ],
-          "status": "planned_terminal"
+          "status": "planned_terminal",
+          "district_id": "paradise_municipal_district_24",
+          "coordinates_km": {
+            "x": -3.966179,
+            "y": 18.805076
+          },
+          "coordinates_status": "district_hub_anchor"
         },
         {
           "id": "P08",
@@ -831,7 +1260,13 @@
             "tactile_wayfinding",
             "screen_reader_friendly_ticketing"
           ],
-          "status": "planned_terminal"
+          "status": "planned_terminal",
+          "district_id": "paradise_municipal_district_17",
+          "coordinates_km": {
+            "x": -18.930765,
+            "y": 11.01063
+          },
+          "coordinates_status": "district_hub_anchor"
         },
         {
           "id": "P09",
@@ -845,7 +1280,13 @@
             "tactile_wayfinding",
             "screen_reader_friendly_ticketing"
           ],
-          "status": "planned_terminal"
+          "status": "planned_terminal",
+          "district_id": "paradise_municipal_district_18",
+          "coordinates_km": {
+            "x": -13.910326,
+            "y": 11.255902
+          },
+          "coordinates_status": "district_hub_anchor"
         },
         {
           "id": "P10",
@@ -859,7 +1300,13 @@
             "tactile_wayfinding",
             "screen_reader_friendly_ticketing"
           ],
-          "status": "planned_terminal"
+          "status": "planned_terminal",
+          "district_id": "paradise_municipal_district_39",
+          "coordinates_km": {
+            "x": 14.089674,
+            "y": 3.615902
+          },
+          "coordinates_status": "district_hub_anchor"
         },
         {
           "id": "P11",
@@ -873,7 +1320,13 @@
             "tactile_wayfinding",
             "screen_reader_friendly_ticketing"
           ],
-          "status": "planned_terminal"
+          "status": "planned_terminal",
+          "district_id": "paradise_municipal_district_27",
+          "coordinates_km": {
+            "x": 13.917778,
+            "y": -18.928817
+          },
+          "coordinates_status": "district_hub_anchor"
         },
         {
           "id": "P12",
@@ -887,7 +1340,13 @@
             "tactile_wayfinding",
             "screen_reader_friendly_ticketing"
           ],
-          "status": "planned_terminal"
+          "status": "planned_terminal",
+          "district_id": "paradise_municipal_district_30",
+          "coordinates_km": {
+            "x": 9.025663,
+            "y": -11.325419
+          },
+          "coordinates_status": "district_hub_anchor"
         },
         {
           "id": "P13",
@@ -901,7 +1360,13 @@
             "tactile_wayfinding",
             "screen_reader_friendly_ticketing"
           ],
-          "status": "planned_terminal"
+          "status": "planned_terminal",
+          "district_id": "paradise_municipal_district_45",
+          "coordinates_km": {
+            "x": 3.967585,
+            "y": 18.813835
+          },
+          "coordinates_status": "district_hub_anchor"
         },
         {
           "id": "P14",
@@ -915,7 +1380,13 @@
             "tactile_wayfinding",
             "screen_reader_friendly_ticketing"
           ],
-          "status": "planned_terminal"
+          "status": "planned_terminal",
+          "district_id": "paradise_municipal_district_46",
+          "coordinates_km": {
+            "x": 9.003192,
+            "y": 18.823463
+          },
+          "coordinates_status": "district_hub_anchor"
         },
         {
           "id": "P15",
@@ -929,7 +1400,13 @@
             "tactile_wayfinding",
             "screen_reader_friendly_ticketing"
           ],
-          "status": "planned_terminal"
+          "status": "planned_terminal",
+          "district_id": "paradise_municipal_district_47",
+          "coordinates_km": {
+            "x": 13.902372,
+            "y": 18.566997
+          },
+          "coordinates_status": "district_hub_anchor"
         },
         {
           "id": "P16",
@@ -943,7 +1420,12 @@
             "tactile_wayfinding",
             "screen_reader_friendly_ticketing"
           ],
-          "status": "planned_terminal"
+          "status": "planned_terminal",
+          "coordinates_km": {
+            "x": 0,
+            "y": 24.5
+          },
+          "coordinates_status": "schematic_island_anchor"
         },
         {
           "id": "P17",
@@ -957,7 +1439,13 @@
             "tactile_wayfinding",
             "screen_reader_friendly_ticketing"
           ],
-          "status": "planned_terminal"
+          "status": "planned_terminal",
+          "district_id": "paradise_municipal_district_41",
+          "coordinates_km": {
+            "x": 3.957605,
+            "y": 11.524202
+          },
+          "coordinates_status": "district_hub_anchor"
         },
         {
           "id": "P18",
@@ -971,7 +1459,13 @@
             "tactile_wayfinding",
             "screen_reader_friendly_ticketing"
           ],
-          "status": "planned_terminal"
+          "status": "planned_terminal",
+          "district_id": "paradise_municipal_district_42",
+          "coordinates_km": {
+            "x": 8.905663,
+            "y": 11.174581
+          },
+          "coordinates_status": "district_hub_anchor"
         },
         {
           "id": "P19",
@@ -985,7 +1479,12 @@
             "tactile_wayfinding",
             "screen_reader_friendly_ticketing"
           ],
-          "status": "planned_terminal"
+          "status": "planned_terminal",
+          "coordinates_km": {
+            "x": 0,
+            "y": 2.5
+          },
+          "coordinates_status": "schematic_island_anchor"
         },
         {
           "id": "P20",
@@ -999,9 +1498,16 @@
             "tactile_wayfinding",
             "screen_reader_friendly_ticketing"
           ],
-          "status": "planned_terminal"
+          "status": "planned_terminal",
+          "district_id": "paradise_municipal_district_48",
+          "coordinates_km": {
+            "x": 18.923094,
+            "y": 18.744276
+          },
+          "coordinates_status": "district_hub_anchor"
         }
-      ]
+      ],
+      "pier_coordinates_status": "Schematic district or island anchors; exact dock frontage and berth geometry remain future navigation detail."
     },
     "taxi": {
       "description": "Licensed taxi ranks, street-hail zones, accessible vehicle dispatch and door-to-door service.",
@@ -1065,5 +1571,5 @@
     "timed_transfers": true,
     "audible_platform_and_pier_announcements": true
   },
-  "implementation_boundary": "This file defines the approved network structure and route corridors. It does not yet contain surveyed stop coordinates, platform geometry, timetables, vehicle fleets, track topology or a fully routable passenger graph."
+  "implementation_boundary": "The citywide arterial backbone is connected and has explicit cross-strait portals plus two links into the detailed central-core graph. Ferry piers and bus district hubs have geographic anchors. Full track topology, individual platform and stop coordinates, schedules, fleet, and street-level routing remain future layers."
 }
