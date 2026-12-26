@@ -1108,7 +1108,7 @@
       },
       {
         "id": "paradise_district_10",
-        "name": "بندر خشک",
+        "name": "بندر خشک و پایانه‌های بار",
         "en": "Inland Logistics Quarter"
       },
       {
@@ -1118,7 +1118,7 @@
       },
       {
         "id": "paradise_district_12",
-        "name": "مسکونی جنوبی",
+        "name": "منطقهٔ مسکونی جنوبی",
         "en": "Southern Residential"
       }
     ],
@@ -1134,7 +1134,12 @@
       "بلوار کارآفرین",
       "بلوار رودکی",
       "بلوار اندیشه",
-      "بلوار آفتاب"
+      "بلوار آفتاب",
+      "بلوار شهرداری",
+      "بلوار آسمان",
+      "بلوار سروستان",
+      "بلوار ورزش",
+      "بلوار فرودگاه"
     ],
     "streets": [
       "خیابان حافظ",
@@ -1149,183 +1154,255 @@
       "خیابان نیلوفر",
       "خیابان باران",
       "خیابان آذر",
-      "خیابان مهر",
-      "خیابان فروردین",
-      "خیابان اردیبهشت",
-      "خیابان خرداد",
-      "خیابان شهریور",
-      "خیابان آبان"
+      "خیابان مهر"
     ],
     "squares": [
-      "میدان مرکزی",
-      "میدان آزادی",
-      "میدان فرهنگ",
-      "میدان دانش",
-      "میدان بهارستان",
-      "میدان سپهر",
-      "میدان رودکی",
-      "میدان کارگر",
-      "میدان آفتاب",
-      "میدان باغ‌ملی"
+      {
+        "id": "paradise_plaza_01",
+        "name": "میدان مرکزی",
+        "junction_id": "paradise_j_111"
+      },
+      {
+        "id": "paradise_plaza_02",
+        "name": "میدان آزادی",
+        "junction_id": "paradise_j_090"
+      },
+      {
+        "id": "paradise_plaza_03",
+        "name": "میدان فرهنگ",
+        "junction_id": "paradise_j_147"
+      },
+      {
+        "id": "paradise_plaza_04",
+        "name": "میدان دانش",
+        "junction_id": "paradise_j_129"
+      },
+      {
+        "id": "paradise_plaza_05",
+        "name": "میدان بهارستان",
+        "junction_id": "paradise_j_125"
+      },
+      {
+        "id": "paradise_plaza_06",
+        "name": "میدان سپهر",
+        "junction_id": "paradise_j_166"
+      },
+      {
+        "id": "paradise_plaza_07",
+        "name": "میدان رودکی",
+        "junction_id": "paradise_j_071"
+      },
+      {
+        "id": "paradise_plaza_08",
+        "name": "میدان کارگر",
+        "junction_id": "paradise_j_041"
+      },
+      {
+        "id": "paradise_plaza_09",
+        "name": "میدان آفتاب",
+        "junction_id": "paradise_j_099"
+      },
+      {
+        "id": "paradise_plaza_10",
+        "name": "میدان باغ‌ملی",
+        "junction_id": "paradise_j_110"
+      }
     ],
     "junctions": [
       {
-        "id": "paradise_junction_01",
-        "name": "چهارراه مرکزی",
-        "road_a": "بلوار استقلال",
-        "road_b": "خیابان حافظ",
-        "control": "signalized",
+        "id": "paradise_j_041",
+        "name": "میدان کارگر",
+        "x": 3.6,
+        "y": 1,
         "arms": [
           "north",
           "south",
           "east",
           "west"
-        ]
+        ],
+        "degree": 4,
+        "control": "signalized_with_pedestrian_phase"
       },
       {
-        "id": "paradise_junction_02",
-        "name": "چهارراه دانشگاه",
-        "road_a": "بلوار دانش",
-        "road_b": "خیابان فردوسی",
-        "control": "signalized",
-        "arms": [
-          "north",
-          "south",
-          "east",
-          "west"
-        ]
-      },
-      {
-        "id": "paradise_junction_03",
-        "name": "چهارراه بهار",
-        "road_a": "بلوار بهار",
-        "road_b": "خیابان سعدی",
-        "control": "signalized",
-        "arms": [
-          "north",
-          "south",
-          "east",
-          "west"
-        ]
-      },
-      {
-        "id": "paradise_junction_04",
-        "name": "چهارراه فرهنگ",
-        "road_a": "بلوار فرهنگ",
-        "road_b": "خیابان نسترن",
-        "control": "signalized",
-        "arms": [
-          "north",
-          "south",
-          "east",
-          "west"
-        ]
-      },
-      {
-        "id": "paradise_junction_05",
-        "name": "چهارراه آزادی",
-        "road_a": "بلوار آزادی",
-        "road_b": "خیابان یاس",
-        "control": "signalized",
-        "arms": [
-          "north",
-          "south",
-          "east",
-          "west"
-        ]
-      },
-      {
-        "id": "paradise_junction_06",
-        "name": "تقاطع سپهر",
-        "road_a": "بلوار سپهر",
-        "road_b": "خیابان ارغوان",
-        "control": "signalized",
-        "arms": [
-          "north",
-          "south",
-          "east",
-          "west"
-        ]
-      },
-      {
-        "id": "paradise_junction_07",
-        "name": "تقاطع رودکی",
-        "road_a": "بلوار رودکی",
-        "road_b": "خیابان سرو",
-        "control": "signalized",
-        "arms": [
-          "north",
-          "south",
-          "east",
-          "west"
-        ]
-      },
-      {
-        "id": "paradise_junction_08",
-        "name": "چهارراه آفتاب",
-        "road_a": "بلوار آفتاب",
-        "road_b": "خیابان باران",
-        "control": "signalized",
-        "arms": [
-          "north",
-          "south",
-          "east",
-          "west"
-        ]
-      },
-      {
-        "id": "paradise_junction_09",
-        "name": "تقاطع پارک",
-        "road_a": "بلوار پارک",
-        "road_b": "خیابان لاله",
-        "control": "signalized",
-        "arms": [
-          "north",
-          "south",
-          "east",
-          "west"
-        ]
-      },
-      {
-        "id": "paradise_junction_10",
-        "name": "چهارراه مهر",
-        "road_a": "بلوار کارآفرین",
-        "road_b": "خیابان مهر",
-        "control": "signalized",
-        "arms": [
-          "north",
-          "south",
-          "east",
-          "west"
-        ]
-      },
-      {
-        "id": "paradise_junction_11",
-        "name": "تقاطع نیلوفر",
-        "road_a": "بلوار اندیشه",
-        "road_b": "خیابان نیلوفر",
-        "control": "signalized",
-        "arms": [
-          "north",
-          "south",
-          "east",
-          "west"
-        ]
-      },
-      {
-        "id": "paradise_junction_12",
+        "id": "paradise_j_055",
         "name": "چهارراه فروردین",
-        "road_a": "بلوار فردوسی",
-        "road_b": "خیابان فروردین",
-        "control": "signalized",
+        "x": 1.8,
+        "y": 1.5,
         "arms": [
           "north",
           "south",
           "east",
           "west"
-        ]
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_071",
+        "name": "تقاطع رودکی",
+        "x": 1.2,
+        "y": 2,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized_with_pedestrian_phase"
+      },
+      {
+        "id": "paradise_j_080",
+        "name": "چهارراه مهر",
+        "x": 6.6,
+        "y": 2,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_090",
+        "name": "چهارراه آزادی",
+        "x": 2.4,
+        "y": 2.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized_with_pedestrian_phase"
+      },
+      {
+        "id": "paradise_j_099",
+        "name": "چهارراه آفتاب",
+        "x": 7.8,
+        "y": 2.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized_with_pedestrian_phase"
+      },
+      {
+        "id": "paradise_j_110",
+        "name": "تقاطع پارک",
+        "x": 4.2,
+        "y": 3,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized_with_pedestrian_phase"
+      },
+      {
+        "id": "paradise_j_111",
+        "name": "چهارراه مرکزی",
+        "x": 4.8,
+        "y": 3,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized_with_pedestrian_phase"
+      },
+      {
+        "id": "paradise_j_125",
+        "name": "چهارراه بهار",
+        "x": 3,
+        "y": 3.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized_with_pedestrian_phase"
+      },
+      {
+        "id": "paradise_j_129",
+        "name": "چهارراه دانشگاه",
+        "x": 5.4,
+        "y": 3.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized_with_pedestrian_phase"
+      },
+      {
+        "id": "paradise_j_143",
+        "name": "تقاطع نیلوفر",
+        "x": 3.6,
+        "y": 4,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized"
+      },
+      {
+        "id": "paradise_j_147",
+        "name": "چهارراه فرهنگ",
+        "x": 6,
+        "y": 4,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized_with_pedestrian_phase"
+      },
+      {
+        "id": "paradise_j_166",
+        "name": "تقاطع سپهر",
+        "x": 7.2,
+        "y": 4.5,
+        "arms": [
+          "north",
+          "south",
+          "east",
+          "west"
+        ],
+        "degree": 4,
+        "control": "signalized_with_pedestrian_phase"
       }
-    ]
+    ],
+    "street_grid_summary": {
+      "district_count": 12,
+      "blocks": 192,
+      "junctions": 221,
+      "road_segments": 412,
+      "street_names": 13,
+      "avenue_names": 17,
+      "public_squares": 10,
+      "grid_extent_km": "9.6 x 6.0"
+    },
+    "geometry_file": "data/world/cities/paradise_street_graph.json"
   },
   "port_city_plan": {
     "city_id": "city_bandare_nilgun",
