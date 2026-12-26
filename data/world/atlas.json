@@ -1063,63 +1063,903 @@
     "districts": [
       {
         "id": "paradise_district_01",
-        "name": "مرکز حکومتی",
-        "en": "Government Quarter"
+        "name": "هستهٔ حکومتی",
+        "en": "Civic Government Core",
+        "kind": "government_civic",
+        "grid": {
+          "column": 0,
+          "row": 0
+        },
+        "bounds_km": {
+          "min_x": 0,
+          "max_x": 0.96,
+          "min_y": 0,
+          "max_y": 1.2
+        },
+        "area_km2": 1.152,
+        "block_count": 4
       },
       {
         "id": "paradise_district_02",
-        "name": "بازار کهن",
-        "en": "Old Bazaar"
+        "name": "ارگ و بافت تاریخی",
+        "en": "Citadel and Historic Quarter",
+        "kind": "historic",
+        "grid": {
+          "column": 1,
+          "row": 0
+        },
+        "bounds_km": {
+          "min_x": 0.96,
+          "max_x": 1.92,
+          "min_y": 0,
+          "max_y": 1.2
+        },
+        "area_km2": 1.152,
+        "block_count": 2
       },
       {
         "id": "paradise_district_03",
-        "name": "دانشگاه",
-        "en": "University District"
+        "name": "بازار بزرگ",
+        "en": "Grand Bazaar District",
+        "kind": "commercial",
+        "grid": {
+          "column": 2,
+          "row": 0
+        },
+        "bounds_km": {
+          "min_x": 1.92,
+          "max_x": 2.88,
+          "min_y": 0,
+          "max_y": 1.2
+        },
+        "area_km2": 1.152,
+        "block_count": 4
       },
       {
         "id": "paradise_district_04",
-        "name": "باغ‌های شمالی",
-        "en": "Northern Gardens"
+        "name": "بازارچه‌های سنتی",
+        "en": "Traditional Markets Quarter",
+        "kind": "commercial",
+        "grid": {
+          "column": 3,
+          "row": 0
+        },
+        "bounds_km": {
+          "min_x": 2.88,
+          "max_x": 3.84,
+          "min_y": 0,
+          "max_y": 1.2
+        },
+        "area_km2": 1.152,
+        "block_count": 2
       },
       {
         "id": "paradise_district_05",
-        "name": "ساحل رود",
-        "en": "Riverfront"
+        "name": "مرکز مالی و بورس",
+        "en": "Financial and Exchange District",
+        "kind": "financial",
+        "grid": {
+          "column": 4,
+          "row": 0
+        },
+        "bounds_km": {
+          "min_x": 3.84,
+          "max_x": 4.8,
+          "min_y": 0,
+          "max_y": 1.2
+        },
+        "area_km2": 1.152,
+        "block_count": 4
       },
       {
         "id": "paradise_district_06",
-        "name": "شهرک صنعتی",
-        "en": "Industrial Quarter"
+        "name": "محور سفارتخانه‌ها",
+        "en": "Embassy Row",
+        "kind": "diplomatic",
+        "grid": {
+          "column": 5,
+          "row": 0
+        },
+        "bounds_km": {
+          "min_x": 4.8,
+          "max_x": 5.76,
+          "min_y": 0,
+          "max_y": 1.2
+        },
+        "area_km2": 1.152,
+        "block_count": 4
       },
       {
         "id": "paradise_district_07",
-        "name": "بهارستان",
-        "en": "Baharestan"
+        "name": "دادگستری و حقوق",
+        "en": "Justice and Legal Quarter",
+        "kind": "justice",
+        "grid": {
+          "column": 6,
+          "row": 0
+        },
+        "bounds_km": {
+          "min_x": 5.76,
+          "max_x": 6.72,
+          "min_y": 0,
+          "max_y": 1.2
+        },
+        "area_km2": 1.152,
+        "block_count": 2
       },
       {
         "id": "paradise_district_08",
-        "name": "فرودگاه",
-        "en": "Airport District"
+        "name": "دانشگاه مرکزی",
+        "en": "Central University District",
+        "kind": "education",
+        "grid": {
+          "column": 7,
+          "row": 0
+        },
+        "bounds_km": {
+          "min_x": 6.72,
+          "max_x": 7.68,
+          "min_y": 0,
+          "max_y": 1.2
+        },
+        "area_km2": 1.152,
+        "block_count": 4
       },
       {
         "id": "paradise_district_09",
-        "name": "شهر نو",
-        "en": "New Town"
+        "name": "شهرک دانشگاهی شمال",
+        "en": "Northern Academic Campus",
+        "kind": "education",
+        "grid": {
+          "column": 8,
+          "row": 0
+        },
+        "bounds_km": {
+          "min_x": 7.68,
+          "max_x": 8.64,
+          "min_y": 0,
+          "max_y": 1.2
+        },
+        "area_km2": 1.152,
+        "block_count": 2
       },
       {
         "id": "paradise_district_10",
-        "name": "بندر خشک و پایانه‌های بار",
-        "en": "Inland Logistics Quarter"
+        "name": "پارک فناوری",
+        "en": "Technology Park",
+        "kind": "technology",
+        "grid": {
+          "column": 9,
+          "row": 0
+        },
+        "bounds_km": {
+          "min_x": 8.64,
+          "max_x": 9.6,
+          "min_y": 0,
+          "max_y": 1.2
+        },
+        "area_km2": 1.152,
+        "block_count": 4
       },
       {
         "id": "paradise_district_11",
-        "name": "تپه‌های شرقی",
-        "en": "Eastern Hills"
+        "name": "پژوهشگاه‌ها",
+        "en": "Research Institutes Quarter",
+        "kind": "research",
+        "grid": {
+          "column": 0,
+          "row": 1
+        },
+        "bounds_km": {
+          "min_x": 0,
+          "max_x": 0.96,
+          "min_y": 1.2,
+          "max_y": 2.4
+        },
+        "area_km2": 1.152,
+        "block_count": 6
       },
       {
         "id": "paradise_district_12",
-        "name": "منطقهٔ مسکونی جنوبی",
-        "en": "Southern Residential"
+        "name": "بیمارستان‌های مرکزی",
+        "en": "Central Medical District",
+        "kind": "healthcare",
+        "grid": {
+          "column": 1,
+          "row": 1
+        },
+        "bounds_km": {
+          "min_x": 0.96,
+          "max_x": 1.92,
+          "min_y": 1.2,
+          "max_y": 2.4
+        },
+        "area_km2": 1.152,
+        "block_count": 3
+      },
+      {
+        "id": "paradise_district_13",
+        "name": "درمان و سلامت شرق",
+        "en": "Eastern Health Quarter",
+        "kind": "healthcare",
+        "grid": {
+          "column": 2,
+          "row": 1
+        },
+        "bounds_km": {
+          "min_x": 1.92,
+          "max_x": 2.88,
+          "min_y": 1.2,
+          "max_y": 2.4
+        },
+        "area_km2": 1.152,
+        "block_count": 6
+      },
+      {
+        "id": "paradise_district_14",
+        "name": "باغ‌های شمالی",
+        "en": "Northern Gardens",
+        "kind": "green_residential",
+        "grid": {
+          "column": 3,
+          "row": 1
+        },
+        "bounds_km": {
+          "min_x": 2.88,
+          "max_x": 3.84,
+          "min_y": 1.2,
+          "max_y": 2.4
+        },
+        "area_km2": 1.152,
+        "block_count": 3
+      },
+      {
+        "id": "paradise_district_15",
+        "name": "باغستان",
+        "en": "Orchard Quarter",
+        "kind": "green_residential",
+        "grid": {
+          "column": 4,
+          "row": 1
+        },
+        "bounds_km": {
+          "min_x": 3.84,
+          "max_x": 4.8,
+          "min_y": 1.2,
+          "max_y": 2.4
+        },
+        "area_km2": 1.152,
+        "block_count": 6
+      },
+      {
+        "id": "paradise_district_16",
+        "name": "محلهٔ خانه‌باغ‌ها",
+        "en": "Garden Homes Quarter",
+        "kind": "residential",
+        "grid": {
+          "column": 5,
+          "row": 1
+        },
+        "bounds_km": {
+          "min_x": 4.8,
+          "max_x": 5.76,
+          "min_y": 1.2,
+          "max_y": 2.4
+        },
+        "area_km2": 1.152,
+        "block_count": 6
+      },
+      {
+        "id": "paradise_district_17",
+        "name": "ساحل رود",
+        "en": "Riverfront",
+        "kind": "riverfront",
+        "grid": {
+          "column": 6,
+          "row": 1
+        },
+        "bounds_km": {
+          "min_x": 5.76,
+          "max_x": 6.72,
+          "min_y": 1.2,
+          "max_y": 2.4
+        },
+        "area_km2": 1.152,
+        "block_count": 3
+      },
+      {
+        "id": "paradise_district_18",
+        "name": "پارک‌های رودکنار",
+        "en": "Riverside Parks",
+        "kind": "recreation",
+        "grid": {
+          "column": 7,
+          "row": 1
+        },
+        "bounds_km": {
+          "min_x": 6.72,
+          "max_x": 7.68,
+          "min_y": 1.2,
+          "max_y": 2.4
+        },
+        "area_km2": 1.152,
+        "block_count": 6
+      },
+      {
+        "id": "paradise_district_19",
+        "name": "اسکلهٔ شهری",
+        "en": "Urban Marina Quarter",
+        "kind": "transport",
+        "grid": {
+          "column": 8,
+          "row": 1
+        },
+        "bounds_km": {
+          "min_x": 7.68,
+          "max_x": 8.64,
+          "min_y": 1.2,
+          "max_y": 2.4
+        },
+        "area_km2": 1.152,
+        "block_count": 3
+      },
+      {
+        "id": "paradise_district_20",
+        "name": "فرهنگ و هنر",
+        "en": "Arts and Culture Quarter",
+        "kind": "culture",
+        "grid": {
+          "column": 9,
+          "row": 1
+        },
+        "bounds_km": {
+          "min_x": 8.64,
+          "max_x": 9.6,
+          "min_y": 1.2,
+          "max_y": 2.4
+        },
+        "area_km2": 1.152,
+        "block_count": 6
+      },
+      {
+        "id": "paradise_district_21",
+        "name": "موزه‌ها و میراث",
+        "en": "Museums and Heritage Quarter",
+        "kind": "culture",
+        "grid": {
+          "column": 0,
+          "row": 2
+        },
+        "bounds_km": {
+          "min_x": 0,
+          "max_x": 0.96,
+          "min_y": 2.4,
+          "max_y": 3.6
+        },
+        "area_km2": 1.152,
+        "block_count": 4
+      },
+      {
+        "id": "paradise_district_22",
+        "name": "تئاتر و موسیقی",
+        "en": "Theatre and Music Quarter",
+        "kind": "culture",
+        "grid": {
+          "column": 1,
+          "row": 2
+        },
+        "bounds_km": {
+          "min_x": 0.96,
+          "max_x": 1.92,
+          "min_y": 2.4,
+          "max_y": 3.6
+        },
+        "area_km2": 1.152,
+        "block_count": 2
+      },
+      {
+        "id": "paradise_district_23",
+        "name": "ورزشگاه‌ها",
+        "en": "Stadiums and Sports Quarter",
+        "kind": "sports",
+        "grid": {
+          "column": 2,
+          "row": 2
+        },
+        "bounds_km": {
+          "min_x": 1.92,
+          "max_x": 2.88,
+          "min_y": 2.4,
+          "max_y": 3.6
+        },
+        "area_km2": 1.152,
+        "block_count": 4
+      },
+      {
+        "id": "paradise_district_24",
+        "name": "دهکدهٔ المپیک",
+        "en": "Olympic Village",
+        "kind": "sports",
+        "grid": {
+          "column": 3,
+          "row": 2
+        },
+        "bounds_km": {
+          "min_x": 2.88,
+          "max_x": 3.84,
+          "min_y": 2.4,
+          "max_y": 3.6
+        },
+        "area_km2": 1.152,
+        "block_count": 2
+      },
+      {
+        "id": "paradise_district_25",
+        "name": "شهرک صنعتی غرب",
+        "en": "Western Industrial Quarter",
+        "kind": "industrial",
+        "grid": {
+          "column": 4,
+          "row": 2
+        },
+        "bounds_km": {
+          "min_x": 3.84,
+          "max_x": 4.8,
+          "min_y": 2.4,
+          "max_y": 3.6
+        },
+        "area_km2": 1.152,
+        "block_count": 4
+      },
+      {
+        "id": "paradise_district_26",
+        "name": "صنایع سنگین",
+        "en": "Heavy Industry Quarter",
+        "kind": "industrial",
+        "grid": {
+          "column": 5,
+          "row": 2
+        },
+        "bounds_km": {
+          "min_x": 4.8,
+          "max_x": 5.76,
+          "min_y": 2.4,
+          "max_y": 3.6
+        },
+        "area_km2": 1.152,
+        "block_count": 4
+      },
+      {
+        "id": "paradise_district_27",
+        "name": "صنایع سبک و کارگاهی",
+        "en": "Light Industry and Workshops",
+        "kind": "industrial",
+        "grid": {
+          "column": 6,
+          "row": 2
+        },
+        "bounds_km": {
+          "min_x": 5.76,
+          "max_x": 6.72,
+          "min_y": 2.4,
+          "max_y": 3.6
+        },
+        "area_km2": 1.152,
+        "block_count": 2
+      },
+      {
+        "id": "paradise_district_28",
+        "name": "انبارها و پخش کالا",
+        "en": "Warehousing and Distribution",
+        "kind": "logistics",
+        "grid": {
+          "column": 7,
+          "row": 2
+        },
+        "bounds_km": {
+          "min_x": 6.72,
+          "max_x": 7.68,
+          "min_y": 2.4,
+          "max_y": 3.6
+        },
+        "area_km2": 1.152,
+        "block_count": 4
+      },
+      {
+        "id": "paradise_district_29",
+        "name": "پایانهٔ بار ریلی",
+        "en": "Rail Freight Terminal District",
+        "kind": "logistics",
+        "grid": {
+          "column": 8,
+          "row": 2
+        },
+        "bounds_km": {
+          "min_x": 7.68,
+          "max_x": 8.64,
+          "min_y": 2.4,
+          "max_y": 3.6
+        },
+        "area_km2": 1.152,
+        "block_count": 2
+      },
+      {
+        "id": "paradise_district_30",
+        "name": "فرودگاه و هوانوردی",
+        "en": "Airport and Aviation Quarter",
+        "kind": "airport",
+        "grid": {
+          "column": 9,
+          "row": 2
+        },
+        "bounds_km": {
+          "min_x": 8.64,
+          "max_x": 9.6,
+          "min_y": 2.4,
+          "max_y": 3.6
+        },
+        "area_km2": 1.152,
+        "block_count": 4
+      },
+      {
+        "id": "paradise_district_31",
+        "name": "شهرک لجستیک هوایی",
+        "en": "Air Logistics Park",
+        "kind": "logistics",
+        "grid": {
+          "column": 0,
+          "row": 3
+        },
+        "bounds_km": {
+          "min_x": 0,
+          "max_x": 0.96,
+          "min_y": 3.6,
+          "max_y": 4.8
+        },
+        "area_km2": 1.152,
+        "block_count": 6
+      },
+      {
+        "id": "paradise_district_32",
+        "name": "ایستگاه مرکزی راه‌آهن",
+        "en": "Central Railway Quarter",
+        "kind": "railway",
+        "grid": {
+          "column": 1,
+          "row": 3
+        },
+        "bounds_km": {
+          "min_x": 0.96,
+          "max_x": 1.92,
+          "min_y": 3.6,
+          "max_y": 4.8
+        },
+        "area_km2": 1.152,
+        "block_count": 3
+      },
+      {
+        "id": "paradise_district_33",
+        "name": "پایانهٔ اتوبوسرانی",
+        "en": "Intercity Bus Terminal Quarter",
+        "kind": "transport",
+        "grid": {
+          "column": 2,
+          "row": 3
+        },
+        "bounds_km": {
+          "min_x": 1.92,
+          "max_x": 2.88,
+          "min_y": 3.6,
+          "max_y": 4.8
+        },
+        "area_km2": 1.152,
+        "block_count": 6
+      },
+      {
+        "id": "paradise_district_34",
+        "name": "مترو و حمل‌ونقل",
+        "en": "Metro and Transit Quarter",
+        "kind": "transport",
+        "grid": {
+          "column": 3,
+          "row": 3
+        },
+        "bounds_km": {
+          "min_x": 2.88,
+          "max_x": 3.84,
+          "min_y": 3.6,
+          "max_y": 4.8
+        },
+        "area_km2": 1.152,
+        "block_count": 3
+      },
+      {
+        "id": "paradise_district_35",
+        "name": "شهر نو شمالی",
+        "en": "Northern New Town",
+        "kind": "residential",
+        "grid": {
+          "column": 4,
+          "row": 3
+        },
+        "bounds_km": {
+          "min_x": 3.84,
+          "max_x": 4.8,
+          "min_y": 3.6,
+          "max_y": 4.8
+        },
+        "area_km2": 1.152,
+        "block_count": 6
+      },
+      {
+        "id": "paradise_district_36",
+        "name": "شهر نو جنوبی",
+        "en": "Southern New Town",
+        "kind": "residential",
+        "grid": {
+          "column": 5,
+          "row": 3
+        },
+        "bounds_km": {
+          "min_x": 4.8,
+          "max_x": 5.76,
+          "min_y": 3.6,
+          "max_y": 4.8
+        },
+        "area_km2": 1.152,
+        "block_count": 6
+      },
+      {
+        "id": "paradise_district_37",
+        "name": "بهارستان",
+        "en": "Baharestan",
+        "kind": "mixed_residential",
+        "grid": {
+          "column": 6,
+          "row": 3
+        },
+        "bounds_km": {
+          "min_x": 5.76,
+          "max_x": 6.72,
+          "min_y": 3.6,
+          "max_y": 4.8
+        },
+        "area_km2": 1.152,
+        "block_count": 3
+      },
+      {
+        "id": "paradise_district_38",
+        "name": "محلهٔ خانواده",
+        "en": "Family Residential Quarter",
+        "kind": "residential",
+        "grid": {
+          "column": 7,
+          "row": 3
+        },
+        "bounds_km": {
+          "min_x": 6.72,
+          "max_x": 7.68,
+          "min_y": 3.6,
+          "max_y": 4.8
+        },
+        "area_km2": 1.152,
+        "block_count": 6
+      },
+      {
+        "id": "paradise_district_39",
+        "name": "محلهٔ فرهنگیان",
+        "en": "Educators Residential Quarter",
+        "kind": "residential",
+        "grid": {
+          "column": 8,
+          "row": 3
+        },
+        "bounds_km": {
+          "min_x": 7.68,
+          "max_x": 8.64,
+          "min_y": 3.6,
+          "max_y": 4.8
+        },
+        "area_km2": 1.152,
+        "block_count": 3
+      },
+      {
+        "id": "paradise_district_40",
+        "name": "محلهٔ کارمندان",
+        "en": "Civic Employees Quarter",
+        "kind": "residential",
+        "grid": {
+          "column": 9,
+          "row": 3
+        },
+        "bounds_km": {
+          "min_x": 8.64,
+          "max_x": 9.6,
+          "min_y": 3.6,
+          "max_y": 4.8
+        },
+        "area_km2": 1.152,
+        "block_count": 6
+      },
+      {
+        "id": "paradise_district_41",
+        "name": "تپه‌های شرقی",
+        "en": "Eastern Hills",
+        "kind": "low_density_residential",
+        "grid": {
+          "column": 0,
+          "row": 4
+        },
+        "bounds_km": {
+          "min_x": 0,
+          "max_x": 0.96,
+          "min_y": 4.8,
+          "max_y": 6
+        },
+        "area_km2": 1.152,
+        "block_count": 4
+      },
+      {
+        "id": "paradise_district_42",
+        "name": "باغ‌ویلاهای شرقی",
+        "en": "Eastern Garden Villas",
+        "kind": "low_density_residential",
+        "grid": {
+          "column": 1,
+          "row": 4
+        },
+        "bounds_km": {
+          "min_x": 0.96,
+          "max_x": 1.92,
+          "min_y": 4.8,
+          "max_y": 6
+        },
+        "area_km2": 1.152,
+        "block_count": 2
+      },
+      {
+        "id": "paradise_district_43",
+        "name": "دهکدهٔ گردشگری",
+        "en": "Tourism Village Quarter",
+        "kind": "tourism",
+        "grid": {
+          "column": 2,
+          "row": 4
+        },
+        "bounds_km": {
+          "min_x": 1.92,
+          "max_x": 2.88,
+          "min_y": 4.8,
+          "max_y": 6
+        },
+        "area_km2": 1.152,
+        "block_count": 4
+      },
+      {
+        "id": "paradise_district_44",
+        "name": "هتل‌ها و مهمان‌پذیرها",
+        "en": "Hotels and Hospitality Quarter",
+        "kind": "hospitality",
+        "grid": {
+          "column": 3,
+          "row": 4
+        },
+        "bounds_km": {
+          "min_x": 2.88,
+          "max_x": 3.84,
+          "min_y": 4.8,
+          "max_y": 6
+        },
+        "area_km2": 1.152,
+        "block_count": 2
+      },
+      {
+        "id": "paradise_district_45",
+        "name": "نمایشگاه بین‌المللی",
+        "en": "International Exhibition Quarter",
+        "kind": "events",
+        "grid": {
+          "column": 4,
+          "row": 4
+        },
+        "bounds_km": {
+          "min_x": 3.84,
+          "max_x": 4.8,
+          "min_y": 4.8,
+          "max_y": 6
+        },
+        "area_km2": 1.152,
+        "block_count": 4
+      },
+      {
+        "id": "paradise_district_46",
+        "name": "مرکز همایش‌ها",
+        "en": "Convention Center Quarter",
+        "kind": "events",
+        "grid": {
+          "column": 5,
+          "row": 4
+        },
+        "bounds_km": {
+          "min_x": 4.8,
+          "max_x": 5.76,
+          "min_y": 4.8,
+          "max_y": 6
+        },
+        "area_km2": 1.152,
+        "block_count": 4
+      },
+      {
+        "id": "paradise_district_47",
+        "name": "بازار گل و گیاه",
+        "en": "Flower and Plant Market Quarter",
+        "kind": "market",
+        "grid": {
+          "column": 6,
+          "row": 4
+        },
+        "bounds_km": {
+          "min_x": 5.76,
+          "max_x": 6.72,
+          "min_y": 4.8,
+          "max_y": 6
+        },
+        "area_km2": 1.152,
+        "block_count": 2
+      },
+      {
+        "id": "paradise_district_48",
+        "name": "محلهٔ خوراک و رستوران",
+        "en": "Food and Restaurant Quarter",
+        "kind": "food",
+        "grid": {
+          "column": 7,
+          "row": 4
+        },
+        "bounds_km": {
+          "min_x": 6.72,
+          "max_x": 7.68,
+          "min_y": 4.8,
+          "max_y": 6
+        },
+        "area_km2": 1.152,
+        "block_count": 4
+      },
+      {
+        "id": "paradise_district_49",
+        "name": "منطقهٔ مذهبی و آیینی",
+        "en": "Religious and Ceremonial Quarter",
+        "kind": "community",
+        "grid": {
+          "column": 8,
+          "row": 4
+        },
+        "bounds_km": {
+          "min_x": 7.68,
+          "max_x": 8.64,
+          "min_y": 4.8,
+          "max_y": 6
+        },
+        "area_km2": 1.152,
+        "block_count": 2
+      },
+      {
+        "id": "paradise_district_50",
+        "name": "جنوب مسکونی",
+        "en": "Southern Residential Quarter",
+        "kind": "residential",
+        "grid": {
+          "column": 9,
+          "row": 4
+        },
+        "bounds_km": {
+          "min_x": 8.64,
+          "max_x": 9.6,
+          "min_y": 4.8,
+          "max_y": 6
+        },
+        "area_km2": 1.152,
+        "block_count": 4
       }
     ],
     "avenues": [
@@ -1160,52 +2000,359 @@
       {
         "id": "paradise_plaza_01",
         "name": "میدان مرکزی",
-        "junction_id": "paradise_j_111"
+        "name_en": "میدان مرکزی",
+        "junction_id": "paradise_j_111",
+        "district_id": "paradise_district_26"
       },
       {
         "id": "paradise_plaza_02",
         "name": "میدان آزادی",
-        "junction_id": "paradise_j_090"
+        "name_en": "میدان آزادی",
+        "junction_id": "paradise_j_090",
+        "district_id": "paradise_district_23"
       },
       {
         "id": "paradise_plaza_03",
         "name": "میدان فرهنگ",
-        "junction_id": "paradise_j_147"
+        "name_en": "میدان فرهنگ",
+        "junction_id": "paradise_j_147",
+        "district_id": "paradise_district_37"
       },
       {
         "id": "paradise_plaza_04",
         "name": "میدان دانش",
-        "junction_id": "paradise_j_129"
+        "name_en": "میدان دانش",
+        "junction_id": "paradise_j_129",
+        "district_id": "paradise_district_26"
       },
       {
         "id": "paradise_plaza_05",
         "name": "میدان بهارستان",
-        "junction_id": "paradise_j_125"
+        "name_en": "میدان بهارستان",
+        "junction_id": "paradise_j_125",
+        "district_id": "paradise_district_24"
       },
       {
         "id": "paradise_plaza_06",
         "name": "میدان سپهر",
-        "junction_id": "paradise_j_166"
+        "name_en": "میدان سپهر",
+        "junction_id": "paradise_j_166",
+        "district_id": "paradise_district_38"
       },
       {
         "id": "paradise_plaza_07",
         "name": "میدان رودکی",
-        "junction_id": "paradise_j_071"
+        "name_en": "میدان رودکی",
+        "junction_id": "paradise_j_071",
+        "district_id": "paradise_district_12"
       },
       {
         "id": "paradise_plaza_08",
         "name": "میدان کارگر",
-        "junction_id": "paradise_j_041"
+        "name_en": "میدان کارگر",
+        "junction_id": "paradise_j_041",
+        "district_id": "paradise_district_04"
       },
       {
         "id": "paradise_plaza_09",
         "name": "میدان آفتاب",
-        "junction_id": "paradise_j_099"
+        "name_en": "میدان آفتاب",
+        "junction_id": "paradise_j_099",
+        "district_id": "paradise_district_29"
       },
       {
         "id": "paradise_plaza_10",
         "name": "میدان باغ‌ملی",
-        "junction_id": "paradise_j_110"
+        "name_en": "میدان باغ‌ملی",
+        "junction_id": "paradise_j_110",
+        "district_id": "paradise_district_25"
+      },
+      {
+        "id": "paradise_plaza_11",
+        "name": "میدان هستهٔ حکومتی",
+        "name_en": "Civic Government Core Square",
+        "junction_id": "paradise_j_019",
+        "district_id": "paradise_district_01"
+      },
+      {
+        "id": "paradise_plaza_12",
+        "name": "میدان ارگ و بافت تاریخی",
+        "name_en": "Citadel and Historic Quarter Square",
+        "junction_id": "paradise_j_020",
+        "district_id": "paradise_district_02"
+      },
+      {
+        "id": "paradise_plaza_13",
+        "name": "میدان بازار بزرگ",
+        "name_en": "Grand Bazaar District Square",
+        "junction_id": "paradise_j_022",
+        "district_id": "paradise_district_03"
+      },
+      {
+        "id": "paradise_plaza_14",
+        "name": "میدان مرکز مالی و بورس",
+        "name_en": "Financial and Exchange District Square",
+        "junction_id": "paradise_j_025",
+        "district_id": "paradise_district_05"
+      },
+      {
+        "id": "paradise_plaza_15",
+        "name": "میدان محور سفارتخانه‌ها",
+        "name_en": "Embassy Row Square",
+        "junction_id": "paradise_j_027",
+        "district_id": "paradise_district_06"
+      },
+      {
+        "id": "paradise_plaza_16",
+        "name": "میدان دادگستری و حقوق",
+        "name_en": "Justice and Legal Quarter Square",
+        "junction_id": "paradise_j_028",
+        "district_id": "paradise_district_07"
+      },
+      {
+        "id": "paradise_plaza_17",
+        "name": "میدان دانشگاه مرکزی",
+        "name_en": "Central University District Square",
+        "junction_id": "paradise_j_030",
+        "district_id": "paradise_district_08"
+      },
+      {
+        "id": "paradise_plaza_18",
+        "name": "میدان شهرک دانشگاهی شمال",
+        "name_en": "Northern Academic Campus Square",
+        "junction_id": "paradise_j_032",
+        "district_id": "paradise_district_09"
+      },
+      {
+        "id": "paradise_plaza_19",
+        "name": "میدان پارک فناوری",
+        "name_en": "Technology Park Square",
+        "junction_id": "paradise_j_033",
+        "district_id": "paradise_district_10"
+      },
+      {
+        "id": "paradise_plaza_20",
+        "name": "میدان پژوهشگاه‌ها",
+        "name_en": "Research Institutes Quarter Square",
+        "junction_id": "paradise_j_070",
+        "district_id": "paradise_district_11"
+      },
+      {
+        "id": "paradise_plaza_21",
+        "name": "میدان درمان و سلامت شرق",
+        "name_en": "Eastern Health Quarter Square",
+        "junction_id": "paradise_j_073",
+        "district_id": "paradise_district_13"
+      },
+      {
+        "id": "paradise_plaza_22",
+        "name": "میدان باغ‌های شمالی",
+        "name_en": "Northern Gardens Square",
+        "junction_id": "paradise_j_075",
+        "district_id": "paradise_district_14"
+      },
+      {
+        "id": "paradise_plaza_23",
+        "name": "میدان باغستان",
+        "name_en": "Orchard Quarter Square",
+        "junction_id": "paradise_j_076",
+        "district_id": "paradise_district_15"
+      },
+      {
+        "id": "paradise_plaza_24",
+        "name": "میدان محلهٔ خانه‌باغ‌ها",
+        "name_en": "Garden Homes Quarter Square",
+        "junction_id": "paradise_j_078",
+        "district_id": "paradise_district_16"
+      },
+      {
+        "id": "paradise_plaza_25",
+        "name": "میدان ساحل رود",
+        "name_en": "Riverfront Square",
+        "junction_id": "paradise_j_079",
+        "district_id": "paradise_district_17"
+      },
+      {
+        "id": "paradise_plaza_26",
+        "name": "میدان پارک‌های رودکنار",
+        "name_en": "Riverside Parks Square",
+        "junction_id": "paradise_j_081",
+        "district_id": "paradise_district_18"
+      },
+      {
+        "id": "paradise_plaza_27",
+        "name": "میدان اسکلهٔ شهری",
+        "name_en": "Urban Marina Quarter Square",
+        "junction_id": "paradise_j_083",
+        "district_id": "paradise_district_19"
+      },
+      {
+        "id": "paradise_plaza_28",
+        "name": "میدان فرهنگ و هنر",
+        "name_en": "Arts and Culture Quarter Square",
+        "junction_id": "paradise_j_084",
+        "district_id": "paradise_district_20"
+      },
+      {
+        "id": "paradise_plaza_29",
+        "name": "میدان موزه‌ها و میراث",
+        "name_en": "Museums and Heritage Quarter Square",
+        "junction_id": "paradise_j_104",
+        "district_id": "paradise_district_21"
+      },
+      {
+        "id": "paradise_plaza_30",
+        "name": "میدان تئاتر و موسیقی",
+        "name_en": "Theatre and Music Quarter Square",
+        "junction_id": "paradise_j_105",
+        "district_id": "paradise_district_22"
+      },
+      {
+        "id": "paradise_plaza_31",
+        "name": "میدان صنایع سبک و کارگاهی",
+        "name_en": "Light Industry and Workshops Square",
+        "junction_id": "paradise_j_113",
+        "district_id": "paradise_district_27"
+      },
+      {
+        "id": "paradise_plaza_32",
+        "name": "میدان انبارها و پخش کالا",
+        "name_en": "Warehousing and Distribution Square",
+        "junction_id": "paradise_j_115",
+        "district_id": "paradise_district_28"
+      },
+      {
+        "id": "paradise_plaza_33",
+        "name": "میدان فرودگاه و هوانوردی",
+        "name_en": "Airport and Aviation Quarter Square",
+        "junction_id": "paradise_j_118",
+        "district_id": "paradise_district_30"
+      },
+      {
+        "id": "paradise_plaza_34",
+        "name": "میدان شهرک لجستیک هوایی",
+        "name_en": "Air Logistics Park Square",
+        "junction_id": "paradise_j_138",
+        "district_id": "paradise_district_31"
+      },
+      {
+        "id": "paradise_plaza_35",
+        "name": "میدان ایستگاه مرکزی راه‌آهن",
+        "name_en": "Central Railway Quarter Square",
+        "junction_id": "paradise_j_139",
+        "district_id": "paradise_district_32"
+      },
+      {
+        "id": "paradise_plaza_36",
+        "name": "میدان پایانهٔ اتوبوسرانی",
+        "name_en": "Intercity Bus Terminal Quarter Square",
+        "junction_id": "paradise_j_141",
+        "district_id": "paradise_district_33"
+      },
+      {
+        "id": "paradise_plaza_37",
+        "name": "میدان مترو و حمل‌ونقل",
+        "name_en": "Metro and Transit Quarter Square",
+        "junction_id": "paradise_j_143",
+        "district_id": "paradise_district_34"
+      },
+      {
+        "id": "paradise_plaza_38",
+        "name": "میدان شهر نو شمالی",
+        "name_en": "Northern New Town Square",
+        "junction_id": "paradise_j_144",
+        "district_id": "paradise_district_35"
+      },
+      {
+        "id": "paradise_plaza_39",
+        "name": "میدان شهر نو جنوبی",
+        "name_en": "Southern New Town Square",
+        "junction_id": "paradise_j_146",
+        "district_id": "paradise_district_36"
+      },
+      {
+        "id": "paradise_plaza_40",
+        "name": "میدان محلهٔ فرهنگیان",
+        "name_en": "Educators Residential Quarter Square",
+        "junction_id": "paradise_j_151",
+        "district_id": "paradise_district_39"
+      },
+      {
+        "id": "paradise_plaza_41",
+        "name": "میدان محلهٔ کارمندان",
+        "name_en": "Civic Employees Quarter Square",
+        "junction_id": "paradise_j_152",
+        "district_id": "paradise_district_40"
+      },
+      {
+        "id": "paradise_plaza_42",
+        "name": "میدان تپه‌های شرقی",
+        "name_en": "Eastern Hills Square",
+        "junction_id": "paradise_j_189",
+        "district_id": "paradise_district_41"
+      },
+      {
+        "id": "paradise_plaza_43",
+        "name": "میدان باغ‌ویلاهای شرقی",
+        "name_en": "Eastern Garden Villas Square",
+        "junction_id": "paradise_j_190",
+        "district_id": "paradise_district_42"
+      },
+      {
+        "id": "paradise_plaza_44",
+        "name": "میدان دهکدهٔ گردشگری",
+        "name_en": "Tourism Village Quarter Square",
+        "junction_id": "paradise_j_192",
+        "district_id": "paradise_district_43"
+      },
+      {
+        "id": "paradise_plaza_45",
+        "name": "میدان هتل‌ها و مهمان‌پذیرها",
+        "name_en": "Hotels and Hospitality Quarter Square",
+        "junction_id": "paradise_j_194",
+        "district_id": "paradise_district_44"
+      },
+      {
+        "id": "paradise_plaza_46",
+        "name": "میدان نمایشگاه بین‌المللی",
+        "name_en": "International Exhibition Quarter Square",
+        "junction_id": "paradise_j_195",
+        "district_id": "paradise_district_45"
+      },
+      {
+        "id": "paradise_plaza_47",
+        "name": "میدان مرکز همایش‌ها",
+        "name_en": "Convention Center Quarter Square",
+        "junction_id": "paradise_j_197",
+        "district_id": "paradise_district_46"
+      },
+      {
+        "id": "paradise_plaza_48",
+        "name": "میدان بازار گل و گیاه",
+        "name_en": "Flower and Plant Market Quarter Square",
+        "junction_id": "paradise_j_198",
+        "district_id": "paradise_district_47"
+      },
+      {
+        "id": "paradise_plaza_49",
+        "name": "میدان محلهٔ خوراک و رستوران",
+        "name_en": "Food and Restaurant Quarter Square",
+        "junction_id": "paradise_j_200",
+        "district_id": "paradise_district_48"
+      },
+      {
+        "id": "paradise_plaza_50",
+        "name": "میدان منطقهٔ مذهبی و آیینی",
+        "name_en": "Religious and Ceremonial Quarter Square",
+        "junction_id": "paradise_j_202",
+        "district_id": "paradise_district_49"
+      },
+      {
+        "id": "paradise_plaza_51",
+        "name": "میدان جنوب مسکونی",
+        "name_en": "Southern Residential Quarter Square",
+        "junction_id": "paradise_j_203",
+        "district_id": "paradise_district_50"
       }
     ],
     "junctions": [
@@ -4475,7 +5622,20 @@
       "public_squares": 10,
       "grid_extent_km": "9.6 x 6.0"
     },
-    "geometry_file": "data/world/cities/paradise_street_graph.json"
+    "geometry_file": "data/world/cities/paradise_street_graph.json",
+    "district_grid": {
+      "columns": 10,
+      "rows": 5,
+      "district_count": 50,
+      "core_area_km2": 57.6,
+      "district_area_km2": 1.152
+    },
+    "places_file": "data/world/cities/paradise_places.json",
+    "place_count": 1000,
+    "block_count": 192,
+    "junction_count": 221,
+    "road_segment_count": 412,
+    "design_note": "The 50 named districts describe the currently mapped 57.6 km2 urban core. The full metropolitan municipality is 1,850 km2 and requires later suburban, satellite-town and peripheral-road mapping."
   },
   "port_city_plan": {
     "city_id": "city_bandare_nilgun",
