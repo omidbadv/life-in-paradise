@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "city_id": "city_paradise",
+  "name": "سیاست هندسهٔ مسیرهای منطقه‌ای جاده و حمل‌ونقل حومه پردیس",
+  "en": "Paradise Periphery Regional Road and Transit Corridor Geometry Policy",
+  "status": "fixed_5300_km2_metropolitan_area",
+  "coordinate_system": {
+    "unit": "km",
+    "projection": "fictional_local_cartesian",
+    "x_axis": "east",
+    "y_axis": "north",
+    "source": "existing 776-node periphery network"
+  },
+  "geometry": {
+    "sample_segments": 48,
+    "outer_corridor_tolerance_km": 0.6,
+    "curve_method": "deterministic_sinusoidal_centreline_fitted_to_source_estimated_length",
+    "preserve_source_node_coordinates": true,
+    "avoid_main_city_exclusion_envelope": true,
+    "centreline_length_tolerance_km": 0.01
+  },
+  "road_profiles": {
+    "urban_outer_arterial": {
+      "right_of_way_width_m": 38,
+      "shoulder_width_m": 3,
+      "median_type": "existing_city_graph_median_reference",
+      "grade_separation_policy": "existing_city_network_interchanges",
+      "default_speed_kmh": 80
+    },
+    "regional_arterial": {
+      "right_of_way_width_m": 34,
+      "shoulder_width_m": 3,
+      "median_type": "planted_or_barrier_median",
+      "grade_separation_policy": "grade_separated_at_outer_orbital_and_major_arterial_junctions",
+      "default_speed_kmh": 100
+    },
+    "regional_collector": {
+      "right_of_way_width_m": 22,
+      "shoulder_width_m": 1.5,
+      "median_type": "painted_or_flush_median",
+      "grade_separation_policy": "signalised_or_roundabout_junctions",
+      "default_speed_kmh": 70
+    },
+    "rural_connector": {
+      "right_of_way_width_m": 12,
+      "shoulder_width_m": 1,
+      "median_type": "no_median",
+      "grade_separation_policy": "at_grade_rural_junctions_with_emergency_pullouts",
+      "default_speed_kmh": 40
+    },
+    "outer_orbital_arterial": {
+      "right_of_way_width_m": 46,
+      "shoulder_width_m": 3.5,
+      "median_type": "wide_planted_or_barrier_median",
+      "grade_separation_policy": "grade_separated_interchanges",
+      "default_speed_kmh": 110
+    }
+  },
+  "transit_profiles": {
+    "commuter_rail": {
+      "alignment_type": "dedicated_rail_guideway",
+      "right_of_way_width_m": 18,
+      "separation_from_road_alignment": "independent_route_centreline_between_the_same_station_nodes",
+      "station_access": "station_node_connectors",
+      "geometry_status": "fictional_game_guideway_not_engineered_rail_alignment"
+    },
+    "express_regional_bus": {
+      "alignment_type": "shared_regional_road_corridor",
+      "priority": "regional_arterial",
+      "geometry_status": "road_centreline_reference"
+    },
+    "regional_bus": {
+      "alignment_type": "shared_regional_road_corridor",
+      "priority": "regional_arterial_and_collector",
+      "geometry_status": "road_centreline_reference"
+    },
+    "rural_minibus": {
+      "alignment_type": "shared_regional_road_corridor",
+      "priority": "rural_connector_and_collector",
+      "geometry_status": "road_centreline_reference"
+    }
+  },
+  "land_area_accounting": {
+    "regional_infrastructure_and_open_space_km2": 150,
+    "junction_and_interchange_allowance_percent": 15,
+    "road_and_rail_corridors_charged_to_existing_reserve": true,
+    "capital_gateway_links_charged_to_existing_1800_km2_main_city": true,
+    "metropolitan_area_km2": 5300,
+    "outer_periphery_area_km2": 3500
+  },
+  "preservation": {
+    "preserve_48_municipal_districts": true,
+    "preserve_50_central_neighbourhoods": true,
+    "preserve_existing_capital_street_graph": true,
+    "preserve_760_regional_settlement_nodes": true,
+    "preserve_828_regional_road_edges": true,
+    "preserve_216_transit_route_ids": true,
+    "preserve_all_approved_land_area_budgets": true,
+    "preserve_existing_local_geometry_and_facilities": true
+  },
+  "accessibility": {
+    "bilingual_route_and_stop_names": true,
+    "stable_screen_reader_route_ids": true,
+    "ordered_audio_stop_announcements": true,
+    "nonvisual_waypoint_metadata": true
+  }
+}

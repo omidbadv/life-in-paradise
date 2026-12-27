@@ -10,6 +10,7 @@ from .comprehensive_transport import ComprehensiveTransportDataError, load_parad
 from .detailed_transport import DetailedTransportDataError, load_paradise_detailed_transport
 from .periphery_facilities import PeripheryFacilitiesDataError, load_paradise_periphery_facilities
 from .periphery_geometry import PeripheryGeometryDataError, load_paradise_periphery_geometry
+from .periphery_corridors import PeripheryCorridorDataError, load_paradise_periphery_corridors
 
 __all__ = [
     "LocalStreetDataError",
@@ -35,4 +36,6 @@ __all__ = [
     "load_paradise_periphery_facilities",
     "PeripheryGeometryDataError",
     "load_paradise_periphery_geometry",
+    "PeripheryCorridorDataError",
+    "load_paradise_periphery_corridors",
 ]
