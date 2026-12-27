@@ -47,7 +47,13 @@ __all__ = [
     "find_paradise_route_to_destination",
 ]
 from .periphery_growth import PeripheryGrowthDataError, load_paradise_periphery_growth_reserves
-from .integrated_multimodal_routing import (\n    IntegratedMultimodalRoutingError,\n    find_paradise_multimodal_destination_by_address,\n    find_paradise_multimodal_route,\n    load_paradise_integrated_multimodal_network,\n)\nfrom .integrated_metropolitan_network import (
+from .integrated_multimodal_routing import (
+    IntegratedMultimodalRoutingError,
+    find_paradise_multimodal_destination_by_address,
+    find_paradise_multimodal_route,
+    load_paradise_integrated_multimodal_network,
+)
+from .integrated_metropolitan_network import (
     IntegratedMetropolitanNetworkError,
     IntegratedRouteNotFoundError,
     find_paradise_destination_by_address,
