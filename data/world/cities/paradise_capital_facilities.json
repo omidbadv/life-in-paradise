@@ -1,0 +1,4283 @@
+{
+  "schema_version": 1,
+  "city_id": "city_paradise",
+  "name": "طرح جامع مراکز و خدمات کلان‌شهر پردیس",
+  "en": "Paradise Capital Citywide Facilities Master Plan",
+  "status": "procedural_citywide_facilities_design_v1",
+  "scale": {
+    "population_target": 17000000,
+    "built_up_urban_area_km2": 1800,
+    "metropolitan_region_area_km2": 5300,
+    "municipal_district_count": 48,
+    "existing_central_neighborhood_count": 50,
+    "existing_core_places": 1000,
+    "new_citywide_facilities": 16939,
+    "total_named_capital_destinations": 17939
+  },
+  "preservation": {
+    "legacy_places_file": "data/world/cities/paradise_places.json",
+    "legacy_places_count": 1000,
+    "do_not_modify": true,
+    "municipal_districts": 48,
+    "central_neighborhoods": 50,
+    "existing_core_graph": "data/world/cities/paradise_street_graph.json",
+    "local_street_network": "data/world/cities/paradise_metropolitan_local_streets.json",
+    "existing_transit_network": "data/world/cities/paradise_transit_network.json"
+  },
+  "totals": {
+    "new_facilities": 16939,
+    "existing_core_places": 1000,
+    "total_named_capital_destinations": 17939,
+    "facility_categories": 158,
+    "municipal_districts": 48,
+    "west_bank_districts": 24,
+    "east_bank_districts": 24,
+    "group_counts": {
+      "government_and_diplomacy": 629,
+      "justice_safety_emergency": 512,
+      "healthcare": 1752,
+      "education_research": 2814,
+      "culture_media_worship": 1440,
+      "sport_and_open_space": 1006,
+      "commerce_finance": 3221,
+      "mobility_and_logistics": 3347,
+      "urban_utilities_environment": 518,
+      "tourism_and_social_support": 624,
+      "nightlife_and_social_life": 1076
+    }
+  },
+  "transport_reference": {
+    "high_capacity_routes": 38,
+    "high_capacity_stations": 722,
+    "vapur_routes": 14,
+    "vapur_piers": 20,
+    "bus_interchanges": 48,
+    "planned_city_bus_stops": 2600,
+    "planned_taxi_stands": 450,
+    "planned_bus_routes": 300
+  },
+  "facility_catalog": [
+    {
+      "category_id": "presidential_complex",
+      "group": "government_and_diplomacy",
+      "target_count": 1,
+      "capacity_range": [
+        15,
+        900
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "مجموعهٔ ریاست‌جمهوری",
+      "name_prefix_en": "Presidential Complex",
+      "capacity_unit": "staff",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "government_civic",
+        "historic_government",
+        "historic_commercial"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 3.5
+    },
+    {
+      "category_id": "parliament_complex",
+      "group": "government_and_diplomacy",
+      "target_count": 1,
+      "capacity_range": [
+        15,
+        900
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "مجموعهٔ مجلس ملی",
+      "name_prefix_en": "Parliament Complex",
+      "capacity_unit": "staff",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "government_civic",
+        "historic_government",
+        "historic_commercial"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 3.5
+    },
+    {
+      "category_id": "cabinet_headquarters",
+      "group": "government_and_diplomacy",
+      "target_count": 1,
+      "capacity_range": [
+        15,
+        900
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "دبیرخانهٔ هیئت دولت",
+      "name_prefix_en": "Cabinet Headquarters",
+      "capacity_unit": "staff",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "government_civic",
+        "historic_government",
+        "historic_commercial"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 3.5
+    },
+    {
+      "category_id": "ministry_headquarters",
+      "group": "government_and_diplomacy",
+      "target_count": 24,
+      "capacity_range": [
+        15,
+        900
+      ],
+      "explicit_names": [
+        "وزارت امور داخلی و مدیریت شهری",
+        "وزارت امور خارجه و دیپلماسی",
+        "وزارت اقتصاد و دارایی",
+        "وزارت دادگستری",
+        "وزارت آموزش و پرورش",
+        "وزارت علوم و پژوهش",
+        "وزارت سلامت و درمان",
+        "وزارت راه و پیوندهای ملی",
+        "وزارت حمل‌ونقل و ترابری",
+        "وزارت صنعت و تولید",
+        "وزارت انرژی و منابع",
+        "وزارت آب و محیط زیست",
+        "وزارت فرهنگ و رسانه",
+        "وزارت ورزش و جوانان",
+        "وزارت کشاورزی و امنیت غذایی",
+        "وزارت کار و رفاه اجتماعی",
+        "وزارت ارتباطات و فناوری",
+        "وزارت مسکن و توسعه شهری",
+        "وزارت گردشگری و میراث فرهنگی",
+        "وزارت بازرگانی و صادرات",
+        "وزارت خانواده و امور اجتماعی",
+        "وزارت زیرساخت دیجیتال",
+        "وزارت مدیریت بحران و تاب‌آوری",
+        "وزارت امور دریایی و بندری"
+      ],
+      "name_prefix_fa": "وزارتخانه",
+      "name_prefix_en": "Ministry Headquarters",
+      "capacity_unit": "staff",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "government_civic",
+        "historic_government",
+        "historic_commercial"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 3.5
+    },
+    {
+      "category_id": "national_agency",
+      "group": "government_and_diplomacy",
+      "target_count": 72,
+      "capacity_range": [
+        15,
+        900
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "سازمان ملی",
+      "name_prefix_en": "National Agency",
+      "capacity_unit": "staff",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "government_civic",
+        "historic_government",
+        "historic_commercial"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 3.5
+    },
+    {
+      "category_id": "supreme_court",
+      "group": "government_and_diplomacy",
+      "target_count": 1,
+      "capacity_range": [
+        15,
+        900
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "دیوان عالی",
+      "name_prefix_en": "Supreme Court",
+      "capacity_unit": "staff",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "government_civic",
+        "historic_government",
+        "historic_commercial"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 3.5
+    },
+    {
+      "category_id": "constitutional_court",
+      "group": "government_and_diplomacy",
+      "target_count": 1,
+      "capacity_range": [
+        15,
+        900
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "دادگاه قانون اساسی",
+      "name_prefix_en": "Constitutional Court",
+      "capacity_unit": "staff",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "government_civic",
+        "historic_government",
+        "historic_commercial"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 3.5
+    },
+    {
+      "category_id": "appellate_court",
+      "group": "government_and_diplomacy",
+      "target_count": 12,
+      "capacity_range": [
+        15,
+        900
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "دادگاه تجدیدنظر",
+      "name_prefix_en": "Appellate Court",
+      "capacity_unit": "staff",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "government_civic",
+        "historic_government",
+        "historic_commercial"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 3.5
+    },
+    {
+      "category_id": "municipal_district_hall",
+      "group": "government_and_diplomacy",
+      "target_count": 48,
+      "capacity_range": [
+        15,
+        900
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "شهرداری منطقه",
+      "name_prefix_en": "Municipal District Hall",
+      "capacity_unit": "staff",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "government_civic",
+        "historic_government",
+        "historic_commercial"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 3.5
+    },
+    {
+      "category_id": "citizen_service_center",
+      "group": "government_and_diplomacy",
+      "target_count": 144,
+      "capacity_range": [
+        15,
+        900
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "مرکز خدمات شهروندی",
+      "name_prefix_en": "Citizen Service Center",
+      "capacity_unit": "staff",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "government_civic",
+        "historic_government",
+        "historic_commercial"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 3.5
+    },
+    {
+      "category_id": "civil_registry_office",
+      "group": "government_and_diplomacy",
+      "target_count": 48,
+      "capacity_range": [
+        15,
+        900
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "ادارهٔ ثبت احوال",
+      "name_prefix_en": "Civil Registry Office",
+      "capacity_unit": "staff",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "government_civic",
+        "historic_government",
+        "historic_commercial"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 3.5
+    },
+    {
+      "category_id": "tax_revenue_office",
+      "group": "government_and_diplomacy",
+      "target_count": 48,
+      "capacity_range": [
+        15,
+        900
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "ادارهٔ امور مالیاتی",
+      "name_prefix_en": "Tax Revenue Office",
+      "capacity_unit": "staff",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "government_civic",
+        "historic_government",
+        "historic_commercial"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 3.5
+    },
+    {
+      "category_id": "election_service_center",
+      "group": "government_and_diplomacy",
+      "target_count": 12,
+      "capacity_range": [
+        15,
+        900
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "مرکز خدمات انتخابات",
+      "name_prefix_en": "Election Service Center",
+      "capacity_unit": "staff",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "government_civic",
+        "historic_government",
+        "historic_commercial"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 3.5
+    },
+    {
+      "category_id": "embassy",
+      "group": "government_and_diplomacy",
+      "target_count": 120,
+      "capacity_range": [
+        15,
+        900
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "سفارت",
+      "name_prefix_en": "Embassy",
+      "capacity_unit": "staff",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "government_civic",
+        "historic_government",
+        "historic_commercial"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 3.5
+    },
+    {
+      "category_id": "consulate",
+      "group": "government_and_diplomacy",
+      "target_count": 60,
+      "capacity_range": [
+        15,
+        900
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "سرکنسولگری",
+      "name_prefix_en": "Consulate",
+      "capacity_unit": "staff",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "government_civic",
+        "historic_government",
+        "historic_commercial"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 3.5
+    },
+    {
+      "category_id": "international_organization",
+      "group": "government_and_diplomacy",
+      "target_count": 24,
+      "capacity_range": [
+        15,
+        900
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "دفتر سازمان بین‌المللی",
+      "name_prefix_en": "International Organization",
+      "capacity_unit": "staff",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "government_civic",
+        "historic_government",
+        "historic_commercial"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 3.5
+    },
+    {
+      "category_id": "national_archive_branch",
+      "group": "government_and_diplomacy",
+      "target_count": 12,
+      "capacity_range": [
+        15,
+        900
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "مرکز اسناد ملی",
+      "name_prefix_en": "National Archive Branch",
+      "capacity_unit": "staff",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "government_civic",
+        "historic_government",
+        "historic_commercial"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 3.5
+    },
+    {
+      "category_id": "police_district_headquarters",
+      "group": "justice_safety_emergency",
+      "target_count": 48,
+      "capacity_range": [
+        8,
+        450
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "فرماندهی پلیس منطقه",
+      "name_prefix_en": "Police District Headquarters",
+      "capacity_unit": "personnel",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "government_civic",
+        "residential",
+        "industrial",
+        "port_mixed"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "all_day",
+      "public_access": true,
+      "service_radius_km": 4
+    },
+    {
+      "category_id": "police_station",
+      "group": "justice_safety_emergency",
+      "target_count": 120,
+      "capacity_range": [
+        8,
+        450
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "کلانتری",
+      "name_prefix_en": "Police Station",
+      "capacity_unit": "personnel",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "government_civic",
+        "residential",
+        "industrial",
+        "port_mixed"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "all_day",
+      "public_access": true,
+      "service_radius_km": 4
+    },
+    {
+      "category_id": "fire_station",
+      "group": "justice_safety_emergency",
+      "target_count": 72,
+      "capacity_range": [
+        8,
+        450
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "ایستگاه آتش‌نشانی",
+      "name_prefix_en": "Fire Station",
+      "capacity_unit": "personnel",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "government_civic",
+        "residential",
+        "industrial",
+        "port_mixed"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "all_day",
+      "public_access": true,
+      "service_radius_km": 4
+    },
+    {
+      "category_id": "ambulance_station",
+      "group": "justice_safety_emergency",
+      "target_count": 96,
+      "capacity_range": [
+        8,
+        450
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "پایگاه اورژانس",
+      "name_prefix_en": "Ambulance Station",
+      "capacity_unit": "personnel",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "government_civic",
+        "residential",
+        "industrial",
+        "port_mixed"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "all_day",
+      "public_access": true,
+      "service_radius_km": 4
+    },
+    {
+      "category_id": "disaster_response_depot",
+      "group": "justice_safety_emergency",
+      "target_count": 24,
+      "capacity_range": [
+        8,
+        450
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "پایگاه مدیریت بحران",
+      "name_prefix_en": "Disaster Response Depot",
+      "capacity_unit": "personnel",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "government_civic",
+        "residential",
+        "industrial",
+        "port_mixed"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "all_day",
+      "public_access": true,
+      "service_radius_km": 4
+    },
+    {
+      "category_id": "urban_rescue_unit",
+      "group": "justice_safety_emergency",
+      "target_count": 24,
+      "capacity_range": [
+        8,
+        450
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "پایگاه امداد شهری",
+      "name_prefix_en": "Urban Rescue Unit",
+      "capacity_unit": "personnel",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "government_civic",
+        "residential",
+        "industrial",
+        "port_mixed"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "all_day",
+      "public_access": true,
+      "service_radius_km": 4
+    },
+    {
+      "category_id": "coast_guard_station",
+      "group": "justice_safety_emergency",
+      "target_count": 12,
+      "capacity_range": [
+        8,
+        450
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "پایگاه گارد ساحلی",
+      "name_prefix_en": "Coast Guard Station",
+      "capacity_unit": "personnel",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "government_civic",
+        "residential",
+        "industrial",
+        "port_mixed"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "all_day",
+      "public_access": true,
+      "service_radius_km": 4
+    },
+    {
+      "category_id": "traffic_management_center",
+      "group": "justice_safety_emergency",
+      "target_count": 12,
+      "capacity_range": [
+        8,
+        450
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "مرکز مدیریت ترافیک",
+      "name_prefix_en": "Traffic Management Center",
+      "capacity_unit": "personnel",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "government_civic",
+        "residential",
+        "industrial",
+        "port_mixed"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "all_day",
+      "public_access": true,
+      "service_radius_km": 4
+    },
+    {
+      "category_id": "detention_and_rehabilitation_center",
+      "group": "justice_safety_emergency",
+      "target_count": 8,
+      "capacity_range": [
+        8,
+        450
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "مرکز بازداشت و بازپروری",
+      "name_prefix_en": "Detention And Rehabilitation Center",
+      "capacity_unit": "personnel",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "government_civic",
+        "residential",
+        "industrial",
+        "port_mixed"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "all_day",
+      "public_access": false,
+      "service_radius_km": 4
+    },
+    {
+      "category_id": "legal_aid_center",
+      "group": "justice_safety_emergency",
+      "target_count": 96,
+      "capacity_range": [
+        8,
+        450
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "مرکز معاضدت قضایی",
+      "name_prefix_en": "Legal Aid Center",
+      "capacity_unit": "personnel",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "government_civic",
+        "residential",
+        "industrial",
+        "port_mixed"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "all_day",
+      "public_access": true,
+      "service_radius_km": 4
+    },
+    {
+      "category_id": "general_hospital",
+      "group": "healthcare",
+      "target_count": 72,
+      "capacity_range": [
+        30,
+        2400
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "بیمارستان عمومی",
+      "name_prefix_en": "General Hospital",
+      "capacity_unit": "service_visits_per_day",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "healthcare",
+        "residential",
+        "government_civic"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "all_day",
+      "public_access": true,
+      "service_radius_km": 3
+    },
+    {
+      "category_id": "specialist_hospital",
+      "group": "healthcare",
+      "target_count": 24,
+      "capacity_range": [
+        30,
+        2400
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "بیمارستان تخصصی",
+      "name_prefix_en": "Specialist Hospital",
+      "capacity_unit": "service_visits_per_day",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "healthcare",
+        "residential",
+        "government_civic"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "all_day",
+      "public_access": true,
+      "service_radius_km": 3
+    },
+    {
+      "category_id": "polyclinic",
+      "group": "healthcare",
+      "target_count": 240,
+      "capacity_range": [
+        30,
+        2400
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "درمانگاه چندتخصصی",
+      "name_prefix_en": "Polyclinic",
+      "capacity_unit": "service_visits_per_day",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "healthcare",
+        "residential",
+        "government_civic"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "all_day",
+      "public_access": true,
+      "service_radius_km": 3
+    },
+    {
+      "category_id": "community_health_center",
+      "group": "healthcare",
+      "target_count": 240,
+      "capacity_range": [
+        30,
+        2400
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "مرکز سلامت محله",
+      "name_prefix_en": "Community Health Center",
+      "capacity_unit": "service_visits_per_day",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "healthcare",
+        "residential",
+        "government_civic"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "all_day",
+      "public_access": true,
+      "service_radius_km": 3
+    },
+    {
+      "category_id": "diagnostic_imaging_lab",
+      "group": "healthcare",
+      "target_count": 144,
+      "capacity_range": [
+        30,
+        2400
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "مرکز تصویربرداری پزشکی",
+      "name_prefix_en": "Diagnostic Imaging Lab",
+      "capacity_unit": "service_visits_per_day",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "healthcare",
+        "residential",
+        "government_civic"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "all_day",
+      "public_access": true,
+      "service_radius_km": 3
+    },
+    {
+      "category_id": "pharmacy",
+      "group": "healthcare",
+      "target_count": 720,
+      "capacity_range": [
+        30,
+        2400
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "داروخانه",
+      "name_prefix_en": "Pharmacy",
+      "capacity_unit": "service_visits_per_day",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "healthcare",
+        "residential",
+        "government_civic"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "all_day",
+      "public_access": true,
+      "service_radius_km": 3
+    },
+    {
+      "category_id": "dental_center",
+      "group": "healthcare",
+      "target_count": 120,
+      "capacity_range": [
+        30,
+        2400
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "مرکز دندان‌پزشکی",
+      "name_prefix_en": "Dental Center",
+      "capacity_unit": "service_visits_per_day",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "healthcare",
+        "residential",
+        "government_civic"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "all_day",
+      "public_access": true,
+      "service_radius_km": 3
+    },
+    {
+      "category_id": "rehabilitation_center",
+      "group": "healthcare",
+      "target_count": 48,
+      "capacity_range": [
+        30,
+        2400
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "مرکز توان‌بخشی",
+      "name_prefix_en": "Rehabilitation Center",
+      "capacity_unit": "service_visits_per_day",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "healthcare",
+        "residential",
+        "government_civic"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "all_day",
+      "public_access": true,
+      "service_radius_km": 3
+    },
+    {
+      "category_id": "mental_health_center",
+      "group": "healthcare",
+      "target_count": 24,
+      "capacity_range": [
+        30,
+        2400
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "مرکز سلامت روان",
+      "name_prefix_en": "Mental Health Center",
+      "capacity_unit": "service_visits_per_day",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "healthcare",
+        "residential",
+        "government_civic"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "all_day",
+      "public_access": true,
+      "service_radius_km": 3
+    },
+    {
+      "category_id": "elder_care_center",
+      "group": "healthcare",
+      "target_count": 36,
+      "capacity_range": [
+        30,
+        2400
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "مرکز مراقبت سالمندان",
+      "name_prefix_en": "Elder Care Center",
+      "capacity_unit": "service_visits_per_day",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "healthcare",
+        "residential",
+        "government_civic"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "all_day",
+      "public_access": true,
+      "service_radius_km": 3
+    },
+    {
+      "category_id": "maternal_child_health_center",
+      "group": "healthcare",
+      "target_count": 36,
+      "capacity_range": [
+        30,
+        2400
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "مرکز سلامت مادر و کودک",
+      "name_prefix_en": "Maternal Child Health Center",
+      "capacity_unit": "service_visits_per_day",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "healthcare",
+        "residential",
+        "government_civic"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "all_day",
+      "public_access": true,
+      "service_radius_km": 3
+    },
+    {
+      "category_id": "blood_donation_center",
+      "group": "healthcare",
+      "target_count": 12,
+      "capacity_range": [
+        30,
+        2400
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "مرکز اهدای خون",
+      "name_prefix_en": "Blood Donation Center",
+      "capacity_unit": "service_visits_per_day",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "healthcare",
+        "residential",
+        "government_civic"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "all_day",
+      "public_access": true,
+      "service_radius_km": 3
+    },
+    {
+      "category_id": "trauma_emergency_center",
+      "group": "healthcare",
+      "target_count": 24,
+      "capacity_range": [
+        30,
+        2400
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "مرکز فوریت‌های تروما",
+      "name_prefix_en": "Trauma Emergency Center",
+      "capacity_unit": "service_visits_per_day",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "healthcare",
+        "residential",
+        "government_civic"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "all_day",
+      "public_access": true,
+      "service_radius_km": 3
+    },
+    {
+      "category_id": "transplant_and_infectious_center",
+      "group": "healthcare",
+      "target_count": 12,
+      "capacity_range": [
+        30,
+        2400
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "مرکز پیوند و بیماری‌های عفونی",
+      "name_prefix_en": "Transplant And Infectious Center",
+      "capacity_unit": "service_visits_per_day",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "healthcare",
+        "residential",
+        "government_civic"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "all_day",
+      "public_access": true,
+      "service_radius_km": 3
+    },
+    {
+      "category_id": "university_campus",
+      "group": "education_research",
+      "target_count": 60,
+      "capacity_range": [
+        60,
+        5000
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "پردیس دانشگاهی",
+      "name_prefix_en": "University Campus",
+      "capacity_unit": "student_places",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "education",
+        "technology",
+        "culture",
+        "mixed_urban"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 4
+    },
+    {
+      "category_id": "higher_education_institute",
+      "group": "education_research",
+      "target_count": 72,
+      "capacity_range": [
+        60,
+        5000
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "مؤسسهٔ آموزش عالی",
+      "name_prefix_en": "Higher Education Institute",
+      "capacity_unit": "student_places",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "education",
+        "technology",
+        "culture",
+        "mixed_urban"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 4
+    },
+    {
+      "category_id": "technical_college",
+      "group": "education_research",
+      "target_count": 120,
+      "capacity_range": [
+        60,
+        5000
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "دانشکدهٔ فنی و حرفه‌ای",
+      "name_prefix_en": "Technical College",
+      "capacity_unit": "student_places",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "education",
+        "technology",
+        "culture",
+        "mixed_urban"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 4
+    },
+    {
+      "category_id": "primary_school",
+      "group": "education_research",
+      "target_count": 900,
+      "capacity_range": [
+        60,
+        5000
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "دبستان",
+      "name_prefix_en": "Primary School",
+      "capacity_unit": "student_places",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "education",
+        "technology",
+        "culture",
+        "mixed_urban"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 4
+    },
+    {
+      "category_id": "secondary_school",
+      "group": "education_research",
+      "target_count": 600,
+      "capacity_range": [
+        60,
+        5000
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "دبیرستان",
+      "name_prefix_en": "Secondary School",
+      "capacity_unit": "student_places",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "education",
+        "technology",
+        "culture",
+        "mixed_urban"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 4
+    },
+    {
+      "category_id": "special_education_school",
+      "group": "education_research",
+      "target_count": 90,
+      "capacity_range": [
+        60,
+        5000
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "مدرسهٔ آموزش ویژه",
+      "name_prefix_en": "Special Education School",
+      "capacity_unit": "student_places",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "education",
+        "technology",
+        "culture",
+        "mixed_urban"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 4
+    },
+    {
+      "category_id": "early_childhood_center",
+      "group": "education_research",
+      "target_count": 420,
+      "capacity_range": [
+        60,
+        5000
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "مرکز آموزش و مراقبت کودک",
+      "name_prefix_en": "Early Childhood Center",
+      "capacity_unit": "student_places",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "education",
+        "technology",
+        "culture",
+        "mixed_urban"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 4
+    },
+    {
+      "category_id": "teacher_training_center",
+      "group": "education_research",
+      "target_count": 36,
+      "capacity_range": [
+        60,
+        5000
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "مرکز تربیت معلم",
+      "name_prefix_en": "Teacher Training Center",
+      "capacity_unit": "student_places",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "education",
+        "technology",
+        "culture",
+        "mixed_urban"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 4
+    },
+    {
+      "category_id": "adult_learning_center",
+      "group": "education_research",
+      "target_count": 48,
+      "capacity_range": [
+        60,
+        5000
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "مرکز آموزش بزرگسالان",
+      "name_prefix_en": "Adult Learning Center",
+      "capacity_unit": "student_places",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "education",
+        "technology",
+        "culture",
+        "mixed_urban"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 4
+    },
+    {
+      "category_id": "museum",
+      "group": "culture_media_worship",
+      "target_count": 30,
+      "capacity_range": [
+        40,
+        3200
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "موزه",
+      "name_prefix_en": "Museum",
+      "capacity_unit": "visitor_capacity",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "culture",
+        "historic_commercial",
+        "commercial",
+        "recreation"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "scheduled",
+      "public_access": true,
+      "service_radius_km": 4
+    },
+    {
+      "category_id": "theatre",
+      "group": "culture_media_worship",
+      "target_count": 24,
+      "capacity_range": [
+        40,
+        3200
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "تالار تئاتر",
+      "name_prefix_en": "Theatre",
+      "capacity_unit": "visitor_capacity",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "culture",
+        "historic_commercial",
+        "commercial",
+        "recreation"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "scheduled",
+      "public_access": true,
+      "service_radius_km": 4
+    },
+    {
+      "category_id": "concert_hall",
+      "group": "culture_media_worship",
+      "target_count": 18,
+      "capacity_range": [
+        40,
+        3200
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "تالار کنسرت",
+      "name_prefix_en": "Concert Hall",
+      "capacity_unit": "visitor_capacity",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "culture",
+        "historic_commercial",
+        "commercial",
+        "recreation"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "scheduled",
+      "public_access": true,
+      "service_radius_km": 4
+    },
+    {
+      "category_id": "cinema_complex",
+      "group": "culture_media_worship",
+      "target_count": 84,
+      "capacity_range": [
+        40,
+        3200
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "پردیس سینمایی",
+      "name_prefix_en": "Cinema Complex",
+      "capacity_unit": "visitor_capacity",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "culture",
+        "historic_commercial",
+        "commercial",
+        "recreation"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "scheduled",
+      "public_access": true,
+      "service_radius_km": 4
+    },
+    {
+      "category_id": "cultural_center",
+      "group": "culture_media_worship",
+      "target_count": 96,
+      "capacity_range": [
+        40,
+        3200
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "مرکز فرهنگی",
+      "name_prefix_en": "Cultural Center",
+      "capacity_unit": "visitor_capacity",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "culture",
+        "historic_commercial",
+        "commercial",
+        "recreation"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "scheduled",
+      "public_access": true,
+      "service_radius_km": 4
+    },
+    {
+      "category_id": "public_library",
+      "group": "culture_media_worship",
+      "target_count": 120,
+      "capacity_range": [
+        40,
+        3200
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "کتابخانهٔ عمومی",
+      "name_prefix_en": "Public Library",
+      "capacity_unit": "visitor_capacity",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "culture",
+        "historic_commercial",
+        "commercial",
+        "recreation"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "scheduled",
+      "public_access": true,
+      "service_radius_km": 4
+    },
+    {
+      "category_id": "art_gallery",
+      "group": "culture_media_worship",
+      "target_count": 48,
+      "capacity_range": [
+        40,
+        3200
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "نگارخانه",
+      "name_prefix_en": "Art Gallery",
+      "capacity_unit": "visitor_capacity",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "culture",
+        "historic_commercial",
+        "commercial",
+        "recreation"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "scheduled",
+      "public_access": true,
+      "service_radius_km": 4
+    },
+    {
+      "category_id": "science_discovery_center",
+      "group": "culture_media_worship",
+      "target_count": 12,
+      "capacity_range": [
+        40,
+        3200
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "مرکز کشف علوم",
+      "name_prefix_en": "Science Discovery Center",
+      "capacity_unit": "visitor_capacity",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "culture",
+        "historic_commercial",
+        "commercial",
+        "recreation"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "scheduled",
+      "public_access": true,
+      "service_radius_km": 4
+    },
+    {
+      "category_id": "city_archive",
+      "group": "culture_media_worship",
+      "target_count": 12,
+      "capacity_range": [
+        40,
+        3200
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "آرشیو شهری",
+      "name_prefix_en": "City Archive",
+      "capacity_unit": "visitor_capacity",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "culture",
+        "historic_commercial",
+        "commercial",
+        "recreation"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "scheduled",
+      "public_access": true,
+      "service_radius_km": 4
+    },
+    {
+      "category_id": "exhibition_convention_hall",
+      "group": "culture_media_worship",
+      "target_count": 24,
+      "capacity_range": [
+        40,
+        3200
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "مرکز نمایشگاه و همایش",
+      "name_prefix_en": "Exhibition Convention Hall",
+      "capacity_unit": "visitor_capacity",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "culture",
+        "historic_commercial",
+        "commercial",
+        "recreation"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "scheduled",
+      "public_access": true,
+      "service_radius_km": 4
+    },
+    {
+      "category_id": "broadcast_media_studio",
+      "group": "culture_media_worship",
+      "target_count": 24,
+      "capacity_range": [
+        40,
+        3200
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "استودیوی رسانه و پخش",
+      "name_prefix_en": "Broadcast Media Studio",
+      "capacity_unit": "visitor_capacity",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "culture",
+        "historic_commercial",
+        "commercial",
+        "recreation"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "scheduled",
+      "public_access": true,
+      "service_radius_km": 4
+    },
+    {
+      "category_id": "worship_and_community_hall",
+      "group": "culture_media_worship",
+      "target_count": 144,
+      "capacity_range": [
+        40,
+        3200
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "مرکز نیایش و اجتماع محلی",
+      "name_prefix_en": "Worship And Community Hall",
+      "capacity_unit": "visitor_capacity",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "culture",
+        "historic_commercial",
+        "commercial",
+        "recreation"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "scheduled",
+      "public_access": true,
+      "service_radius_km": 4
+    },
+    {
+      "category_id": "national_stadium",
+      "group": "sport_and_open_space",
+      "target_count": 8,
+      "capacity_range": [
+        80,
+        12000
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "ورزشگاه ملی",
+      "name_prefix_en": "National Stadium",
+      "capacity_unit": "visitor_capacity",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "recreation",
+        "green_residential",
+        "waterfront",
+        "waterfront_residential",
+        "low_density_residential"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "scheduled",
+      "public_access": true,
+      "service_radius_km": 3.5
+    },
+    {
+      "category_id": "indoor_arena",
+      "group": "sport_and_open_space",
+      "target_count": 18,
+      "capacity_range": [
+        80,
+        12000
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "سالن بزرگ مسابقات",
+      "name_prefix_en": "Indoor Arena",
+      "capacity_unit": "visitor_capacity",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "recreation",
+        "green_residential",
+        "waterfront",
+        "waterfront_residential",
+        "low_density_residential"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "scheduled",
+      "public_access": true,
+      "service_radius_km": 3.5
+    },
+    {
+      "category_id": "municipal_sports_complex",
+      "group": "sport_and_open_space",
+      "target_count": 96,
+      "capacity_range": [
+        80,
+        12000
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "مجموعهٔ ورزشی منطقه",
+      "name_prefix_en": "Municipal Sports Complex",
+      "capacity_unit": "visitor_capacity",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "recreation",
+        "green_residential",
+        "waterfront",
+        "waterfront_residential",
+        "low_density_residential"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "scheduled",
+      "public_access": true,
+      "service_radius_km": 3.5
+    },
+    {
+      "category_id": "indoor_sports_hall",
+      "group": "sport_and_open_space",
+      "target_count": 120,
+      "capacity_range": [
+        80,
+        12000
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "سالن ورزشی سرپوشیده",
+      "name_prefix_en": "Indoor Sports Hall",
+      "capacity_unit": "visitor_capacity",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "recreation",
+        "green_residential",
+        "waterfront",
+        "waterfront_residential",
+        "low_density_residential"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "scheduled",
+      "public_access": true,
+      "service_radius_km": 3.5
+    },
+    {
+      "category_id": "public_swimming_pool",
+      "group": "sport_and_open_space",
+      "target_count": 120,
+      "capacity_range": [
+        80,
+        12000
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "استخر عمومی",
+      "name_prefix_en": "Public Swimming Pool",
+      "capacity_unit": "visitor_capacity",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "recreation",
+        "green_residential",
+        "waterfront",
+        "waterfront_residential",
+        "low_density_residential"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "scheduled",
+      "public_access": true,
+      "service_radius_km": 3.5
+    },
+    {
+      "category_id": "fitness_and_recreation_center",
+      "group": "sport_and_open_space",
+      "target_count": 180,
+      "capacity_range": [
+        80,
+        12000
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "مرکز تناسب اندام و تفریح",
+      "name_prefix_en": "Fitness And Recreation Center",
+      "capacity_unit": "visitor_capacity",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "recreation",
+        "green_residential",
+        "waterfront",
+        "waterfront_residential",
+        "low_density_residential"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "scheduled",
+      "public_access": true,
+      "service_radius_km": 3.5
+    },
+    {
+      "category_id": "community_sports_field",
+      "group": "sport_and_open_space",
+      "target_count": 144,
+      "capacity_range": [
+        80,
+        12000
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "زمین ورزشی محله",
+      "name_prefix_en": "Community Sports Field",
+      "capacity_unit": "visitor_capacity",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "recreation",
+        "green_residential",
+        "waterfront",
+        "waterfront_residential",
+        "low_density_residential"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "scheduled",
+      "public_access": true,
+      "service_radius_km": 3.5
+    },
+    {
+      "category_id": "public_park",
+      "group": "sport_and_open_space",
+      "target_count": 240,
+      "capacity_range": [
+        80,
+        12000
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "بوستان عمومی",
+      "name_prefix_en": "Public Park",
+      "capacity_unit": "visitor_capacity",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "recreation",
+        "green_residential",
+        "waterfront",
+        "waterfront_residential",
+        "low_density_residential"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "scheduled",
+      "public_access": true,
+      "service_radius_km": 3.5
+    },
+    {
+      "category_id": "waterfront_park",
+      "group": "sport_and_open_space",
+      "target_count": 36,
+      "capacity_range": [
+        80,
+        12000
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "پارک ساحلی",
+      "name_prefix_en": "Waterfront Park",
+      "capacity_unit": "visitor_capacity",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "recreation",
+        "green_residential",
+        "waterfront",
+        "waterfront_residential",
+        "low_density_residential"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "scheduled",
+      "public_access": true,
+      "service_radius_km": 3.5
+    },
+    {
+      "category_id": "botanical_garden",
+      "group": "sport_and_open_space",
+      "target_count": 12,
+      "capacity_range": [
+        80,
+        12000
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "باغ گیاه‌شناسی",
+      "name_prefix_en": "Botanical Garden",
+      "capacity_unit": "visitor_capacity",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "recreation",
+        "green_residential",
+        "waterfront",
+        "waterfront_residential",
+        "low_density_residential"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "scheduled",
+      "public_access": true,
+      "service_radius_km": 3.5
+    },
+    {
+      "category_id": "ecology_and_wildlife_center",
+      "group": "sport_and_open_space",
+      "target_count": 8,
+      "capacity_range": [
+        80,
+        12000
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "مرکز بوم‌شناسی و حیات‌وحش",
+      "name_prefix_en": "Ecology And Wildlife Center",
+      "capacity_unit": "visitor_capacity",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "recreation",
+        "green_residential",
+        "waterfront",
+        "waterfront_residential",
+        "low_density_residential"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "scheduled",
+      "public_access": true,
+      "service_radius_km": 3.5
+    },
+    {
+      "category_id": "public_civic_square",
+      "group": "sport_and_open_space",
+      "target_count": 24,
+      "capacity_range": [
+        80,
+        12000
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "میدان عمومی شهری",
+      "name_prefix_en": "Public Civic Square",
+      "capacity_unit": "visitor_capacity",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "recreation",
+        "green_residential",
+        "waterfront",
+        "waterfront_residential",
+        "low_density_residential"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "scheduled",
+      "public_access": true,
+      "service_radius_km": 3.5
+    },
+    {
+      "category_id": "central_bank",
+      "group": "commerce_finance",
+      "target_count": 1,
+      "capacity_range": [
+        40,
+        6500
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "بانک مرکزی",
+      "name_prefix_en": "Central Bank",
+      "capacity_unit": "customers_per_day",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "commercial",
+        "financial",
+        "commercial_financial",
+        "historic_commercial",
+        "mixed_urban"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 3
+    },
+    {
+      "category_id": "commercial_bank_headquarters",
+      "group": "commerce_finance",
+      "target_count": 24,
+      "capacity_range": [
+        40,
+        6500
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "ستاد بانک تجاری",
+      "name_prefix_en": "Commercial Bank Headquarters",
+      "capacity_unit": "customers_per_day",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "commercial",
+        "financial",
+        "commercial_financial",
+        "historic_commercial",
+        "mixed_urban"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 3
+    },
+    {
+      "category_id": "bank_branch",
+      "group": "commerce_finance",
+      "target_count": 240,
+      "capacity_range": [
+        40,
+        6500
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "شعبهٔ بانک",
+      "name_prefix_en": "Bank Branch",
+      "capacity_unit": "customers_per_day",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "commercial",
+        "financial",
+        "commercial_financial",
+        "historic_commercial",
+        "mixed_urban"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 3
+    },
+    {
+      "category_id": "securities_and_commodities_exchange",
+      "group": "commerce_finance",
+      "target_count": 12,
+      "capacity_range": [
+        40,
+        6500
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "بورس اوراق بهادار و کالا",
+      "name_prefix_en": "Securities And Commodities Exchange",
+      "capacity_unit": "customers_per_day",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "commercial",
+        "financial",
+        "commercial_financial",
+        "historic_commercial",
+        "mixed_urban"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 3
+    },
+    {
+      "category_id": "wholesale_market",
+      "group": "commerce_finance",
+      "target_count": 16,
+      "capacity_range": [
+        40,
+        6500
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "بازار عمده‌فروشی",
+      "name_prefix_en": "Wholesale Market",
+      "capacity_unit": "customers_per_day",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "commercial",
+        "financial",
+        "commercial_financial",
+        "historic_commercial",
+        "mixed_urban"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 3
+    },
+    {
+      "category_id": "district_market",
+      "group": "commerce_finance",
+      "target_count": 48,
+      "capacity_range": [
+        40,
+        6500
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "بازار منطقه‌ای",
+      "name_prefix_en": "District Market",
+      "capacity_unit": "customers_per_day",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "commercial",
+        "financial",
+        "commercial_financial",
+        "historic_commercial",
+        "mixed_urban"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 3
+    },
+    {
+      "category_id": "neighborhood_daily_market",
+      "group": "commerce_finance",
+      "target_count": 144,
+      "capacity_range": [
+        40,
+        6500
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "بازار روز محله",
+      "name_prefix_en": "Neighborhood Daily Market",
+      "capacity_unit": "customers_per_day",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "commercial",
+        "financial",
+        "commercial_financial",
+        "historic_commercial",
+        "mixed_urban"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 3
+    },
+    {
+      "category_id": "shopping_mall",
+      "group": "commerce_finance",
+      "target_count": 48,
+      "capacity_range": [
+        40,
+        6500
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "مرکز خرید",
+      "name_prefix_en": "Shopping Mall",
+      "capacity_unit": "customers_per_day",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "commercial",
+        "financial",
+        "commercial_financial",
+        "historic_commercial",
+        "mixed_urban"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 3
+    },
+    {
+      "category_id": "commercial_center",
+      "group": "commerce_finance",
+      "target_count": 120,
+      "capacity_range": [
+        40,
+        6500
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "مجتمع تجاری",
+      "name_prefix_en": "Commercial Center",
+      "capacity_unit": "customers_per_day",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "commercial",
+        "financial",
+        "commercial_financial",
+        "historic_commercial",
+        "mixed_urban"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 3
+    },
+    {
+      "category_id": "supermarket",
+      "group": "commerce_finance",
+      "target_count": 480,
+      "capacity_range": [
+        40,
+        6500
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "سوپرمارکت",
+      "name_prefix_en": "Supermarket",
+      "capacity_unit": "customers_per_day",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "commercial",
+        "financial",
+        "commercial_financial",
+        "historic_commercial",
+        "mixed_urban"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 3
+    },
+    {
+      "category_id": "neighborhood_retail_cluster",
+      "group": "commerce_finance",
+      "target_count": 600,
+      "capacity_range": [
+        40,
+        6500
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "مجموعهٔ خرده‌فروشی محله",
+      "name_prefix_en": "Neighborhood Retail Cluster",
+      "capacity_unit": "customers_per_day",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "commercial",
+        "financial",
+        "commercial_financial",
+        "historic_commercial",
+        "mixed_urban"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 3
+    },
+    {
+      "category_id": "restaurant_and_food_court",
+      "group": "commerce_finance",
+      "target_count": 540,
+      "capacity_range": [
+        40,
+        6500
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "مجموعهٔ رستوران و فودکورت",
+      "name_prefix_en": "Restaurant And Food Court",
+      "capacity_unit": "customers_per_day",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "commercial",
+        "financial",
+        "commercial_financial",
+        "historic_commercial",
+        "mixed_urban"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 3
+    },
+    {
+      "category_id": "cafe_and_social_cafe",
+      "group": "commerce_finance",
+      "target_count": 240,
+      "capacity_range": [
+        40,
+        6500
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "کافه و پاتوق اجتماعی",
+      "name_prefix_en": "Cafe And Social Cafe",
+      "capacity_unit": "customers_per_day",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "commercial",
+        "financial",
+        "commercial_financial",
+        "historic_commercial",
+        "mixed_urban"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 3
+    },
+    {
+      "category_id": "post_and_parcel_center",
+      "group": "commerce_finance",
+      "target_count": 96,
+      "capacity_range": [
+        40,
+        6500
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "مرکز پست و مرسولات",
+      "name_prefix_en": "Post And Parcel Center",
+      "capacity_unit": "customers_per_day",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "commercial",
+        "financial",
+        "commercial_financial",
+        "historic_commercial",
+        "mixed_urban"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 3
+    },
+    {
+      "category_id": "small_business_support_hub",
+      "group": "commerce_finance",
+      "target_count": 120,
+      "capacity_range": [
+        40,
+        6500
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "مرکز پشتیبانی کسب‌وکارهای کوچک",
+      "name_prefix_en": "Small Business Support Hub",
+      "capacity_unit": "customers_per_day",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "commercial",
+        "financial",
+        "commercial_financial",
+        "historic_commercial",
+        "mixed_urban"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 3
+    },
+    {
+      "category_id": "industrial_and_production_park",
+      "group": "commerce_finance",
+      "target_count": 36,
+      "capacity_range": [
+        40,
+        6500
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "شهرک صنعتی و تولیدی",
+      "name_prefix_en": "Industrial And Production Park",
+      "capacity_unit": "customers_per_day",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "commercial",
+        "financial",
+        "commercial_financial",
+        "historic_commercial",
+        "mixed_urban"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 3
+    },
+    {
+      "category_id": "innovation_incubator",
+      "group": "commerce_finance",
+      "target_count": 48,
+      "capacity_range": [
+        40,
+        6500
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "مرکز رشد و نوآوری",
+      "name_prefix_en": "Innovation Incubator",
+      "capacity_unit": "customers_per_day",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "commercial",
+        "financial",
+        "commercial_financial",
+        "historic_commercial",
+        "mixed_urban"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 3
+    },
+    {
+      "category_id": "international_airport",
+      "group": "mobility_and_logistics",
+      "target_count": 1,
+      "capacity_range": [
+        30,
+        7000
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "فرودگاه بین‌المللی",
+      "name_prefix_en": "International Airport",
+      "capacity_unit": "passengers_or_vehicles_per_day",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "logistics",
+        "industrial",
+        "airport",
+        "port_mixed",
+        "port_passenger"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 7
+    },
+    {
+      "category_id": "regional_airport",
+      "group": "mobility_and_logistics",
+      "target_count": 1,
+      "capacity_range": [
+        30,
+        7000
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "فرودگاه منطقه‌ای",
+      "name_prefix_en": "Regional Airport",
+      "capacity_unit": "passengers_or_vehicles_per_day",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "logistics",
+        "industrial",
+        "airport",
+        "port_mixed",
+        "port_passenger"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 7
+    },
+    {
+      "category_id": "cargo_airport",
+      "group": "mobility_and_logistics",
+      "target_count": 1,
+      "capacity_range": [
+        30,
+        7000
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "فرودگاه باربری",
+      "name_prefix_en": "Cargo Airport",
+      "capacity_unit": "passengers_or_vehicles_per_day",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "logistics",
+        "industrial",
+        "airport",
+        "port_mixed",
+        "port_passenger"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 7
+    },
+    {
+      "category_id": "intercity_rail_terminal",
+      "group": "mobility_and_logistics",
+      "target_count": 6,
+      "capacity_range": [
+        30,
+        7000
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "پایانهٔ راه‌آهن بین‌شهری",
+      "name_prefix_en": "Intercity Rail Terminal",
+      "capacity_unit": "passengers_or_vehicles_per_day",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "logistics",
+        "industrial",
+        "airport",
+        "port_mixed",
+        "port_passenger"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 7
+    },
+    {
+      "category_id": "intercity_coach_terminal",
+      "group": "mobility_and_logistics",
+      "target_count": 12,
+      "capacity_range": [
+        30,
+        7000
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "پایانهٔ اتوبوس بین‌شهری",
+      "name_prefix_en": "Intercity Coach Terminal",
+      "capacity_unit": "passengers_or_vehicles_per_day",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "logistics",
+        "industrial",
+        "airport",
+        "port_mixed",
+        "port_passenger"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 7
+    },
+    {
+      "category_id": "municipal_bus_depot",
+      "group": "mobility_and_logistics",
+      "target_count": 24,
+      "capacity_range": [
+        30,
+        7000
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "پایانهٔ ناوگان اتوبوس شهری",
+      "name_prefix_en": "Municipal Bus Depot",
+      "capacity_unit": "passengers_or_vehicles_per_day",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "logistics",
+        "industrial",
+        "airport",
+        "port_mixed",
+        "port_passenger"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 7
+    },
+    {
+      "category_id": "park_and_ride_hub",
+      "group": "mobility_and_logistics",
+      "target_count": 24,
+      "capacity_range": [
+        30,
+        7000
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "مرکز پارک‌سوار",
+      "name_prefix_en": "Park And Ride Hub",
+      "capacity_unit": "passengers_or_vehicles_per_day",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "logistics",
+        "industrial",
+        "airport",
+        "port_mixed",
+        "port_passenger"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 7
+    },
+    {
+      "category_id": "taxi_fleet_depot",
+      "group": "mobility_and_logistics",
+      "target_count": 24,
+      "capacity_range": [
+        30,
+        7000
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "پایگاه ناوگان تاکسی",
+      "name_prefix_en": "Taxi Fleet Depot",
+      "capacity_unit": "passengers_or_vehicles_per_day",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "logistics",
+        "industrial",
+        "airport",
+        "port_mixed",
+        "port_passenger"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 7
+    },
+    {
+      "category_id": "accessible_taxi_dispatch_hub",
+      "group": "mobility_and_logistics",
+      "target_count": 24,
+      "capacity_range": [
+        30,
+        7000
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "مرکز اعزام تاکسی دسترس‌پذیر",
+      "name_prefix_en": "Accessible Taxi Dispatch Hub",
+      "capacity_unit": "passengers_or_vehicles_per_day",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "logistics",
+        "industrial",
+        "airport",
+        "port_mixed",
+        "port_passenger"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 7
+    },
+    {
+      "category_id": "freight_logistics_depot",
+      "group": "mobility_and_logistics",
+      "target_count": 36,
+      "capacity_range": [
+        30,
+        7000
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "پایانهٔ لجستیک بار",
+      "name_prefix_en": "Freight Logistics Depot",
+      "capacity_unit": "passengers_or_vehicles_per_day",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "logistics",
+        "industrial",
+        "airport",
+        "port_mixed",
+        "port_passenger"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 7
+    },
+    {
+      "category_id": "intermodal_cargo_center",
+      "group": "mobility_and_logistics",
+      "target_count": 24,
+      "capacity_range": [
+        30,
+        7000
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "مرکز حمل‌ونقل ترکیبی بار",
+      "name_prefix_en": "Intermodal Cargo Center",
+      "capacity_unit": "passengers_or_vehicles_per_day",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "logistics",
+        "industrial",
+        "airport",
+        "port_mixed",
+        "port_passenger"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 7
+    },
+    {
+      "category_id": "vehicle_inspection_center",
+      "group": "mobility_and_logistics",
+      "target_count": 24,
+      "capacity_range": [
+        30,
+        7000
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "مرکز معاینهٔ فنی خودرو",
+      "name_prefix_en": "Vehicle Inspection Center",
+      "capacity_unit": "passengers_or_vehicles_per_day",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "logistics",
+        "industrial",
+        "airport",
+        "port_mixed",
+        "port_passenger"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 7
+    },
+    {
+      "category_id": "multistorey_parking_hub",
+      "group": "mobility_and_logistics",
+      "target_count": 60,
+      "capacity_range": [
+        30,
+        7000
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "پارکینگ طبقاتی",
+      "name_prefix_en": "Multistorey Parking Hub",
+      "capacity_unit": "passengers_or_vehicles_per_day",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "logistics",
+        "industrial",
+        "airport",
+        "port_mixed",
+        "port_passenger"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 7
+    },
+    {
+      "category_id": "electric_vehicle_service_yard",
+      "group": "mobility_and_logistics",
+      "target_count": 36,
+      "capacity_range": [
+        30,
+        7000
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "پایگاه خدمات خودرو برقی",
+      "name_prefix_en": "Electric Vehicle Service Yard",
+      "capacity_unit": "passengers_or_vehicles_per_day",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "logistics",
+        "industrial",
+        "airport",
+        "port_mixed",
+        "port_passenger"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 7
+    },
+    {
+      "category_id": "city_bus_stop",
+      "group": "mobility_and_logistics",
+      "target_count": 2600,
+      "capacity_range": [
+        30,
+        7000
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "ایستگاه اتوبوس شهری",
+      "name_prefix_en": "City Bus Stop",
+      "capacity_unit": "passengers_or_vehicles_per_day",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "logistics",
+        "industrial",
+        "airport",
+        "port_mixed",
+        "port_passenger"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 7
+    },
+    {
+      "category_id": "taxi_stand",
+      "group": "mobility_and_logistics",
+      "target_count": 450,
+      "capacity_range": [
+        30,
+        7000
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "ایستگاه تاکسی",
+      "name_prefix_en": "Taxi Stand",
+      "capacity_unit": "passengers_or_vehicles_per_day",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "logistics",
+        "industrial",
+        "airport",
+        "port_mixed",
+        "port_passenger"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 7
+    },
+    {
+      "category_id": "water_treatment_plant",
+      "group": "urban_utilities_environment",
+      "target_count": 24,
+      "capacity_range": [
+        10,
+        900
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "تصفیه‌خانهٔ آب",
+      "name_prefix_en": "Water Treatment Plant",
+      "capacity_unit": "service_units",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "industrial",
+        "logistics",
+        "airport"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": false,
+      "service_radius_km": 8
+    },
+    {
+      "category_id": "wastewater_treatment_plant",
+      "group": "urban_utilities_environment",
+      "target_count": 40,
+      "capacity_range": [
+        10,
+        900
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "تصفیه‌خانهٔ فاضلاب",
+      "name_prefix_en": "Wastewater Treatment Plant",
+      "capacity_unit": "service_units",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "industrial",
+        "logistics",
+        "airport"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": false,
+      "service_radius_km": 8
+    },
+    {
+      "category_id": "electricity_substation",
+      "group": "urban_utilities_environment",
+      "target_count": 48,
+      "capacity_range": [
+        10,
+        900
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "پست برق",
+      "name_prefix_en": "Electricity Substation",
+      "capacity_unit": "service_units",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "industrial",
+        "logistics",
+        "airport"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": false,
+      "service_radius_km": 8
+    },
+    {
+      "category_id": "district_energy_plant",
+      "group": "urban_utilities_environment",
+      "target_count": 12,
+      "capacity_range": [
+        10,
+        900
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "نیروگاه انرژی ناحیه‌ای",
+      "name_prefix_en": "District Energy Plant",
+      "capacity_unit": "service_units",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "industrial",
+        "logistics",
+        "airport"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": false,
+      "service_radius_km": 8
+    },
+    {
+      "category_id": "waste_transfer_station",
+      "group": "urban_utilities_environment",
+      "target_count": 24,
+      "capacity_range": [
+        10,
+        900
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "ایستگاه انتقال پسماند",
+      "name_prefix_en": "Waste Transfer Station",
+      "capacity_unit": "service_units",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "industrial",
+        "logistics",
+        "airport"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": false,
+      "service_radius_km": 8
+    },
+    {
+      "category_id": "recycling_center",
+      "group": "urban_utilities_environment",
+      "target_count": 16,
+      "capacity_range": [
+        10,
+        900
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "مرکز بازیافت",
+      "name_prefix_en": "Recycling Center",
+      "capacity_unit": "service_units",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "industrial",
+        "logistics",
+        "airport"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 8
+    },
+    {
+      "category_id": "waste_processing_plant",
+      "group": "urban_utilities_environment",
+      "target_count": 24,
+      "capacity_range": [
+        10,
+        900
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "کارخانهٔ پردازش پسماند",
+      "name_prefix_en": "Waste Processing Plant",
+      "capacity_unit": "service_units",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "industrial",
+        "logistics",
+        "airport"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": false,
+      "service_radius_km": 8
+    },
+    {
+      "category_id": "data_center",
+      "group": "urban_utilities_environment",
+      "target_count": 12,
+      "capacity_range": [
+        10,
+        900
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "مرکز داده",
+      "name_prefix_en": "Data Center",
+      "capacity_unit": "service_units",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "industrial",
+        "logistics",
+        "airport"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": false,
+      "service_radius_km": 8
+    },
+    {
+      "category_id": "telecommunications_exchange",
+      "group": "urban_utilities_environment",
+      "target_count": 48,
+      "capacity_range": [
+        10,
+        900
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "مرکز مخابرات",
+      "name_prefix_en": "Telecommunications Exchange",
+      "capacity_unit": "service_units",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "industrial",
+        "logistics",
+        "airport"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": false,
+      "service_radius_km": 8
+    },
+    {
+      "category_id": "municipal_maintenance_depot",
+      "group": "urban_utilities_environment",
+      "target_count": 48,
+      "capacity_range": [
+        10,
+        900
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "پایگاه نگهداری شهری",
+      "name_prefix_en": "Municipal Maintenance Depot",
+      "capacity_unit": "service_units",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "industrial",
+        "logistics",
+        "airport"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 8
+    },
+    {
+      "category_id": "water_reservoir_pump_station",
+      "group": "urban_utilities_environment",
+      "target_count": 24,
+      "capacity_range": [
+        10,
+        900
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "مخزن و ایستگاه پمپاژ آب",
+      "name_prefix_en": "Water Reservoir Pump Station",
+      "capacity_unit": "service_units",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "industrial",
+        "logistics",
+        "airport"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": false,
+      "service_radius_km": 8
+    },
+    {
+      "category_id": "public_sanitation_hub",
+      "group": "urban_utilities_environment",
+      "target_count": 36,
+      "capacity_range": [
+        10,
+        900
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "مرکز خدمات بهداشت شهری",
+      "name_prefix_en": "Public Sanitation Hub",
+      "capacity_unit": "service_units",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "industrial",
+        "logistics",
+        "airport"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 8
+    },
+    {
+      "category_id": "animal_welfare_center",
+      "group": "urban_utilities_environment",
+      "target_count": 24,
+      "capacity_range": [
+        10,
+        900
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "مرکز حمایت از حیوانات",
+      "name_prefix_en": "Animal Welfare Center",
+      "capacity_unit": "service_units",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "industrial",
+        "logistics",
+        "airport"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 8
+    },
+    {
+      "category_id": "cemetery",
+      "group": "urban_utilities_environment",
+      "target_count": 12,
+      "capacity_range": [
+        10,
+        900
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "آرامستان",
+      "name_prefix_en": "Cemetery",
+      "capacity_unit": "service_units",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "industrial",
+        "logistics",
+        "airport"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 8
+    },
+    {
+      "category_id": "funeral_service_center",
+      "group": "urban_utilities_environment",
+      "target_count": 6,
+      "capacity_range": [
+        10,
+        900
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "مرکز خدمات تشییع و تدفین",
+      "name_prefix_en": "Funeral Service Center",
+      "capacity_unit": "service_units",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "industrial",
+        "logistics",
+        "airport"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 8
+    },
+    {
+      "category_id": "emergency_supply_depot",
+      "group": "urban_utilities_environment",
+      "target_count": 24,
+      "capacity_range": [
+        10,
+        900
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "انبار تجهیزات اضطراری",
+      "name_prefix_en": "Emergency Supply Depot",
+      "capacity_unit": "service_units",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "industrial",
+        "logistics",
+        "airport"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": false,
+      "service_radius_km": 8
+    },
+    {
+      "category_id": "public_toilet_and_access_hub",
+      "group": "urban_utilities_environment",
+      "target_count": 48,
+      "capacity_range": [
+        10,
+        900
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "مرکز سرویس بهداشتی و خدمات دسترس‌پذیری",
+      "name_prefix_en": "Public Toilet And Access Hub",
+      "capacity_unit": "service_units",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "industrial",
+        "logistics",
+        "airport"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 8
+    },
+    {
+      "category_id": "stormwater_pump_station",
+      "group": "urban_utilities_environment",
+      "target_count": 24,
+      "capacity_range": [
+        10,
+        900
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "ایستگاه پمپاژ آب‌های سطحی",
+      "name_prefix_en": "Stormwater Pump Station",
+      "capacity_unit": "service_units",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "industrial",
+        "logistics",
+        "airport"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": false,
+      "service_radius_km": 8
+    },
+    {
+      "category_id": "environment_monitoring_station",
+      "group": "urban_utilities_environment",
+      "target_count": 24,
+      "capacity_range": [
+        10,
+        900
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "ایستگاه پایش محیط زیست",
+      "name_prefix_en": "Environment Monitoring Station",
+      "capacity_unit": "service_units",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "industrial",
+        "logistics",
+        "airport"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 8
+    },
+    {
+      "category_id": "hotel",
+      "group": "tourism_and_social_support",
+      "target_count": 120,
+      "capacity_range": [
+        20,
+        2200
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "هتل",
+      "name_prefix_en": "Hotel",
+      "capacity_unit": "guest_or_client_places",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "culture",
+        "waterfront",
+        "recreation",
+        "historic_commercial"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 5
+    },
+    {
+      "category_id": "guesthouse",
+      "group": "tourism_and_social_support",
+      "target_count": 72,
+      "capacity_range": [
+        20,
+        2200
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "مهمان‌پذیر",
+      "name_prefix_en": "Guesthouse",
+      "capacity_unit": "guest_or_client_places",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "culture",
+        "waterfront",
+        "recreation",
+        "historic_commercial"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 5
+    },
+    {
+      "category_id": "conference_center",
+      "group": "tourism_and_social_support",
+      "target_count": 24,
+      "capacity_range": [
+        20,
+        2200
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "مرکز همایش",
+      "name_prefix_en": "Conference Center",
+      "capacity_unit": "guest_or_client_places",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "culture",
+        "waterfront",
+        "recreation",
+        "historic_commercial"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 5
+    },
+    {
+      "category_id": "tourist_information_center",
+      "group": "tourism_and_social_support",
+      "target_count": 36,
+      "capacity_range": [
+        20,
+        2200
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "مرکز اطلاع‌رسانی گردشگری",
+      "name_prefix_en": "Tourist Information Center",
+      "capacity_unit": "guest_or_client_places",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "culture",
+        "waterfront",
+        "recreation",
+        "historic_commercial"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 5
+    },
+    {
+      "category_id": "heritage_tourism_site",
+      "group": "tourism_and_social_support",
+      "target_count": 24,
+      "capacity_range": [
+        20,
+        2200
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "مجموعهٔ گردشگری میراثی",
+      "name_prefix_en": "Heritage Tourism Site",
+      "capacity_unit": "guest_or_client_places",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "culture",
+        "waterfront",
+        "recreation",
+        "historic_commercial"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 5
+    },
+    {
+      "category_id": "marina_and_boat_service_center",
+      "group": "tourism_and_social_support",
+      "target_count": 48,
+      "capacity_range": [
+        20,
+        2200
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "بندرگاه تفریحی و خدمات قایق",
+      "name_prefix_en": "Marina And Boat Service Center",
+      "capacity_unit": "guest_or_client_places",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "culture",
+        "waterfront",
+        "recreation",
+        "historic_commercial"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 5
+    },
+    {
+      "category_id": "family_support_center",
+      "group": "tourism_and_social_support",
+      "target_count": 48,
+      "capacity_range": [
+        20,
+        2200
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "مرکز حمایت از خانواده",
+      "name_prefix_en": "Family Support Center",
+      "capacity_unit": "guest_or_client_places",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "culture",
+        "waterfront",
+        "recreation",
+        "historic_commercial"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 5
+    },
+    {
+      "category_id": "youth_center",
+      "group": "tourism_and_social_support",
+      "target_count": 48,
+      "capacity_range": [
+        20,
+        2200
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "مرکز جوانان",
+      "name_prefix_en": "Youth Center",
+      "capacity_unit": "guest_or_client_places",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "culture",
+        "waterfront",
+        "recreation",
+        "historic_commercial"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 5
+    },
+    {
+      "category_id": "senior_activity_center",
+      "group": "tourism_and_social_support",
+      "target_count": 48,
+      "capacity_range": [
+        20,
+        2200
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "مرکز فعالیت سالمندان",
+      "name_prefix_en": "Senior Activity Center",
+      "capacity_unit": "guest_or_client_places",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "culture",
+        "waterfront",
+        "recreation",
+        "historic_commercial"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 5
+    },
+    {
+      "category_id": "disability_support_center",
+      "group": "tourism_and_social_support",
+      "target_count": 48,
+      "capacity_range": [
+        20,
+        2200
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "مرکز پشتیبانی افراد دارای معلولیت",
+      "name_prefix_en": "Disability Support Center",
+      "capacity_unit": "guest_or_client_places",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "culture",
+        "waterfront",
+        "recreation",
+        "historic_commercial"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 5
+    },
+    {
+      "category_id": "shelter_and_housing_support",
+      "group": "tourism_and_social_support",
+      "target_count": 48,
+      "capacity_range": [
+        20,
+        2200
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "مرکز سرپناه و حمایت مسکن",
+      "name_prefix_en": "Shelter And Housing Support",
+      "capacity_unit": "guest_or_client_places",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "culture",
+        "waterfront",
+        "recreation",
+        "historic_commercial"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 5
+    },
+    {
+      "category_id": "employment_and_workforce_center",
+      "group": "tourism_and_social_support",
+      "target_count": 60,
+      "capacity_range": [
+        20,
+        2200
+      ],
+      "explicit_names": null,
+      "name_prefix_fa": "مرکز اشتغال و نیروی کار",
+      "name_prefix_en": "Employment And Workforce Center",
+      "capacity_unit": "guest_or_client_places",
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "culture",
+        "waterfront",
+        "recreation",
+        "historic_commercial"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 5
+    },
+    {
+      "category_id": "traditional_coffeehouse",
+      "group": "nightlife_and_social_life",
+      "target_count": 360,
+      "name_prefix_fa": "قهوه‌خانهٔ سنتی",
+      "name_prefix_en": "Traditional Coffeehouse",
+      "capacity_unit": "seats",
+      "capacity_range": [
+        40,
+        220
+      ],
+      "preferred_district_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        9,
+        13,
+        14,
+        15,
+        16,
+        17,
+        20,
+        21,
+        25,
+        30,
+        33,
+        34,
+        40,
+        43,
+        47
+      ],
+      "preferred_district_kinds": [],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "explicit_names": null,
+      "operating_profile": "evening_and_night",
+      "public_access": true,
+      "service_radius_km": 2
+    },
+    {
+      "category_id": "bar_and_pub",
+      "group": "nightlife_and_social_life",
+      "target_count": 240,
+      "name_prefix_fa": "بار و پاب",
+      "name_prefix_en": "Bar and Pub",
+      "capacity_unit": "seats",
+      "capacity_range": [
+        35,
+        260
+      ],
+      "preferred_district_numbers": [
+        2,
+        4,
+        5,
+        9,
+        14,
+        15,
+        16,
+        21,
+        25,
+        26,
+        30,
+        33,
+        34,
+        36,
+        40,
+        43,
+        47
+      ],
+      "preferred_district_kinds": [
+        "commercial",
+        "financial",
+        "waterfront",
+        "recreation"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "explicit_names": null,
+      "operating_profile": "evening_and_night",
+      "public_access": true,
+      "service_radius_km": 3
+    },
+    {
+      "category_id": "casino",
+      "group": "nightlife_and_social_life",
+      "target_count": 36,
+      "name_prefix_fa": "کازینو",
+      "name_prefix_en": "Casino",
+      "capacity_unit": "gaming_tables_and_seats",
+      "capacity_range": [
+        20,
+        360
+      ],
+      "preferred_district_numbers": [
+        5,
+        14,
+        16,
+        21,
+        25,
+        26,
+        30,
+        33,
+        34,
+        36,
+        40,
+        43,
+        47,
+        48
+      ],
+      "preferred_district_kinds": [
+        "commercial",
+        "waterfront",
+        "recreation",
+        "port_passenger"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "explicit_names": null,
+      "operating_profile": "evening_and_night",
+      "public_access": false,
+      "service_radius_km": 8
+    },
+    {
+      "category_id": "nightclub",
+      "group": "nightlife_and_social_life",
+      "target_count": 80,
+      "name_prefix_fa": "باشگاه شبانه",
+      "name_prefix_en": "Nightclub",
+      "capacity_unit": "seats",
+      "capacity_range": [
+        80,
+        850
+      ],
+      "preferred_district_numbers": [
+        2,
+        4,
+        5,
+        9,
+        14,
+        15,
+        16,
+        21,
+        25,
+        26,
+        30,
+        33,
+        34,
+        36,
+        40,
+        43,
+        47,
+        48
+      ],
+      "preferred_district_kinds": [
+        "commercial",
+        "waterfront",
+        "recreation"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "explicit_names": null,
+      "operating_profile": "evening_and_night",
+      "public_access": true,
+      "service_radius_km": 4
+    },
+    {
+      "category_id": "mosque",
+      "group": "culture_media_worship",
+      "target_count": 360,
+      "name_prefix_fa": "مسجد",
+      "name_prefix_en": "Mosque",
+      "capacity_unit": "prayer_spaces",
+      "capacity_range": [
+        120,
+        2200
+      ],
+      "preferred_district_numbers": [],
+      "preferred_district_kinds": [
+        "residential",
+        "green_residential",
+        "mixed_urban",
+        "historic_residential"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "explicit_names": null,
+      "operating_profile": "community_schedule",
+      "public_access": true,
+      "service_radius_km": 2.5
+    },
+    {
+      "category_id": "church",
+      "group": "culture_media_worship",
+      "target_count": 220,
+      "name_prefix_fa": "کلیسا",
+      "name_prefix_en": "Church",
+      "capacity_unit": "worship_seats",
+      "capacity_range": [
+        60,
+        900
+      ],
+      "preferred_district_numbers": [
+        2,
+        3,
+        5,
+        6,
+        13,
+        14,
+        15,
+        16,
+        20,
+        26,
+        30,
+        34,
+        40,
+        43,
+        47
+      ],
+      "preferred_district_kinds": [
+        "historic_commercial",
+        "commercial",
+        "cultural"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "explicit_names": null,
+      "operating_profile": "community_schedule",
+      "public_access": true,
+      "service_radius_km": 4
+    },
+    {
+      "category_id": "synagogue",
+      "group": "culture_media_worship",
+      "target_count": 60,
+      "name_prefix_fa": "کنیسه",
+      "name_prefix_en": "Synagogue",
+      "capacity_unit": "worship_seats",
+      "capacity_range": [
+        40,
+        450
+      ],
+      "preferred_district_numbers": [
+        2,
+        3,
+        5,
+        6,
+        14,
+        15,
+        16,
+        26,
+        30,
+        34,
+        40,
+        43
+      ],
+      "preferred_district_kinds": [
+        "historic_commercial",
+        "commercial",
+        "cultural"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "explicit_names": null,
+      "operating_profile": "community_schedule",
+      "public_access": true,
+      "service_radius_km": 8
+    },
+    {
+      "category_id": "temple_and_shrine",
+      "group": "culture_media_worship",
+      "target_count": 80,
+      "name_prefix_fa": "معبد و نیایشگاه",
+      "name_prefix_en": "Temple and Shrine",
+      "capacity_unit": "worship_seats",
+      "capacity_range": [
+        40,
+        650
+      ],
+      "preferred_district_numbers": [
+        3,
+        6,
+        7,
+        13,
+        14,
+        15,
+        16,
+        20,
+        23,
+        28,
+        30,
+        34,
+        40,
+        43,
+        47
+      ],
+      "preferred_district_kinds": [
+        "cultural",
+        "historic_commercial",
+        "waterfront"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "explicit_names": null,
+      "operating_profile": "community_schedule",
+      "public_access": true,
+      "service_radius_km": 6
+    },
+    {
+      "category_id": "interfaith_center",
+      "group": "culture_media_worship",
+      "target_count": 24,
+      "name_prefix_fa": "مرکز گفت‌وگوی ادیان",
+      "name_prefix_en": "Interfaith Centre",
+      "capacity_unit": "event_seats",
+      "capacity_range": [
+        100,
+        800
+      ],
+      "preferred_district_numbers": [
+        2,
+        3,
+        5,
+        6,
+        14,
+        15,
+        16,
+        20,
+        26,
+        30,
+        34,
+        40,
+        43,
+        47
+      ],
+      "preferred_district_kinds": [
+        "cultural",
+        "historic_commercial"
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "explicit_names": null,
+      "operating_profile": "community_schedule",
+      "public_access": true,
+      "service_radius_km": 8
+    },
+    {
+      "category_id": "shisha_lounge",
+      "group": "nightlife_and_social_life",
+      "target_count": 240,
+      "name_prefix_fa": "قلیان‌سرا",
+      "name_prefix_en": "Shisha Lounge",
+      "capacity_unit": "seats",
+      "capacity_range": [
+        35,
+        180
+      ],
+      "preferred_district_kinds": [
+        "commercial",
+        "waterfront",
+        "recreation",
+        "historic_commercial"
+      ],
+      "preferred_district_numbers": [
+        2,
+        3,
+        4,
+        5,
+        9,
+        14,
+        15,
+        16,
+        17,
+        20,
+        21,
+        25,
+        26,
+        30,
+        33,
+        34,
+        36,
+        40,
+        43,
+        47,
+        48
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "explicit_names": null,
+      "operating_profile": "evening_and_night",
+      "public_access": true,
+      "service_radius_km": 3
+    },
+    {
+      "category_id": "cabaret_live_music_venue",
+      "group": "nightlife_and_social_life",
+      "target_count": 48,
+      "name_prefix_fa": "کاباره با اجرای موسیقی زنده",
+      "name_prefix_en": "Cabaret and Live Music Venue",
+      "capacity_unit": "seats",
+      "capacity_range": [
+        120,
+        900
+      ],
+      "preferred_district_kinds": [
+        "culture",
+        "commercial",
+        "waterfront",
+        "recreation"
+      ],
+      "preferred_district_numbers": [],
+      "one_per_district": true,
+      "fixed_district_numbers": null,
+      "explicit_names": null,
+      "operating_profile": "evening_and_night",
+      "public_access": true,
+      "service_radius_km": 6
+    },
+    {
+      "category_id": "traditional_restaurant_with_live_music",
+      "group": "nightlife_and_social_life",
+      "target_count": 72,
+      "name_prefix_fa": "سفره‌خانه با موسیقی زنده",
+      "name_prefix_en": "Traditional Restaurant with Live Music",
+      "capacity_unit": "seats",
+      "capacity_range": [
+        70,
+        420
+      ],
+      "preferred_district_kinds": [
+        "historic_commercial",
+        "commercial",
+        "waterfront",
+        "culture"
+      ],
+      "preferred_district_numbers": [
+        2,
+        3,
+        4,
+        5,
+        9,
+        14,
+        15,
+        16,
+        20,
+        21,
+        25,
+        30,
+        33,
+        34,
+        40,
+        43,
+        47
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "explicit_names": null,
+      "operating_profile": "evening_and_night",
+      "public_access": true,
+      "service_radius_km": 3
+    },
+    {
+      "category_id": "live_music_stage",
+      "group": "culture_media_worship",
+      "target_count": 60,
+      "name_prefix_fa": "سالن اجرای موسیقی زنده",
+      "name_prefix_en": "Live Music Stage Venue",
+      "capacity_unit": "visitor_capacity",
+      "capacity_range": [
+        90,
+        1300
+      ],
+      "preferred_district_kinds": [
+        "culture",
+        "commercial",
+        "waterfront",
+        "recreation"
+      ],
+      "preferred_district_numbers": [
+        2,
+        5,
+        6,
+        14,
+        15,
+        16,
+        20,
+        21,
+        30,
+        34,
+        40,
+        43,
+        47
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "explicit_names": null,
+      "operating_profile": "scheduled",
+      "public_access": true,
+      "service_radius_km": 5
+    },
+    {
+      "category_id": "domestic_chain_restaurant",
+      "group": "commerce_finance",
+      "target_count": 120,
+      "name_prefix_fa": "شعبهٔ رستوران زنجیره‌ای ایرانی",
+      "name_prefix_en": "Domestic Chain Restaurant",
+      "capacity_unit": "meals_per_day",
+      "capacity_range": [
+        120,
+        1800
+      ],
+      "preferred_district_kinds": [
+        "commercial",
+        "financial",
+        "commercial_financial",
+        "waterfront"
+      ],
+      "preferred_district_numbers": [],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "explicit_names": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 4
+    },
+    {
+      "category_id": "international_chain_restaurant",
+      "group": "commerce_finance",
+      "target_count": 120,
+      "name_prefix_fa": "شعبهٔ رستوران زنجیره‌ای بین‌المللی",
+      "name_prefix_en": "International Chain Restaurant",
+      "capacity_unit": "meals_per_day",
+      "capacity_range": [
+        120,
+        2200
+      ],
+      "preferred_district_kinds": [
+        "commercial",
+        "financial",
+        "commercial_financial",
+        "waterfront"
+      ],
+      "preferred_district_numbers": [],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "explicit_names": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 4
+    },
+    {
+      "category_id": "luxury_restaurant",
+      "group": "commerce_finance",
+      "target_count": 120,
+      "name_prefix_fa": "رستوران لوکس",
+      "name_prefix_en": "Luxury Restaurant",
+      "capacity_unit": "seats",
+      "capacity_range": [
+        40,
+        260
+      ],
+      "preferred_district_kinds": [
+        "financial",
+        "commercial",
+        "waterfront",
+        "recreation"
+      ],
+      "preferred_district_numbers": [
+        5,
+        9,
+        14,
+        15,
+        16,
+        20,
+        25,
+        26,
+        30,
+        34,
+        36,
+        40,
+        43,
+        47,
+        48
+      ],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "explicit_names": null,
+      "operating_profile": "evening_and_night",
+      "public_access": true,
+      "service_radius_km": 5
+    },
+    {
+      "category_id": "fresh_produce_specialty_market",
+      "group": "commerce_finance",
+      "target_count": 48,
+      "name_prefix_fa": "بازار تخصصی میوه و تره‌بار",
+      "name_prefix_en": "Fresh Produce and Specialty Market",
+      "capacity_unit": "vendors",
+      "capacity_range": [
+        30,
+        500
+      ],
+      "preferred_district_kinds": [
+        "commercial",
+        "residential",
+        "historic_commercial"
+      ],
+      "preferred_district_numbers": [],
+      "one_per_district": true,
+      "fixed_district_numbers": null,
+      "explicit_names": null,
+      "operating_profile": "daytime",
+      "public_access": true,
+      "service_radius_km": 3
+    },
+    {
+      "category_id": "language_academy",
+      "group": "education_research",
+      "target_count": 240,
+      "name_prefix_fa": "آکادمی زبان",
+      "name_prefix_en": "Language Academy",
+      "capacity_unit": "student_places",
+      "capacity_range": [
+        80,
+        1200
+      ],
+      "preferred_district_kinds": [
+        "education",
+        "commercial",
+        "mixed_urban"
+      ],
+      "preferred_district_numbers": [],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "explicit_names": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 3
+    },
+    {
+      "category_id": "arts_music_academy",
+      "group": "education_research",
+      "target_count": 180,
+      "name_prefix_fa": "آکادمی هنر و موسیقی",
+      "name_prefix_en": "Arts and Music Academy",
+      "capacity_unit": "student_places",
+      "capacity_range": [
+        60,
+        900
+      ],
+      "preferred_district_kinds": [
+        "education",
+        "culture",
+        "mixed_urban"
+      ],
+      "preferred_district_numbers": [],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "explicit_names": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 3
+    },
+    {
+      "category_id": "culinary_hospitality_academy",
+      "group": "education_research",
+      "target_count": 48,
+      "name_prefix_fa": "آکادمی آشپزی و مهمان‌داری",
+      "name_prefix_en": "Culinary and Hospitality Academy",
+      "capacity_unit": "student_places",
+      "capacity_range": [
+        80,
+        700
+      ],
+      "preferred_district_kinds": [
+        "education",
+        "commercial",
+        "waterfront"
+      ],
+      "preferred_district_numbers": [],
+      "one_per_district": false,
+      "fixed_district_numbers": null,
+      "explicit_names": null,
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "service_radius_km": 4
+    }
+  ],
+  "accessibility_contract": {
+    "step_free_entrance": true,
+    "accessible_restroom": true,
+    "tactile_wayfinding": true,
+    "audio_wayfinding": true,
+    "audible_public_announcements": true,
+    "screen_reader_information": true,
+    "emergency_audio_alerts": true,
+    "status": "design_requirement_not_a_claim_of_physical_construction"
+  },
+  "spatial_policy": {
+    "coordinate_system": "paradise_metropolitan_street_graph_km",
+    "preserve_existing_district_polygons": true,
+    "preserve_existing_streets_and_blocks": true,
+    "central_host_districts": [
+      15,
+      16
+    ],
+    "all_48_districts_receive_basic_services": true
+  },
+  "social_venue_design": {
+    "social_venue_category_ids": [
+      "traditional_coffeehouse",
+      "bar_and_pub",
+      "casino",
+      "nightclub",
+      "mosque",
+      "church",
+      "synagogue",
+      "temple_and_shrine",
+      "interfaith_center",
+      "cafe_and_social_cafe",
+      "worship_and_community_hall"
+    ],
+    "additional_social_and_religious_facilities": 1460,
+    "counts": {
+      "traditional_coffeehouse": 360,
+      "bar_and_pub": 240,
+      "casino": 36,
+      "nightclub": 80,
+      "mosque": 360,
+      "church": 220,
+      "synagogue": 60,
+      "temple_and_shrine": 80,
+      "interfaith_center": 24
+    },
+    "distribution_policy": "All 48 districts receive coffeehouses, bars/pubs, mosques and churches; nightlife/casinos are more concentrated in commercial, waterfront, cultural and visitor districts.",
+    "access_policy": "Bars, casinos and nightclubs use age, licensing, opening-hour and local-law checks in the simulation.",
+    "capital_additional_social_venues": 1880,
+    "new_categories": [
+      "shisha_lounge",
+      "cabaret_live_music_venue",
+      "traditional_restaurant_with_live_music",
+      "live_music_stage",
+      "domestic_chain_restaurant",
+      "international_chain_restaurant",
+      "luxury_restaurant",
+      "fresh_produce_specialty_market",
+      "language_academy",
+      "arts_music_academy",
+      "culinary_hospitality_academy"
+    ]
+  }
+}

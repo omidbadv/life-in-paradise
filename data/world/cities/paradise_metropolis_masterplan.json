@@ -2922,5 +2922,63 @@
     "regional_transit_route_count": 216,
     "regional_network_status": "connected_schematic_network_not_final_alignment"
   },
-  "periphery_network_file": "data/world/cities/paradise_periphery_network.json"
+  "periphery_network_file": "data/world/cities/paradise_periphery_network.json",
+  "capital_facilities_file": "data/world/cities/paradise_capital_facilities.json",
+  "capital_facilities_summary": {
+    "file": "data/world/cities/paradise_capital_facilities.json",
+    "new_facility_count": 16939,
+    "legacy_central_core_place_count": 1000,
+    "total_named_capital_destinations": 17939,
+    "facility_category_count": 158,
+    "municipal_district_count": 48,
+    "west_bank_district_count": 24,
+    "east_bank_district_count": 24,
+    "bus_stop_count": 2600,
+    "taxi_stand_count": 450,
+    "bus_route_corridor_count": 300,
+    "preservation_note": "The 48 municipal districts, 50 existing central neighborhoods, 1,000 legacy places, all street/block networks and 722 high-capacity stations remain unchanged.",
+    "social_venue_additions": 1880,
+    "social_venue_counts": {
+      "traditional_coffeehouse": 360,
+      "bar_and_pub": 240,
+      "casino": 36,
+      "nightclub": 80,
+      "mosque": 360,
+      "church": 220,
+      "synagogue": 60,
+      "temple_and_shrine": 80,
+      "interfaith_center": 24,
+      "shisha_lounge": 240,
+      "cabaret_live_music_venue": 48,
+      "traditional_restaurant_with_live_music": 72,
+      "live_music_stage": 60
+    }
+  },
+  "social_venue_policy_file": "data/world/settlement_social_venues.json",
+  "social_venue_policy_summary": {
+    "file": "data/world/settlement_social_venues.json",
+    "settlement_count": 16870,
+    "city_count_including_satellite_cities": 2120,
+    "major_city_count": 59,
+    "satellite_city_count": 2060,
+    "township_count": 3600,
+    "village_count": 11150,
+    "expected_social_venue_count": 72363,
+    "mandatory_city_categories": [
+      "traditional_coffeehouse",
+      "cafe_and_social_cafe",
+      "bar_and_pub",
+      "casino",
+      "mosque",
+      "church"
+    ],
+    "capital_social_venue_count": 2264,
+    "settlement_count_components": {
+      "capital": 1,
+      "major_city": 59,
+      "satellite_city": 2060,
+      "township": 3600,
+      "village": 11150
+    }
+  }
 }

@@ -37,8 +37,12 @@ The repository is in its foundation and design phase. Paradise is now planned as
 - [Paradise local streets and blocks — 11,040 blocks in 23 geographic shards](data/world/cities/paradise_metropolitan_local_streets.json)
 - [Paradise public transport network — georeferenced routes and stations](data/world/cities/paradise_transit_network.json)
 - [Paradise multimodal transport master plan](data/world/cities/paradise_transport_masterplan.json)
-- [Paradise street graph data — 50 urban districts](data/world/cities/paradise_street_graph.json)
-- [Paradise destinations — 1,000 named places](data/world/cities/paradise_places.json)
+- [Paradise street graph data — 50 central neighbourhoods](data/world/cities/paradise_street_graph.json)
+- [Paradise destinations — 1,000 legacy central places](data/world/cities/paradise_places.json)
+- [Paradise capital facilities — 16,939 new facilities across 158 categories, preserving all 48 municipal districts and 50 central neighbourhoods](data/world/cities/paradise_capital_facilities.json)
+- [Worldwide social venues and settlement rules](data/world/settlement_social_venues.json)
+- [Paradise capital facilities design](docs/PARADISE_CAPITAL_FACILITIES.md)
+- [Worldwide social venue design](docs/SETTLEMENT_SOCIAL_VENUES.md)
 - [Architecture](docs/ARCHITECTURE.md)
 - [Audio and accessibility](docs/AUDIO_ACCESSIBILITY.md)
 - [Development roadmap](docs/ROADMAP.md)
@@ -61,3 +65,12 @@ No license has been selected yet. Until a license is added, all rights are reser
 The Python world package provides a sharded local-street loader and a unified metropolitan street graph with mode-aware shortest-path routing. See `src/life_in_paradise/world/`.
 
 The multimodal network loader connects all 722 rail/BRT stations and 20 ferry piers to the walkable street graph, adds transfers between nearby stations, and models metro, tram, BRT, commuter rail, and vapur service edges.
+
+
+Paradise has a dedicated citywide facilities layer with 16,939 additional destinations across all 48 municipal districts and 158 categories, preserving the original 1,000 central-core places (17,939 named destinations in total). See [Paradise Capital Facilities](docs/PARADISE_CAPITAL_FACILITIES.md).
+
+
+A world-wide social venue layer ensures coffeehouses, bars/pubs, casinos, mosques and churches in every city and satellite city, with scaled community venues in townships and villages. See [Settlement Social Venues](docs/SETTLEMENT_SOCIAL_VENUES.md).
+
+
+The capital facilities catalogue defines 16,939 additional facilities across 158 categories (17,939 named destinations including the preserved 1,000-place core). The national settlement hierarchy contains 16,870 settlements across five classes.

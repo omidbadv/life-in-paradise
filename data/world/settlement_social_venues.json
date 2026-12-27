@@ -1,0 +1,265 @@
+{
+  "schema_version": 1,
+  "world_id": "world_life_in_paradise",
+  "title": "الگوی سراسری زندگی اجتماعی، شبانه و مذهبی سکونتگاه‌ها",
+  "scope": "All cities, satellite cities, townships and villages in the national atlas and the metropolitan/provincial settlement catalogues.",
+  "settlement_totals": {
+    "capital": 1,
+    "major_city": 59,
+    "satellite_city": 2060,
+    "township": 3600,
+    "village": 11150,
+    "total": 16870,
+    "all_city_entities_including_satellite_cities": 2120
+  },
+  "city_guarantees": [
+    "traditional_coffeehouse",
+    "cafe_and_social_cafe",
+    "bar_and_pub",
+    "casino",
+    "mosque",
+    "church"
+  ],
+  "venue_definitions": [
+    {
+      "category_id": "traditional_coffeehouse",
+      "name_prefix_fa": "قهوه‌خانهٔ سنتی",
+      "name_prefix_en": "Traditional Coffeehouse",
+      "group": "social_and_food",
+      "description": "قهوه‌خانهٔ محلی با چای، قهوه، صبحانه، بازی‌های رومیزی و دورهمی.",
+      "operating_profile": "daytime_and_evening",
+      "public_access": true
+    },
+    {
+      "category_id": "cafe_and_social_cafe",
+      "name_prefix_fa": "کافه",
+      "name_prefix_en": "Cafe",
+      "group": "social_and_food",
+      "description": "کافهٔ مدرن و محله‌ای برای نوشیدنی، دورهمی و کار اجتماعی.",
+      "operating_profile": "daytime_and_evening",
+      "public_access": true
+    },
+    {
+      "category_id": "bar_and_pub",
+      "name_prefix_fa": "بار و پاب",
+      "name_prefix_en": "Bar and Pub",
+      "group": "nightlife",
+      "description": "بار شهری و پاب اجتماعی با قواعد ورود و مجوز در شبیه‌ساز.",
+      "operating_profile": "evening_and_night",
+      "public_access": true,
+      "regulated": true,
+      "eligibility_profile": "local_legal_age_and_licensing"
+    },
+    {
+      "category_id": "casino",
+      "name_prefix_fa": "کازینو",
+      "name_prefix_en": "Casino",
+      "group": "nightlife",
+      "description": "مجموعهٔ بازی و سرگرمی کازینویی با مجوز و کنترل دسترسی در جهان بازی.",
+      "operating_profile": "evening_and_night",
+      "public_access": false,
+      "regulated": true,
+      "eligibility_profile": "local_legal_age_and_licensing"
+    },
+    {
+      "category_id": "nightclub",
+      "name_prefix_fa": "باشگاه شبانه",
+      "name_prefix_en": "Nightclub",
+      "group": "nightlife",
+      "description": "باشگاه موسیقی و رقص شبانه، سالن اجرا و رویداد.",
+      "operating_profile": "night",
+      "public_access": true,
+      "regulated": true,
+      "eligibility_profile": "local_legal_age_and_licensing"
+    },
+    {
+      "category_id": "mosque",
+      "name_prefix_fa": "مسجد",
+      "name_prefix_en": "Mosque",
+      "group": "religious_and_community",
+      "description": "مسجد محله، مسجد جامع و مجموعهٔ خدمات اجتماعی و آیینی.",
+      "religious_tradition": "islam",
+      "operating_profile": "daily_prayer_schedule",
+      "public_access": true
+    },
+    {
+      "category_id": "church",
+      "name_prefix_fa": "کلیسا",
+      "name_prefix_en": "Church",
+      "group": "religious_and_community",
+      "description": "کلیساهای محلی و جامع با اجتماعات و سنت‌های مسیحی متنوع.",
+      "religious_tradition": "christianity",
+      "operating_profile": "weekly_and_daily_services",
+      "public_access": true
+    },
+    {
+      "category_id": "synagogue",
+      "name_prefix_fa": "کنیسه",
+      "name_prefix_en": "Synagogue",
+      "group": "religious_and_community",
+      "description": "کنیسه و مرکز اجتماعی یهودیان.",
+      "religious_tradition": "judaism",
+      "operating_profile": "weekly_and_daily_services",
+      "public_access": true
+    },
+    {
+      "category_id": "temple_and_shrine",
+      "name_prefix_fa": "معبد و نیایشگاه",
+      "name_prefix_en": "Temple and Shrine",
+      "group": "religious_and_community",
+      "description": "معبد، زیارتگاه و نیایشگاه برای سنت‌های دینی و فرهنگی گوناگون.",
+      "religious_tradition": "other_local_faith_communities",
+      "operating_profile": "daily_services",
+      "public_access": true
+    },
+    {
+      "category_id": "interfaith_center",
+      "name_prefix_fa": "مرکز گفت‌وگوی ادیان",
+      "name_prefix_en": "Interfaith Centre",
+      "group": "religious_and_community",
+      "description": "مرکز گفت‌وگو و برنامه‌های مشترک میان اجتماعات دینی.",
+      "religious_tradition": "interfaith",
+      "operating_profile": "daytime_and_event",
+      "public_access": true
+    },
+    {
+      "category_id": "community_worship_hall",
+      "name_prefix_fa": "خانهٔ نیایش و اجتماع",
+      "name_prefix_en": "Community Worship Hall",
+      "group": "religious_and_community",
+      "description": "فضای کوچک نیایش و گردهمایی در آبادی‌های کوچک.",
+      "religious_tradition": "local_community_profile",
+      "operating_profile": "community_schedule",
+      "public_access": true
+    },
+    {
+      "category_id": "village_tea_house",
+      "name_prefix_fa": "چایخانه و قهوه‌خانهٔ روستایی",
+      "name_prefix_en": "Village Tea House",
+      "group": "social_and_food",
+      "description": "چایخانه یا قهوه‌خانهٔ کوچک و فضای گردهمایی روستایی.",
+      "operating_profile": "daytime_and_evening",
+      "public_access": true
+    }
+  ],
+  "settlement_profiles": {
+    "capital": {
+      "source": "capital_city_facility_catalogue",
+      "use_existing_capital_facilities": true,
+      "expected_category_counts": {
+        "traditional_coffeehouse": 360,
+        "bar_and_pub": 240,
+        "casino": 36,
+        "nightclub": 80,
+        "mosque": 360,
+        "church": 220,
+        "synagogue": 60,
+        "temple_and_shrine": 80,
+        "interfaith_center": 24,
+        "cafe_and_social_cafe": 240,
+        "worship_and_community_hall": 144,
+        "shisha_lounge": 240,
+        "cabaret_live_music_venue": 48,
+        "traditional_restaurant_with_live_music": 72,
+        "live_music_stage": 60
+      }
+    },
+    "major_city": {
+      "traditional_coffeehouse": 18,
+      "cafe_and_social_cafe": 24,
+      "bar_and_pub": 20,
+      "casino": 4,
+      "mosque": 24,
+      "church": 14,
+      "synagogue": 3,
+      "temple_and_shrine": 4,
+      "nightclub": 8,
+      "interfaith_center": 2
+    },
+    "satellite_city": {
+      "traditional_coffeehouse": 2,
+      "cafe_and_social_cafe": 2,
+      "bar_and_pub": 2,
+      "casino": 1,
+      "mosque": 2,
+      "church": 1,
+      "nightclub": 1
+    },
+    "township": {
+      "traditional_coffeehouse": 1,
+      "cafe_and_social_cafe": 1,
+      "bar_and_pub": 1,
+      "mosque": 1,
+      "church": 1
+    },
+    "village": {
+      "village_tea_house": 1,
+      "community_worship_hall": 1
+    }
+  },
+  "placement_rules": {
+    "capital": "Use the detailed 48-district and existing block-based capital facilities layer.",
+    "major_city": "Distribute venues across central, heritage, commercial, cultural, university, waterfront and residential districts based on city role.",
+    "satellite_city": "Every satellite city receives coffeehouses, cafes, bars/pubs, at least one casino, mosques and a church.",
+    "township": "Every township receives a coffeehouse, cafe, bar/pub, mosque and church. Casino service is provided by the nearby larger city.",
+    "village": "Every village receives a small tea house and local worship/community hall.",
+    "religious_diversity": "Every city includes mosques and churches. Major cities and the capital also host synagogues, temples/shrines and interfaith centres; smaller settlements can add faith-specific venues when their local community profile supports them."
+  },
+  "accessibility_and_simulation": {
+    "public_venues_step_free_access": true,
+    "tactile_and_audio_wayfinding": true,
+    "screen_reader_information": true,
+    "worship_hours_and_events_simulated": true,
+    "regulated_nightlife_age_and_license_checks": true,
+    "casino_activity_uses_fictional_in_game_rules": true,
+    "note": "Non-capital coordinates are settlement-centre planning anchors, not surveyed building parcels or street addresses."
+  },
+  "generated_inventory": {
+    "expected_noncapital_major_city_count": 59,
+    "expected_satellite_city_count": 2060,
+    "expected_township_count": 3600,
+    "expected_village_count": 11150,
+    "expected_capital_social_venue_count": 2264,
+    "expected_total_social_venue_count": 72363
+  },
+  "additional_definitions": [
+    {
+      "category_id": "shisha_lounge",
+      "group": "nightlife",
+      "name_prefix_fa": "قلیان‌سرای",
+      "name_prefix_en": "Shisha Lounge",
+      "operating_profile": "evening_and_night",
+      "public_access": true,
+      "regulated": true,
+      "eligibility_profile": "age_and_local_licensing"
+    },
+    {
+      "category_id": "cabaret_live_music_venue",
+      "group": "nightlife",
+      "name_prefix_fa": "کابارهٔ موسیقی زنده",
+      "name_prefix_en": "Live Music Cabaret",
+      "operating_profile": "evening_and_night",
+      "public_access": true,
+      "regulated": true,
+      "eligibility_profile": "age_and_local_licensing"
+    },
+    {
+      "category_id": "traditional_restaurant_with_live_music",
+      "group": "social_and_food",
+      "name_prefix_fa": "سفره‌خانهٔ موسیقی زنده",
+      "name_prefix_en": "Traditional Restaurant with Live Music",
+      "operating_profile": "evening_and_night",
+      "public_access": true,
+      "regulated": false
+    },
+    {
+      "category_id": "live_music_stage",
+      "group": "culture_and_entertainment",
+      "name_prefix_fa": "صحنهٔ اجرای زنده",
+      "name_prefix_en": "Live Music Stage",
+      "operating_profile": "scheduled",
+      "public_access": true,
+      "regulated": false
+    }
+  ]
+}
