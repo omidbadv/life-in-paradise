@@ -38,12 +38,15 @@ __all__ = [
     "load_paradise_periphery_geometry",
     "PeripheryCorridorDataError",
     "load_paradise_periphery_corridors",
+    "PeripheryGrowthDataError",
+    "load_paradise_periphery_growth_reserves",
     "IntegratedMetropolitanNetworkError",
     "IntegratedRouteNotFoundError",
     "load_paradise_integrated_metropolitan_network",
     "find_paradise_destination_by_address",
     "find_paradise_route_to_destination",
 ]
+from .periphery_growth import PeripheryGrowthDataError, load_paradise_periphery_growth_reserves
 from .integrated_metropolitan_network import (
     IntegratedMetropolitanNetworkError,
     IntegratedRouteNotFoundError,

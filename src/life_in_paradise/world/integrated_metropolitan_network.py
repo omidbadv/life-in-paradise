@@ -350,6 +350,16 @@ def load_paradise_integrated_metropolitan_network(repository_root: str | Path) -
     for edge in geometry["road_segments"]:
         _add_road(roads, edge, "periphery_local_street_geometry")
 
+    from .periphery_growth import load_paradise_periphery_growth_reserves
+
+    growth = load_paradise_periphery_growth_reserves(root, geometry, nodes)
+    for node in growth["junctions"]:
+        _add_node(nodes, node, "periphery_growth_reserve")
+    for edge in growth["road_segments"]:
+        _add_road(roads, edge, "periphery_growth_reserve")
+    for connector in growth["access_connectors"]:
+        _add_road(roads, connector, "periphery_growth_reserve_access")
+
     settlement_names = {row["settlement_id"]: row["name"] for row in geometry["settlements"]}
     access_by_settlement: dict[str, dict[str, Any]] = {}
     for connector in geometry["access_connectors"]:
@@ -481,6 +491,8 @@ def load_paradise_integrated_metropolitan_network(repository_root: str | Path) -
     if any(leg["from"] not in nodes or leg["to"] not in nodes for leg in transit_legs):
         raise IntegratedMetropolitanNetworkError("A transit leg references an unknown stop node")
 
+    geometry["parcels"].extend(growth["parcels"])
+    geometry["buildings"].extend(growth["buildings"])
     destinations, address_index, destination_counts = _build_destination_indexes(geometry)
     if destination_counts["facility_count"] != geometry["summary"]["facility_site_count"]:
         raise IntegratedMetropolitanNetworkError("Not every facility has a routeable address")
@@ -537,6 +549,12 @@ def load_paradise_integrated_metropolitan_network(repository_root: str | Path) -
             "all_828_regional_corridors_are_in_the_road_graph": True,
             "all_216_transit_services_have_stop_to_stop_legs": True,
             "all_facility_addresses_are_routeable": True,
+            "growth_reserve_zone_count": growth["summary"]["growth_zone_count"],
+            "growth_reserve_block_count": growth["summary"]["growth_block_count"],
+            "growth_reserve_road_segment_count": growth["summary"]["growth_road_segment_count"],
+            "growth_reserve_parcel_count": growth["summary"]["growth_parcel_count"],
+            "growth_reserve_building_count": growth["summary"]["growth_building_count"],
+            "growth_reserve_population_capacity": growth["summary"]["total_additional_residential_population_capacity"],
             "metropolitan_area_km2_preserved": 5300,
             "outer_periphery_area_km2_preserved": 3500,
             "main_city_area_km2_preserved": 1800,
@@ -555,6 +573,7 @@ def load_paradise_integrated_metropolitan_network(repository_root: str | Path) -
             "periphery_land_budget_modified": False,
             "metropolitan_area_increased": False,
         },
+        "growth_reserves": growth,
         "geometry_boundary": {
             "capital_graph": "existing capital street graph reused without rewriting",
             "capital_gateways": "eight source links connect existing city hubs to outer gates; source estimated length retained",

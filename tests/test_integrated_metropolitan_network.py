@@ -138,8 +138,12 @@ def test_facility_address_lookup_and_end_to_end_route_reach_the_building(network
 
 def test_building_parcel_and_facility_ids_resolve_to_routeable_destinations(network):
     summary = network["summary"]
-    assert summary["routeable_building_count"] == 92460
-    assert summary["routeable_parcel_count"] == 92460
+    assert summary["routeable_building_count"] == 196060
+    assert summary["routeable_parcel_count"] == 196060
+    assert summary["growth_reserve_zone_count"] == 760
+    assert summary["growth_reserve_block_count"] == 25900
+    assert summary["growth_reserve_road_segment_count"] == 58440
+    assert summary["growth_reserve_population_capacity"] > 0
     assert summary["routeable_facility_count"] == 20867
     assert summary["address_lookup_count"] > 90000
     facility = next(
@@ -156,3 +160,22 @@ def test_source_regional_ids_are_preserved():
     assert len({row["id"] for row in regional["node_registry"]}) == 776
     assert len({row["id"] for row in regional["road_edges"]}) == 828
     assert len({row["id"] for row in regional["transit_routes"]}) == 216
+
+def test_growth_reserves_have_complete_unique_street_parcel_building_and_capacity_layers(network):
+    growth = network["growth_reserves"]
+    assert growth["summary"]["growth_zone_count"] == 760
+    assert growth["summary"]["growth_block_count"] == 25900
+    assert growth["summary"]["growth_road_segment_count"] == 58440
+    assert growth["summary"]["growth_access_connector_count"] == 760
+    assert growth["summary"]["growth_parcel_count"] == 103600
+    assert growth["summary"]["growth_building_count"] == 103600
+    assert growth["summary"]["all_growth_precincts_non_overlapping"] is True
+    assert growth["summary"]["all_growth_precincts_connected_to_existing_settlement_graph"] is True
+    assert sum(growth["summary"]["reserved_growth_area_km2_by_tier"].values()) == pytest.approx(1286.76)
+    assert growth["summary"]["total_additional_residential_population_capacity"] > 0
+    assert len({row["id"] for row in growth["parcels"]}) == 103600
+    assert len({row["id"] for row in growth["buildings"]}) == 103600
+    assert all(row["frontage_road_id"] in network["road_by_id"] for row in growth["buildings"])
+    assert all(row["street_address"]["street_name"] for row in growth["buildings"])
+    assert all(row["street_address"]["house_number"] > 0 for row in growth["buildings"])
+    assert all(row["access_connector_id"] in network["road_by_id"] for row in growth["zones"])
