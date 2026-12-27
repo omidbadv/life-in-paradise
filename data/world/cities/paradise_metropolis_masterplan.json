@@ -2904,5 +2904,23 @@
   ],
   "block_count_total": 11232,
   "citywide_mapping_status": "46 municipal districts have local block and street grids; two host districts retain the detailed central-core graph, with residual infill reserved.",
-  "local_street_network_status": "detailed_local_grid_for_46_of_48_municipal_districts"
+  "local_street_network_status": "detailed_local_grid_for_46_of_48_municipal_districts",
+  "metropolitan_periphery_file": "data/world/cities/paradise_metropolitan_periphery.json",
+  "periphery_summary": {
+    "satellite_city_count": 60,
+    "satellite_township_count": 100,
+    "new_peripheral_village_count": 600,
+    "legacy_paradise_village_count": 5,
+    "total_villages_associated_with_paradise": 605,
+    "sector_count": 8,
+    "outer_periphery_area_km2": 3500,
+    "population_allocation_total": 17000000,
+    "status": "regional_anchor_design_v1_not_yet_routable",
+    "preservation_note": "Existing 48 municipal districts, 50 central neighbourhoods, 57.6 km2 detailed core graph, citywide street backbone and transport files are preserved.",
+    "regional_network_node_count": 776,
+    "regional_road_edge_count": 828,
+    "regional_transit_route_count": 216,
+    "regional_network_status": "connected_schematic_network_not_final_alignment"
+  },
+  "periphery_network_file": "data/world/cities/paradise_periphery_network.json"
 }
