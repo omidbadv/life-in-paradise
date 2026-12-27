@@ -37,6 +37,8 @@ The repository is in its foundation and design phase. Paradise is now planned as
 - [Paradise periphery detailed geometry — streets, intersections, blocks, parcels and building footprints for all 765 settlements](docs/PARADISE_PERIPHERY_GEOMETRY.md)
 - [Paradise periphery road and transit corridor geometry — 828 road alignments and 216 route geometries within the approved 5,300 km2 region](docs/PARADISE_PERIPHERY_CORRIDORS.md)
 - [Paradise integrated metropolitan routing — connected city-to-address graph for all 765 peripheral settlements](docs/PARADISE_INTEGRATED_METROPOLITAN_ROUTING.md)
+- [Paradise integrated multimodal passenger routing — walk, metro, tram, BRT, bus, rail and vapur](docs/PARADISE_INTEGRATED_MULTIMODAL_ROUTING.md)
+- [Paradise periphery growth reserves — streets, blocks, parcels, buildings and population capacity](docs/PARADISE_PERIPHERY_GROWTH_RESERVES.md)
 - [Paradise metropolitan street backbone — 48 hubs, six crossings](data/world/cities/paradise_metropolitan_street_graph.json)
 - [Paradise local streets and blocks — 11,040 blocks in 23 geographic shards](data/world/cities/paradise_metropolitan_local_streets.json)
 - [Paradise public transport network — georeferenced routes and stations](data/world/cities/paradise_transit_network.json)
@@ -97,3 +99,6 @@ The periphery corridor layer converts all 828 regional road links and 216 transi
 
 
 The integrated metropolitan-routing loader reuses the capital street graph, attaches all 828 regional corridors, joins 765 settlement access gates to local grids, and exposes routeable building, parcel and facility addresses. The generated road graph is validated as one connected component from the capital into the periphery. See [Integrated Metropolitan Routing](docs/PARADISE_INTEGRATED_METROPOLITAN_ROUTING.md).
+
+
+Paradise's multimodal passenger router joins the integrated capital-to-address road graph with 722 high-capacity stations, 2,600 city-bus stops, regional services and 20 vapur piers. It calculates walking access, planned in-vehicle running time, expected half-headway waiting and transfers for address-to-address journeys. See [Integrated Multimodal Routing](docs/PARADISE_INTEGRATED_MULTIMODAL_ROUTING.md).
