@@ -33,6 +33,7 @@ The repository is in its foundation and design phase. Paradise is now planned as
 - [Paradise metropolitan periphery — 60 satellite cities, 100 townships and 600 villages](data/world/cities/paradise_metropolitan_periphery.json)
 - [Paradise periphery regional roads and transit network — 776 nodes, 828 road edges, 216 planned services](data/world/cities/paradise_periphery_network.json)
 - [Detailed Paradise periphery design](docs/PARADISE_PERIPHERY.md)
+- [Paradise periphery settlement facilities — complete services for 60 cities, 100 townships and 605 villages](docs/PARADISE_PERIPHERY_FACILITIES.md)
 - [Paradise metropolitan street backbone — 48 hubs, six crossings](data/world/cities/paradise_metropolitan_street_graph.json)
 - [Paradise local streets and blocks — 11,040 blocks in 23 geographic shards](data/world/cities/paradise_metropolitan_local_streets.json)
 - [Paradise public transport network — georeferenced routes and stations](data/world/cities/paradise_transit_network.json)
@@ -81,3 +82,6 @@ Paradise's integrated transport plan preserves the 48 districts and all existing
 
 
 The detailed transport-operations layer assigns all 2,600 city bus stops to existing street segments, computes ordered stop-to-stop street routes, and derives service headways and peak fleet requirements for 666 public-transport lines. See [Detailed Transport Operations](docs/PARADISE_DETAILED_TRANSPORT_OPERATIONS.md).
+
+
+The periphery facilities layer generates a named civic, health, education, commerce, safety, utility, green-space and mobility inventory for all 765 Paradise-linked settlements (60 satellite cities, 100 townships, 600 new villages and five preserved legacy villages). See [Periphery Settlement Facilities](docs/PARADISE_PERIPHERY_FACILITIES.md).

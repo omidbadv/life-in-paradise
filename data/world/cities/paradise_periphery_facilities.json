@@ -1,0 +1,2303 @@
+{
+  "schema_version": 1,
+  "city_id": "city_paradise",
+  "name": "طرح جامع خدمات و تأسیسات شهرها، شهرک‌ها و روستاهای حومه پردیس",
+  "en": "Paradise Metropolitan Periphery Settlement Facilities Masterplan",
+  "status": "deterministic_generated_settlement_facility_plan_not_surveyed_building_inventory",
+  "scope": {
+    "satellite_cities": 60,
+    "townships": 100,
+    "new_villages": 600,
+    "legacy_paradise_villages": 5,
+    "total_settlements": 765
+  },
+  "preservation": {
+    "source_catalogue": "data/world/cities/paradise_metropolitan_periphery.json",
+    "source_network": "data/world/cities/paradise_periphery_network.json",
+    "legacy_villages_source": "data/world/atlas.json",
+    "preserve_all_ids_names_parents_centroids_and_sector_assignments": true,
+    "do_not_modify_city_48_districts_or_50_core_neighbourhoods": true,
+    "do_not_modify_province_or_national_atlas_records": true
+  },
+  "design_principles": [
+    "Every settlement receives a named local centre and tier-appropriate civic, safety, health, education, commerce, green-space, utility and mobility services.",
+    "All 60 satellite cities retain their role-specific economic and landscape identity.",
+    "All 100 townships act as local service hubs for their six child villages.",
+    "All 600 new villages retain their six-village township hierarchy and receive baseline rural services plus services already listed in local_services.",
+    "The five legacy villages are included as a separate preserved cohort; no existing national atlas village record is overwritten.",
+    "Existing social and religious venues are referenced from settlement_social_venues.json and are not duplicated in this facilities inventory.",
+    "Coordinates are planning cluster anchors only; no surveyed parcels, building footprints or street centre-lines are claimed."
+  ],
+  "land_use_profiles": {
+    "satellite_city": {
+      "residential": 34,
+      "commercial": 10,
+      "civic": 8,
+      "education_health": 10,
+      "industry_employment": 12,
+      "parks_recreation": 14,
+      "transport_utilities": 12
+    },
+    "township": {
+      "residential": 40,
+      "commercial": 9,
+      "civic": 9,
+      "education_health": 9,
+      "local_employment": 8,
+      "parks_agriculture": 15,
+      "transport_utilities": 10
+    },
+    "village": {
+      "residential": 24,
+      "local_commerce": 5,
+      "civic": 5,
+      "education_health": 5,
+      "agriculture_or_orchard": 48,
+      "green_natural": 8,
+      "roads_utilities": 5
+    }
+  },
+  "local_structure_profiles": {
+    "satellite_city": {
+      "district_count": 8,
+      "street_name_count": 16,
+      "block_reference_count": 48
+    },
+    "township": {
+      "district_count": 4,
+      "street_name_count": 8,
+      "block_reference_count": 16
+    },
+    "village": {
+      "district_count": 2,
+      "street_name_count": 4,
+      "block_reference_count": 6
+    }
+  },
+  "settlement_profiles": {
+    "satellite_city": {
+      "city_hall": 1,
+      "municipal_service_center": 2,
+      "post_office": 2,
+      "police_station": 2,
+      "fire_station": 2,
+      "ambulance_station": 2,
+      "general_hospital": 1,
+      "community_health_center": 4,
+      "specialty_clinic": 4,
+      "pharmacy": 8,
+      "diagnostic_lab": 2,
+      "veterinary_clinic": 2,
+      "primary_school": 8,
+      "secondary_school": 4,
+      "preschool": 8,
+      "vocational_college": 2,
+      "public_library": 2,
+      "cultural_center": 2,
+      "theatre_and_cinema": 1,
+      "sports_complex": 2,
+      "sports_field": 6,
+      "public_park": 10,
+      "playground": 20,
+      "central_market": 1,
+      "neighborhood_market": 4,
+      "supermarket": 12,
+      "shopping_center": 2,
+      "bus_terminal": 1,
+      "commuter_rail_station": 1,
+      "taxi_terminal": 2,
+      "fuel_station": 3,
+      "ev_charging_hub": 6,
+      "water_utility": 1,
+      "wastewater_plant": 1,
+      "power_substation": 2,
+      "recycling_center": 2,
+      "cemetery": 1,
+      "hotel": 3,
+      "restaurant": 10,
+      "bank_branch": 6,
+      "public_toilet": 10,
+      "university_campus": 1
+    },
+    "township": {
+      "pharmacy": 2,
+      "veterinary_clinic": 1,
+      "primary_school": 2,
+      "secondary_school": 1,
+      "preschool": 2,
+      "public_library": 1,
+      "sports_field": 2,
+      "public_park": 2,
+      "playground": 4,
+      "neighborhood_market": 1,
+      "supermarket": 3,
+      "bus_terminal": 1,
+      "fuel_station": 1,
+      "ev_charging_hub": 1,
+      "water_utility": 1,
+      "wastewater_plant": 1,
+      "power_substation": 1,
+      "recycling_center": 1,
+      "restaurant": 2,
+      "bank_branch": 1,
+      "public_toilet": 2,
+      "township_admin": 1,
+      "police_post": 1,
+      "fire_response_point": 1,
+      "ambulance_point": 1,
+      "health_clinic": 1,
+      "library_reading_room": 1,
+      "community_center": 1,
+      "local_sports_court": 2,
+      "local_park": 2,
+      "local_playground": 4,
+      "grocery_store": 3,
+      "local_bus_stop": 2,
+      "rural_minibus_terminal": 1,
+      "township_fuel_point": 1,
+      "ev_charging_point": 1,
+      "water_tank": 1,
+      "wastewater_station": 1,
+      "waste_collection_depot": 1,
+      "postal_agent": 1,
+      "bank_agent": 1
+    },
+    "village": {
+      "village_council": 1,
+      "village_general_store": 1,
+      "rural_health_post": 1,
+      "rural_water_point": 1,
+      "rural_waste_point": 1
+    }
+  },
+  "village_local_service_mapping": {
+    "primary_school": "village_school",
+    "health_post": "rural_health_post",
+    "general_store": "village_general_store",
+    "community_hall": "community_center",
+    "rural_bus_stop": "rural_bus_stop",
+    "agricultural_cooperative": "agricultural_cooperative",
+    "demand_responsive_pickup_point": "demand_pickup_point"
+  },
+  "role_specializations": {
+    "mountain_tourism": {
+      "mountain_rescue_base": 1,
+      "mountain_trailhead": 2,
+      "outdoor_recreation_center": 1,
+      "eco_lodge": 2
+    },
+    "eco_tourism": {
+      "nature_interpretation_center": 1,
+      "eco_lodge": 3,
+      "mountain_trailhead": 1
+    },
+    "mountain_services": {
+      "mountain_rescue_base": 1,
+      "outdoor_recreation_center": 2
+    },
+    "technology_services": {
+      "innovation_campus": 1,
+      "data_center": 1,
+      "research_institute": 2
+    },
+    "technology_park": {
+      "innovation_campus": 2,
+      "data_center": 1
+    },
+    "innovation_city": {
+      "innovation_campus": 2,
+      "research_institute": 1
+    },
+    "university_city": {
+      "university_campus": 1,
+      "student_housing": 1,
+      "research_institute": 2
+    },
+    "university_research": {
+      "university_campus": 1,
+      "research_institute": 2
+    },
+    "education_culture": {
+      "arts_campus": 1,
+      "research_institute": 1
+    },
+    "arts_culture": {
+      "arts_campus": 1,
+      "heritage_museum": 1
+    },
+    "civic_culture": {
+      "cultural_center": 2,
+      "heritage_museum": 1
+    },
+    "trade_exhibition": {
+      "exhibition_center": 1,
+      "craft_market": 1
+    },
+    "financial_center": {
+      "business_center": 2
+    },
+    "business_city": {
+      "business_center": 1,
+      "exhibition_center": 1
+    },
+    "logistics": {
+      "freight_terminal": 2,
+      "warehouse_cluster": 3
+    },
+    "trade_logistics": {
+      "freight_terminal": 1,
+      "warehouse_cluster": 2
+    },
+    "manufacturing": {
+      "industrial_estate": 1,
+      "industrial_fire_unit": 1
+    },
+    "advanced_industry": {
+      "industrial_estate": 2,
+      "industrial_fire_unit": 1,
+      "research_institute": 1
+    },
+    "energy_services": {
+      "advanced_energy_center": 1
+    },
+    "advanced_energy": {
+      "advanced_energy_center": 2,
+      "research_institute": 1
+    },
+    "wetland_aquaculture": {
+      "aquaculture_center": 2,
+      "marina_and_boathouse": 1
+    },
+    "water_sports": {
+      "water_sports_center": 2,
+      "marina_and_boathouse": 1
+    },
+    "waterfront_tourism": {
+      "marina_and_boathouse": 1,
+      "water_sports_center": 1,
+      "eco_lodge": 2
+    },
+    "food_agriculture": {
+      "food_processing_market": 1,
+      "agro_logistics_center": 1
+    },
+    "wholesale_agriculture": {
+      "wholesale_produce_market": 2,
+      "agro_logistics_center": 1
+    },
+    "agricultural_plain": {
+      "agro_logistics_center": 1,
+      "orchard_cooperative": 2
+    },
+    "agri_residential": {
+      "orchard_cooperative": 2,
+      "wholesale_produce_market": 1
+    },
+    "heritage_city": {
+      "heritage_museum": 2,
+      "craft_market": 2,
+      "cultural_heritage_route": 1
+    },
+    "heritage_culture": {
+      "heritage_museum": 2,
+      "craft_market": 1
+    },
+    "arts_crafts": {
+      "craft_market": 2,
+      "arts_campus": 1
+    },
+    "medical_services": {
+      "specialty_hospital": 2,
+      "medical_training_center": 1,
+      "wellness_center": 1
+    },
+    "wellness_tourism": {
+      "wellness_center": 2,
+      "eco_lodge": 1
+    },
+    "flower_garden_city": {
+      "flower_garden": 2,
+      "orchard_cooperative": 1
+    },
+    "garden_residential": {
+      "flower_garden": 1,
+      "orchard_cooperative": 1
+    },
+    "residential_tourism": {
+      "eco_lodge": 1,
+      "public_park": 2
+    },
+    "sports_social": {
+      "sports_complex": 2,
+      "outdoor_recreation_center": 1
+    },
+    "administrative_services": {
+      "municipal_service_center": 2,
+      "post_office": 1
+    },
+    "administrative_technical": {
+      "city_hall": 1,
+      "research_institute": 1
+    },
+    "creative_industries": {
+      "arts_campus": 1,
+      "exhibition_center": 1
+    },
+    "cultural_residential": {
+      "heritage_museum": 1,
+      "cultural_center": 1
+    },
+    "culture_agriculture": {
+      "heritage_museum": 1,
+      "orchard_cooperative": 1
+    },
+    "energy_dryport": {
+      "advanced_energy_center": 1,
+      "freight_terminal": 1,
+      "warehouse_cluster": 1
+    },
+    "family_recreation": {
+      "sports_complex": 1,
+      "flower_garden": 1
+    },
+    "foothill_residential": {
+      "mountain_trailhead": 1,
+      "eco_lodge": 1
+    },
+    "high_density_residential": {
+      "public_park": 2,
+      "community_center": 1
+    },
+    "highland_services": {
+      "mountain_rescue_base": 1,
+      "outdoor_recreation_center": 1
+    },
+    "local_services": {
+      "municipal_service_center": 1,
+      "public_library": 1
+    },
+    "mining_tourism": {
+      "industrial_estate": 1,
+      "mountain_trailhead": 1
+    },
+    "mixed_city": {
+      "business_center": 1,
+      "cultural_center": 1
+    },
+    "mixed_residential": {
+      "public_park": 1,
+      "community_center": 1
+    },
+    "low_density_residential": {
+      "public_park": 2,
+      "orchard_cooperative": 1
+    },
+    "research_education": {
+      "research_institute": 2,
+      "university_campus": 1
+    },
+    "residential_commercial": {
+      "business_center": 1,
+      "shopping_center": 1
+    },
+    "residential_services": {
+      "municipal_service_center": 1,
+      "community_health_center": 1
+    },
+    "river_trade": {
+      "freight_terminal": 1,
+      "marina_and_boathouse": 1
+    },
+    "social_services": {
+      "specialty_hospital": 1,
+      "community_health_center": 2
+    },
+    "water_agriculture": {
+      "aquaculture_center": 1,
+      "agro_logistics_center": 1
+    },
+    "waterfall_tourism": {
+      "nature_interpretation_center": 1,
+      "mountain_trailhead": 2
+    }
+  },
+  "facility_catalog": [
+    {
+      "category_id": "city_hall",
+      "name_prefix_fa": "شهرداری",
+      "name_prefix_en": "City Hall",
+      "group": "government",
+      "counts": {
+        "satellite_city": 1,
+        "township": 0,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        30
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": true
+    },
+    {
+      "category_id": "municipal_service_center",
+      "name_prefix_fa": "مرکز خدمات شهروندی",
+      "name_prefix_en": "Municipal Service Centre",
+      "group": "government",
+      "counts": {
+        "satellite_city": 2,
+        "township": 0,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        60
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": true
+    },
+    {
+      "category_id": "post_office",
+      "name_prefix_fa": "اداره پست",
+      "name_prefix_en": "Post Office",
+      "group": "civic",
+      "counts": {
+        "satellite_city": 2,
+        "township": 0,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        60
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": true
+    },
+    {
+      "category_id": "police_station",
+      "name_prefix_fa": "کلانتری",
+      "name_prefix_en": "Police Station",
+      "group": "safety",
+      "counts": {
+        "satellite_city": 2,
+        "township": 0,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        60
+      ],
+      "operating_profile": "all_day",
+      "public_access": true,
+      "accessibility_required": false
+    },
+    {
+      "category_id": "fire_station",
+      "name_prefix_fa": "ایستگاه آتش‌نشانی",
+      "name_prefix_en": "Fire Station",
+      "group": "safety",
+      "counts": {
+        "satellite_city": 2,
+        "township": 0,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        60
+      ],
+      "operating_profile": "all_day",
+      "public_access": true,
+      "accessibility_required": false
+    },
+    {
+      "category_id": "ambulance_station",
+      "name_prefix_fa": "پایگاه اورژانس",
+      "name_prefix_en": "Ambulance Station",
+      "group": "health",
+      "counts": {
+        "satellite_city": 2,
+        "township": 0,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        60
+      ],
+      "operating_profile": "all_day",
+      "public_access": true,
+      "accessibility_required": true
+    },
+    {
+      "category_id": "general_hospital",
+      "name_prefix_fa": "بیمارستان عمومی",
+      "name_prefix_en": "General Hospital",
+      "group": "health",
+      "counts": {
+        "satellite_city": 1,
+        "township": 0,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        30
+      ],
+      "operating_profile": "all_day",
+      "public_access": true,
+      "accessibility_required": true
+    },
+    {
+      "category_id": "community_health_center",
+      "name_prefix_fa": "مرکز جامع سلامت",
+      "name_prefix_en": "Community Health Centre",
+      "group": "health",
+      "counts": {
+        "satellite_city": 4,
+        "township": 0,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        120
+      ],
+      "operating_profile": "all_day",
+      "public_access": true,
+      "accessibility_required": true
+    },
+    {
+      "category_id": "specialty_clinic",
+      "name_prefix_fa": "درمانگاه تخصصی",
+      "name_prefix_en": "Specialist Clinic",
+      "group": "health",
+      "counts": {
+        "satellite_city": 4,
+        "township": 0,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        120
+      ],
+      "operating_profile": "all_day",
+      "public_access": true,
+      "accessibility_required": true
+    },
+    {
+      "category_id": "pharmacy",
+      "name_prefix_fa": "داروخانه",
+      "name_prefix_en": "Pharmacy",
+      "group": "health",
+      "counts": {
+        "satellite_city": 8,
+        "township": 2,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        240
+      ],
+      "operating_profile": "all_day",
+      "public_access": true,
+      "accessibility_required": true
+    },
+    {
+      "category_id": "diagnostic_lab",
+      "name_prefix_fa": "آزمایشگاه تشخیص طبی",
+      "name_prefix_en": "Diagnostic Laboratory",
+      "group": "health",
+      "counts": {
+        "satellite_city": 2,
+        "township": 0,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        60
+      ],
+      "operating_profile": "all_day",
+      "public_access": true,
+      "accessibility_required": true
+    },
+    {
+      "category_id": "veterinary_clinic",
+      "name_prefix_fa": "درمانگاه دامپزشکی",
+      "name_prefix_en": "Veterinary Clinic",
+      "group": "agriculture",
+      "counts": {
+        "satellite_city": 2,
+        "township": 1,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        60
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": false
+    },
+    {
+      "category_id": "primary_school",
+      "name_prefix_fa": "مدرسه ابتدایی",
+      "name_prefix_en": "Primary School",
+      "group": "education",
+      "counts": {
+        "satellite_city": 8,
+        "township": 2,
+        "village": 1
+      },
+      "capacity_range": [
+        1,
+        240
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": true
+    },
+    {
+      "category_id": "secondary_school",
+      "name_prefix_fa": "دبیرستان",
+      "name_prefix_en": "Secondary School",
+      "group": "education",
+      "counts": {
+        "satellite_city": 4,
+        "township": 1,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        120
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": true
+    },
+    {
+      "category_id": "preschool",
+      "name_prefix_fa": "مرکز پیش‌دبستانی",
+      "name_prefix_en": "Preschool",
+      "group": "education",
+      "counts": {
+        "satellite_city": 8,
+        "township": 2,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        240
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": true
+    },
+    {
+      "category_id": "vocational_college",
+      "name_prefix_fa": "مرکز آموزش فنی‌وحرفه‌ای",
+      "name_prefix_en": "Vocational College",
+      "group": "education",
+      "counts": {
+        "satellite_city": 2,
+        "township": 0,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        60
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": true
+    },
+    {
+      "category_id": "public_library",
+      "name_prefix_fa": "کتابخانه عمومی",
+      "name_prefix_en": "Public Library",
+      "group": "culture",
+      "counts": {
+        "satellite_city": 2,
+        "township": 1,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        60
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": true
+    },
+    {
+      "category_id": "cultural_center",
+      "name_prefix_fa": "مرکز فرهنگی",
+      "name_prefix_en": "Cultural Centre",
+      "group": "culture",
+      "counts": {
+        "satellite_city": 2,
+        "township": 0,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        60
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": true
+    },
+    {
+      "category_id": "theatre_and_cinema",
+      "name_prefix_fa": "مجموعه سینما و نمایش",
+      "name_prefix_en": "Cinema and Theatre Complex",
+      "group": "culture",
+      "counts": {
+        "satellite_city": 1,
+        "township": 0,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        30
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": true
+    },
+    {
+      "category_id": "sports_complex",
+      "name_prefix_fa": "مجموعه ورزشی چندمنظوره",
+      "name_prefix_en": "Multi-purpose Sports Complex",
+      "group": "sport",
+      "counts": {
+        "satellite_city": 2,
+        "township": 0,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        60
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": true
+    },
+    {
+      "category_id": "sports_field",
+      "name_prefix_fa": "زمین ورزشی محلی",
+      "name_prefix_en": "Community Sports Field",
+      "group": "sport",
+      "counts": {
+        "satellite_city": 6,
+        "township": 2,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        180
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": true
+    },
+    {
+      "category_id": "public_park",
+      "name_prefix_fa": "پارک عمومی",
+      "name_prefix_en": "Public Park",
+      "group": "green_space",
+      "counts": {
+        "satellite_city": 10,
+        "township": 2,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        300
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": false
+    },
+    {
+      "category_id": "playground",
+      "name_prefix_fa": "زمین بازی کودکان",
+      "name_prefix_en": "Children's Playground",
+      "group": "green_space",
+      "counts": {
+        "satellite_city": 20,
+        "township": 4,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        600
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": false
+    },
+    {
+      "category_id": "central_market",
+      "name_prefix_fa": "بازار مرکزی",
+      "name_prefix_en": "Central Market",
+      "group": "commerce",
+      "counts": {
+        "satellite_city": 1,
+        "township": 0,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        30
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": true
+    },
+    {
+      "category_id": "neighborhood_market",
+      "name_prefix_fa": "بازار محلی",
+      "name_prefix_en": "Neighbourhood Market",
+      "group": "commerce",
+      "counts": {
+        "satellite_city": 4,
+        "township": 1,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        120
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": true
+    },
+    {
+      "category_id": "supermarket",
+      "name_prefix_fa": "فروشگاه زنجیره‌ای و سوپرمارکت",
+      "name_prefix_en": "Supermarket",
+      "group": "commerce",
+      "counts": {
+        "satellite_city": 12,
+        "township": 3,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        360
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": true
+    },
+    {
+      "category_id": "shopping_center",
+      "name_prefix_fa": "مرکز خرید",
+      "name_prefix_en": "Shopping Centre",
+      "group": "commerce",
+      "counts": {
+        "satellite_city": 2,
+        "township": 0,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        60
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": true
+    },
+    {
+      "category_id": "bus_terminal",
+      "name_prefix_fa": "پایانه اتوبوس منطقه‌ای",
+      "name_prefix_en": "Regional Bus Terminal",
+      "group": "transport",
+      "counts": {
+        "satellite_city": 1,
+        "township": 1,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        30
+      ],
+      "operating_profile": "all_day",
+      "public_access": true,
+      "accessibility_required": true
+    },
+    {
+      "category_id": "commuter_rail_station",
+      "name_prefix_fa": "ایستگاه قطار حومه‌ای",
+      "name_prefix_en": "Commuter Rail Station",
+      "group": "transport",
+      "counts": {
+        "satellite_city": 1,
+        "township": 0,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        30
+      ],
+      "operating_profile": "all_day",
+      "public_access": true,
+      "accessibility_required": true
+    },
+    {
+      "category_id": "taxi_terminal",
+      "name_prefix_fa": "پایانه تاکسی",
+      "name_prefix_en": "Taxi Terminal",
+      "group": "transport",
+      "counts": {
+        "satellite_city": 2,
+        "township": 0,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        60
+      ],
+      "operating_profile": "all_day",
+      "public_access": true,
+      "accessibility_required": true
+    },
+    {
+      "category_id": "fuel_station",
+      "name_prefix_fa": "جایگاه سوخت",
+      "name_prefix_en": "Fuel Station",
+      "group": "utility",
+      "counts": {
+        "satellite_city": 3,
+        "township": 1,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        90
+      ],
+      "operating_profile": "all_day",
+      "public_access": false,
+      "accessibility_required": false
+    },
+    {
+      "category_id": "ev_charging_hub",
+      "name_prefix_fa": "مرکز شارژ خودرو برقی",
+      "name_prefix_en": "EV Charging Hub",
+      "group": "utility",
+      "counts": {
+        "satellite_city": 6,
+        "township": 1,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        180
+      ],
+      "operating_profile": "all_day",
+      "public_access": false,
+      "accessibility_required": false
+    },
+    {
+      "category_id": "water_utility",
+      "name_prefix_fa": "تأسیسات آب‌رسانی",
+      "name_prefix_en": "Water Utility",
+      "group": "utility",
+      "counts": {
+        "satellite_city": 1,
+        "township": 1,
+        "village": 1
+      },
+      "capacity_range": [
+        1,
+        30
+      ],
+      "operating_profile": "all_day",
+      "public_access": false,
+      "accessibility_required": false
+    },
+    {
+      "category_id": "wastewater_plant",
+      "name_prefix_fa": "تصفیه‌خانه فاضلاب",
+      "name_prefix_en": "Wastewater Treatment Plant",
+      "group": "utility",
+      "counts": {
+        "satellite_city": 1,
+        "township": 1,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        30
+      ],
+      "operating_profile": "all_day",
+      "public_access": false,
+      "accessibility_required": false
+    },
+    {
+      "category_id": "power_substation",
+      "name_prefix_fa": "پست برق",
+      "name_prefix_en": "Electrical Substation",
+      "group": "utility",
+      "counts": {
+        "satellite_city": 2,
+        "township": 1,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        60
+      ],
+      "operating_profile": "all_day",
+      "public_access": false,
+      "accessibility_required": false
+    },
+    {
+      "category_id": "recycling_center",
+      "name_prefix_fa": "مرکز بازیافت",
+      "name_prefix_en": "Recycling Centre",
+      "group": "environment",
+      "counts": {
+        "satellite_city": 2,
+        "township": 1,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        60
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": false
+    },
+    {
+      "category_id": "cemetery",
+      "name_prefix_fa": "آرامستان",
+      "name_prefix_en": "Cemetery",
+      "group": "civic",
+      "counts": {
+        "satellite_city": 1,
+        "township": 0,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        30
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": true
+    },
+    {
+      "category_id": "hotel",
+      "name_prefix_fa": "هتل و اقامتگاه",
+      "name_prefix_en": "Hotel",
+      "group": "tourism",
+      "counts": {
+        "satellite_city": 3,
+        "township": 0,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        90
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": false
+    },
+    {
+      "category_id": "restaurant",
+      "name_prefix_fa": "رستوران",
+      "name_prefix_en": "Restaurant",
+      "group": "commerce",
+      "counts": {
+        "satellite_city": 10,
+        "township": 2,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        300
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": true
+    },
+    {
+      "category_id": "bank_branch",
+      "name_prefix_fa": "شعبه بانک",
+      "name_prefix_en": "Bank Branch",
+      "group": "finance",
+      "counts": {
+        "satellite_city": 6,
+        "township": 1,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        180
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": false
+    },
+    {
+      "category_id": "public_toilet",
+      "name_prefix_fa": "سرویس بهداشتی عمومی",
+      "name_prefix_en": "Public Toilet",
+      "group": "civic",
+      "counts": {
+        "satellite_city": 10,
+        "township": 2,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        300
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": true
+    },
+    {
+      "category_id": "university_campus",
+      "name_prefix_fa": "پردیس دانشگاهی",
+      "name_prefix_en": "University Campus",
+      "group": "education",
+      "counts": {
+        "satellite_city": 1,
+        "township": 0,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        30
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": true
+    },
+    {
+      "category_id": "township_admin",
+      "name_prefix_fa": "دفتر مدیریت شهرک",
+      "name_prefix_en": "Township Administration Office",
+      "group": "government",
+      "counts": {
+        "satellite_city": 0,
+        "township": 1,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        30
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": true
+    },
+    {
+      "category_id": "police_post",
+      "name_prefix_fa": "پاسگاه انتظامی",
+      "name_prefix_en": "Police Post",
+      "group": "safety",
+      "counts": {
+        "satellite_city": 0,
+        "township": 1,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        30
+      ],
+      "operating_profile": "all_day",
+      "public_access": true,
+      "accessibility_required": false
+    },
+    {
+      "category_id": "fire_response_point",
+      "name_prefix_fa": "پایگاه آتش‌نشانی و امداد",
+      "name_prefix_en": "Fire Response Point",
+      "group": "safety",
+      "counts": {
+        "satellite_city": 0,
+        "township": 1,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        30
+      ],
+      "operating_profile": "all_day",
+      "public_access": true,
+      "accessibility_required": false
+    },
+    {
+      "category_id": "ambulance_point",
+      "name_prefix_fa": "پایگاه فوریت پزشکی",
+      "name_prefix_en": "Emergency Medical Point",
+      "group": "health",
+      "counts": {
+        "satellite_city": 0,
+        "township": 1,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        30
+      ],
+      "operating_profile": "all_day",
+      "public_access": true,
+      "accessibility_required": true
+    },
+    {
+      "category_id": "health_clinic",
+      "name_prefix_fa": "درمانگاه شهرک",
+      "name_prefix_en": "Township Health Clinic",
+      "group": "health",
+      "counts": {
+        "satellite_city": 0,
+        "township": 1,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        30
+      ],
+      "operating_profile": "all_day",
+      "public_access": true,
+      "accessibility_required": true
+    },
+    {
+      "category_id": "library_reading_room",
+      "name_prefix_fa": "کتابخانه و سالن مطالعه",
+      "name_prefix_en": "Library and Reading Room",
+      "group": "culture",
+      "counts": {
+        "satellite_city": 0,
+        "township": 1,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        30
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": true
+    },
+    {
+      "category_id": "community_center",
+      "name_prefix_fa": "خانه فرهنگ و اجتماع",
+      "name_prefix_en": "Community Centre",
+      "group": "culture",
+      "counts": {
+        "satellite_city": 0,
+        "township": 1,
+        "village": 1
+      },
+      "capacity_range": [
+        1,
+        30
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": true
+    },
+    {
+      "category_id": "local_sports_court",
+      "name_prefix_fa": "مجموعه ورزشی محلی",
+      "name_prefix_en": "Local Sports Court",
+      "group": "sport",
+      "counts": {
+        "satellite_city": 0,
+        "township": 2,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        60
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": true
+    },
+    {
+      "category_id": "local_park",
+      "name_prefix_fa": "بوستان محلی",
+      "name_prefix_en": "Local Park",
+      "group": "green_space",
+      "counts": {
+        "satellite_city": 0,
+        "township": 2,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        60
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": false
+    },
+    {
+      "category_id": "local_playground",
+      "name_prefix_fa": "زمین بازی محلی",
+      "name_prefix_en": "Local Playground",
+      "group": "green_space",
+      "counts": {
+        "satellite_city": 0,
+        "township": 4,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        120
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": false
+    },
+    {
+      "category_id": "grocery_store",
+      "name_prefix_fa": "فروشگاه مواد غذایی",
+      "name_prefix_en": "Grocery Store",
+      "group": "commerce",
+      "counts": {
+        "satellite_city": 0,
+        "township": 3,
+        "village": 1
+      },
+      "capacity_range": [
+        1,
+        90
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": true
+    },
+    {
+      "category_id": "local_bus_stop",
+      "name_prefix_fa": "ایستگاه اتوبوس محلی",
+      "name_prefix_en": "Local Bus Stop",
+      "group": "transport",
+      "counts": {
+        "satellite_city": 0,
+        "township": 2,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        60
+      ],
+      "operating_profile": "all_day",
+      "public_access": true,
+      "accessibility_required": true
+    },
+    {
+      "category_id": "rural_minibus_terminal",
+      "name_prefix_fa": "پایانه مینی‌بوس روستایی",
+      "name_prefix_en": "Rural Minibus Terminal",
+      "group": "transport",
+      "counts": {
+        "satellite_city": 0,
+        "township": 1,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        30
+      ],
+      "operating_profile": "all_day",
+      "public_access": true,
+      "accessibility_required": true
+    },
+    {
+      "category_id": "township_fuel_point",
+      "name_prefix_fa": "جایگاه سوخت شهرک",
+      "name_prefix_en": "Township Fuel Point",
+      "group": "utility",
+      "counts": {
+        "satellite_city": 0,
+        "township": 1,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        30
+      ],
+      "operating_profile": "all_day",
+      "public_access": false,
+      "accessibility_required": false
+    },
+    {
+      "category_id": "ev_charging_point",
+      "name_prefix_fa": "ایستگاه شارژ برقی",
+      "name_prefix_en": "EV Charging Point",
+      "group": "utility",
+      "counts": {
+        "satellite_city": 0,
+        "township": 1,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        30
+      ],
+      "operating_profile": "all_day",
+      "public_access": false,
+      "accessibility_required": false
+    },
+    {
+      "category_id": "water_tank",
+      "name_prefix_fa": "مخزن و ایستگاه آب",
+      "name_prefix_en": "Water Tank and Pump",
+      "group": "utility",
+      "counts": {
+        "satellite_city": 0,
+        "township": 1,
+        "village": 1
+      },
+      "capacity_range": [
+        1,
+        30
+      ],
+      "operating_profile": "all_day",
+      "public_access": false,
+      "accessibility_required": false
+    },
+    {
+      "category_id": "wastewater_station",
+      "name_prefix_fa": "ایستگاه تصفیه محلی",
+      "name_prefix_en": "Local Wastewater Station",
+      "group": "utility",
+      "counts": {
+        "satellite_city": 0,
+        "township": 1,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        30
+      ],
+      "operating_profile": "all_day",
+      "public_access": false,
+      "accessibility_required": false
+    },
+    {
+      "category_id": "waste_collection_depot",
+      "name_prefix_fa": "پایگاه جمع‌آوری پسماند",
+      "name_prefix_en": "Waste Collection Depot",
+      "group": "environment",
+      "counts": {
+        "satellite_city": 0,
+        "township": 1,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        30
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": false
+    },
+    {
+      "category_id": "postal_agent",
+      "name_prefix_fa": "دفتر خدمات پستی",
+      "name_prefix_en": "Postal Agent",
+      "group": "civic",
+      "counts": {
+        "satellite_city": 0,
+        "township": 1,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        30
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": true
+    },
+    {
+      "category_id": "bank_agent",
+      "name_prefix_fa": "دفتر خدمات بانکی",
+      "name_prefix_en": "Banking Agent",
+      "group": "finance",
+      "counts": {
+        "satellite_city": 0,
+        "township": 1,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        30
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": false
+    },
+    {
+      "category_id": "village_council",
+      "name_prefix_fa": "دهیاری",
+      "name_prefix_en": "Village Council",
+      "group": "government",
+      "counts": {
+        "satellite_city": 0,
+        "township": 0,
+        "village": 1
+      },
+      "capacity_range": [
+        1,
+        30
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": true
+    },
+    {
+      "category_id": "village_general_store",
+      "name_prefix_fa": "بقالی و فروشگاه روستایی",
+      "name_prefix_en": "Village General Store",
+      "group": "commerce",
+      "counts": {
+        "satellite_city": 0,
+        "township": 0,
+        "village": 1
+      },
+      "capacity_range": [
+        1,
+        30
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": true
+    },
+    {
+      "category_id": "rural_health_post",
+      "name_prefix_fa": "خانه بهداشت روستایی",
+      "name_prefix_en": "Rural Health Post",
+      "group": "health",
+      "counts": {
+        "satellite_city": 0,
+        "township": 0,
+        "village": 1
+      },
+      "capacity_range": [
+        1,
+        30
+      ],
+      "operating_profile": "all_day",
+      "public_access": true,
+      "accessibility_required": true
+    },
+    {
+      "category_id": "rural_bus_stop",
+      "name_prefix_fa": "ایستگاه اتوبوس روستایی",
+      "name_prefix_en": "Rural Bus Stop",
+      "group": "transport",
+      "counts": {
+        "satellite_city": 0,
+        "township": 0,
+        "village": 1
+      },
+      "capacity_range": [
+        1,
+        30
+      ],
+      "operating_profile": "all_day",
+      "public_access": true,
+      "accessibility_required": true
+    },
+    {
+      "category_id": "rural_water_point",
+      "name_prefix_fa": "آب‌انبار و شیر برداشت عمومی",
+      "name_prefix_en": "Rural Water Point",
+      "group": "utility",
+      "counts": {
+        "satellite_city": 0,
+        "township": 0,
+        "village": 1
+      },
+      "capacity_range": [
+        1,
+        30
+      ],
+      "operating_profile": "all_day",
+      "public_access": false,
+      "accessibility_required": false
+    },
+    {
+      "category_id": "rural_waste_point",
+      "name_prefix_fa": "نقطه جمع‌آوری پسماند روستایی",
+      "name_prefix_en": "Rural Waste Collection Point",
+      "group": "environment",
+      "counts": {
+        "satellite_city": 0,
+        "township": 0,
+        "village": 1
+      },
+      "capacity_range": [
+        1,
+        30
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": false
+    },
+    {
+      "category_id": "agricultural_cooperative",
+      "name_prefix_fa": "تعاونی کشاورزی",
+      "name_prefix_en": "Agricultural Cooperative",
+      "group": "agriculture",
+      "counts": {
+        "satellite_city": 0,
+        "township": 0,
+        "village": 1
+      },
+      "capacity_range": [
+        1,
+        30
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": false
+    },
+    {
+      "category_id": "village_school",
+      "name_prefix_fa": "مدرسه روستایی",
+      "name_prefix_en": "Village School",
+      "group": "education",
+      "counts": {
+        "satellite_city": 0,
+        "township": 0,
+        "village": 1
+      },
+      "capacity_range": [
+        1,
+        30
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": true
+    },
+    {
+      "category_id": "demand_pickup_point",
+      "name_prefix_fa": "نقطه سوارشدن مینی‌بوس درخواستی",
+      "name_prefix_en": "Demand-responsive Pickup Point",
+      "group": "transport",
+      "counts": {
+        "satellite_city": 0,
+        "township": 0,
+        "village": 1
+      },
+      "capacity_range": [
+        1,
+        30
+      ],
+      "operating_profile": "all_day",
+      "public_access": true,
+      "accessibility_required": true
+    },
+    {
+      "category_id": "mountain_rescue_base",
+      "name_prefix_fa": "پایگاه امداد کوهستان",
+      "name_prefix_en": "Mountain Rescue Base",
+      "group": "safety",
+      "counts": {
+        "satellite_city": 0,
+        "township": 0,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        4
+      ],
+      "operating_profile": "all_day",
+      "public_access": true,
+      "accessibility_required": false
+    },
+    {
+      "category_id": "mountain_trailhead",
+      "name_prefix_fa": "ورودی مسیرهای کوه‌پیمایی",
+      "name_prefix_en": "Mountain Trailhead",
+      "group": "tourism",
+      "counts": {
+        "satellite_city": 0,
+        "township": 0,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        4
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": false
+    },
+    {
+      "category_id": "outdoor_recreation_center",
+      "name_prefix_fa": "مرکز ورزش و تفریح کوهستان",
+      "name_prefix_en": "Outdoor Recreation Centre",
+      "group": "sport",
+      "counts": {
+        "satellite_city": 0,
+        "township": 0,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        4
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": true
+    },
+    {
+      "category_id": "nature_interpretation_center",
+      "name_prefix_fa": "مرکز معرفی طبیعت",
+      "name_prefix_en": "Nature Interpretation Centre",
+      "group": "tourism",
+      "counts": {
+        "satellite_city": 0,
+        "township": 0,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        4
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": false
+    },
+    {
+      "category_id": "eco_lodge",
+      "name_prefix_fa": "اقامتگاه بوم‌گردی",
+      "name_prefix_en": "Eco Lodge",
+      "group": "tourism",
+      "counts": {
+        "satellite_city": 0,
+        "township": 0,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        4
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": false
+    },
+    {
+      "category_id": "innovation_campus",
+      "name_prefix_fa": "پردیس نوآوری و فناوری",
+      "name_prefix_en": "Innovation Campus",
+      "group": "industry",
+      "counts": {
+        "satellite_city": 0,
+        "township": 0,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        4
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": false,
+      "accessibility_required": false
+    },
+    {
+      "category_id": "data_center",
+      "name_prefix_fa": "مرکز داده",
+      "name_prefix_en": "Data Centre",
+      "group": "industry",
+      "counts": {
+        "satellite_city": 0,
+        "township": 0,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        4
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": false,
+      "accessibility_required": false
+    },
+    {
+      "category_id": "research_institute",
+      "name_prefix_fa": "پژوهشگاه تخصصی",
+      "name_prefix_en": "Specialist Research Institute",
+      "group": "education",
+      "counts": {
+        "satellite_city": 0,
+        "township": 0,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        4
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": true
+    },
+    {
+      "category_id": "arts_campus",
+      "name_prefix_fa": "پردیس هنر و صنایع خلاق",
+      "name_prefix_en": "Arts and Creative Industries Campus",
+      "group": "culture",
+      "counts": {
+        "satellite_city": 0,
+        "township": 0,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        4
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": true
+    },
+    {
+      "category_id": "exhibition_center",
+      "name_prefix_fa": "مرکز نمایشگاهی",
+      "name_prefix_en": "Exhibition Centre",
+      "group": "commerce",
+      "counts": {
+        "satellite_city": 0,
+        "township": 0,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        4
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": true
+    },
+    {
+      "category_id": "business_center",
+      "name_prefix_fa": "مرکز کسب‌وکار و مالی",
+      "name_prefix_en": "Business and Finance Centre",
+      "group": "finance",
+      "counts": {
+        "satellite_city": 0,
+        "township": 0,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        4
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": false
+    },
+    {
+      "category_id": "freight_terminal",
+      "name_prefix_fa": "پایانه بار و لجستیک",
+      "name_prefix_en": "Freight and Logistics Terminal",
+      "group": "industry",
+      "counts": {
+        "satellite_city": 0,
+        "township": 0,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        4
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": false,
+      "accessibility_required": false
+    },
+    {
+      "category_id": "warehouse_cluster",
+      "name_prefix_fa": "ناحیه انبارداری و توزیع",
+      "name_prefix_en": "Warehouse and Distribution Cluster",
+      "group": "industry",
+      "counts": {
+        "satellite_city": 0,
+        "township": 0,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        4
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": false,
+      "accessibility_required": false
+    },
+    {
+      "category_id": "industrial_estate",
+      "name_prefix_fa": "شهرک صنعتی",
+      "name_prefix_en": "Industrial Estate",
+      "group": "industry",
+      "counts": {
+        "satellite_city": 0,
+        "township": 0,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        4
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": false,
+      "accessibility_required": false
+    },
+    {
+      "category_id": "industrial_fire_unit",
+      "name_prefix_fa": "واحد آتش‌نشانی صنعتی",
+      "name_prefix_en": "Industrial Fire Unit",
+      "group": "safety",
+      "counts": {
+        "satellite_city": 0,
+        "township": 0,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        4
+      ],
+      "operating_profile": "all_day",
+      "public_access": true,
+      "accessibility_required": false
+    },
+    {
+      "category_id": "advanced_energy_center",
+      "name_prefix_fa": "مرکز انرژی پیشرفته",
+      "name_prefix_en": "Advanced Energy Centre",
+      "group": "industry",
+      "counts": {
+        "satellite_city": 0,
+        "township": 0,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        4
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": false,
+      "accessibility_required": false
+    },
+    {
+      "category_id": "aquaculture_center",
+      "name_prefix_fa": "مرکز آبزی‌پروری",
+      "name_prefix_en": "Aquaculture Centre",
+      "group": "agriculture",
+      "counts": {
+        "satellite_city": 0,
+        "township": 0,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        4
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": false
+    },
+    {
+      "category_id": "marina_and_boathouse",
+      "name_prefix_fa": "اسکله تفریحی و قایق‌رانی",
+      "name_prefix_en": "Marina and Boathouse",
+      "group": "tourism",
+      "counts": {
+        "satellite_city": 0,
+        "township": 0,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        4
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": false
+    },
+    {
+      "category_id": "water_sports_center",
+      "name_prefix_fa": "مرکز ورزش‌های آبی",
+      "name_prefix_en": "Water Sports Centre",
+      "group": "sport",
+      "counts": {
+        "satellite_city": 0,
+        "township": 0,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        4
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": true
+    },
+    {
+      "category_id": "food_processing_market",
+      "name_prefix_fa": "بازار فرآوری محصولات غذایی",
+      "name_prefix_en": "Food Processing Market",
+      "group": "agriculture",
+      "counts": {
+        "satellite_city": 0,
+        "township": 0,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        4
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": false
+    },
+    {
+      "category_id": "agro_logistics_center",
+      "name_prefix_fa": "مرکز لجستیک کشاورزی",
+      "name_prefix_en": "Agricultural Logistics Centre",
+      "group": "agriculture",
+      "counts": {
+        "satellite_city": 0,
+        "township": 0,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        4
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": false
+    },
+    {
+      "category_id": "heritage_museum",
+      "name_prefix_fa": "موزه میراث محلی",
+      "name_prefix_en": "Local Heritage Museum",
+      "group": "culture",
+      "counts": {
+        "satellite_city": 0,
+        "township": 0,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        4
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": true
+    },
+    {
+      "category_id": "craft_market",
+      "name_prefix_fa": "بازار صنایع دستی",
+      "name_prefix_en": "Craft Market",
+      "group": "commerce",
+      "counts": {
+        "satellite_city": 0,
+        "township": 0,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        4
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": true
+    },
+    {
+      "category_id": "specialty_hospital",
+      "name_prefix_fa": "بیمارستان تخصصی",
+      "name_prefix_en": "Specialist Hospital",
+      "group": "health",
+      "counts": {
+        "satellite_city": 0,
+        "township": 0,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        4
+      ],
+      "operating_profile": "all_day",
+      "public_access": true,
+      "accessibility_required": true
+    },
+    {
+      "category_id": "medical_training_center",
+      "name_prefix_fa": "مرکز آموزش علوم پزشکی",
+      "name_prefix_en": "Medical Training Centre",
+      "group": "education",
+      "counts": {
+        "satellite_city": 0,
+        "township": 0,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        4
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": true
+    },
+    {
+      "category_id": "wellness_center",
+      "name_prefix_fa": "مرکز سلامت و تندرستی",
+      "name_prefix_en": "Wellness Centre",
+      "group": "health",
+      "counts": {
+        "satellite_city": 0,
+        "township": 0,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        4
+      ],
+      "operating_profile": "all_day",
+      "public_access": true,
+      "accessibility_required": true
+    },
+    {
+      "category_id": "flower_garden",
+      "name_prefix_fa": "باغ گل و گیاه‌شناسی",
+      "name_prefix_en": "Botanical and Flower Garden",
+      "group": "green_space",
+      "counts": {
+        "satellite_city": 0,
+        "township": 0,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        4
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": false
+    },
+    {
+      "category_id": "orchard_cooperative",
+      "name_prefix_fa": "تعاونی باغداران",
+      "name_prefix_en": "Orchard Cooperative",
+      "group": "agriculture",
+      "counts": {
+        "satellite_city": 0,
+        "township": 0,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        4
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": false
+    },
+    {
+      "category_id": "wholesale_produce_market",
+      "name_prefix_fa": "بازار عمده محصولات کشاورزی",
+      "name_prefix_en": "Wholesale Produce Market",
+      "group": "commerce",
+      "counts": {
+        "satellite_city": 0,
+        "township": 0,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        4
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": true
+    },
+    {
+      "category_id": "cultural_heritage_route",
+      "name_prefix_fa": "پایگاه گردشگری میراث",
+      "name_prefix_en": "Heritage Tourism Base",
+      "group": "tourism",
+      "counts": {
+        "satellite_city": 0,
+        "township": 0,
+        "village": 0
+      },
+      "capacity_range": [
+        1,
+        4
+      ],
+      "operating_profile": "daytime_and_evening",
+      "public_access": true,
+      "accessibility_required": false
+    },
+    {
+      "category_id": "student_housing",
+      "name_prefix_fa": "مجموعه خوابگاه دانشجویی",
+      "name_prefix_en": "Student Housing Complex",
+      "group": "education",
+      "counts": {
+        "satellite_city": 0,
+        "township": 0,
+        "village": 0
+      },
+      "capacity_range": [
+        100,
+        1200
+      ],
+      "operating_profile": "all_day",
+      "public_access": false,
+      "accessibility_required": true
+    }
+  ],
+  "social_venue_reference": {
+    "file": "data/world/settlement_social_venues.json",
+    "rule": "Reuse existing social_venues output for coffeehouses, cafes, bars/pubs, casinos, nightclubs, mosques, churches and village worship halls; do not duplicate those venue records here."
+  },
+  "accessibility_contract": {
+    "step_free_public_entrances": true,
+    "accessible_restrooms": true,
+    "tactile_wayfinding": true,
+    "audio_wayfinding": true,
+    "audible_announcements_at_transit": true,
+    "screen_reader_compatible_information": true,
+    "accessible_vehicle_boarding": true
+  },
+  "geometry_policy": {
+    "facility_locations": "deterministic_offsets_inside_settlement_planning_anchor_cluster",
+    "street_names": "generated_named_street_plan_without_claiming_routable_street_geometry",
+    "building_footprints": "not_yet_generated",
+    "parcel_boundaries": "not_surveyed",
+    "status": "planning_anchor_only"
+  },
+  "city_service_mapping": {
+    "municipal_office": "city_hall",
+    "secondary_school": "secondary_school",
+    "health_center": "community_health_center",
+    "fire_station": "fire_station",
+    "police_station": "police_station",
+    "public_market": "central_market",
+    "sports_center": "sports_complex",
+    "public_park": "public_park",
+    "intercity_bus_terminal": "bus_terminal"
+  },
+  "township_service_mapping": {
+    "township_administration": "township_admin",
+    "primary_school": "primary_school",
+    "health_clinic": "health_clinic",
+    "local_market": "neighborhood_market",
+    "community_center": "community_center",
+    "public_park": "local_park",
+    "fire_response_point": "fire_response_point",
+    "regional_bus_terminal": "bus_terminal"
+  }
+}
