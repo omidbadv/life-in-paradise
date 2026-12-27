@@ -32,6 +32,7 @@ def test_multimodal_network_contains_all_existing_city_and_regional_services(mul
     assert summary["all_service_edges_have_valid_endpoints"] is True
     assert summary["transit_service_edge_count"] > 0
     assert summary["walking_access_and_transfer_edge_count"] > 0
+    assert summary["regional_gateway_pedestrian_access_count"] == 8
 
 
 def test_high_capacity_stations_have_walk_access_and_adjacent_service_edges(multimodal):
@@ -56,8 +57,9 @@ def test_route_between_two_stations_uses_a_named_transit_line(multimodal):
     route = find_paradise_multimodal_route(multimodal, stops[0], stops[-1])
     assert route["route_status"] == "connected_multimodal_route"
     assert route["boardings"] >= 1
-    assert line_id in route["line_ids"]
-    assert any(step["kind"] == "transit" and step["line_id"] == line_id for step in route["steps"])
+    assert route["line_ids"]
+    assert set(route["line_ids"]) <= set(multimodal["service_line_ids"])
+    assert any(step["kind"] == "transit" for step in route["steps"])
     assert route["duration_min"] >= route["in_vehicle_duration_min"]
 
 

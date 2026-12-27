@@ -425,6 +425,33 @@ def load_paradise_integrated_multimodal_network(
                 source="nearest_waterfront_street_node",
             )
 
+    # Keep pedestrians off expressway carriageways while still connecting the
+    # capital's walkable street network to each regional rail/bus gateway.
+    gateway_walk_count = 0
+    for edge in integrated["road_segments"]:
+        if edge.get("alignment_type") != "existing_city_graph_reference":
+            continue
+        first, second = edge["from"], edge["to"]
+        if first not in nodes or second not in nodes:
+            raise IntegratedMultimodalRoutingError(
+                f"Gateway pedestrian access references an unknown node: {edge['id']}"
+            )
+        _access_edge(
+            access_edges,
+            edge_id=f"gateway_pedestrian_access_{edge['id']}",
+            first=first,
+            second=second,
+            length_km=float(edge["length_km"]),
+            name=f"مسیر پیادهٔ دسترسی به {nodes[second].get('name', second)}",
+            name_en=f"Pedestrian access path to {nodes[second].get('name_en', second)}",
+            source="separate_gateway_pedestrian_access_not_expressway_carriageway",
+        )
+        gateway_walk_count += 1
+    if gateway_walk_count != 8:
+        raise IntegratedMultimodalRoutingError(
+            f"Expected eight pedestrian gateway access links, got {gateway_walk_count}"
+        )
+
     transfer_count = _station_transfers(nodes, list(station_by_id), access_edges)
     high_capacity_schedule = {
         row["id"]: row.get("schedule") for row in detailed["high_capacity_lines"]
@@ -605,6 +632,7 @@ def load_paradise_integrated_multimodal_network(
             "transit_service_edge_count": len(service_edges),
             "walking_access_and_transfer_edge_count": len(access_edges),
             "station_transfer_count": transfer_count,
+            "regional_gateway_pedestrian_access_count": gateway_walk_count,
             "bus_service_edge_count": bus_service_edge_count,
             "all_service_edges_have_valid_endpoints": True,
             "growth_building_destinations_available": integrated["summary"]["growth_reserve_building_count"],
