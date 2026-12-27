@@ -1,0 +1,389 @@
+{
+  "schema_version": 1,
+  "city_id": "city_paradise",
+  "name": "سیاست هندسهٔ تفصیلی خیابان، بلوک، قطعه و ساختمان حومه پردیس",
+  "en": "Paradise Periphery Detailed Street, Block, Parcel and Building Geometry Policy",
+  "status": "deterministic_compact_detailed_cores_with_reserved_growth_land",
+  "scope": {
+    "satellite_cities": 60,
+    "townships": 100,
+    "new_villages": 600,
+    "legacy_villages": 5,
+    "total_settlements": 765
+  },
+  "preservation": {
+    "periphery_catalogue": "data/world/cities/paradise_metropolitan_periphery.json",
+    "facilities_catalogue": "data/world/cities/paradise_periphery_facilities.json",
+    "regional_network": "data/world/cities/paradise_periphery_network.json",
+    "national_atlas": "data/world/atlas.json",
+    "preserve_all_existing_ids_names_centroids_parent_ids_sector_ids_and_population_targets": true,
+    "preserve_city_48_municipal_districts_and_50_central_neighbourhoods": true,
+    "preserve_all_existing_capital_roads_blocks_transit_and_facilities": true,
+    "preserve_original_land_area_budgets": true,
+    "legacy_villages_are_enclaves_and_do_not_replace_or_reassign_capital_districts": true
+  },
+  "coordinate_frame": {
+    "unit": "km",
+    "projection": "fictional_local_cartesian",
+    "x_axis": "east",
+    "y_axis": "north",
+    "local_frame": "x_radial_outward_from_metropolitan_origin_y_tangential_counterclockwise",
+    "grid_rotation": "radial_bearing_of_preserved_settlement_centroid"
+  },
+  "geometry_profiles": {
+    "satellite_city": {
+      "core_dimensions_km": {
+        "radial": 1,
+        "tangential": 1
+      },
+      "grid": {
+        "radial_rows": 12,
+        "tangential_columns": 12
+      },
+      "parcel_subdivision": {
+        "radial_rows": 2,
+        "tangential_columns": 2
+      },
+      "blocks_per_settlement": 144,
+      "parcels_per_settlement": 576,
+      "district_zones": 8,
+      "public_street_names_existing": 16,
+      "road_width_m": {
+        "primary": 18,
+        "collector": 14,
+        "local": 10
+      },
+      "road_speed_kmh": {
+        "primary": 50,
+        "collector": 35,
+        "local": 25
+      },
+      "residential_building_floors": [
+        5,
+        14
+      ],
+      "residential_units_per_floor": [
+        2,
+        3
+      ],
+      "facility_building_floors": [
+        1,
+        8
+      ],
+      "road_surface": "asphalt"
+    },
+    "township": {
+      "core_dimensions_km": {
+        "radial": 0.62,
+        "tangential": 0.42
+      },
+      "grid": {
+        "radial_rows": 6,
+        "tangential_columns": 4
+      },
+      "parcel_subdivision": {
+        "radial_rows": 3,
+        "tangential_columns": 3
+      },
+      "blocks_per_settlement": 24,
+      "parcels_per_settlement": 216,
+      "district_zones": 4,
+      "public_street_names_existing": 8,
+      "road_width_m": {
+        "primary": 12,
+        "collector": 10,
+        "local": 8
+      },
+      "road_speed_kmh": {
+        "primary": 40,
+        "collector": 25,
+        "local": 20
+      },
+      "residential_building_floors": [
+        3,
+        7
+      ],
+      "residential_units_per_floor": [
+        2,
+        3
+      ],
+      "facility_building_floors": [
+        1,
+        5
+      ],
+      "road_surface": "asphalt"
+    },
+    "village": {
+      "core_dimensions_km": {
+        "radial": 0.2,
+        "tangential": 0.06
+      },
+      "grid": {
+        "radial_rows": 5,
+        "tangential_columns": 2
+      },
+      "parcel_subdivision": {
+        "radial_rows": 3,
+        "tangential_columns": 2
+      },
+      "blocks_per_settlement": 10,
+      "parcels_per_settlement": 60,
+      "district_zones": 2,
+      "public_street_names_existing": 4,
+      "road_width_m": {
+        "primary": 7,
+        "collector": 6,
+        "local": 5.5
+      },
+      "road_speed_kmh": {
+        "primary": 25,
+        "collector": 20,
+        "local": 15
+      },
+      "residential_building_floors": [
+        1,
+        3
+      ],
+      "residential_units_per_floor": [
+        1,
+        2
+      ],
+      "facility_building_floors": [
+        1,
+        3
+      ],
+      "road_surface": "compacted_gravel"
+    },
+    "legacy_village": {
+      "core_dimensions_km": {
+        "radial": 0.2,
+        "tangential": 0.06
+      },
+      "grid": {
+        "radial_rows": 5,
+        "tangential_columns": 2
+      },
+      "parcel_subdivision": {
+        "radial_rows": 3,
+        "tangential_columns": 2
+      },
+      "blocks_per_settlement": 10,
+      "parcels_per_settlement": 60,
+      "district_zones": 2,
+      "public_street_names_existing": 4,
+      "road_width_m": {
+        "primary": 7,
+        "collector": 6,
+        "local": 5.5
+      },
+      "road_speed_kmh": {
+        "primary": 25,
+        "collector": 20,
+        "local": 15
+      },
+      "residential_building_floors": [
+        1,
+        3
+      ],
+      "residential_units_per_floor": [
+        1,
+        2
+      ],
+      "facility_building_floors": [
+        1,
+        3
+      ],
+      "road_surface": "compacted_gravel"
+    }
+  },
+  "street_naming": {
+    "preserve_existing_local_street_names": true,
+    "add_supplemental_names_when_grid_has_more_corridors": true,
+    "supplemental_fa_suffixes": [
+      "بلوار بهار",
+      "بلوار فرهنگ",
+      "خیابان سپهر",
+      "خیابان باران",
+      "خیابان سروستان",
+      "خیابان دانش",
+      "خیابان نیلوفر",
+      "خیابان آفتاب",
+      "خیابان مهر",
+      "خیابان کوثر",
+      "خیابان رودکی",
+      "خیابان باغستان",
+      "خیابان چشمه",
+      "خیابان لاله",
+      "خیابان کارآفرین",
+      "خیابان ارغوان",
+      "خیابان گلستان",
+      "خیابان آزادگان",
+      "خیابان ورزش",
+      "خیابان سلامت",
+      "خیابان بازار",
+      "خیابان امید",
+      "خیابان آسمان",
+      "خیابان نگارستان",
+      "خیابان دشت",
+      "خیابان نارون",
+      "خیابان فرهنگ‌سرا",
+      "خیابان کوشش",
+      "خیابان آبیار",
+      "خیابان پارک"
+    ],
+    "supplemental_en_suffixes": [
+      "Bahar Boulevard",
+      "Farhang Boulevard",
+      "Sepehr Street",
+      "Baran Street",
+      "Sarvestan Street",
+      "Danesh Street",
+      "Niloufar Street",
+      "Aftab Street",
+      "Mehr Street",
+      "Kowsar Street",
+      "Rudaki Street",
+      "Baghestan Street",
+      "Cheshmeh Street",
+      "Laleh Street",
+      "Karafarin Street",
+      "Arghavan Street",
+      "Golestan Street",
+      "Azadegan Street",
+      "Varzesh Street",
+      "Salamat Street",
+      "Bazaar Street",
+      "Omid Street",
+      "Aseman Street",
+      "Negarestan Street",
+      "Dasht Street",
+      "Narvan Street",
+      "Farhang Centre Street",
+      "Koushesh Street",
+      "Ab-yar Street",
+      "Park Street"
+    ]
+  },
+  "land_use_weights": {
+    "satellite_city": {
+      "residential": 34,
+      "commercial": 10,
+      "civic": 8,
+      "education_health": 10,
+      "industry_employment": 12,
+      "parks_recreation": 14,
+      "transport_utilities": 12
+    },
+    "township": {
+      "residential": 40,
+      "commercial": 9,
+      "civic": 9,
+      "education_health": 9,
+      "local_employment": 8,
+      "parks_agriculture": 15,
+      "transport_utilities": 10
+    },
+    "village": {
+      "residential": 24,
+      "local_commerce": 5,
+      "civic": 5,
+      "education_health": 5,
+      "agriculture_or_orchard": 48,
+      "green_natural": 8,
+      "roads_utilities": 5
+    }
+  },
+  "roads": {
+    "allowed_modes_city": [
+      "road",
+      "bus",
+      "taxi",
+      "emergency",
+      "cycle",
+      "walk"
+    ],
+    "allowed_modes_township": [
+      "road",
+      "bus",
+      "minibus",
+      "taxi",
+      "emergency",
+      "cycle",
+      "walk"
+    ],
+    "allowed_modes_village": [
+      "road",
+      "minibus",
+      "taxi",
+      "emergency",
+      "cycle",
+      "walk"
+    ],
+    "sidewalk_city": true,
+    "sidewalk_township": true,
+    "accessible_crossings": true,
+    "tactile_crossings": true,
+    "audible_wayfinding": true,
+    "screen_reader_address_data": true,
+    "geometry_status": "generated_straight_grid_segments_game_routable_not_surveyed"
+  },
+  "blocks": {
+    "polygon_type": "closed_four_corner_polygon",
+    "road_edge_setback_uses_half_right_of_way": true,
+    "shared_frontage_ids_required": true,
+    "geometry_status": "generated_local_block_polygon"
+  },
+  "parcels": {
+    "geometry_type": "closed_four_corner_polygon",
+    "parcel_access": "frontage_or_shared_court_connection",
+    "address_numbering": "unique_even_odd_per_frontage_block",
+    "geometry_status": "generated_cadastral_style_game_parcel_not_legal_survey"
+  },
+  "buildings": {
+    "footprint_type": "closed_four_corner_polygon",
+    "footprint_inset_ratio": 0.62,
+    "minimum_setback_m": 2,
+    "residential_unit_counts_by_tier": {
+      "satellite_city": [
+        12,
+        42
+      ],
+      "township": [
+        8,
+        24
+      ],
+      "village": [
+        2,
+        6
+      ]
+    },
+    "facility_use_from_facility_category": true,
+    "accessibility_for_public_buildings": true,
+    "building_geometry_status": "generated_game_building_footprint_not_construction_documentation"
+  },
+  "access_connectors": {
+    "all_new_settlements_connect_to_existing_periphery_network_node": true,
+    "legacy_villages_connect_to_nearest_existing_citywide_district_hub": true,
+    "modes": [
+      "road",
+      "taxi",
+      "emergency",
+      "walk"
+    ],
+    "legacy_geometry_status": "planned_access_connector_reference_not_new_capital_street"
+  },
+  "growth_reserve": {
+    "retain_original_built_up_footprint_km2": true,
+    "detailed_grid_maps_compact_non_overlapping_core": true,
+    "remaining_area_is_reserved_for_future_neighbourhood_expansion": true,
+    "no_centroid_or_boundary_anchor_repositioning": true
+  },
+  "accessibility": {
+    "step_free_public_buildings": true,
+    "accessible_public_facility_entrances": true,
+    "tactile_wayfinding": true,
+    "audible_crossing_signals": true,
+    "screen_reader_street_and_address_metadata": true,
+    "continuous_pedestrian_sidewalks_in_city_and_township_cores": true
+  }
+}
