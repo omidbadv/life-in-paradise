@@ -1,0 +1,304 @@
+{
+  "schema_version": 1,
+  "expansion_id": "paradise_5300_transport_and_city_community",
+  "status": "additive_planning_layer_pending_geometry_and_routing_migration",
+  "compatibility": {
+    "preserve_existing_ids": true,
+    "existing_transport_and_social_catalogues_are_unchanged": true,
+    "main_city_area_km2": 5300,
+    "outer_periphery_area_km2": 4200,
+    "total_metropolitan_area_km2": 9500,
+    "base_district_count": 48,
+    "target_district_count": 64,
+    "base_neighborhood_count": 50,
+    "target_neighborhood_count": 200
+  },
+  "districts": [
+    {
+      "id": "paradise_municipal_district_49",
+      "name": "باغستان فراز غرب",
+      "en": "Western Heights Gardens",
+      "sector": "northwest",
+      "bank": "western_bank",
+      "neighborhood_count": 10
+    },
+    {
+      "id": "paradise_municipal_district_50",
+      "name": "شهر نو سپیدار",
+      "en": "Sepidar New City",
+      "sector": "northwest",
+      "bank": "western_bank",
+      "neighborhood_count": 10
+    },
+    {
+      "id": "paradise_municipal_district_51",
+      "name": "کرانهٔ سبز غرب",
+      "en": "Western Green Shore",
+      "sector": "west",
+      "bank": "western_bank",
+      "neighborhood_count": 10
+    },
+    {
+      "id": "paradise_municipal_district_52",
+      "name": "دروازهٔ نوآوری غرب",
+      "en": "Western Innovation Gateway",
+      "sector": "west",
+      "bank": "western_bank",
+      "neighborhood_count": 10
+    },
+    {
+      "id": "paradise_municipal_district_53",
+      "name": "بلوارهای جنوبی غرب",
+      "en": "Southwestern Boulevards",
+      "sector": "southwest",
+      "bank": "western_bank",
+      "neighborhood_count": 10
+    },
+    {
+      "id": "paradise_municipal_district_54",
+      "name": "دشت مسکونی غرب",
+      "en": "Western Residential Plain",
+      "sector": "southwest",
+      "bank": "western_bank",
+      "neighborhood_count": 10
+    },
+    {
+      "id": "paradise_municipal_district_55",
+      "name": "باغ‌شهر رودپیوند",
+      "en": "Riverlink Garden City",
+      "sector": "south",
+      "bank": "western_bank",
+      "neighborhood_count": 10
+    },
+    {
+      "id": "paradise_municipal_district_56",
+      "name": "مرکز نمایشگاهی غرب",
+      "en": "Western Exhibition Quarter",
+      "sector": "south",
+      "bank": "western_bank",
+      "neighborhood_count": 10
+    },
+    {
+      "id": "paradise_municipal_district_57",
+      "name": "باغستان فراز شرق",
+      "en": "Eastern Heights Gardens",
+      "sector": "northeast",
+      "bank": "eastern_bank",
+      "neighborhood_count": 10
+    },
+    {
+      "id": "paradise_municipal_district_58",
+      "name": "شهر نو آفتاب",
+      "en": "Aftab New City",
+      "sector": "northeast",
+      "bank": "eastern_bank",
+      "neighborhood_count": 10
+    },
+    {
+      "id": "paradise_municipal_district_59",
+      "name": "کرانهٔ سبز شرق",
+      "en": "Eastern Green Shore",
+      "sector": "east",
+      "bank": "eastern_bank",
+      "neighborhood_count": 10
+    },
+    {
+      "id": "paradise_municipal_district_60",
+      "name": "دروازهٔ نوآوری شرق",
+      "en": "Eastern Innovation Gateway",
+      "sector": "east",
+      "bank": "eastern_bank",
+      "neighborhood_count": 10
+    },
+    {
+      "id": "paradise_municipal_district_61",
+      "name": "بلوارهای جنوبی شرق",
+      "en": "Southeastern Boulevards",
+      "sector": "southeast",
+      "bank": "eastern_bank",
+      "neighborhood_count": 10
+    },
+    {
+      "id": "paradise_municipal_district_62",
+      "name": "دشت مسکونی شرق",
+      "en": "Eastern Residential Plain",
+      "sector": "southeast",
+      "bank": "eastern_bank",
+      "neighborhood_count": 10
+    },
+    {
+      "id": "paradise_municipal_district_63",
+      "name": "باغ‌شهر مهرپیوند",
+      "en": "Mehrlink Garden City",
+      "sector": "south",
+      "bank": "eastern_bank",
+      "neighborhood_count": 5
+    },
+    {
+      "id": "paradise_municipal_district_64",
+      "name": "مرکز نمایشگاهی شرق",
+      "en": "Eastern Exhibition Quarter",
+      "sector": "south",
+      "bank": "eastern_bank",
+      "neighborhood_count": 5
+    }
+  ],
+  "neighborhood_generation": {
+    "prefix": "paradise_neighborhood",
+    "name_pattern_fa": "محلهٔ {district_name} {ordinal_fa}",
+    "name_pattern_en": "{district_en} Neighborhood {ordinal}",
+    "total_new": 150,
+    "assignment": "10 neighborhoods in districts 49-62; 5 neighborhoods in districts 63-64",
+    "ids_start": 51
+  },
+  "transport": {
+    "added_high_capacity_lines": {
+      "metro": 4,
+      "tram": 4,
+      "brt": 8,
+      "commuter_rail": 4,
+      "total": 20
+    },
+    "added_city_bus_routes": 120,
+    "added_interchange_hubs": 24,
+    "road_targets": {
+      "urban_rings": 3,
+      "radial_arterial_corridors": 12,
+      "cross_city_avenues": 16,
+      "regional_highways": 10,
+      "outer_orbital_corridors": 2
+    },
+    "line_families": [
+      {
+        "mode": "metro",
+        "id_prefix": "M",
+        "first_number": 13,
+        "count": 4,
+        "stops_per_line": 18,
+        "route_length_km": [
+          38,
+          52
+        ],
+        "average_speed_kmh": 35,
+        "peak_headway_min": 4,
+        "offpeak_headway_min": 6,
+        "terminal_recovery_min": 8,
+        "dwell_min": 0.4,
+        "capacity": 1200,
+        "vehicle": "8-car metro trainset",
+        "hours": "04:45-01:30"
+      },
+      {
+        "mode": "tram",
+        "id_prefix": "T",
+        "first_number": 9,
+        "count": 4,
+        "stops_per_line": 16,
+        "route_length_km": [
+          22,
+          31
+        ],
+        "average_speed_kmh": 21,
+        "peak_headway_min": 6,
+        "offpeak_headway_min": 10,
+        "terminal_recovery_min": 6,
+        "dwell_min": 0.35,
+        "capacity": 220,
+        "vehicle": "3-section low-floor tram",
+        "hours": "05:00-01:00"
+      },
+      {
+        "mode": "brt",
+        "id_prefix": "B",
+        "first_number": 13,
+        "count": 8,
+        "stops_per_line": 18,
+        "route_length_km": [
+          30,
+          42
+        ],
+        "average_speed_kmh": 23,
+        "peak_headway_min": 4,
+        "offpeak_headway_min": 6,
+        "terminal_recovery_min": 7,
+        "dwell_min": 0.35,
+        "capacity": 135,
+        "vehicle": "18-metre articulated BRT bus",
+        "hours": "04:45-01:30"
+      },
+      {
+        "mode": "commuter_rail",
+        "id_prefix": "CR",
+        "first_number": 7,
+        "count": 4,
+        "stops_per_line": 14,
+        "route_length_km": [
+          65,
+          95
+        ],
+        "average_speed_kmh": 55,
+        "peak_headway_min": 15,
+        "offpeak_headway_min": 30,
+        "terminal_recovery_min": 12,
+        "dwell_min": 0.75,
+        "capacity": 1100,
+        "vehicle": "6-car regional electric multiple unit",
+        "hours": "05:00-00:30"
+      }
+    ],
+    "bus_routes": {
+      "id_prefix": "PB",
+      "first_number": 301,
+      "count": 120,
+      "stops_per_route": 18,
+      "route_length_km": [
+        24,
+        46
+      ],
+      "average_speed_kmh": 20,
+      "peak_headway_min": 10,
+      "offpeak_headway_min": 15,
+      "terminal_recovery_min": 8,
+      "dwell_min": 0.45,
+      "capacity": 80,
+      "vehicle": "12-metre low-floor city bus",
+      "hours": "04:45-01:30"
+    },
+    "fleet_policy": {
+      "reserve_ratio": 0.15,
+      "minimum_spare_vehicles": 1,
+      "formula": "peak vehicles = ceil(round-trip cycle time / peak headway); reserve = max(1, ceil(peak vehicles * 0.15))"
+    },
+    "geometry_policy": "New routes and hubs are named, scheduled planning corridors. They do not claim street-by-street routability until the 5,300 km2 street and rail geometry migration is validated."
+  },
+  "community": {
+    "district_facility_categories": [
+      "public_library",
+      "community_center",
+      "cultural_center",
+      "sports_complex",
+      "youth_center",
+      "health_clinic",
+      "local_market",
+      "metropolitan_park",
+      "public_playground",
+      "emergency_service_center"
+    ],
+    "neighborhood_facility_categories": [
+      "neighborhood_community_hall",
+      "pocket_park",
+      "library_access_point",
+      "sports_court"
+    ],
+    "district_facilities_per_category": 1,
+    "neighborhood_facilities_per_category": 1,
+    "accessibility": {
+      "step_free_access": true,
+      "accessible_restroom": true,
+      "tactile_wayfinding": true,
+      "audio_wayfinding": true,
+      "screen_reader_information": true
+    },
+    "location_quality": "named_district_or_neighborhood_planning_anchor_not_surveyed_parcel"
+  }
+}

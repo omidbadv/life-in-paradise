@@ -106,3 +106,7 @@ Paradise's multimodal passenger router joins the integrated capital-to-address r
 
 - [Paradise 5,300 km² main-city expansion target and enlarged satellite settlements](docs/PARADISE_5300_EXPANSION.md)
 - [Paradise expansion target data](data/world/cities/paradise_5300_expansion_plan.json)
+
+
+- [توسعهٔ حمل‌ونقل و زندگی اجتماعی پردیس در مقیاس ۵٬۳۰۰ کیلومتر مربع](docs/PARADISE_5300_TRANSPORT_AND_COMMUNITY.md)
+- [دادهٔ افزایشی حمل‌ونقل و خدمات اجتماعی پردیس](data/world/cities/paradise_5300_city_services_expansion.json)
