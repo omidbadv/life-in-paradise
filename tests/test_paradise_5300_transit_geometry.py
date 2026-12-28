@@ -93,13 +93,13 @@ def test_new_modes_are_present_in_the_integrated_passenger_graph_and_route_end_t
     assert summary["total_high_capacity_line_count"] == 62
     assert summary["expansion_district_hub_count"] == 16
 
-    expected_lines = {f"MB{i:02d}" for i in range(1, 13)} | {f"LRT{i:02d}" for i in range(1, 9)} | {f"MR{i:02d}" for i in range(1, 5)}
+    expected_lines = {f"METB{i:02d}" for i in range(1, 13)} | {f"LRT{i:02d}" for i in range(1, 9)} | {f"MR{i:02d}" for i in range(1, 5)}
     assert expected_lines <= set(multimodal["service_line_ids"])
     for line_id in expected_lines:
         stops = multimodal["line_stop_sequences"][line_id]
         assert len([row for row in multimodal["service_edges"] if row["line_id"] == line_id]) == len(stops) - 1
 
-    for line_id in ("MB01", "LRT01", "MR01"):
+    for line_id in ("METB01", "LRT01", "MR01"):
         stops = multimodal["line_stop_sequences"][line_id]
         assert len(stops) >= 14
         line_edges = [row for row in multimodal["service_edges"] if row["line_id"] == line_id]
