@@ -566,6 +566,95 @@ def load_paradise_integrated_multimodal_network(
             )
             vapur_count += 1
 
+    # District feeder shuttles bridge every municipal district hub to its
+    # nearest same-bank high-capacity interchange. These are passenger-graph
+    # services; their alignments remain schematic until local feeder streets
+    # and neighborhood stop coordinates are surveyed/generated.
+    district_hubs_by_id = {
+        node.get("district_id"): node
+        for node in nodes.values()
+        if node.get("node_type") == "municipal_district_hub" and node.get("district_id")
+    }
+    district_side = {
+        district_id: hub.get("side")
+        for district_id, hub in district_hubs_by_id.items()
+    }
+    feeder_line_registry: list[dict[str, Any]] = []
+    for sequence, (district_id, hub) in enumerate(sorted(district_hubs_by_id.items()), start=1):
+        same_bank = [
+            station for station in station_by_id.values()
+            if district_side.get(station.get("district_id")) == hub.get("side")
+        ]
+        candidates = same_bank or list(station_by_id.values())
+        if not candidates:
+            raise IntegratedMultimodalRoutingError(
+                f"No high-capacity interchange is available for feeder district {district_id}"
+            )
+        interchange = min(
+            candidates,
+            key=lambda station: (_distance(hub, station), station["id"]),
+        )
+        # The factor is a planning allowance for street-following distance,
+        # not a claim that a surveyed road alignment already exists.
+        straight_km = _distance(hub, interchange)
+        route_km = max(0.25, straight_km * 1.30)
+        line_id = f"FDR{sequence:03d}"
+        peak_headway, offpeak_headway = 8, 12
+        speed_kmh, recovery_min = 22.0, 5.0
+        one_way_min = route_km / speed_kmh * 60.0 + 0.5
+        cycle_min = one_way_min * 2.0 + recovery_min * 2.0
+        in_service = math.ceil(cycle_min / peak_headway)
+        reserve = max(1, math.ceil(in_service * 0.15))
+        schedule = {
+            "line_id": line_id,
+            "one_way_running_time_min": round(one_way_min, 1),
+            "cycle_time_min": round(cycle_min, 1),
+            "peak_headway_min": peak_headway,
+            "offpeak_headway_min": offpeak_headway,
+            "peak_vehicles_in_service": in_service,
+            "reserve_vehicles": reserve,
+            "peak_fleet_total": in_service + reserve,
+            "average_operating_speed_kmh": speed_kmh,
+            "dwell_per_intermediate_stop_min": 0.5,
+        }
+        _append_service_edge(
+            service_edges,
+            line_id=line_id,
+            line_name=f"خط فیدر ناحیه {sequence:02d}",
+            line_name_en=f"District {sequence:02d} Feeder Shuttle",
+            mode="feeder_bus",
+            first=hub["id"],
+            second=interchange["id"],
+            distance_km=route_km,
+            schedule=schedule,
+            fallback_speed_kmh=speed_kmh,
+            fallback_headway_min=peak_headway,
+            service_status="planned",
+        )
+        feeder_line_registry.append({
+            "id": line_id,
+            "district_id": district_id,
+            "name": f"خط فیدر ناحیه {sequence:02d}",
+            "name_en": f"District {sequence:02d} Feeder Shuttle",
+            "mode": "feeder_bus",
+            "stop_ids": [hub["id"], interchange["id"]],
+            "origin_hub_id": hub["id"],
+            "interchange_station_id": interchange["id"],
+            "interchange_mode": interchange.get("service"),
+            "route_length_km": round(route_km, 4),
+            "schedule": schedule,
+            "vehicle_type": "low-floor 8-10 metre feeder bus or accessible minibus",
+            "vehicle_capacity_passengers": 45,
+            "accessibility": {
+                "step_free_boarding": True,
+                "wheelchair_space": True,
+                "audible_stop_announcements": True,
+                "tactile_stop_identification": True,
+                "screen_reader_timetables": True,
+            },
+            "geometry_status": "schematic_hub_to_interchange_link_pending_neighborhood_feeder_street_geometry",
+        })
+
     for edge in access_edges + service_edges:
         if edge["from"] not in nodes or edge["to"] not in nodes:
             raise IntegratedMultimodalRoutingError(
@@ -609,6 +698,7 @@ def load_paradise_integrated_multimodal_network(
         "access_edges": access_edges,
         "service_edges": service_edges,
         "service_line_ids": sorted(line_ids),
+        "feeder_line_registry": feeder_line_registry,
         "line_stop_sequences": {
             **{
                 row["id"]: list(row.get("station_ids", []))
@@ -617,6 +707,10 @@ def load_paradise_integrated_multimodal_network(
             **{
                 row["id"]: list(row.get("station_ids", []))
                 for row in expansion_geometry["high_capacity_routes"]
+            },
+            **{
+                row["id"]: list(row.get("stop_ids", []))
+                for row in feeder_line_registry
             },
             **{
                 row["id"]: list(row.get("stop_ids", []))
@@ -634,6 +728,9 @@ def load_paradise_integrated_multimodal_network(
             "urban_high_capacity_station_count": len(transit.get("station_registry", [])),
             "expansion_high_capacity_station_count": len(expansion_geometry["station_registry"]),
             "total_high_capacity_station_count": len(station_by_id),
+            "feeder_line_count": len(feeder_line_registry),
+            "feeder_district_coverage_count": len({row["district_id"] for row in feeder_line_registry}),
+            "feeder_interchange_count": len({row["interchange_station_id"] for row in feeder_line_registry}),
             "city_bus_stop_count": len(bus_node_ids),
             "vapur_pier_count": len(pier_nodes),
             "regional_transit_line_count": len(regional_modes),
