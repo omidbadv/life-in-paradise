@@ -102,3 +102,7 @@ The integrated metropolitan-routing loader reuses the capital street graph, atta
 
 
 Paradise's multimodal passenger router joins the integrated capital-to-address road graph with 722 high-capacity stations, 2,600 city-bus stops, regional services and 20 vapur piers. It calculates walking access, planned in-vehicle running time, expected half-headway waiting and transfers for address-to-address journeys. See [Integrated Multimodal Routing](docs/PARADISE_INTEGRATED_MULTIMODAL_ROUTING.md).
+
+
+- [Paradise 5,300 km² main-city expansion target and enlarged satellite settlements](docs/PARADISE_5300_EXPANSION.md)
+- [Paradise expansion target data](data/world/cities/paradise_5300_expansion_plan.json)
