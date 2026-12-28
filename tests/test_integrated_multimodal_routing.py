@@ -125,3 +125,33 @@ def test_feeder_lines_are_available_in_passenger_route_adjacency(multimodal):
         edge.get("line_id") == feeder["id"] and edge["to"] == feeder["origin_hub_id"]
         for edge in inbound
     )
+
+
+def test_growth_reserve_blocks_and_buildings_keep_city_and_township_neighbourhoods(multimodal):
+    integrated = multimodal["integrated_network"]
+    growth = integrated["growth_reserves"]
+    settlements = integrated["settlements_by_id"]
+    valid_by_settlement = {
+        sid: {row["id"] for row in settlement.get("local_neighborhoods", [])}
+        for sid, settlement in settlements.items()
+        if settlement["settlement_tier"] in {"satellite_city", "township"}
+    }
+    assert len([sid for sid, ids in valid_by_settlement.items() if len(ids) == 24]) == 60
+    assert len([sid for sid, ids in valid_by_settlement.items() if len(ids) == 8]) == 100
+    growth_blocks = [
+        row for row in growth["blocks"]
+        if row["settlement_id"] in valid_by_settlement
+    ]
+    growth_buildings = [
+        row for row in growth["buildings"]
+        if row["settlement_id"] in valid_by_settlement
+    ]
+    assert growth_blocks and growth_buildings
+    assert all(
+        row["neighborhood_id"] in valid_by_settlement[row["settlement_id"]]
+        for row in growth_blocks
+    )
+    assert all(
+        row["local_neighborhood_id"] in valid_by_settlement[row["settlement_id"]]
+        for row in growth_buildings
+    )
