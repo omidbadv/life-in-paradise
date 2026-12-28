@@ -145,3 +145,27 @@ def test_social_venues_are_referenced_not_duplicated():
     assert "church" not in categories
     assert data["social_venue_policy_ref"] == "data/world/settlement_social_venues.json"
     assert all(row["social_venues_generated_separately"] for row in data["settlement_blueprints"])
+
+
+def test_satellite_cities_and_townships_have_named_neighbourhood_hierarchies():
+    data = load_paradise_periphery_facilities(ROOT)
+    cities = [row for row in data["settlement_blueprints"] if row["tier"] == "satellite_city"]
+    townships = [row for row in data["settlement_blueprints"] if row["tier"] == "township"]
+    assert len(cities) == 60 and len(townships) == 100
+    for city in cities:
+        structure = city["local_structure"]
+        assert len(structure["districts"]) == 8
+        assert len(structure["neighborhoods"]) == 24
+        assert len({row["id"] for row in structure["neighborhoods"]}) == 24
+        assert all(row["district_id"] in {d["id"] for d in structure["districts"]} for row in structure["neighborhoods"])
+    for township in townships:
+        structure = township["local_structure"]
+        assert len(structure["districts"]) == 4
+        assert len(structure["neighborhoods"]) == 8
+        assert len({row["id"] for row in structure["neighborhoods"]}) == 8
+        assert all(row["district_id"] in {d["id"] for d in structure["districts"]} for row in structure["neighborhoods"])
+    assert all(
+        facility["address"]["local_neighborhood_id"]
+        for facility in data["facilities"]
+        if facility["settlement_tier"] in {"satellite_city", "township"}
+    )
