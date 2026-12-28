@@ -42,3 +42,8 @@
 همهٔ مراکز جدید دارای ورودی بدون پله، سرویس بهداشتی قابل‌دسترس، راهنمای لمسی و صوتی و اطلاعات صفحه‌خوان هستند.
 
 **وضعیت هندسی:** این مرحله موجودی افزایشی، شناسه‌ها، مسیرهای برنامه‌ای و زمان‌بندی و ناوگان محاسباتی را تولید می‌کند؛ اما ادعا نمی‌کند که خطوط تازه روی خیابان‌های مهاجرت‌داده‌شده یا ریل مهندسی‌شده قرار گرفته‌اند. وضعیت همهٔ خطوط تازه «کریدور برنامه‌ای، در انتظار اعتبارسنجی هندسه و مسیریابی» است. اتصال عملیاتی پس از مهاجرت خیابان‌ها، خطوط ریلی، ایستگاه‌ها و گره‌های تبادل انجام می‌شود.
+
+
+## Connected geometry for the three new transport modes
+
+See `docs/PARADISE_5300_TRANSIT_GEOMETRY.md`. The 16 expansion districts now have stable mobility hubs and explicit arterial access connectors. The 12 Metrobus, 8 LRT and 4 monorail services are generated as ordered paths over the combined citywide street graph. Their 424 stations carry coordinates, district assignment, source road-edge snapping, accessibility metadata and multimodal walking-access links. Passenger routing receives stop-to-stop service edges and mode-specific schedules recalculated from the connected corridor distance. The alignments are deterministic schematic game geometry, not surveyed engineering. Local neighborhood street grids, parcel/address layers and final city boundary/land-water geometry remain separate work.

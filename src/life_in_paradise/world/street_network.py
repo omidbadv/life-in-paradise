@@ -7,6 +7,7 @@ from pathlib import Path
 from typing import Any
 
 from .local_streets import LocalStreetDataError, load_paradise_local_street_network
+from .paradise_5300_transit_geometry import load_paradise_5300_transit_geometry
 
 
 class RouteNotFoundError(ValueError):
@@ -45,6 +46,7 @@ def load_paradise_street_network(repository_root: str | Path) -> dict[str, Any]:
     city = _read_json(root / "data/world/cities/paradise_metropolitan_street_graph.json")
     core = _read_json(root / "data/world/cities/paradise_street_graph.json")
     local = load_paradise_local_street_network(root)
+    expansion = load_paradise_5300_transit_geometry(root)
 
     transform = master["central_core"]["frame_transform"]["transform"]
     scale = float(transform["scale"])
@@ -57,6 +59,8 @@ def load_paradise_street_network(repository_root: str | Path) -> dict[str, Any]:
     for node in city.get("junctions", []):
         _add_unique(nodes, dict(node), "junction")
     for node in local["junctions"]:
+        _add_unique(nodes, dict(node), "junction")
+    for node in expansion["district_hubs"]:
         _add_unique(nodes, dict(node), "junction")
 
     for node in core.get("junctions", []):
@@ -82,6 +86,12 @@ def load_paradise_street_network(repository_root: str | Path) -> dict[str, Any]:
             edge.setdefault("surface", "asphalt")
             edge.setdefault("link_type", "street_segment")
             _add_unique(roads, edge, "road segment")
+
+    for record in expansion["district_access_connectors"]:
+        edge = dict(record)
+        edge["source_graph"] = "paradise_5300_expansion_district_access"
+        edge["link_type"] = "expansion_district_access"
+        _add_unique(roads, edge, "road segment")
 
     connector_count = 0
     for connector in local["district_access_connectors"]:
@@ -131,12 +141,15 @@ def load_paradise_street_network(repository_root: str | Path) -> dict[str, Any]:
         "coordinate_system": city["coordinate_system"],
         "nodes": list(nodes.values()),
         "road_segments": list(roads.values()),
-        "district_access_connectors": connector_count,
+        "district_access_connectors": connector_count + len(expansion["district_access_connectors"]),
+        "expansion_district_hub_count": len(expansion["district_hubs"]),
+        "expansion_district_access_road_count": len(expansion["district_access_connectors"]),
         "central_core_connectors": core_connector_count,
         "sources": {
             "metropolitan_backbone": len(city["road_segments"]),
             "local_streets": len(local["road_segments"]),
             "central_core": len(core["road_segments"]),
+            "paradise_5300_expansion_access": len(expansion["district_access_connectors"]),
         },
         "design_note": (
             "A single connected planning graph assembled from the two-bank arterial "

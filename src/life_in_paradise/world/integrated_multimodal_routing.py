@@ -8,6 +8,7 @@ from pathlib import Path
 from typing import Any
 
 from .detailed_transport import load_paradise_detailed_transport
+from .paradise_5300_transit_geometry import load_paradise_5300_transit_geometry
 from .integrated_metropolitan_network import (
     IntegratedMetropolitanNetworkError,
     find_paradise_destination_by_address,
@@ -312,6 +313,7 @@ def load_paradise_integrated_multimodal_network(
     detailed = load_paradise_detailed_transport(root)
     transit = _read(root / "data/world/cities/paradise_transit_network.json")
     transport = _read(root / "data/world/cities/paradise_transport_masterplan.json")
+    expansion_geometry = load_paradise_5300_transit_geometry(root)
 
     nodes = {key: dict(value) for key, value in integrated["node_by_id"].items()}
     access_edges: list[dict[str, Any]] = []
@@ -325,7 +327,7 @@ def load_paradise_integrated_multimodal_network(
             district_nodes.setdefault(district_id, []).append(node_id)
 
     station_by_id: dict[str, dict[str, Any]] = {}
-    for station in transit.get("station_registry", []):
+    for station in [*transit.get("station_registry", []), *expansion_geometry["station_registry"]]:
         node = {
             "id": station["id"], "node_type": "transit_station",
             "name": station["name"], "name_en": station["name_en"],
@@ -456,7 +458,10 @@ def load_paradise_integrated_multimodal_network(
     high_capacity_schedule = {
         row["id"]: row.get("schedule") for row in detailed["high_capacity_lines"]
     }
-    for route in transit.get("high_capacity_routes", []):
+    high_capacity_schedule.update({
+        row["id"]: row.get("schedule") for row in expansion_geometry["high_capacity_routes"]
+    })
+    for route in [*transit.get("high_capacity_routes", []), *expansion_geometry["high_capacity_routes"]]:
         station_ids = list(route.get("station_ids", []))
         line_id = route["id"]
         schedule = high_capacity_schedule.get(line_id)
@@ -464,7 +469,11 @@ def load_paradise_integrated_multimodal_network(
             first, second = station_by_id.get(first_id), station_by_id.get(second_id)
             if first is None or second is None:
                 continue
-            length = _distance(first, second)
+            first_chainage = first.get("route_distance_from_origin_km")
+            second_chainage = second.get("route_distance_from_origin_km")
+            length = (abs(float(second_chainage) - float(first_chainage))
+                      if first_chainage is not None and second_chainage is not None
+                      else _distance(first, second))
             _append_service_edge(
                 service_edges,
                 line_id=line_id, line_name=route["name"], line_name_en=route.get("en", route["name"]),
@@ -605,6 +614,10 @@ def load_paradise_integrated_multimodal_network(
                 for row in transit.get("high_capacity_routes", [])
             },
             **{
+                row["id"]: list(row.get("station_ids", []))
+                for row in expansion_geometry["high_capacity_routes"]
+            },
+            **{
                 row["id"]: list(row.get("stop_ids", []))
                 for row in integrated.get("transit_lines", [])
             },
@@ -617,11 +630,16 @@ def load_paradise_integrated_multimodal_network(
         "summary": {
             "road_node_count": len(integrated["node_by_id"]),
             "total_node_count": len(nodes),
-            "urban_high_capacity_station_count": len(station_by_id),
+            "urban_high_capacity_station_count": len(transit.get("station_registry", [])),
+            "expansion_high_capacity_station_count": len(expansion_geometry["station_registry"]),
+            "total_high_capacity_station_count": len(station_by_id),
             "city_bus_stop_count": len(bus_node_ids),
             "vapur_pier_count": len(pier_nodes),
             "regional_transit_line_count": len(regional_modes),
-            "urban_high_capacity_line_count": len(high_capacity_schedule),
+            "urban_high_capacity_line_count": len(transit.get("high_capacity_routes", [])),
+            "expansion_high_capacity_line_count": len(expansion_geometry["high_capacity_routes"]),
+            "total_high_capacity_line_count": len(high_capacity_schedule),
+            "expansion_district_hub_count": len(expansion_geometry["district_hubs"]),
             "city_bus_line_count": len(detailed["city_bus_lines"]),
             "electric_bus_line_count": len(detailed["electric_bus_lines"]),
             "urban_minibus_line_count": len(detailed["urban_minibus_lines"]),
