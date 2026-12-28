@@ -236,7 +236,7 @@ def load_paradise_5300_transit_geometry(repository_root: str | Path) -> dict[str
         _, route_length, first_district, second_district, node_path, edge_path = min(candidates, key=lambda row: (row[0], row[1], row[2], row[3]))
 
         path_rows = []
-        for first, second, edge_id in zip(node_path, node_path[1:], edge_path, strict=True):
+        for first, second, edge_id in zip(node_path[:-1], node_path[1:], edge_path, strict=True):
             edge = edges[edge_id]
             path_rows.append({
                 "edge_id": edge_id,
