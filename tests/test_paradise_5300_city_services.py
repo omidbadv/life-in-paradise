@@ -19,12 +19,18 @@ def test_expansion_adds_16_districts_and_150_neighborhoods_without_replacing_old
 def test_expansion_adds_the_declared_transit_capacity_with_unique_ids_and_schedules():
     transport = load_paradise_5300_city_services_expansion(ROOT)["transport"]
     lines = transport["high_capacity_lines"]
-    assert len(lines) == 20
+    assert len(lines) == 44
     assert sum(row["mode"] == "metro" for row in lines) == 4
     assert sum(row["mode"] == "tram" for row in lines) == 4
     assert sum(row["mode"] == "brt" for row in lines) == 8
     assert sum(row["mode"] == "commuter_rail" for row in lines) == 4
-    assert len({row["id"] for row in lines}) == 20
+    assert len({row["id"] for row in lines}) == 44
+    assert sum(row["mode"] == "metrobus" for row in lines) == 12
+    assert sum(row["mode"] == "lrt" for row in lines) == 8
+    assert sum(row["mode"] == "monorail" for row in lines) == 4
+    assert {row["id"] for row in lines if row["mode"] == "metrobus"} == {f"MB{i:02d}" for i in range(1, 13)}
+    assert {row["id"] for row in lines if row["mode"] == "lrt"} == {f"LRT{i:02d}" for i in range(1, 9)}
+    assert {row["id"] for row in lines if row["mode"] == "monorail"} == {f"MR{i:02d}" for i in range(1, 5)}
     assert {row["id"] for row in lines if row["mode"] == "tram"} == {"T09", "T10", "T11", "T12"}
     assert {row["id"] for row in lines if row["mode"] == "commuter_rail"} == {"CR07", "CR08", "CR09", "CR10"}
     assert len(transport["high_capacity_station_registry"]) == sum(row["station_count"] for row in lines)

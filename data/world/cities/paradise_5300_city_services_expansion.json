@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "expansion_id": "paradise_5300_transport_and_city_community",
+  "expansion_id": "paradise_5300_transport_and_city_community_v2",
   "status": "additive_planning_layer_pending_geometry_and_routing_migration",
   "compatibility": {
     "preserve_existing_ids": true,
@@ -157,7 +157,10 @@
       "tram": 4,
       "brt": 8,
       "commuter_rail": 4,
-      "total": 20
+      "total": 44,
+      "metrobus": 12,
+      "lrt": 8,
+      "monorail": 4
     },
     "added_city_bus_routes": 120,
     "added_interchange_hubs": 24,
@@ -244,6 +247,63 @@
         "capacity": 1100,
         "vehicle": "6-car regional electric multiple unit",
         "hours": "05:00-00:30"
+      },
+      {
+        "mode": "metrobus",
+        "id_prefix": "MB",
+        "first_number": 1,
+        "count": 12,
+        "stops_per_line": 20,
+        "route_length_km": [
+          28,
+          46
+        ],
+        "average_speed_kmh": 32,
+        "peak_headway_min": 3,
+        "offpeak_headway_min": 5,
+        "terminal_recovery_min": 7,
+        "dwell_min": 0.3,
+        "capacity": 190,
+        "vehicle": "24-metre bi-articulated dedicated-lane metrobus",
+        "hours": "04:30-01:45"
+      },
+      {
+        "mode": "lrt",
+        "id_prefix": "LRT",
+        "first_number": 1,
+        "count": 8,
+        "stops_per_line": 16,
+        "route_length_km": [
+          26,
+          38
+        ],
+        "average_speed_kmh": 28,
+        "peak_headway_min": 5,
+        "offpeak_headway_min": 8,
+        "terminal_recovery_min": 8,
+        "dwell_min": 0.4,
+        "capacity": 480,
+        "vehicle": "5-module low-floor light-rail train",
+        "hours": "05:00-01:00"
+      },
+      {
+        "mode": "monorail",
+        "id_prefix": "MR",
+        "first_number": 1,
+        "count": 4,
+        "stops_per_line": 14,
+        "route_length_km": [
+          24,
+          36
+        ],
+        "average_speed_kmh": 38,
+        "peak_headway_min": 4,
+        "offpeak_headway_min": 7,
+        "terminal_recovery_min": 8,
+        "dwell_min": 0.35,
+        "capacity": 700,
+        "vehicle": "6-car automated straddle-beam monorail train",
+        "hours": "05:00-00:45"
       }
     ],
     "bus_routes": {
