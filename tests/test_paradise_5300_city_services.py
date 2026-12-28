@@ -43,6 +43,7 @@ def test_expansion_adds_120_bus_routes_24_interchanges_and_road_targets():
     assert [row["id"] for row in transport["city_bus_routes"]] == [f"PB{i:03d}" for i in range(301, 421)]
     assert len(transport["city_bus_stops"]) == 120 * 18
     assert len(transport["interchange_hubs"]) == 24
+    assert all({"metrobus", "lrt", "monorail"}.issubset(set(hub["modes"])) for hub in transport["interchange_hubs"])
     assert transport["road_network_targets"] == {
         "urban_rings": 3, "radial_arterial_corridors": 12, "cross_city_avenues": 16,
         "regional_highways": 10, "outer_orbital_corridors": 2,

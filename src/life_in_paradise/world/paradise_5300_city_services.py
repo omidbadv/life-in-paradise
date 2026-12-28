@@ -175,7 +175,7 @@ def load_paradise_5300_city_services_expansion(repository_root: str | Path) -> d
             "name": f'گرهٔ تبادل {district["name"]} {_fa_digits(index + 1)}',
             "name_en": f'{district["en"]} Interchange {index + 1:02d}',
             "district_id": district["id"],
-            "modes": ["metro", "tram", "brt", "city_bus", "commuter_rail", "walk"],
+            "modes": ["metro", "tram", "brt", "city_bus", "commuter_rail", "metrobus", "lrt", "monorail", "walk"],
             "step_free": True,
             "audible_wayfinding": True,
             "screen_reader_information": True,
