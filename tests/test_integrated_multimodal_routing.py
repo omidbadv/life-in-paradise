@@ -70,6 +70,8 @@ def test_address_lookup_and_capital_to_growth_building_route_are_screen_reader_r
         if row["destination_id"].startswith("growth_building_")
     )
     address = destination["street_address"]
+    assert destination["local_neighborhood_id"]
+    assert destination["local_neighborhood_name"]
     resolved = find_paradise_multimodal_destination_by_address(
         multimodal,
         destination["settlement_id"],
