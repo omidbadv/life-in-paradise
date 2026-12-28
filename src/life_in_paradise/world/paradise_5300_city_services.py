@@ -78,7 +78,7 @@ def load_paradise_5300_city_services_expansion(repository_root: str | Path) -> d
     for family in transport_cfg["line_families"]:
         for offset in range(int(family["count"])):
             number = int(family["first_number"]) + offset
-            line_id = f'{family["id_prefix"]}{number}'
+            line_id = f'{family["id_prefix"]}{number:02d}'
             length_low, length_high = family["route_length_km"]
             length = round(length_low + (length_high - length_low) * ((offset + 1) / (family["count"] + 1)), 1)
             district_sequence = [districts[(offset * 3 + step * 5) % len(districts)] for step in range(int(family["stops_per_line"]))]

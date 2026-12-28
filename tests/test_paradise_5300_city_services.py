@@ -25,6 +25,8 @@ def test_expansion_adds_the_declared_transit_capacity_with_unique_ids_and_schedu
     assert sum(row["mode"] == "brt" for row in lines) == 8
     assert sum(row["mode"] == "commuter_rail" for row in lines) == 4
     assert len({row["id"] for row in lines}) == 20
+    assert {row["id"] for row in lines if row["mode"] == "tram"} == {"T09", "T10", "T11", "T12"}
+    assert {row["id"] for row in lines if row["mode"] == "commuter_rail"} == {"CR07", "CR08", "CR09", "CR10"}
     assert len(transport["high_capacity_station_registry"]) == sum(row["station_count"] for row in lines)
     assert all(row["schedule"]["peak_fleet_total"] >= row["schedule"]["peak_vehicles_in_service"] >= 1 for row in lines)
 
