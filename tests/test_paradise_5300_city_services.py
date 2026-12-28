@@ -29,7 +29,7 @@ def test_expansion_adds_the_declared_transit_capacity_with_unique_ids_and_schedu
     assert sum(row["mode"] == "metrobus" for row in lines) == 12
     assert sum(row["mode"] == "lrt" for row in lines) == 8
     assert sum(row["mode"] == "monorail" for row in lines) == 4
-    assert {row["id"] for row in lines if row["mode"] == "metrobus"} == {f"MB{i:02d}" for i in range(1, 13)}
+    assert {row["id"] for row in lines if row["mode"] == "metrobus"} == {f"METB{i:02d}" for i in range(1, 13)}
     assert {row["id"] for row in lines if row["mode"] == "lrt"} == {f"LRT{i:02d}" for i in range(1, 9)}
     assert {row["id"] for row in lines if row["mode"] == "monorail"} == {f"MR{i:02d}" for i in range(1, 5)}
     assert {row["id"] for row in lines if row["mode"] == "tram"} == {"T09", "T10", "T11", "T12"}
@@ -68,7 +68,7 @@ def test_metrobus_lrt_and_monorail_have_complete_mode_specific_specs():
     stations = data["transport"]["high_capacity_station_registry"]
     expected = {
         "metrobus": {
-            "count": 12, "prefix": "MB", "first": 1, "stops": 20,
+            "count": 12, "prefix": "METB", "first": 1, "stops": 20,
             "length": (28, 46), "speed": 32, "peak": 3, "offpeak": 5,
             "capacity": 190, "vehicle": "24-metre bi-articulated dedicated-lane metrobus",
             "hours": "04:30-01:45",
