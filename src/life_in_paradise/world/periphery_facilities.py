@@ -57,10 +57,10 @@ def _local_structure(settlement: dict[str, Any], tier: str, policy: dict[str, An
         }
         for i in range(1, district_count + 1)
     ]
-    neighborhood_count = int(profile.get("neighborhood_count", district_count))
-    if neighborhood_count < district_count or neighborhood_count % district_count:
+    neighborhood_count = int(profile.get("neighborhood_count", 0))
+    if neighborhood_count and (neighborhood_count < district_count or neighborhood_count % district_count):
         raise PeripheryFacilitiesDataError(
-            f"Neighborhood count must be a positive multiple of districts for {settlement['id']}"
+            f"Neighborhood count must be zero or a positive multiple of districts for {settlement['id']}"
         )
     neighborhood_suffixes = [
         "باغ‌نو", "چشمه‌سار", "سروستان", "بهارستان", "فرهنگ", "دانش",
@@ -68,7 +68,7 @@ def _local_structure(settlement: dict[str, Any], tier: str, policy: dict[str, An
         "مهتاب", "باران", "رودکنار", "بلوطستان", "گلستان", "نگین",
         "آسمان", "کوثر", "مهرآیین", "دشت‌سبز", "پارک‌محور", "بازارچه",
     ]
-    per_district = neighborhood_count // district_count
+    per_district = neighborhood_count // district_count if neighborhood_count else 0
     neighborhoods = [
         {
             "id": f"{settlement['id']}_neighborhood_{i:02d}",
