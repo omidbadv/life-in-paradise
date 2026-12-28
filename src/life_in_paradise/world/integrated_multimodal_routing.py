@@ -334,6 +334,7 @@ def load_paradise_integrated_multimodal_network(
             "x": float(station["x"]), "y": float(station["y"]),
             "district_id": station["district_id"], "line_id": station["line_id"],
             "service": station["service"],
+            "route_distance_from_origin_km": station.get("route_distance_from_origin_km"),
             "access_design": dict(station.get("access_design", {})),
         }
         _add_node(nodes, node)
