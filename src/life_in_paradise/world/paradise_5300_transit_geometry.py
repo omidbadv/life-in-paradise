@@ -240,6 +240,8 @@ def load_paradise_5300_transit_geometry(repository_root: str | Path) -> dict[str
             edge = edges[edge_id]
             path_rows.append({
                 "edge_id": edge_id,
+                "from_node": first,
+                "to_node": second,
                 "length_km": float(edge["length_km"]),
                 "polyline": _edge_polyline(edge, nodes, first, second),
             })
@@ -248,6 +250,14 @@ def load_paradise_5300_transit_geometry(repository_root: str | Path) -> dict[str
         for sequence, station_id in enumerate(line["station_ids"], start=1):
             fraction = (sequence - 1) / max(1, station_count - 1)
             point, source_edge_id, segment_fraction = _station_position(path_rows, fraction)
+            # _station_position measures fractions in travel direction, while
+            # _attach_stop_to_segment interprets them in the road edge's native
+            # from->to direction. Reverse the fraction when this corridor uses
+            # the edge backwards; otherwise walking access can create shortcuts.
+            source_path_row = next(row for row in path_rows if row["edge_id"] == source_edge_id)
+            source_edge = edges[source_edge_id]
+            if source_edge["from"] != source_path_row["from_node"]:
+                segment_fraction = 1.0 - segment_fraction
             nearest_district = min(
                 hubs,
                 key=lambda hub: (
