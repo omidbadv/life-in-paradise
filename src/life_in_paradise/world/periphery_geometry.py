@@ -683,8 +683,6 @@ def load_paradise_periphery_geometry(repository_root: str | Path) -> dict[str, A
                 "parcel_id": parcel["id"],
                 "local_neighborhood_id": parcel["address"].get("local_neighborhood_id"),
                 "local_neighborhood_name": parcel["address"].get("local_neighborhood_name"),
-                "local_neighborhood_id": parcel["address"].get("local_neighborhood_id"),
-                "local_neighborhood_name": parcel["address"].get("local_neighborhood_name"),
                 "facility_id": facility_id,
                 "facility_category": facility.get("category") if facility is not None else None,
                 "building_group": group,
