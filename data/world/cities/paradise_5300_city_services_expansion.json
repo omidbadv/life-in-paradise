@@ -250,7 +250,7 @@
       },
       {
         "mode": "metrobus",
-        "id_prefix": "MB",
+        "id_prefix": "METB",
         "first_number": 1,
         "count": 12,
         "stops_per_line": 20,
