@@ -68,6 +68,7 @@ def test_address_lookup_and_capital_to_growth_building_route_are_screen_reader_r
     destination = next(
         row for row in integrated["destinations_by_id"].values()
         if row["destination_id"].startswith("growth_building_")
+        and row.get("settlement_tier") in {"satellite_city", "township"}
     )
     address = destination["street_address"]
     assert destination["local_neighborhood_id"]
