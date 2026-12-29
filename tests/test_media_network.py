@@ -75,10 +75,14 @@ def test_catalogue_rejects_gaps_in_daily_schedule(media):
         candidate._validate_catalogue()
 
 
-def test_unknown_settlement_tier_is_rejected(media):
-    media.settlements["unsupported_place"] = {
-        "id": "unsupported_place", "name": "مکان آزمایشی",
-        "name_en": "Test Place", "kind": "island",
-    }
+def test_unknown_settlement_tier_is_rejected(media, monkeypatch):
+    monkeypatch.setitem(
+        media.settlements,
+        "unsupported_place",
+        {
+            "id": "unsupported_place", "name": "مکان آزمایشی",
+            "name_en": "Test Place", "kind": "island",
+        },
+    )
     with pytest.raises(MediaDataError):
         media.local_media("unsupported_place")
