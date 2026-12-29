@@ -1,0 +1,302 @@
+{
+  "schema_version": 1,
+  "building_id": "paradise_general_hospital",
+  "building_type": "hospital",
+  "name_fa": "بیمارستان عمومی پردیس",
+  "name_en": "Paradise General Hospital",
+  "layout_status": "illustrative_game_layout",
+  "description_fa": "نمونه آموزشی بیمارستان سه‌طبقه با مسیرهای عمومی و بخش کارکنان.",
+  "description_en": "Illustrative three-floor hospital layout with public and staff-only areas.",
+  "nodes": [
+    {
+      "node_id": "main_entrance",
+      "name_fa": "ورودی اصلی بیمارستان",
+      "name_en": "Main hospital entrance",
+      "floor": 0,
+      "kind": "entrance",
+      "auditory_landmark_fa": "صدای درهای خودکار",
+      "auditory_landmark_en": "Automatic doors opening",
+      "public_access": true
+    },
+    {
+      "node_id": "vestibule",
+      "name_fa": "سرسرای ورودی",
+      "name_en": "Entrance vestibule",
+      "floor": 0,
+      "kind": "lobby",
+      "public_access": true
+    },
+    {
+      "node_id": "reception",
+      "name_fa": "پذیرش و اطلاعات",
+      "name_en": "Reception and information",
+      "floor": 0,
+      "kind": "service_desk",
+      "auditory_landmark_fa": "صدای فراخوان پذیرش",
+      "auditory_landmark_en": "Reception call chime",
+      "public_access": true
+    },
+    {
+      "node_id": "main_hall",
+      "name_fa": "راهروی اصلی",
+      "name_en": "Main hall",
+      "floor": 0,
+      "kind": "corridor",
+      "public_access": true
+    },
+    {
+      "node_id": "elevator_ground",
+      "name_fa": "آسانسور همکف",
+      "name_en": "Ground-floor elevator",
+      "floor": 0,
+      "kind": "elevator",
+      "auditory_landmark_fa": "اعلام صوتی شماره طبقه",
+      "auditory_landmark_en": "Elevator floor announcement",
+      "public_access": true
+    },
+    {
+      "node_id": "stairs_ground",
+      "name_fa": "راه‌پله همکف",
+      "name_en": "Ground-floor stairwell",
+      "floor": 0,
+      "kind": "stairwell",
+      "public_access": true
+    },
+    {
+      "node_id": "elevator_first",
+      "name_fa": "لابی آسانسور طبقه اول",
+      "name_en": "First-floor elevator lobby",
+      "floor": 1,
+      "kind": "elevator",
+      "auditory_landmark_fa": "زنگ رسیدن آسانسور",
+      "auditory_landmark_en": "Elevator arrival chime",
+      "public_access": true
+    },
+    {
+      "node_id": "clinic_hall",
+      "name_fa": "راهروی درمانگاه",
+      "name_en": "Outpatient clinic corridor",
+      "floor": 1,
+      "kind": "corridor",
+      "public_access": true
+    },
+    {
+      "node_id": "outpatient_clinic",
+      "name_fa": "درمانگاه عمومی",
+      "name_en": "General outpatient clinic",
+      "floor": 1,
+      "kind": "clinic",
+      "public_access": true
+    },
+    {
+      "node_id": "laboratory",
+      "name_fa": "آزمایشگاه",
+      "name_en": "Laboratory",
+      "floor": 1,
+      "kind": "laboratory",
+      "public_access": true
+    },
+    {
+      "node_id": "pharmacy",
+      "name_fa": "داروخانه بیمارستان",
+      "name_en": "Hospital pharmacy",
+      "floor": 1,
+      "kind": "pharmacy",
+      "public_access": true
+    },
+    {
+      "node_id": "stairs_first",
+      "name_fa": "راه‌پله طبقه اول",
+      "name_en": "First-floor stairwell",
+      "floor": 1,
+      "kind": "stairwell",
+      "public_access": true
+    },
+    {
+      "node_id": "elevator_second",
+      "name_fa": "لابی آسانسور طبقه دوم",
+      "name_en": "Second-floor elevator lobby",
+      "floor": 2,
+      "kind": "elevator",
+      "public_access": true
+    },
+    {
+      "node_id": "ward_hall",
+      "name_fa": "راهروی بخش بستری",
+      "name_en": "Inpatient ward corridor",
+      "floor": 2,
+      "kind": "corridor",
+      "public_access": true
+    },
+    {
+      "node_id": "patient_room",
+      "name_fa": "اتاق بستری",
+      "name_en": "Patient room",
+      "floor": 2,
+      "kind": "patient_room",
+      "public_access": true
+    },
+    {
+      "node_id": "staff_corridor",
+      "name_fa": "راهروی اختصاصی کارکنان",
+      "name_en": "Staff-only corridor",
+      "floor": 2,
+      "kind": "restricted_corridor",
+      "public_access": false
+    },
+    {
+      "node_id": "staff_room",
+      "name_fa": "اتاق استراحت کارکنان",
+      "name_en": "Staff rest room",
+      "floor": 2,
+      "kind": "staff_room",
+      "public_access": false
+    },
+    {
+      "node_id": "stairs_second",
+      "name_fa": "راه‌پله طبقه دوم",
+      "name_en": "Second-floor stairwell",
+      "floor": 2,
+      "kind": "stairwell",
+      "public_access": true
+    }
+  ],
+  "connections": [
+    {
+      "from_node": "main_entrance",
+      "to_node": "vestibule",
+      "distance_m": 3,
+      "action": "door",
+      "step_free": true,
+      "bidirectional": true
+    },
+    {
+      "from_node": "vestibule",
+      "to_node": "reception",
+      "distance_m": 4,
+      "action": "walk",
+      "step_free": true,
+      "bidirectional": true
+    },
+    {
+      "from_node": "reception",
+      "to_node": "main_hall",
+      "distance_m": 5,
+      "action": "continue",
+      "step_free": true,
+      "bidirectional": true
+    },
+    {
+      "from_node": "main_hall",
+      "to_node": "elevator_ground",
+      "distance_m": 3,
+      "action": "walk",
+      "step_free": true,
+      "bidirectional": true
+    },
+    {
+      "from_node": "main_hall",
+      "to_node": "stairs_ground",
+      "distance_m": 5,
+      "action": "walk",
+      "step_free": true,
+      "bidirectional": true
+    },
+    {
+      "from_node": "elevator_ground",
+      "to_node": "elevator_first",
+      "distance_m": 8,
+      "action": "elevator",
+      "step_free": true,
+      "bidirectional": true
+    },
+    {
+      "from_node": "elevator_first",
+      "to_node": "clinic_hall",
+      "distance_m": 3,
+      "action": "continue",
+      "step_free": true,
+      "bidirectional": true
+    },
+    {
+      "from_node": "clinic_hall",
+      "to_node": "outpatient_clinic",
+      "distance_m": 6,
+      "action": "door",
+      "step_free": true,
+      "bidirectional": true
+    },
+    {
+      "from_node": "clinic_hall",
+      "to_node": "laboratory",
+      "distance_m": 8,
+      "action": "door",
+      "step_free": true,
+      "bidirectional": true
+    },
+    {
+      "from_node": "clinic_hall",
+      "to_node": "pharmacy",
+      "distance_m": 5,
+      "action": "door",
+      "step_free": true,
+      "bidirectional": true
+    },
+    {
+      "from_node": "stairs_ground",
+      "to_node": "stairs_first",
+      "distance_m": 7,
+      "action": "stairs_up",
+      "step_free": false,
+      "bidirectional": true
+    },
+    {
+      "from_node": "elevator_first",
+      "to_node": "elevator_second",
+      "distance_m": 8,
+      "action": "elevator",
+      "step_free": true,
+      "bidirectional": true
+    },
+    {
+      "from_node": "elevator_second",
+      "to_node": "ward_hall",
+      "distance_m": 4,
+      "action": "continue",
+      "step_free": true,
+      "bidirectional": true
+    },
+    {
+      "from_node": "ward_hall",
+      "to_node": "patient_room",
+      "distance_m": 5,
+      "action": "door",
+      "step_free": true,
+      "bidirectional": true
+    },
+    {
+      "from_node": "ward_hall",
+      "to_node": "staff_corridor",
+      "distance_m": 4,
+      "action": "door",
+      "step_free": true,
+      "bidirectional": true
+    },
+    {
+      "from_node": "staff_corridor",
+      "to_node": "staff_room",
+      "distance_m": 3,
+      "action": "door",
+      "step_free": true,
+      "bidirectional": true
+    },
+    {
+      "from_node": "stairs_first",
+      "to_node": "stairs_second",
+      "distance_m": 7,
+      "action": "stairs_up",
+      "step_free": false,
+      "bidirectional": true
+    }
+  ]
+}
