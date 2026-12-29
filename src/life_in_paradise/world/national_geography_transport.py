@@ -837,8 +837,17 @@ def load_national_geography_and_transport(repository_root: str | Path) -> dict[s
         if city_id == "city_paradise":
             row["landmass_id"] = "western_province_landmass"
             row["territory_id"] = "national_capital_seat"
-        elif city_id not in city_to_territory:
-            raise NationalGeographyTransportError(f"Major city has no territory assignment: {city_id}")
+            row["territory_name"] = "پهنه پایتخت ملی"
+            row["territory_kind"] = "national_capital"
+        else:
+            if city_id not in city_to_territory:
+                raise NationalGeographyTransportError(f"Major city has no territory assignment: {city_id}")
+            assigned_territory_id = city_to_territory[city_id]
+            assigned_territory = territory_by_id[assigned_territory_id]
+            row["territory_id"] = assigned_territory_id
+            row["territory_name"] = assigned_territory["name"]
+            row["territory_kind"] = assigned_territory["territory_kind"]
+            row["landmass_id"] = assigned_territory["landmass_id"]
         city_nodes.append({
             "id": city_id,
             "name": row.get("name", city_id),
@@ -1139,9 +1148,10 @@ def load_national_geography_and_transport(repository_root: str | Path) -> dict[s
     named_features = _place_named_features(config, territory_profiles)
     pardis_zone_features = []
     for zone in pardis.get("geographic_zones", []):
+        zone_city_ids = set(zone.get("major_city_ids", []))
         matching = [
             city for city in pardis_city_records
-            if city.get("geographic_zone") == zone["id"]
+            if city["id"] in zone_city_ids
         ]
         if not matching:
             continue
