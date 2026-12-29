@@ -72,3 +72,17 @@ All essential information must be available through concise text and screen-read
 - Airport capacity and fleet counts are design assumptions, not operational forecasts.
 - The current CLI is a game-facing service entry point, not yet a character health record, persistent insurance ledger, staffed hospital simulation or live dispatch system.
 - Next integration stages should connect these services to character health/injury states, NPC population needs, jobs and staffing, road routing, transit, save-state persistence, hospital capacity, pharmacy/laboratory workflows and bilingual audio events.
+
+
+## Character-level clinical simulation
+
+A persistent clinical layer now connects patient records to the national facility catalogue:
+- Register player/NPC patient records with age, settlement, health score and insurance plan.
+- Apply severity-based injuries and retain a medical history.
+- Assign doctors, nurses and pharmacists; enforce daily appointment capacity and check-in.
+- Admit and discharge patients while tracking occupied hospital beds.
+- Dispense medicines from per-facility inventory and restock the formulary.
+- Record primary-care visits and prescription claims against each patient's annual insurance ledger.
+- Persist state in `saves/clinical_state.json`; local saves are excluded from version control.
+
+Keyboard commands include `patient register/status/history`, `injury`, and `care appointment/checkin/visit/admit/discharge/prescribe`. These are fictional deterministic game mechanics, not medical advice or real-world clinical protocols. Staffing and pharmacy stock are simulation defaults.
