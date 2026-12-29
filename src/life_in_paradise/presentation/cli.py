@@ -3,6 +3,7 @@ from __future__ import annotations
 
 from life_in_paradise.simulation.clock import SimulationClock
 from life_in_paradise.systems.media import MediaDataError, MediaNetwork
+from life_in_paradise.systems.security import PublicSecurity
 from life_in_paradise.systems.national_services import (
     NationalServices,
     NationalServicesError,
@@ -27,7 +28,7 @@ MESSAGES = {
             "care prescribe <patient-id> <facility-id> <medicine> <quantity> <minute>، "
             "media status، media national، media radio، media television، "
             "media local <settlement-id>، media schedule <channel-id> [HH:MM]، "
-            "media news <settlement-id>، quit"
+            "media news <settlement-id>، police laws، police station <city-id>، police report <person-id> <offence-id> <city-id>، police records <person-id>، military status، flights <city-id>، quit"
             
         ),
         "status": "روز {day}، ساعت {time}",
@@ -88,7 +89,7 @@ MESSAGES = {
             "care prescribe <patient-id> <facility-id> <medicine> <quantity> <minute>, "
             "media status, media national, media radio, media television, "
             "media local <settlement-id>, media schedule <channel-id> [HH:MM], "
-            "media news <settlement-id>, quit"
+            "media news <settlement-id>, police laws, police station <city-id>, police report <person-id> <offence-id> <city-id>, police records <person-id>, military status, flights <city-id>, quit"
         ),
         "status": "Day {day}, time {time}",
         "advanced": "World time advanced. Day {day}, time {time}",
@@ -352,6 +353,81 @@ def _run_media_command(
     raise MediaDataError(messages["bad_command"])
 
 
+def _run_security_command(
+    parts: list[str],
+    messages: dict[str, str],
+    language: str,
+    clock: SimulationClock,
+    security: PublicSecurity | None,
+):
+    """Police, police law and military commands."""
+    security = security or PublicSecurity(default_repository_root())
+    fa = language == "fa"
+    name_key = "name_fa" if fa else "name_en"
+    words = [item.casefold() for item in parts[:2]]
+
+    if words == ["police", "laws"] and len(parts) == 2:
+        lines = [f"شمارهٔ پلیس: {security.emergency_number}. حقوق شهروند:" if fa
+                 else f"Police number: {security.emergency_number}. Your rights:"]
+        lines += [item["fa" if fa else "en"] for item in security.rights]
+        lines.append("جرایم و تخلفات:" if fa else "Offences:")
+        for item in security.offences.values():
+            fine, days = item["fine_credits"], item["max_custody_days"]
+            lines.append(
+                f"{item[name_key]}؛ شناسه: {item['id']}؛ جریمه: {fine} اعتبار؛ حداکثر حبس: {days} روز"
+                if fa else
+                f"{item[name_key]}; ID: {item['id']}; fine: {fine} credits; maximum custody: {days} days"
+            )
+        return "\n".join(lines), security
+
+    if words == ["police", "station"] and len(parts) == 3:
+        station = security.station_at(parts[2])
+        return station["name" if fa else "name_en"], security
+
+    if words == ["police", "report"] and len(parts) == 5:
+        minute = (clock.day - 1) * 1440 + int(clock.time_label[:2]) * 60 + int(clock.time_label[3:])
+        record = security.record_offence(parts[2], parts[3], parts[4], minute=minute)
+        return (f"پروندهٔ {record['id']} ثبت شد؛ اتهام هنوز اثبات نشده است." if fa
+                else f"Case {record['id']} recorded; the allegation is not yet proven."), security
+
+    if words == ["police", "records"] and len(parts) == 3:
+        records = security.records_for(parts[2])
+        if not records:
+            return ("پرونده‌ای ثبت نشده است." if fa else "No records."), security
+        return "\n".join(
+            f"{item['id']}؛ {security.offences[item['offence_id']][name_key]}" if fa
+            else f"{item['id']}; {security.offences[item['offence_id']][name_key]}"
+            for item in records
+        ), security
+
+    if words == ["military", "status"] and len(parts) == 2:
+        lines = []
+        for branch in security.branches:
+            cities = [security.cities[base["city_id"]] for base in branch["bases"]]
+            names = ("، " if fa else ", ").join(city["name" if fa else "en"] for city in cities)
+            lines.append(f"{branch[name_key]}: {names}")
+        return "\n".join(lines), security
+
+    raise SecurityError(messages["bad_command"])
+
+
+def _flight_volume(parts: list[str], messages: dict[str, str], language: str, services: NationalServices | None):
+    """Minimum planned weekly flights touching one city."""
+    if len(parts) != 2:
+        raise NationalServicesError(messages["bad_command"])
+    services = services or _service_system()
+    routes = [
+        route for route in services.aviation["routes"]
+        if parts[1] in (route["origin_city_id"], route["destination_city_id"])
+    ]
+    if not routes:
+        raise NationalServicesError(f"Unknown city: {parts[1]}")
+    total = sum(route["minimum_flights_per_week"] for route in routes)
+    if language == "fa":
+        return f"مسیرهای هوایی: {len(routes)}؛ حداقل پرواز برنامه‌ریزی‌شده در هفته: {total}.", services
+    return f"Air routes: {len(routes)}; minimum planned flights per week: {total}.", services
+
+
 def run_cli(language: str = "fa") -> int:
     """Run the accessible text shell; output remains plain and screen-reader friendly."""
     language = language if language in MESSAGES else "fa"
@@ -359,6 +435,7 @@ def run_cli(language: str = "fa") -> int:
     clock = SimulationClock()
     services: NationalServices | None = None
     media: MediaNetwork | None = None
+    security: PublicSecurity | None = None
 
     print(messages["welcome"])
     print(messages["help"])
@@ -399,6 +476,10 @@ def run_cli(language: str = "fa") -> int:
         try:
             if action == "media":
                 output, media = _run_media_command(parts, messages, language, clock, media)
+            elif action in {"police", "military"}:
+                output, security = _run_security_command(parts, messages, language, clock, security)
+            elif action == "flights":
+                output, services = _flight_volume(parts, messages, language, services)
             else:
                 output, services = _run_service_command(parts, messages, services)
         except (NationalServicesError, MediaDataError, ValueError, OSError) as exc:

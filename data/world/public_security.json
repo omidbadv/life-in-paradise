@@ -1,0 +1,121 @@
+{
+ "schema_version": 1,
+ "status": "fictional_game_design",
+ "police": {
+  "emergency_number": "110",
+  "rights": [
+   {
+    "fa": "حق دانستن دلیل بازداشت",
+    "en": "Right to know the reason for arrest"
+   },
+   {
+    "fa": "حق سکوت",
+    "en": "Right to remain silent"
+   },
+   {
+    "fa": "حق داشتن وکیل",
+    "en": "Right to a lawyer"
+   },
+   {
+    "fa": "حق خبر دادن به خانواده",
+    "en": "Right to notify family"
+   },
+   {
+    "fa": "حق درمان پزشکی",
+    "en": "Right to medical care"
+   },
+   {
+    "fa": "ارائه به قاضی حداکثر تا ۲۴ ساعت",
+    "en": "Brought before a judge within 24 hours"
+   }
+  ],
+  "offences": [
+   {
+    "id": "speeding",
+    "name_fa": "سرعت غیرمجاز",
+    "name_en": "Speeding",
+    "severity": "violation",
+    "fine_credits": 50,
+    "max_custody_days": 0
+   },
+   {
+    "id": "public_disorder",
+    "name_fa": "اخلال در نظم عمومی",
+    "name_en": "Public disorder",
+    "severity": "violation",
+    "fine_credits": 80,
+    "max_custody_days": 1
+   },
+   {
+    "id": "theft",
+    "name_fa": "سرقت",
+    "name_en": "Theft",
+    "severity": "misdemeanour",
+    "fine_credits": 400,
+    "max_custody_days": 180
+   },
+   {
+    "id": "assault",
+    "name_fa": "ضرب و جرح",
+    "name_en": "Assault",
+    "severity": "serious",
+    "fine_credits": 900,
+    "max_custody_days": 730
+   },
+   {
+    "id": "armed_robbery",
+    "name_fa": "سرقت مسلحانه",
+    "name_en": "Armed robbery",
+    "severity": "serious",
+    "fine_credits": 2000,
+    "max_custody_days": 3650
+   }
+  ]
+ },
+ "military": {
+  "note_fa": "نیروهای مسلح تخیلی؛ فقط دفاع، امداد و نجات",
+  "branches": [
+   {
+    "id": "army",
+    "name_fa": "نیروی زمینی",
+    "name_en": "Army",
+    "bases": [
+     {
+      "id": "army_capital",
+      "city_id": "city_paradise",
+      "role": "headquarters"
+     },
+     {
+      "id": "army_industrial",
+      "city_id": "city_mehrgan",
+      "role": "engineering_and_disaster_relief"
+     }
+    ]
+   },
+   {
+    "id": "air_force",
+    "name_fa": "نیروی هوایی",
+    "name_en": "Air Force",
+    "bases": [
+     {
+      "id": "air_capital",
+      "city_id": "city_paradise",
+      "role": "air_defence"
+     }
+    ]
+   },
+   {
+    "id": "navy",
+    "name_fa": "نیروی دریایی",
+    "name_en": "Navy",
+    "bases": [
+     {
+      "id": "navy_nilgun",
+      "city_id": "city_bandare_nilgun",
+      "role": "coast_guard_and_sea_rescue"
+     }
+    ]
+   }
+  ]
+ }
+}
