@@ -19,7 +19,7 @@ def _load_json(path: Path) -> dict[str, Any]:
             data = json.load(stream)
     except (OSError, json.JSONDecodeError) as exc:
         raise MediaDataError(f"Cannot load media catalogue: {path}") from exc
-    if not isinstance(data, dict) or data.get("schema_version") != 1:
+    if not isinstance(data, dict) or type(data.get("schema_version")) is not int or data.get("schema_version") != 1:
         raise MediaDataError("Unsupported media catalogue schema")
     return data
 
@@ -37,6 +37,17 @@ class MediaNetwork:
     VALID_CATEGORIES = {
         "public_service", "transport", "health", "emergency", "culture",
         "sport", "economy", "weather", "community",
+    }
+    CATEGORY_LABELS = {
+        "public_service": ("خدمات عمومی", "Public services"),
+        "transport": ("حمل‌ونقل", "Transport"),
+        "health": ("سلامت", "Health"),
+        "emergency": ("امداد و وضعیت اضطراری", "Emergency response"),
+        "culture": ("فرهنگ و هنر", "Culture and arts"),
+        "sport": ("ورزش", "Sports"),
+        "economy": ("اقتصاد", "Economy"),
+        "weather": ("آب‌وهوا", "Weather"),
+        "community": ("رویدادهای اجتماعی", "Community"),
     }
 
     def __init__(self, repository_root: str | Path) -> None:
@@ -100,7 +111,7 @@ class MediaNetwork:
 
     @staticmethod
     def _validate_language(language: str) -> None:
-        if language not in {"fa", "en"}:
+        if not isinstance(language, str) or language not in {"fa", "en"}:
             raise MediaDataError("Language must be 'fa' or 'en'")
 
     def summary(self) -> dict[str, int]:
@@ -121,7 +132,7 @@ class MediaNetwork:
     def national_channels(self, kind: str | None = None, language: str = "fa") -> list[dict[str, str]]:
         """List national channels, optionally filtered by radio or television."""
         self._validate_language(language)
-        if kind not in {None, "radio", "television"}:
+        if kind is not None and (not isinstance(kind, str) or kind not in {"radio", "television"}):
             raise MediaDataError("Channel type must be radio or television")
         result = [
             item for item in self.channels.values()
@@ -187,6 +198,8 @@ class MediaNetwork:
     def schedule_at(self, channel_id: str, time: str, language: str = "fa") -> dict[str, str]:
         """Resolve the current scheduled programme for a national channel."""
         self._validate_language(language)
+        if not isinstance(channel_id, str) or not channel_id.strip():
+            raise MediaDataError("Channel ID must be a non-empty string")
         channel = self.channels.get(channel_id)
         if channel is None:
             raise MediaDataError(f"Unknown national channel: {channel_id}")
@@ -287,7 +300,7 @@ class MediaNetwork:
                 )
             lines = [f"بولتن خبری {local['settlement']['name']}؛ {len(events)} رویداد تأییدشده:"]
             lines.extend(
-                f"{index}. {item['headline']}؛ دسته: {item['category']}؛ زمان ثبت: {item['occurred_at']}."
+                f"{index}. {item['headline']}؛ دسته: {self.CATEGORY_LABELS[item['category']][0]}؛ زمان ثبت: {item['occurred_at']}."
                 for index, item in enumerate(events, start=1)
             )
             return "\n".join(lines)
@@ -298,7 +311,7 @@ class MediaNetwork:
             )
         lines = [f"{local['settlement']['name']} news bulletin; {len(events)} verified events:"]
         lines.extend(
-            f"{index}. {item['headline']} (category: {item['category']}; recorded: {item['occurred_at']})."
+            f"{index}. {item['headline']} (category: {self.CATEGORY_LABELS[item['category']][1]}; recorded: {item['occurred_at']})."
             for index, item in enumerate(events, start=1)
         )
         return "\n".join(lines)
