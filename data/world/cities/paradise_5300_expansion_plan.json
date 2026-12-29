@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "design_id": "paradise_5300_core_expansion",
+  "status": "approved_direction_pending_geometry_migration",
+  "name": "طرح توسعه کلان‌شهر پردیس به هسته ۵۳۰۰ کیلومتر مربعی",
+  "coordinate_system": {"unit": "km", "projection": "fictional_local_cartesian", "origin": {"x": 0, "y": 0}},
+  "area_model": {
+    "main_city_area_km2": 5300,
+    "previous_main_city_area_km2": 1800,
+    "main_city_area_scale_factor": 2.9444444444,
+    "main_city_linear_scale_factor": 1.7159383568,
+    "outer_periphery_area_km2": 4200,
+    "previous_outer_periphery_area_km2": 3500,
+    "total_metropolitan_region_area_km2": 9500,
+    "approximate_outer_radius_km": 75,
+    "accounting_rule": "The 5,300 km2 figure now refers to the main municipal city alone. The expanded satellite settlement belt is additional and yields a 9,500 km2 metropolitan region."
+  },
+  "city_expansion": {
+    "preserve_existing_district_ids_and_names": true,
+    "previous_municipal_district_count": 48,
+    "new_municipal_district_count": 16,
+    "target_municipal_district_count": 64,
+    "district_distribution": {"western_bank": 32, "eastern_bank": 32},
+    "new_district_id_range": ["paradise_municipal_district_49", "paradise_municipal_district_64"],
+    "new_districts_are_additive": true,
+    "preserve_existing_50_neighborhoods": true,
+    "new_neighborhood_count_target": 150,
+    "target_total_neighborhood_count": 200,
+    "geometry_policy": {
+      "legacy_city_geometry_transform": "uniform_scale_about_origin_by_linear_scale_factor",
+      "preserve_relative_positions": true,
+      "preserve_waterway_and_crossing_ids": true,
+      "new_growth_bands": ["north", "northwest", "northeast", "west", "east", "southwest", "southeast", "south"],
+      "no_overlap_with_existing_waterway": true,
+      "all_new_districts_require_polygon_and_centroid": true
+    }
+  },
+  "periphery_expansion": {
+    "preserve_existing_settlement_ids_names_parentage_and_sector_assignments": true,
+    "settlement_counts": {"satellite_cities": 60, "townships": 100, "new_villages": 600, "legacy_villages": 5},
+    "footprints_km2": {
+      "satellite_city_each": 18,
+      "satellite_cities_total": 1080,
+      "township_each": 3.3,
+      "townships_total": 330,
+      "new_village_each": 0.33,
+      "new_villages_total": 198,
+      "legacy_villages_additional_footprint": 0
+    },
+    "previous_footprints_km2": {
+      "satellite_city_each": 15,
+      "satellite_cities_total": 900,
+      "township_each": 3,
+      "townships_total": 300,
+      "new_village_each": 0.3,
+      "new_villages_total": 180
+    },
+    "outer_periphery_land_budget_km2": {
+      "satellite_city_footprints": 1080,
+      "township_footprints": 330,
+      "new_village_footprints": 198,
+      "agriculture_and_rural_production": 1050,
+      "protected_natural_land": 650,
+      "forest_wetland_and_riparian_corridors": 330,
+      "water_and_lakes": 220,
+      "regional_transport_and_public_infrastructure": 180,
+      "future_reserve_and_open_space": 162,
+      "total": 4200
+    },
+    "minimum_gap_between_built_up_settlement_footprints_km": 0.35,
+    "all_settlements_must_be_outside_expanded_city_boundary": true,
+    "settlement_anchors_must_be_relocated_outside_expanded_city_exclusion_envelope": true
+  },
+  "transport_expansion": {
+    "preserve_existing_route_and_station_ids": true,
+    "preserve_existing_modes": ["metro", "tram", "brt", "city_bus", "electric_bus", "minibus", "commuter_rail", "vapur", "walk", "cycle", "taxi", "emergency"],
+    "new_citywide_road_rings": 3,
+    "new_radial_arterial_corridors": 12,
+    "new_cross_city_avenues": 16,
+    "new_regional_highway_corridors": 10,
+    "new_outer_periphery_orbital_corridors": 2,
+    "new_commuter_rail_radials": 4,
+    "new_metro_lines_target": 4,
+    "new_brt_lines_target": 8,
+    "new_tram_lines_target": 4,
+    "new_city_bus_routes_target": 120,
+    "new_interchange_hubs_target": 24,
+    "network_rules": [
+      "Every new district must connect to at least two independent arterial corridors.",
+      "Every satellite city must have two road gateways and at least one public transport interchange.",
+      "Townships and villages must connect to a named parent-settlement street and a regional corridor.",
+      "Rail guideways must be stored separately from road carriageways.",
+      "All route geometry must join the integrated multimodal graph and remain screen-reader addressable."
+    ]
+  },
+  "migration_contract": {
+    "do_not_overwrite_legacy_data_in_place_before_validation": true,
+    "required_layers": [
+      "masterplan_and_atlas",
+      "district_and_neighborhood_polygons",
+      "capital_street_graph_and_local_street_shards",
+      "capital_facilities_and_address_index",
+      "periphery_anchors_and_land_budget",
+      "periphery_local_geometry_and_growth_reserves",
+      "regional_roads_and_corridor_geometry",
+      "transit_routes_stations_timetables_and_fleet",
+      "integrated_metropolitan_and_multimodal_routing",
+      "screen_reader_accessibility_and_regression_tests"
+    ],
+    "release_gate": "No migration is complete until every address and transport route resolves against the new city boundary and the full test suite passes."
+  }
+}

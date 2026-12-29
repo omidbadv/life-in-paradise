@@ -519,6 +519,7 @@ def load_paradise_detailed_transport(repository_root: str | Path) -> dict[str, A
         node["district_id"]: node
         for node in street_graph["nodes"]
         if node.get("node_type") == "municipal_district_hub"
+        and int(str(node.get("district_id", "0")).rsplit("_", 1)[-1]) <= 48
     }
     if len(district_hubs) != 48:
         raise DetailedTransportDataError("The detailed transport graph must retain all 48 municipal hubs")

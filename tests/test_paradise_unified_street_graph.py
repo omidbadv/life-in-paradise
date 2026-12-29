@@ -15,11 +15,12 @@ def test_unified_graph_includes_all_three_geographic_layers():
         "metropolitan_backbone": 94,
         "local_streets": 22_440,
         "central_core": 412,
+        "paradise_5300_expansion_access": 16,
     }
-    assert graph["district_access_connectors"] == 46
+    assert graph["district_access_connectors"] == 62
     assert graph["central_core_connectors"] == 2
-    assert len(graph["nodes"]) == 11_683
-    assert len(graph["road_segments"]) == 22_994
+    assert len(graph["nodes"]) == 11_699
+    assert len(graph["road_segments"]) == 23_010
 
 
 def test_unified_metropolitan_graph_is_connected():

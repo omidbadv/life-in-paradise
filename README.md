@@ -105,3 +105,10 @@ Paradise's multimodal passenger router joins the integrated capital-to-address r
 ### National and local media
 
 The text-first media directory provides national radio and television channels, settlement-scaled local outlets and simulation-time programme schedules. Use `media status`, `media national`, `media radio`, `media television`, `media local <settlement-id>`, `media schedule <channel-id> [HH:MM]`, and `media news <settlement-id>`. All output is plain text for NVDA or another external screen reader; the game currently does not synthesize speech or play broadcast audio.
+
+### Paradise 5,300 km² expansion
+
+- [Paradise 5,300 km² main-city expansion target and enlarged satellite settlements](docs/PARADISE_5300_EXPANSION.md)
+- [Paradise expansion target data](data/world/cities/paradise_5300_expansion_plan.json)
+- [توسعهٔ حمل‌ونقل و زندگی اجتماعی پردیس در مقیاس ۵٬۳۰۰ کیلومتر مربع](docs/PARADISE_5300_TRANSPORT_AND_COMMUNITY.md)
+- [دادهٔ افزایشی حمل‌ونقل و خدمات اجتماعی پردیس](data/world/cities/paradise_5300_city_services_expansion.json)

@@ -242,3 +242,26 @@ def test_compact_cores_are_game_routable_but_growth_reserves_are_not_misrepresen
         "fictional_game_geometry_not_legal_cadastre_or_construction_survey"
     )
     assert geometry["preservation"]["original_land_area_budgets_modified"] is False
+
+
+def test_city_and_township_neighbourhoods_cover_core_blocks_parcels_and_buildings(geometry):
+    registry = geometry["neighborhood_registry"]
+    cities = [row for row in registry if row["settlement_tier"] == "satellite_city"]
+    townships = [row for row in registry if row["settlement_tier"] == "township"]
+    assert len(cities) == 60 * 24
+    assert len(townships) == 100 * 8
+    neighbourhood_ids = {row["id"] for row in registry}
+    city_township_ids = {
+        row["settlement_id"] for row in geometry["settlements"]
+        if row["settlement_tier"] in {"satellite_city", "township"}
+    }
+    blocks = [row for row in geometry["blocks"] if row["settlement_id"] in city_township_ids]
+    parcels = [row for row in geometry["parcels"] if row["settlement_id"] in city_township_ids]
+    buildings = [row for row in geometry["buildings"] if row["settlement_id"] in city_township_ids]
+    assert blocks and parcels and buildings
+    assert all(row["local_neighborhood_id"] in neighbourhood_ids for row in blocks)
+    assert all(row["address"]["local_neighborhood_id"] in neighbourhood_ids for row in parcels)
+    assert all(row["local_neighborhood_id"] in neighbourhood_ids for row in buildings)
+    for settlement in geometry["settlements"]:
+        if settlement["settlement_tier"] in {"satellite_city", "township"}:
+            assert settlement["local_neighborhood_count"] == (24 if settlement["settlement_tier"] == "satellite_city" else 8)

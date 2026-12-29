@@ -61,12 +61,14 @@
     "satellite_city": {
       "district_count": 8,
       "street_name_count": 16,
-      "block_reference_count": 48
+      "block_reference_count": 48,
+      "neighborhood_count": 24
     },
     "township": {
       "district_count": 4,
       "street_name_count": 8,
-      "block_reference_count": 16
+      "block_reference_count": 16,
+      "neighborhood_count": 8
     },
     "village": {
       "district_count": 2,

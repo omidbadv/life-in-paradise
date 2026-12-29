@@ -57,6 +57,30 @@ def _local_structure(settlement: dict[str, Any], tier: str, policy: dict[str, An
         }
         for i in range(1, district_count + 1)
     ]
+    neighborhood_count = int(profile.get("neighborhood_count", 0))
+    if neighborhood_count and (neighborhood_count < district_count or neighborhood_count % district_count):
+        raise PeripheryFacilitiesDataError(
+            f"Neighborhood count must be zero or a positive multiple of districts for {settlement['id']}"
+        )
+    neighborhood_suffixes = [
+        "باغ‌نو", "چشمه‌سار", "سروستان", "بهارستان", "فرهنگ", "دانش",
+        "آفتاب", "نیلوفر", "ارغوان", "نارون", "لاله‌زار", "سپیدار",
+        "مهتاب", "باران", "رودکنار", "بلوطستان", "گلستان", "نگین",
+        "آسمان", "کوثر", "مهرآیین", "دشت‌سبز", "پارک‌محور", "بازارچه",
+    ]
+    per_district = neighborhood_count // district_count if neighborhood_count else 0
+    neighborhoods = [
+        {
+            "id": f"{settlement['id']}_neighborhood_{i:02d}",
+            "name": f"محلهٔ {name}؛ {neighborhood_suffixes[(i - 1) % len(neighborhood_suffixes)]}",
+            "name_en": f"{settlement.get('en', name)} Neighborhood {i:02d}",
+            "ordinal": i,
+            "district_id": districts[(i - 1) // per_district]["id"],
+            "district_name": districts[(i - 1) // per_district]["name"],
+            "planning_status": "named_local_neighborhood_linked_to_district",
+        }
+        for i in range(1, neighborhood_count + 1)
+    ]
     street_suffixes = [
         "بلوار مرکزی", "بلوار آزادی", "خیابان فرهنگ", "خیابان دانش",
         "خیابان بهار", "خیابان سرو", "خیابان بازار", "خیابان رود",
@@ -75,13 +99,14 @@ def _local_structure(settlement: dict[str, Any], tier: str, policy: dict[str, An
     ]
     return {
         "districts": districts,
+        "neighborhoods": neighborhoods,
         "streets": streets,
         "block_reference_count": int(profile["block_reference_count"]),
         "block_references": [
             f"{settlement['id']}_block_{i:03d}"
             for i in range(1, int(profile["block_reference_count"]) + 1)
         ],
-        "geometry_status": "local_structure_and_names_planned_no_surveyed_block_geometry",
+        "geometry_status": "district_and_neighborhood_hierarchy_with_named_local_streets",
     }
 
 
@@ -139,6 +164,8 @@ def _facility(
     districts = structure["districts"]
     streets = structure["streets"]
     district = districts[(ordinal + category_index * 3 - 1) % len(districts)]
+    neighborhoods = [row for row in structure.get("neighborhoods", []) if row["district_id"] == district["id"]]
+    neighborhood = neighborhoods[(ordinal + category_index - 1) % len(neighborhoods)] if neighborhoods else None
     street = streets[(ordinal * 5 + category_index) % len(streets)]
     location = _facility_location(settlement, tier, ordinal, category_index)
     capacity_min, capacity_max = definition.get("capacity_range", [1, 100])
@@ -171,6 +198,8 @@ def _facility(
         "address": {
             "local_district_id": district["id"],
             "local_district_name": district["name"],
+            "local_neighborhood_id": neighborhood["id"] if neighborhood else None,
+            "local_neighborhood_name": neighborhood["name"] if neighborhood else None,
             "planned_street_id": street["id"],
             "planned_street_name": street["name"],
             "block_reference": structure["block_references"][

@@ -328,6 +328,7 @@ def load_paradise_periphery_growth_reserves(
         sid = settlement["settlement_id"]
         tier = settlement["settlement_tier"]
         placement = placements[sid]
+        local_neighborhoods = settlement.get("local_neighborhoods", [])
         ix, iy = int(placement["ix"]), int(placement["iy"])
         width, height = int(placement["width"]), int(placement["height"])
         target_area = RESERVE_AREA_KM2[tier]
@@ -430,6 +431,7 @@ def load_paradise_periphery_growth_reserves(
                 ]
                 block_id = f"growth_block_{sid}_{row:02d}_{col:02d}"
                 land_use = _land_use(tier, sid, row, col)
+                neighborhood = local_neighborhoods[(row * width + col) % len(local_neighborhoods)] if local_neighborhoods else None
                 frontage_ids = {
                     "bottom": horizontal[(row, col)],
                     "top": horizontal[(row + 1, col)],
@@ -442,6 +444,8 @@ def load_paradise_periphery_growth_reserves(
                     "settlement_tier": tier, "growth_precinct_id": f"growth_precinct_{sid}",
                     "polygon": _polygon(corners), "area_km2": round(block_area, 8),
                     "land_use": land_use, "frontages": frontage_ids,
+                    "neighborhood_id": neighborhood["id"] if neighborhood else None,
+                    "neighborhood_name": neighborhood["name"] if neighborhood else None,
                     "geometry_status": "generated_growth_reserve_block",
                 })
                 for subrow in range(2):
@@ -469,6 +473,8 @@ def load_paradise_periphery_growth_reserves(
                                 "street_name_en": road["name_en"], "house_number": house_number,
                                 "parity": "odd" if house_number % 2 else "even",
                                 "block_id": block_id,
+                                "local_neighborhood_id": neighborhood["id"] if neighborhood else None,
+                                "local_neighborhood_name": neighborhood["name"] if neighborhood else None,
                             },
                             "geometry_status": "generated_growth_reserve_game_parcel",
                         }
@@ -497,6 +503,8 @@ def load_paradise_periphery_growth_reserves(
                             "settlement_id": sid, "settlement_tier": tier,
                             "growth_precinct_id": f"growth_precinct_{sid}",
                             "block_id": block_id, "parcel_id": parcel_id,
+                            "local_neighborhood_id": neighborhood["id"] if neighborhood else None,
+                            "local_neighborhood_name": neighborhood["name"] if neighborhood else None,
                             "facility_id": None, "building_group": "residential" if residential else "employment_or_service",
                             "building_use": _building_use(land_use),
                             "structure_type": "growth_reserve_building",
@@ -580,6 +588,7 @@ def load_paradise_periphery_growth_reserves(
             "parcel_count": width * height * 4,
             "building_count": width * height * 4,
             "population_capacity": settlement_capacity,
+            "neighborhood_ids": [row["id"] for row in local_neighborhoods],
             "gateway_node_id": gateway_node_id,
             "growth_access_node_id": access_node_id,
             "access_connector_id": access_id,

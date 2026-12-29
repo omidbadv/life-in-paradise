@@ -338,6 +338,7 @@ def load_paradise_periphery_geometry(repository_root: str | Path) -> dict[str, A
     facility_sites: list[dict[str, Any]] = []
     settlement_geometry: list[dict[str, Any]] = []
     settlement_polygons: list[dict[str, Any]] = []
+    neighborhood_registry: list[dict[str, Any]] = []
     area_by_tier: Counter[str] = Counter()
     block_counts: Counter[str] = Counter()
     parcel_counts: Counter[str] = Counter()
@@ -358,6 +359,12 @@ def load_paradise_periphery_geometry(repository_root: str | Path) -> dict[str, A
         radial_step = radial_size / rows
         tangential_step = tangential_size / columns
         zones = blueprint["local_structure"]["districts"]
+        neighborhoods = blueprint["local_structure"].get("neighborhoods", [])
+        neighborhoods_by_district: dict[str, list[dict[str, Any]]] = defaultdict(list)
+        for neighborhood in neighborhoods:
+            neighborhoods_by_district[neighborhood["district_id"]].append(neighborhood)
+        zone_neighborhood_counts: Counter[str] = Counter()
+        neighborhood_registry.extend({**row, "settlement_id": sid, "settlement_name": settlement["name"], "settlement_tier": tier} for row in neighborhoods)
         streets, radial_street_ids, tangential_street_ids = _street_registry(
             blueprint, tier, profile, policy
         )
@@ -507,6 +514,12 @@ def load_paradise_periphery_geometry(repository_root: str | Path) -> dict[str, A
                 polygon = _polygon(local_polygon, frame)
                 block_id = f"geometry_block_{sid}_{radial_index:02d}_{tangential_index:02d}"
                 zone = zones[(radial_index * 3 + tangential_index * 5 + settlement_index) % len(zones)]
+                district_neighborhoods = neighborhoods_by_district.get(zone["id"], [])
+                neighborhood = None
+                if district_neighborhoods:
+                    neighborhood_index = zone_neighborhood_counts[zone["id"]] % len(district_neighborhoods)
+                    neighborhood = district_neighborhoods[neighborhood_index]
+                    zone_neighborhood_counts[zone["id"]] += 1
                 land_use = _weighted_land_use(settlement, tier if tier != "legacy_village" else "village", radial_index, tangential_index, policy)
                 frontage_ids = {
                     "inner": radial_road_ids[(radial_index, tangential_index)],
@@ -520,6 +533,8 @@ def load_paradise_periphery_geometry(repository_root: str | Path) -> dict[str, A
                     "settlement_tier": tier,
                     "local_zone_id": zone["id"],
                     "local_zone_name": zone["name"],
+                    "local_neighborhood_id": neighborhood["id"] if neighborhood else None,
+                    "local_neighborhood_name": neighborhood["name"] if neighborhood else None,
                     "grid": {"radial_row": radial_index, "tangential_column": tangential_index},
                     "centroid": {
                         "x": round(sum(point[0] for point in polygon) / 4, 7),
@@ -584,6 +599,8 @@ def load_paradise_periphery_geometry(repository_root: str | Path) -> dict[str, A
                                 "parity": parity,
                                 "block_id": block_id,
                                 "local_zone_name": zone["name"],
+                                "local_neighborhood_id": neighborhood["id"] if neighborhood else None,
+                                "local_neighborhood_name": neighborhood["name"] if neighborhood else None,
                             },
                             "geometry_status": policy["parcels"]["geometry_status"],
                         }
@@ -664,6 +681,8 @@ def load_paradise_periphery_geometry(repository_root: str | Path) -> dict[str, A
                 "settlement_tier": tier,
                 "block_id": parcel["block_id"],
                 "parcel_id": parcel["id"],
+                "local_neighborhood_id": parcel["address"].get("local_neighborhood_id"),
+                "local_neighborhood_name": parcel["address"].get("local_neighborhood_name"),
                 "facility_id": facility_id,
                 "facility_category": facility.get("category") if facility is not None else None,
                 "building_group": group,
@@ -819,6 +838,9 @@ def load_paradise_periphery_geometry(repository_root: str | Path) -> dict[str, A
             },
             "street_ids": [row["id"] for row in streets],
             "local_zone_ids": [row["id"] for row in zones],
+            "local_neighborhoods": neighborhoods,
+            "local_neighborhood_ids": [row["id"] for row in neighborhoods],
+            "local_neighborhood_count": len(neighborhoods),
             "gateway_node_id": gateway_node_id,
             "access_connector_id": connector_id,
             "facility_ids": [row["id"] for row in facility_rows],
@@ -904,6 +926,8 @@ def load_paradise_periphery_geometry(repository_root: str | Path) -> dict[str, A
             "building_footprint_count": len(all_buildings),
             "facility_site_count": len(facility_sites),
             "facility_building_count": facility_building_count,
+            "satellite_city_neighborhood_count": sum(1 for row in neighborhood_registry if row["settlement_tier"] == "satellite_city"),
+            "township_neighborhood_count": sum(1 for row in neighborhood_registry if row["settlement_tier"] == "township"),
             "residential_and_mixed_building_count": len(all_buildings) - facility_building_count,
             "residential_units_by_tier": dict(residential_units_by_tier),
             "detailed_core_area_km2_by_tier": core_areas,
@@ -926,6 +950,7 @@ def load_paradise_periphery_geometry(repository_root: str | Path) -> dict[str, A
         },
         "coordinate_system": policy["coordinate_frame"],
         "settlements": settlement_geometry,
+        "neighborhood_registry": neighborhood_registry,
         "settlement_core_polygons": settlement_polygons,
         "street_registry": all_streets,
         "junctions": all_junctions,
