@@ -36,6 +36,8 @@ def test_cli_media_commands_are_plain_text_and_cache_network(monkeypatch, capsys
         "media status",
         "media radio",
         "media local city_pardis",
+        "advance 600",
+        "media schedule radio_news",
         "media schedule radio_news 07:30",
         "media news city_pardis",
         "quit",
@@ -47,6 +49,15 @@ def test_cli_media_commands_are_plain_text_and_cache_network(monkeypatch, capsys
     assert "14 رادیوی سراسری" in output
     assert "رادیو خبر" in output
     assert "تلویزیون پردیس" in output
+    assert "10:00" in output
     assert "07:30" in output
     assert "خبر تأییدشده‌ای" in output
     assert len(calls) == 1
+
+
+def test_cli_unknown_language_falls_back_to_persian(monkeypatch, capsys):
+    commands = iter(["quit"])
+    monkeypatch.setattr("builtins.input", lambda _: next(commands))
+    assert run_cli("fr") == 0
+    output = capsys.readouterr().out
+    assert "به Life in Paradise خوش آمدید." in output
