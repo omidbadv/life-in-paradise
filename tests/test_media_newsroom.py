@@ -61,6 +61,14 @@ def test_unverified_or_unknown_events_are_rejected(media):
         media.record_simulation_event(
             event("evt-3", "زمان متنی نامعتبر", "09:00")
         )
+    with pytest.raises(MediaDataError):
+        media.record_simulation_event(
+            event("evt-4", "زمان بولی نامعتبر", True)
+        )
+    with pytest.raises(MediaDataError):
+        media.record_simulation_event(
+            event("evt-5", "دسته نامعتبر", 540, category="rumour")
+        )
     assert "خبر تأییدشده‌ای" in media.local_news_notice("city_paradise")
 
 
@@ -88,6 +96,7 @@ def test_english_bulletin_uses_english_headline_and_clock_label(media):
     media.record_simulation_event(event("evt-en", "خبر فارسی", 1500))
     bulletin = media.local_news_notice("city_paradise", "en")
     assert "English: خبر فارسی" in bulletin
+    assert "category: Public services" in bulletin
     assert "Day 2, 01:00" in bulletin
 
 
