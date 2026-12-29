@@ -96,3 +96,12 @@ def test_invalid_language_and_settlement_reference_are_reported(media):
         media.local_media(None)
     with pytest.raises(MediaDataError):
         media.local_news_notice("city_paradise", "fr")
+
+
+def test_multiline_headline_is_normalized_for_screen_readers(media):
+    media.record_simulation_event(
+        event("evt-lines", "  افتتاح مرکز جدید\nخدمات شهری  ", 600)
+    )
+    lines = media.local_news_notice("city_paradise").splitlines()
+    assert len(lines) == 2
+    assert "افتتاح مرکز جدید خدمات شهری" in lines[1]
