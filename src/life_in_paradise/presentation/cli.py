@@ -168,7 +168,7 @@ def _run_indoor_command(
         for building_type, layout in layouts.items():
             name = layout.name_fa if language == "fa" else layout.name_en
             lines.append(f"{building_type}: {name}; {len(layout.nodes)} locations")
-        return "\\n".join(lines), session
+        return "\n".join(lines), session
 
     if action == "enter" and len(parts) in {3, 4}:
         if session is not None and not session.exited:
@@ -185,7 +185,7 @@ def _run_indoor_command(
             if language == "fa"
             else f"You entered {view['building_name']}."
         )
-        return prefix + "\\n" + view["location"], session
+        return prefix + "\n" + view["location"], session
 
     if action == "exit" and len(parts) == 2:
         if session is None:
@@ -214,7 +214,7 @@ def _run_indoor_command(
             else:
                 state = "; door closed" if item["door_closed"] else "; door open" if item["action"] == "door" else ""
                 lines.append(f"{item['name']}; ID {item['node_id']}{state}; {item['distance_m']:g} m")
-        return "\\n".join(lines), session
+        return "\n".join(lines), session
 
     if action == "go" and len(parts) == 3:
         route = session.go_to(parts[2])
@@ -223,7 +223,7 @@ def _run_indoor_command(
             if language == "fa"
             else f"Route distance: {route['total_distance_m']:g} metres."
         )
-        return "\\n".join(route["narration"] + [distance]), session
+        return "\n".join(route["narration"] + [distance]), session
 
     if action in {"open", "close"} and len(parts) == 3:
         result = (
@@ -349,7 +349,7 @@ def _run_service_command(parts: list[str], messages: dict[str, str], services: N
             for event in history:
                 detail = event.get("description", event.get("diagnosis", event.get("medicine_name", "")))
                 lines.append(f'{event.get("event_type", "record")}; minute {event.get("minute", "unknown")}; {detail}')
-            return "\\n".join(lines), services
+            return "\n".join(lines), services
 
     if action == "injury" and len(parts) >= 5:
         services = services or _service_system()
