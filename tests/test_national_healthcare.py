@@ -22,11 +22,12 @@ def test_health_facility_coverage_and_referrals():
     assert network["settlement_count"] == 16870
     assert network["hospital_count"] >= 60
     assert network["island_health_post_count"] == 30
+    settlement_ids = {item["id"] for item in network["settlements"]}
     facilities_by_settlement = {
         item["settlement_id"] for item in network["facilities"]
-        if item["facility_type"] != "specialty_hospital"
+        if item["facility_type"] != "specialty_hospital" and item["settlement_id"] in settlement_ids
     }
-    assert len(facilities_by_settlement) == 16870
+    assert facilities_by_settlement == settlement_ids
     hospital_ids = {item["id"] for item in network["hospitals"]}
     for facility in network["facilities"]:
         if facility["facility_type"] in {"rural_health_post", "primary_care_clinic", "community_health_centre"}:
