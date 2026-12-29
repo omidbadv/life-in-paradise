@@ -19,6 +19,9 @@ The world itself is not a world about blindness. People living inside it are sig
 
 ## Current status
 
+**Current package version: 0.2.0** — see [Release notes](docs/RELEASE_NOTES_0.2.0.md).
+
+
 The repository is in its foundation and design phase. Paradise is now planned as a fictional two-bank megacity: 1,800 km2 of built-up urban area, a 5,300 km2 metropolitan region, a 17 million population target, 48 municipal districts, and a multimodal transit master plan. The existing 57.6 km2 central core remains the first detailed street-graph area; the wider city is not yet fully mapped or routable.
 
 ## Documentation
