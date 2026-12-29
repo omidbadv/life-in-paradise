@@ -18,8 +18,30 @@ dev = ["pytest>=8.0"]
 [project.scripts]
 life-in-paradise = "life_in_paradise.presentation.cli:main"
 
-[tool.setuptools.packages.find]
-where = ["src"]
+[tool.setuptools]
+py-modules = ["nation_registry"]
+package-dir = { life_in_paradise = "src/life_in_paradise" }
+packages = [
+    "life_in_paradise",
+    "life_in_paradise.presentation",
+    "life_in_paradise.simulation",
+    "life_in_paradise.systems",
+    "life_in_paradise.world",
+    "character_creator",
+    "country_map",
+    "creative_arts",
+    "driving_sim",
+    "economy_banking",
+    "education_system",
+    "infrastructure_system",
+    "jobs_sim",
+    "mission_gen",
+    "national_sectors",
+    "nationwide_runtime",
+    "npc_gen",
+    "sound_gen",
+    "weather_time",
+]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
