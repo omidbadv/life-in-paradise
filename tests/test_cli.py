@@ -1,3 +1,4 @@
+from life_in_paradise.presentation import cli
 from life_in_paradise.presentation.cli import run_cli
 
 
@@ -18,3 +19,37 @@ def test_cli_defaults_unknown_language_to_persian(monkeypatch, capsys):
 
     run_cli("xx")
     assert "به Life in Paradise خوش آمدید." in capsys.readouterr().out
+
+
+def test_cli_exposes_national_health_status_and_caches_service_facade(monkeypatch, capsys):
+    class FakeServices:
+        def summary(self):
+            return {
+                "settlements": 16870,
+                "hospitals": 174,
+                "health_facilities": 17000,
+                "airports": 60,
+                "airlines": 6,
+                "air_routes": 60,
+                "islands": 30,
+                "insurance_plans": 5,
+            }
+
+    calls = []
+    monkeypatch.setattr(cli, "_service_system", lambda: calls.append(True) or FakeServices())
+    commands = iter(["health status", "health status", "quit"])
+    monkeypatch.setattr("builtins.input", lambda _: next(commands))
+
+    run_cli("en")
+    output = capsys.readouterr().out
+    assert "16870 settlements" in output
+    assert "174 hospitals" in output
+    assert len(calls) == 1
+
+
+def test_cli_reports_bad_service_command_without_crashing(monkeypatch, capsys):
+    commands = iter(["health at unknown-place", "quit"])
+    monkeypatch.setattr("builtins.input", lambda _: next(commands))
+
+    run_cli("en")
+    assert "Error:" in capsys.readouterr().out
