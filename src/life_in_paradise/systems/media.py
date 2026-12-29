@@ -17,11 +17,16 @@ def _load_json(path: Path) -> dict[str, Any]:
     try:
         with path.open("r", encoding="utf-8") as stream:
             data = json.load(stream)
-    except (OSError, json.JSONDecodeError) as exc:
+    except (OSError, UnicodeDecodeError, json.JSONDecodeError) as exc:
         raise MediaDataError(f"Cannot load media catalogue: {path}") from exc
     if not isinstance(data, dict) or type(data.get("schema_version")) is not int or data.get("schema_version") != 1:
         raise MediaDataError("Unsupported media catalogue schema")
     return data
+
+
+def _plain_line(value: str) -> str:
+    """Collapse all whitespace so one event headline always stays one output line."""
+    return " ".join(value.split())
 
 
 def _minute_of_day(value: str) -> int:
@@ -38,6 +43,7 @@ class MediaNetwork:
         "public_service", "transport", "health", "emergency", "culture",
         "sport", "economy", "weather", "community",
     }
+    SUPPORTED_SETTLEMENT_KINDS = {"major_city", "satellite_city", "township", "village"}
     CATEGORY_LABELS = {
         "public_service": ("خدمات عمومی", "Public services"),
         "transport": ("حمل‌ونقل", "Transport"),
@@ -58,6 +64,12 @@ class MediaNetwork:
             item["id"]: item
             for item in load_national_settlements(self.repository_root)
         }
+        unsupported_kinds = {
+            item.get("kind") for item in self.settlements.values()
+            if item.get("kind") not in self.SUPPORTED_SETTLEMENT_KINDS
+        }
+        if unsupported_kinds:
+            raise MediaDataError(f"Unsupported settlement kinds in national atlas: {sorted(map(str, unsupported_kinds))}")
         self.channels = {
             channel["id"]: channel
             for channel in (
@@ -170,7 +182,9 @@ class MediaNetwork:
             settlement = matches[0]
 
         name = settlement.get("name") if language == "fa" else settlement.get("name_en", settlement.get("name"))
-        kind = settlement.get("kind", "village")
+        kind = settlement.get("kind")
+        if kind not in self.SUPPORTED_SETTLEMENT_KINDS:
+            raise MediaDataError(f"Unsupported settlement kind for media coverage: {kind}")
         radio = {
             "id": f"local_radio_{settlement['id']}",
             "name": f"رادیو {name}" if language == "fa" else f"{name} Radio",
@@ -252,8 +266,8 @@ class MediaNetwork:
             "event_id": event_id,
             "settlement_id": settlement_id,
             "category": category,
-            "headline_fa": event["headline_fa"].strip(),
-            "headline_en": event["headline_en"].strip(),
+            "headline_fa": _plain_line(event["headline_fa"]),
+            "headline_en": _plain_line(event["headline_en"]),
             "occurred_at_minute": occurred_at_minute,
         }
 
