@@ -1,5 +1,6 @@
 from life_in_paradise.presentation import cli
 from life_in_paradise.presentation.cli import run_cli
+from life_in_paradise.systems.national_services import NationalServicesError
 
 
 def test_cli_help_status_advance_and_quit(monkeypatch, capsys):
@@ -48,8 +49,13 @@ def test_cli_exposes_national_health_status_and_caches_service_facade(monkeypatc
 
 
 def test_cli_reports_bad_service_command_without_crashing(monkeypatch, capsys):
+    class FakeServices:
+        def care_at(self, _location):
+            raise NationalServicesError("Unknown location")
+
+    monkeypatch.setattr(cli, "_service_system", FakeServices)
     commands = iter(["health at unknown-place", "quit"])
     monkeypatch.setattr("builtins.input", lambda _: next(commands))
 
     run_cli("en")
-    assert "Error:" in capsys.readouterr().out
+    assert "Error: Unknown location" in capsys.readouterr().out
