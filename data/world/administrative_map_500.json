@@ -1,0 +1,250 @@
+{
+  "schema_version": 1,
+  "id": "national_administrative_map_500",
+  "name": "نقشهٔ ملی ۵۰۰ استان و ۵۰۰ ایالت مستقل",
+  "en": "Independent Map of 500 Provinces and 500 States",
+  "status": "independent_parallel_territorial_sets_v1",
+  "structural_rule": "Provinces and states are two separate, non-overlapping territorial systems. Neither contains, governs, or is the parent of the other.",
+  "counts": {
+    "provinces": 500,
+    "existing_provinces_reused": 1,
+    "new_provinces": 499,
+    "states": 500,
+    "major_cities_in_provinces": 3285,
+    "major_cities_in_states": 13746,
+    "total_major_cities": 17031,
+    "province_small_cities": 12900,
+    "state_small_cities": 54985,
+    "total_small_cities": 67885,
+    "existing_pardis_satellite_cities": 2000,
+    "province_satellite_townships": 12904,
+    "state_satellite_townships": 54980,
+    "existing_pardis_townships": 3500,
+    "total_townships": 71384,
+    "province_villages": 35475,
+    "state_villages": 151215,
+    "existing_pardis_villages": 10500,
+    "legacy_atlas_villages": 50,
+    "total_villages": 197240
+  },
+  "minimum_major_cities_per_state": 20,
+  "major_cities_per_state_range": [
+    20,
+    35
+  ],
+  "major_cities_per_new_province_range": [
+    1,
+    12
+  ],
+  "map_coordinate_system": {
+    "unit": "km",
+    "projection": "fictional_country_local_cartesian",
+    "x_axis": "east",
+    "y_axis": "north",
+    "bounds": {
+      "min_x": -8500,
+      "max_x": 9800,
+      "min_y": -3500,
+      "max_y": 3500
+    }
+  },
+  "independent_geographic_regions": {
+    "province_territories": {
+      "bounds": {
+        "min_x": -8500,
+        "max_x": 1810,
+        "min_y": -3000,
+        "max_y": 3000
+      },
+      "components": [
+        "existing_pardis_province",
+        "legacy_capital_basin",
+        "western_province_continent"
+      ],
+      "territory_count": 500
+    },
+    "state_territories": {
+      "bounds": {
+        "min_x": 2800,
+        "max_x": 9800,
+        "min_y": -3000,
+        "max_y": 3000
+      },
+      "component": "eastern_state_continent",
+      "territory_count": 500
+    },
+    "minimum_horizontal_gap_km": 990,
+    "overlap": false,
+    "shared_parent_child_links": false
+  },
+  "administrative_relationships": {
+    "province_to_state": null,
+    "state_to_province": null,
+    "independent_sets": true
+  },
+  "legacy_capital_provinces": [
+    {
+      "province_id": "province_pardis",
+      "capital_city_id": "city_paradise",
+      "name": "پردیس",
+      "population_target": 17000000,
+      "existing": true
+    },
+    {
+      "province_id": "map_province_002",
+      "capital_city_id": "city_mehrgan",
+      "name": "مهرگان",
+      "population_target": 10800000,
+      "existing": true
+    },
+    {
+      "province_id": "map_province_003",
+      "capital_city_id": "city_azarkuh",
+      "name": "آذرکوه",
+      "population_target": 6400000,
+      "existing": true
+    },
+    {
+      "province_id": "map_province_004",
+      "capital_city_id": "city_nobahar",
+      "name": "نوبهار",
+      "population_target": 13700000,
+      "existing": true
+    },
+    {
+      "province_id": "map_province_005",
+      "capital_city_id": "city_sepidrud",
+      "name": "سپیدرود",
+      "population_target": 9200000,
+      "existing": true
+    },
+    {
+      "province_id": "map_province_006",
+      "capital_city_id": "city_bandare_nilgun",
+      "name": "بندر نیلگون",
+      "population_target": 21300000,
+      "existing": true
+    },
+    {
+      "province_id": "map_province_007",
+      "capital_city_id": "city_kuhsar",
+      "name": "کوهسار",
+      "population_target": 4900000,
+      "existing": true
+    },
+    {
+      "province_id": "map_province_008",
+      "capital_city_id": "city_dashtan",
+      "name": "دشتان",
+      "population_target": 18500000,
+      "existing": true
+    },
+    {
+      "province_id": "map_province_009",
+      "capital_city_id": "city_sarvestan",
+      "name": "سروستان",
+      "population_target": 7100000,
+      "existing": true
+    },
+    {
+      "province_id": "map_province_010",
+      "capital_city_id": "city_barandash",
+      "name": "باران‌دشت",
+      "population_target": 12400000,
+      "existing": true
+    }
+  ],
+  "pardis_province_reuse": {
+    "id": "province_pardis",
+    "source_file": "data/world/provinces/pardis_province.json",
+    "source_city_shards": "data/world/provinces/pardis/cities/city_001.json..city_050.json",
+    "read_only_reference": true,
+    "major_city_count_including_capital": 51,
+    "satellite_cities": 2000,
+    "townships": 3500,
+    "villages": 10500,
+    "note": "The existing Pardis Province and all of its data are reused as-is. The map does not rewrite its master file, 50 city shards, geography, area, population, or transport plan."
+  },
+  "province_shards": [
+    {
+      "path": "data/world/independent_provinces_500/shard_001.json",
+      "first_ordinal": 1,
+      "last_ordinal": 100,
+      "count": 100
+    },
+    {
+      "path": "data/world/independent_provinces_500/shard_002.json",
+      "first_ordinal": 101,
+      "last_ordinal": 200,
+      "count": 100
+    },
+    {
+      "path": "data/world/independent_provinces_500/shard_003.json",
+      "first_ordinal": 201,
+      "last_ordinal": 300,
+      "count": 100
+    },
+    {
+      "path": "data/world/independent_provinces_500/shard_004.json",
+      "first_ordinal": 301,
+      "last_ordinal": 400,
+      "count": 100
+    },
+    {
+      "path": "data/world/independent_provinces_500/shard_005.json",
+      "first_ordinal": 401,
+      "last_ordinal": 500,
+      "count": 100
+    }
+  ],
+  "state_shards": [
+    {
+      "path": "data/world/independent_states_500/shard_001.json",
+      "first_ordinal": 1,
+      "last_ordinal": 100,
+      "count": 100
+    },
+    {
+      "path": "data/world/independent_states_500/shard_002.json",
+      "first_ordinal": 101,
+      "last_ordinal": 200,
+      "count": 100
+    },
+    {
+      "path": "data/world/independent_states_500/shard_003.json",
+      "first_ordinal": 201,
+      "last_ordinal": 300,
+      "count": 100
+    },
+    {
+      "path": "data/world/independent_states_500/shard_004.json",
+      "first_ordinal": 301,
+      "last_ordinal": 400,
+      "count": 100
+    },
+    {
+      "path": "data/world/independent_states_500/shard_005.json",
+      "first_ordinal": 401,
+      "last_ordinal": 500,
+      "count": 100
+    }
+  ],
+  "locality_profiles": {
+    "small_cities_per_major_city": [
+      2,
+      6
+    ],
+    "satellite_townships_per_major_city": [
+      1,
+      7
+    ],
+    "villages_per_major_city": [
+      4,
+      18
+    ]
+  },
+  "locality_name_rule": "Each generated child name combines its unique parent metropolis name, settlement type, and stable ordinal; names and coordinates are generated deterministically on demand.",
+  "state_scale_classes": "variable area cells; from medium through very large",
+  "province_scale_classes": "small, medium, large, and very large",
+  "geographic_notes": "Province regions use the existing Pardis polygon, nine Voronoi cells around nine legacy capitals, and a separate western province continent. State regions use a completely separate eastern continent of 500 variable-size cells."
+}
