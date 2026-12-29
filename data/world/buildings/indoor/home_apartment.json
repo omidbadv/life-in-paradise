@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "building_id": "paradise_home_apartment",
+  "building_type": "home",
+  "name_fa": "آپارتمان نمونه پردیس",
+  "name_en": "Paradise Sample Apartment",
+  "layout_status": "illustrative_game_layout",
+  "description_fa": "نمونه آموزشی یک واحد مسکونی یک‌طبقه؛ نقشه اجرایی یا برداشت‌شده از ساختمان واقعی نیست.",
+  "description_en": "An illustrative single-floor apartment layout, not a surveyed real-world floor plan.",
+  "nodes": [
+    {
+      "node_id": "main_entrance",
+      "name_fa": "در ورودی واحد",
+      "name_en": "Apartment entrance",
+      "floor": 0,
+      "kind": "entrance",
+      "description_fa": "ورودی واحد مسکونی.",
+      "description_en": "The apartment entrance.",
+      "auditory_landmark_fa": "صدای بسته‌شدن آرام در",
+      "auditory_landmark_en": "A soft door-closing sound",
+      "public_access": true
+    },
+    {
+      "node_id": "foyer",
+      "name_fa": "ورودی و کفش‌کن",
+      "name_en": "Entry foyer",
+      "floor": 0,
+      "kind": "foyer",
+      "description_fa": "فضای کوتاه پس از در ورودی.",
+      "description_en": "Small space just inside the entrance.",
+      "public_access": true
+    },
+    {
+      "node_id": "living_room",
+      "name_fa": "اتاق نشیمن",
+      "name_en": "Living room",
+      "floor": 0,
+      "kind": "room",
+      "description_fa": "فضای اصلی دورهمی و استراحت.",
+      "description_en": "Main shared living and sitting area.",
+      "auditory_landmark_fa": "صدای ساعت دیواری",
+      "auditory_landmark_en": "A wall clock ticking",
+      "public_access": true
+    },
+    {
+      "node_id": "inner_hall",
+      "name_fa": "راهروی داخلی",
+      "name_en": "Inner hallway",
+      "floor": 0,
+      "kind": "corridor",
+      "description_fa": "راهروی دسترسی به اتاق‌های خصوصی.",
+      "description_en": "Hallway connecting private rooms.",
+      "public_access": true
+    },
+    {
+      "node_id": "kitchen",
+      "name_fa": "آشپزخانه",
+      "name_en": "Kitchen",
+      "floor": 0,
+      "kind": "room",
+      "description_fa": "آشپزخانه کنار راهروی داخلی.",
+      "description_en": "Kitchen beside the inner hallway.",
+      "auditory_landmark_fa": "صدای هواکش آشپزخانه",
+      "auditory_landmark_en": "The kitchen extractor fan",
+      "public_access": true
+    },
+    {
+      "node_id": "bedroom",
+      "name_fa": "اتاق خواب",
+      "name_en": "Bedroom",
+      "floor": 0,
+      "kind": "room",
+      "description_fa": "اتاق خواب اصلی.",
+      "description_en": "Main bedroom.",
+      "public_access": true
+    },
+    {
+      "node_id": "bathroom",
+      "name_fa": "حمام و سرویس",
+      "name_en": "Bathroom",
+      "floor": 0,
+      "kind": "room",
+      "description_fa": "فضای بهداشتی واحد.",
+      "description_en": "Apartment bathroom.",
+      "public_access": true
+    },
+    {
+      "node_id": "balcony",
+      "name_fa": "بالکن",
+      "name_en": "Balcony",
+      "floor": 0,
+      "kind": "outdoor_space",
+      "description_fa": "بالکن متصل به نشیمن.",
+      "description_en": "Balcony connected to the living room.",
+      "auditory_landmark_fa": "صدای محیط خیابان",
+      "auditory_landmark_en": "Ambient street sounds",
+      "public_access": true
+    }
+  ],
+  "connections": [
+    {
+      "from_node": "main_entrance",
+      "to_node": "foyer",
+      "distance_m": 2,
+      "action": "door",
+      "step_free": true,
+      "bidirectional": true
+    },
+    {
+      "from_node": "foyer",
+      "to_node": "living_room",
+      "distance_m": 3,
+      "action": "walk",
+      "step_free": true,
+      "bidirectional": true
+    },
+    {
+      "from_node": "living_room",
+      "to_node": "inner_hall",
+      "distance_m": 2,
+      "action": "door",
+      "step_free": true,
+      "bidirectional": true
+    },
+    {
+      "from_node": "inner_hall",
+      "to_node": "kitchen",
+      "distance_m": 3,
+      "action": "door",
+      "step_free": true,
+      "bidirectional": true
+    },
+    {
+      "from_node": "inner_hall",
+      "to_node": "bedroom",
+      "distance_m": 4,
+      "action": "door",
+      "step_free": true,
+      "bidirectional": true
+    },
+    {
+      "from_node": "inner_hall",
+      "to_node": "bathroom",
+      "distance_m": 2,
+      "action": "door",
+      "step_free": true,
+      "bidirectional": true
+    },
+    {
+      "from_node": "living_room",
+      "to_node": "balcony",
+      "distance_m": 3,
+      "action": "door",
+      "step_free": true,
+      "bidirectional": true
+    }
+  ]
+}
