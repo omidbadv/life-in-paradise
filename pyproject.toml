@@ -27,6 +27,7 @@ packages = [
     "life_in_paradise.simulation",
     "life_in_paradise.systems",
     "life_in_paradise.world",
+    "life_in_paradise.indoor_navigation",
     "character_creator",
     "country_map",
     "creative_arts",
