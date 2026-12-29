@@ -45,6 +45,9 @@ def test_national_administrative_and_settlement_scale_is_preserved(national_netw
     assert summary["pardis_township_count"] == 3500
     assert summary["pardis_village_count"] == 10500
     assert summary["pardis_settlement_access_edge_count"] == 16000
+    assert summary["city_gateway_count"] == 17031 * 4
+    assert summary["city_gateway_access_edge_count"] == 17031 * 4
+    assert summary["settlement_feeder_service_count"] >= 16000
     assert summary["small_city_count"] == national_network["administrative_map"]["totals"]["small_cities"]
     assert summary["on_demand_satellite_city_count"] == 67885
     assert summary["township_count"] == national_network["administrative_map"]["totals"]["townships"]
@@ -140,6 +143,12 @@ def test_pardis_province_is_outside_the_main_city_and_its_sources_are_kept(natio
         edge_types[edge["edge_type"]] += 1
         assert edge["settlement_entry"]["direction"] in {"north", "east", "south", "west"}
     assert edge_types["settlement_access_road"] == 16000
+    for edge in national_network["pardis_settlement_access_edges"]:
+        assert edge["feeder_service"]["from"] == edge["from"]
+        assert edge["feeder_service"]["to"] == edge["to"]
+        assert edge["feeder_service"]["mode"] in {
+            "regional_bus", "minibus", "demand_responsive_minibus"
+        }
 
 
 def test_city_gateways_and_generated_settlement_access_are_deterministic(national_network):
@@ -180,6 +189,22 @@ def test_city_gateways_and_generated_settlement_access_are_deterministic(nationa
         "locality_radius_km": 3.0,
         "locality_profile": {"small_cities": 2, "satellite_townships": 3, "villages": 4},
     })
+
+
+def test_every_city_gateway_is_connected_by_its_own_access_edge(national_network):
+    gateways = national_network["city_gateways"]
+    access_edges = national_network["city_gateway_access_edges"]
+    assert len(gateways) == 17031 * 4
+    assert len(access_edges) == len(gateways)
+    by_id = {edge["to"]: edge for edge in access_edges}
+    cities = {city["id"]: city for city in national_network["city_nodes"]}
+    for gate in gateways:
+        edge = by_id[gate["id"]]
+        assert edge["from"] == gate["city_id"]
+        assert edge["edge_type"] == "city_gateway_access"
+        assert edge["distance_km"] > 0
+        assert cities[gate["city_id"]]["name"] == edge["from_name"]
+        assert len(edge["geometry"]["coordinates_km"]) == 2
 
 
 def test_roadside_service_spacing_is_never_more_than_70_km(national_network):

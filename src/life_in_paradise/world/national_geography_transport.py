@@ -352,6 +352,22 @@ def build_settlement_access_route(
     parent_point = _coords(parent)
     distance = math.hypot(point["x"] - parent_point["x"], point["y"] - parent_point["y"])
     gate = _settlement_gate(settlement, parent)
+    settlement_type = settlement.get("settlement_type", settlement.get("type", "rural_village"))
+    if settlement_type in {"satellite_city", "small_city"}:
+        feeder_mode = "regional_bus"
+        peak_headway = 20
+        off_peak_headway = 40
+        service_name = "سرویس اتوبوس منطقه‌ای"
+    elif settlement_type in {"satellite_township", "township"}:
+        feeder_mode = "minibus"
+        peak_headway = 30
+        off_peak_headway = 60
+        service_name = "سرویس مینی‌بوس محلی"
+    else:
+        feeder_mode = "demand_responsive_minibus"
+        peak_headway = 60
+        off_peak_headway = 120
+        service_name = "سرویس درخواستی روستایی"
     return {
         "id": f"access_{settlement['id']}",
         "from": parent["id"],
@@ -369,7 +385,20 @@ def build_settlement_access_route(
             ],
         },
         "settlement_entry": gate,
-        "status": "schematic_routable_local_access",
+        "feeder_service": {
+            "id": f"feeder_{settlement['id']}",
+            "name": service_name,
+            "mode": feeder_mode,
+            "from": parent["id"],
+            "to": settlement["id"],
+            "peak_headway_min": peak_headway,
+            "off_peak_headway_min": off_peak_headway,
+            "service_days": "daily",
+            "step_free_access": True,
+            "audio_announcements": True,
+            "screen_reader_timetable": True,
+        },
+        "status": "schematic_routable_local_access_with_feeder_service",
     }
 
 
@@ -1141,8 +1170,31 @@ def load_national_geography_and_transport(repository_root: str | Path) -> dict[s
 
     # Four accessible entry gates are available for every major city.
     city_gateways = []
+    city_gateway_access_edges = []
     for city in city_nodes:
-        city_gateways.extend(build_city_gateways(city))
+        for gateway in build_city_gateways(city):
+            city_gateways.append(gateway)
+            city_gateway_access_edges.append({
+                "id": f"city_gate_access_{gateway['id']}",
+                "from": city["id"],
+                "to": gateway["id"],
+                "from_name": city["name"],
+                "to_name": gateway["name"],
+                "edge_type": "city_gateway_access",
+                "road_class": "settlement_access_road",
+                "distance_km": round(math.hypot(
+                    gateway["x"] - city["x"], gateway["y"] - city["y"]
+                ), 3),
+                "geometry": {
+                    "type": "LineString",
+                    "coordinates_km": [
+                        [round(city["x"], 3), round(city["y"], 3)],
+                        [gateway["x"], gateway["y"]],
+                    ],
+                },
+                "signage": gateway["signage"],
+                "status": "schematic_city_entrance_access",
+            })
 
     # All existing Pardis satellite cities, townships and villages get real parent-linked access edges.
     pardis_access_edges = _load_pardis_access_edges(pardis, city_node_by_id)
@@ -1254,6 +1306,7 @@ def load_national_geography_and_transport(repository_root: str | Path) -> dict[s
         "pardis_settlement_access_edges": pardis_access_edges,
         "legacy_atlas_village_access_edges": atlas_village_access,
         "city_gateways": city_gateways,
+        "city_gateway_access_edges": city_gateway_access_edges,
         "fuel_stations": fuel_stations,
         "roadside_facilities": roadside_facilities,
         "pardis_capital_separation": pardis_capital_check,
@@ -1306,6 +1359,8 @@ def load_national_geography_and_transport(repository_root: str | Path) -> dict[s
             "pardis_settlement_access_edge_count": len(pardis_access_edges),
             "legacy_atlas_village_access_edge_count": len(atlas_village_access),
             "city_gateway_count": len(city_gateways),
+            "city_gateway_access_edge_count": len(city_gateway_access_edges),
+            "settlement_feeder_service_count": len(pardis_access_edges) + len(atlas_village_access),
             "fuel_station_count": len(fuel_stations),
             "roadside_facility_count": len(roadside_facilities),
             "maximum_roadside_service_spacing_km": spacing,
