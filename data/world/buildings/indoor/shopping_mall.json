@@ -1,0 +1,258 @@
+{
+  "schema_version": 1,
+  "building_id": "paradise_central_mall",
+  "building_type": "shopping_mall",
+  "name_fa": "مرکز خرید مرکزی پردیس",
+  "name_en": "Paradise Central Shopping Mall",
+  "layout_status": "illustrative_game_layout",
+  "description_fa": "نمونه آموزشی مرکز خرید چندطبقه با ورودی‌های شرقی و غربی، فضای مرکزی و خدمات عمومی.",
+  "description_en": "Illustrative multi-floor mall with east and west entrances, central atrium, and public services.",
+  "nodes": [
+    {
+      "node_id": "west_entrance",
+      "name_fa": "ورودی غربی",
+      "name_en": "West entrance",
+      "floor": 0,
+      "kind": "entrance",
+      "public_access": true,
+      "auditory_landmark_fa": "صدای آب‌نمای ورودی",
+      "auditory_landmark_en": "Entrance fountain"
+    },
+    {
+      "node_id": "east_entrance",
+      "name_fa": "ورودی شرقی",
+      "name_en": "East entrance",
+      "floor": 0,
+      "kind": "entrance",
+      "public_access": true,
+      "auditory_landmark_fa": "صدای درهای خودکار",
+      "auditory_landmark_en": "Automatic entrance doors"
+    },
+    {
+      "node_id": "central_atrium",
+      "name_fa": "آتریوم مرکزی",
+      "name_en": "Central atrium",
+      "floor": 0,
+      "kind": "atrium",
+      "public_access": true,
+      "auditory_landmark_fa": "طنین صدای جمعیت در فضای بلند",
+      "auditory_landmark_en": "Crowd ambience echoing through the tall atrium"
+    },
+    {
+      "node_id": "information_desk",
+      "name_fa": "میز اطلاعات",
+      "name_en": "Information desk",
+      "floor": 0,
+      "kind": "service_desk",
+      "public_access": true
+    },
+    {
+      "node_id": "ground_shops",
+      "name_fa": "راهروی فروشگاه‌های همکف",
+      "name_en": "Ground-floor shops corridor",
+      "floor": 0,
+      "kind": "corridor",
+      "public_access": true
+    },
+    {
+      "node_id": "elevator_ground",
+      "name_fa": "آسانسور همکف",
+      "name_en": "Ground-floor elevator",
+      "floor": 0,
+      "kind": "elevator",
+      "public_access": true,
+      "auditory_landmark_fa": "اعلام طبقه آسانسور",
+      "auditory_landmark_en": "Elevator floor announcement"
+    },
+    {
+      "node_id": "food_court",
+      "name_fa": "بخش غذاخوری",
+      "name_en": "Food court",
+      "floor": 1,
+      "kind": "food_court",
+      "public_access": true,
+      "auditory_landmark_fa": "صدای ظروف و گفت‌وگوی مشتریان",
+      "auditory_landmark_en": "Dishes and customer conversations"
+    },
+    {
+      "node_id": "cinema_lobby",
+      "name_fa": "لابی سینما",
+      "name_en": "Cinema lobby",
+      "floor": 2,
+      "kind": "entertainment",
+      "public_access": true
+    },
+    {
+      "node_id": "upper_shops",
+      "name_fa": "راهروی فروشگاه‌های طبقه اول",
+      "name_en": "First-floor shops corridor",
+      "floor": 1,
+      "kind": "corridor",
+      "public_access": true
+    },
+    {
+      "node_id": "elevator_first",
+      "name_fa": "لابی آسانسور طبقه اول",
+      "name_en": "First-floor elevator lobby",
+      "floor": 1,
+      "kind": "elevator",
+      "public_access": true,
+      "auditory_landmark_fa": "زنگ آسانسور",
+      "auditory_landmark_en": "Elevator chime"
+    },
+    {
+      "node_id": "elevator_second",
+      "name_fa": "لابی آسانسور طبقه دوم",
+      "name_en": "Second-floor elevator lobby",
+      "floor": 2,
+      "kind": "elevator",
+      "public_access": true
+    },
+    {
+      "node_id": "basement_elevator",
+      "name_fa": "لابی آسانسور زیرزمین",
+      "name_en": "Basement elevator lobby",
+      "floor": -1,
+      "kind": "elevator",
+      "public_access": true
+    },
+    {
+      "node_id": "parking",
+      "name_fa": "پارکینگ زیرزمین",
+      "name_en": "Basement parking",
+      "floor": -1,
+      "kind": "parking",
+      "public_access": true
+    },
+    {
+      "node_id": "restrooms",
+      "name_fa": "سرویس‌های بهداشتی",
+      "name_en": "Public restrooms",
+      "floor": 0,
+      "kind": "restroom",
+      "public_access": true
+    },
+    {
+      "node_id": "loading_area",
+      "name_fa": "محوطه بارگیری کارکنان",
+      "name_en": "Staff loading area",
+      "floor": -1,
+      "kind": "restricted_area",
+      "public_access": false
+    }
+  ],
+  "connections": [
+    {
+      "from_node": "west_entrance",
+      "to_node": "central_atrium",
+      "distance_m": 9,
+      "action": "walk",
+      "step_free": true,
+      "bidirectional": true
+    },
+    {
+      "from_node": "east_entrance",
+      "to_node": "central_atrium",
+      "distance_m": 11,
+      "action": "walk",
+      "step_free": true,
+      "bidirectional": true
+    },
+    {
+      "from_node": "central_atrium",
+      "to_node": "information_desk",
+      "distance_m": 4,
+      "action": "continue",
+      "step_free": true,
+      "bidirectional": true
+    },
+    {
+      "from_node": "central_atrium",
+      "to_node": "ground_shops",
+      "distance_m": 7,
+      "action": "walk",
+      "step_free": true,
+      "bidirectional": true
+    },
+    {
+      "from_node": "ground_shops",
+      "to_node": "restrooms",
+      "distance_m": 5,
+      "action": "door",
+      "step_free": true,
+      "bidirectional": true
+    },
+    {
+      "from_node": "central_atrium",
+      "to_node": "elevator_ground",
+      "distance_m": 5,
+      "action": "walk",
+      "step_free": true,
+      "bidirectional": true
+    },
+    {
+      "from_node": "elevator_ground",
+      "to_node": "elevator_first",
+      "distance_m": 7,
+      "action": "elevator",
+      "step_free": true,
+      "bidirectional": true
+    },
+    {
+      "from_node": "elevator_first",
+      "to_node": "upper_shops",
+      "distance_m": 4,
+      "action": "continue",
+      "step_free": true,
+      "bidirectional": true
+    },
+    {
+      "from_node": "upper_shops",
+      "to_node": "food_court",
+      "distance_m": 8,
+      "action": "walk",
+      "step_free": true,
+      "bidirectional": true
+    },
+    {
+      "from_node": "elevator_first",
+      "to_node": "elevator_second",
+      "distance_m": 7,
+      "action": "elevator",
+      "step_free": true,
+      "bidirectional": true
+    },
+    {
+      "from_node": "elevator_second",
+      "to_node": "cinema_lobby",
+      "distance_m": 5,
+      "action": "door",
+      "step_free": true,
+      "bidirectional": true
+    },
+    {
+      "from_node": "elevator_ground",
+      "to_node": "basement_elevator",
+      "distance_m": 7,
+      "action": "elevator",
+      "step_free": true,
+      "bidirectional": true
+    },
+    {
+      "from_node": "basement_elevator",
+      "to_node": "parking",
+      "distance_m": 8,
+      "action": "walk",
+      "step_free": true,
+      "bidirectional": true
+    },
+    {
+      "from_node": "parking",
+      "to_node": "loading_area",
+      "distance_m": 10,
+      "action": "door",
+      "step_free": true,
+      "bidirectional": true
+    }
+  ]
+}
