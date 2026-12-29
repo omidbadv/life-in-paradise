@@ -294,7 +294,7 @@ class MediaNetwork:
         if language == "fa":
             if not events:
                 return (
-                    f"رسانهٔ محلی {local['settlement']['name']} فعال است. "
+                    f"برای {local['settlement']['name']} خدمت رسانه‌ای محلی در فهرست شبکه تعریف شده است. "
                     "بولتن‌های محلی از رویدادهای تأییدشدهٔ شبیه‌سازی ساخته می‌شوند؛ "
                     "در حال حاضر خبر تأییدشده‌ای برای اعلام وجود ندارد."
                 )
@@ -306,7 +306,7 @@ class MediaNetwork:
             return "\n".join(lines)
         if not events:
             return (
-                f"Local media for {local['settlement']['name']} is available. "
+                f"A local media service is listed for {local['settlement']['name']}. "
                 "Bulletins use verified simulation events; there are currently no verified events to announce."
             )
         lines = [f"{local['settlement']['name']} news bulletin; {len(events)} verified events:"]
