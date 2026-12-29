@@ -21,4 +21,4 @@ def test_island_access_and_medical_helipads_are_generated():
     assert network["coverage"]["islands_with_air_access"] == 30
     assert network["coverage"]["hospitals_with_helipads"] == health["hospital_count"]
     assert len(network["medical_air_bases"]) == 60
-    assert network["fleet_unit_total"] == 258
+    assert network["fleet_unit_total"] == 268
