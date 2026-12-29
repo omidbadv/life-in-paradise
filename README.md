@@ -52,6 +52,8 @@ The repository is in its foundation and design phase. Paradise is now planned as
 - [Paradise comprehensive transport master plan — roads, rail, metro, tram, BRT, buses, minibuses and charging](docs/PARADISE_COMPREHENSIVE_TRANSPORT.md)
 - [National healthcare, health insurance, airlines, airports and medical aviation](docs/NATIONAL_HEALTHCARE_AND_AVIATION.md)
 - [National healthcare and aviation policy data](data/world/national_healthcare_aviation.json)
+- [National and local radio and television media network](docs/NATIONAL_AND_LOCAL_MEDIA.md)
+- [National media channel catalogue](data/world/media_network.json)
 - [Architecture](docs/ARCHITECTURE.md)
 - [Audio and accessibility](docs/AUDIO_ACCESSIBILITY.md)
 - [Development roadmap](docs/ROADMAP.md)
@@ -98,3 +100,8 @@ The periphery corridor layer converts all 828 regional road links and 216 transi
 The integrated metropolitan-routing loader reuses the capital street graph, attaches all 828 regional corridors, joins 765 settlement access gates to local grids, and exposes routeable building, parcel and facility addresses. The generated road graph is validated as one connected component from the capital into the periphery. See [Integrated Metropolitan Routing](docs/PARADISE_INTEGRATED_METROPOLITAN_ROUTING.md).
 
 Paradise's multimodal passenger router joins the integrated capital-to-address road graph with 722 high-capacity stations, 2,600 city-bus stops, regional services and 20 vapur piers. It calculates walking access, planned in-vehicle running time, expected half-headway waiting and transfers for address-to-address journeys. See [Paradise Integrated Multimodal Routing](docs/PARADISE_INTEGRATED_MULTIMODAL_ROUTING.md).
+
+
+### National and local media
+
+The text-first media directory provides national radio and television channels, settlement-scaled local outlets and simulation-time programme schedules. Use `media status`, `media national`, `media radio`, `media television`, `media local <settlement-id>`, `media schedule <channel-id> [HH:MM]`, and `media news <settlement-id>`. All output is plain text for NVDA or another external screen reader; the game currently does not synthesize speech or play broadcast audio.
