@@ -34,7 +34,6 @@ The repository is in its foundation and design phase. Paradise is now planned as
 - [Paradise periphery regional roads and transit network — 776 nodes, 828 road edges, 216 planned services](data/world/cities/paradise_periphery_network.json)
 - [Detailed Paradise periphery design](docs/PARADISE_PERIPHERY.md)
 - [Paradise periphery settlement facilities — complete services for 60 cities, 100 townships and 605 villages](docs/PARADISE_PERIPHERY_FACILITIES.md)
-- [National physical geography and transport atlas — seas, lakes, islands, mountain ranges, forests, roads, rail, ferries, airports and roadside services for all 500 provinces and 500 states](docs/NATIONAL_GEOGRAPHY_AND_TRANSPORT.md)
 - [Paradise periphery detailed geometry — streets, intersections, blocks, parcels and building footprints for all 765 settlements](docs/PARADISE_PERIPHERY_GEOMETRY.md)
 - [Paradise periphery road and transit corridor geometry — 828 road alignments and 216 route geometries within the approved 5,300 km2 region](docs/PARADISE_PERIPHERY_CORRIDORS.md)
 - [Paradise integrated metropolitan routing — connected city-to-address graph for all 765 peripheral settlements](docs/PARADISE_INTEGRATED_METROPOLITAN_ROUTING.md)
@@ -103,6 +102,3 @@ The integrated metropolitan-routing loader reuses the capital street graph, atta
 
 
 Paradise's multimodal passenger router joins the integrated capital-to-address road graph with 722 high-capacity stations, 2,600 city-bus stops, regional services and 20 vapur piers. It calculates walking access, planned in-vehicle running time, expected half-headway waiting and transfers for address-to-address journeys. See [Integrated Multimodal Routing](docs/PARADISE_INTEGRATED_MULTIMODAL_ROUTING.md).
-
-
-The national physical-geography and transport loader connects the existing 500-province / 500-state atlas to deterministic terrain features, a land-connected road and intercity-rail system, bus services, ferry and airport anchors, four accessible city gateways, 16,000 existing Pardis Province settlement-access roads, and roadside fuel/rest services at up to 70 km spacing. It deliberately preserves the separate 5,300 km² city-expansion branch and keeps the existing Pardis Province source files read-only. See [National Geography and Transport](docs/NATIONAL_GEOGRAPHY_AND_TRANSPORT.md).
