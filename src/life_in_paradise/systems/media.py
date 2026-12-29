@@ -233,7 +233,7 @@ class MediaNetwork:
 
         Required fields: event_id, settlement_id, category, headline_fa,
         headline_en, occurred_at_minute. The trusted simulation producer must
-        set verified=True. The minute value is absolute within the current save,
+        set verified=True. The minute value is absolute within the current simulation timeline,
         so ordering remains correct across in-world day boundaries.
         """
         if not isinstance(event, dict):
