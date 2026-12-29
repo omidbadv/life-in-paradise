@@ -162,7 +162,7 @@ class ClinicalSimulation:
         day = when // 1440
         booked = sum(1 for x in self.state["appointments"].values()
                      if x["facility_id"] == facility_id and x["appointment_minute"] // 1440 == day
-                     and x["status"] == "scheduled")
+                     and x["status"] in {"scheduled", "checked_in"})
         if booked >= staff["doctors"] * 8:
             raise ClinicalSimulationError("No appointment capacity remains on that day")
         appointment_id = f"appointment-{self.state['next_id']:06d}"
@@ -229,9 +229,12 @@ class ClinicalSimulation:
         if staff["doctors"] < 1 or staff["nurses"] < 1:
             raise ClinicalSimulationError("Hospital cannot admit without doctors and nurses")
         admission_id = f"admission-{self.state['next_id']:06d}"; self.state["next_id"] += 1
+        claim = self._claim(patient, "inpatient", float(estimated_days * 450))
         admission = {"admission_id": admission_id, "patient_id": patient_id,
                      "hospital_id": hospital_id, "diagnosis": diagnosis.strip(),
-                     "admitted_minute": when, "estimated_days": estimated_days, "status": "admitted"}
+                     "admitted_minute": when, "estimated_days": estimated_days,
+                     "claim": claim, "status": "admitted"}
+        self.state["claims"].append({"patient_id": patient_id, "minute": when, **claim})
         staff["occupied_beds"] += 1
         patient["active_admission_id"] = admission_id; patient["status"] = "hospitalized"
         patient["medical_history"].append({"event_type": "hospital_admission", "minute": when,

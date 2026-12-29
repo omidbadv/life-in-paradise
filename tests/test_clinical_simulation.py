@@ -35,6 +35,8 @@ def test_admission_uses_bed_and_discharge_releases_it(clinic):
     clinic.set_staffing(hospital, doctors=1, nurses=2, pharmacists=1, bed_capacity=1)
     admission = clinic.admit_patient("player-1", hospital, "Fracture", minute=200)
     assert clinic.patient_status("player-1")["status"] == "hospitalized"
+    assert admission["claim"]["service_code"] == "inpatient"
+    assert clinic.patient_status("player-1")["annual_insurer_paid"] > 0
     with pytest.raises(ClinicalSimulationError, match="already admitted"):
         clinic.admit_patient("player-1", hospital, "Other", minute=201)
     clinic.discharge_patient("player-1", minute=1600)
