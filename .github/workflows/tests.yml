@@ -34,6 +34,7 @@ jobs:
           import life_in_paradise.presentation
           import life_in_paradise.systems
           import life_in_paradise.world
+          import life_in_paradise.indoor_navigation
           import nation_registry
           for pkg in [
               'character_creator', 'country_map', 'creative_arts', 'driving_sim',
