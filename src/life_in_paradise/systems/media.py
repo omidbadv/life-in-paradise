@@ -35,7 +35,7 @@ def _minute_of_day(value: str) -> int:
 
 
 class MediaNetwork:
-    """Expose national channels and settlement-scaled local media as plain text data."""
+    """Expose national channels and verified local simulation news as plain text."""
 
     def __init__(self, repository_root: str | Path) -> None:
         self.repository_root = Path(repository_root).expanduser().resolve()
@@ -51,6 +51,7 @@ class MediaNetwork:
                 + self.catalogue["national_television"]
             )
         }
+        self._simulation_events: dict[str, dict[str, str]] = {}
         if len(self.channels) != len(self.catalogue["national_radio"]) + len(self.catalogue["national_television"]):
             raise MediaDataError("National channel IDs must be unique")
 
@@ -65,7 +66,7 @@ class MediaNetwork:
             "national_radio": len(self.catalogue["national_radio"]),
             "national_television": len(self.catalogue["national_television"]),
             "settlements": len(self.settlements),
-            "local_radio": counts["major_city"] + counts["satellite_city"] + counts["township"] + counts["village"],
+            "local_radio": sum(counts.values()),
             "local_television": counts["major_city"] + counts["satellite_city"],
         }
 
@@ -79,7 +80,12 @@ class MediaNetwork:
         ]
         name_key = "name_fa" if language == "fa" else "name_en"
         return [
-            {"id": item["id"], "name": item[name_key], "kind": item["kind"], "focus": item["focus"]}
+            {
+                "id": item["id"],
+                "name": item[name_key],
+                "kind": item["kind"],
+                "focus": item.get("focus" if language == "fa" else "focus_en", item["focus"]),
+            }
             for item in result
         ]
 
@@ -142,17 +148,75 @@ class MediaNetwork:
                 }
         raise MediaDataError(f"No programme slot covers {time}")
 
-    def local_news_notice(self, settlement_reference: str, language: str = "fa") -> str:
-        """Describe the local newsroom without fabricating unobserved breaking news."""
+    def record_simulation_event(self, event: dict[str, Any]) -> None:
+        """Ingest a verified world event for newsroom use.
+
+        Required fields: event_id, settlement_id, category, headline_fa,
+        headline_en, occurred_at. The simulation event producer must set
+        verified=True; unverified events are deliberately rejected.
+        """
+        if not isinstance(event, dict):
+            raise MediaDataError("Simulation event must be a dictionary")
+        required = ("event_id", "settlement_id", "category", "headline_fa", "headline_en", "occurred_at")
+        missing = [key for key in required if not isinstance(event.get(key), str) or not event[key].strip()]
+        if missing:
+            raise MediaDataError(f"Simulation event is missing required fields: {', '.join(missing)}")
+        if event.get("verified") is not True:
+            raise MediaDataError("Only verified simulation events can enter a news bulletin")
+        if event["settlement_id"] not in self.settlements:
+            raise MediaDataError(f"Unknown event settlement: {event['settlement_id']}")
+        if event["category"].strip() not in {"public_service", "transport", "health", "emergency", "culture", "sport", "economy", "weather", "community"}:
+            raise MediaDataError(f"Unsupported simulation event category: {event['category']}")
+        self._simulation_events[event["event_id"].strip()] = {
+            key: event[key].strip() if isinstance(event[key], str) else event[key]
+            for key in required
+        }
+
+    def local_news_events(self, settlement_reference: str, language: str = "fa") -> list[dict[str, str]]:
+        """Return verified event headlines for one settlement, newest first."""
         local = self.local_media(settlement_reference, language)
+        settlement_id = local["settlement"]["id"]
+        headline_key = "headline_fa" if language == "fa" else "headline_en"
+        events = [
+            event for event in self._simulation_events.values()
+            if event["settlement_id"] == settlement_id
+        ]
+        events.sort(key=lambda item: (item["occurred_at"], item["event_id"]), reverse=True)
+        return [
+            {
+                "event_id": event["event_id"],
+                "category": event["category"],
+                "headline": event[headline_key],
+                "occurred_at": event["occurred_at"],
+            }
+            for event in events
+        ]
+
+    def local_news_notice(self, settlement_reference: str, language: str = "fa") -> str:
+        """Render a local bulletin from verified events without inventing news."""
+        local = self.local_media(settlement_reference, language)
+        events = self.local_news_events(settlement_reference, language)
         if language == "fa":
-            return (
-                f"رسانهٔ محلی {local['settlement']['name']} فعال است. "
-                "بولتن‌های محلی از رویدادهای ثبت‌شدهٔ شبیه‌سازی ساخته می‌شوند؛ "
-                "در حال حاضر خبر تأییدشده‌ای برای اعلام وجود ندارد."
+            if not events:
+                return (
+                    f"رسانهٔ محلی {local['settlement']['name']} فعال است. "
+                    "بولتن‌های محلی از رویدادهای تأییدشدهٔ شبیه‌سازی ساخته می‌شوند؛ "
+                    "در حال حاضر خبر تأییدشده‌ای برای اعلام وجود ندارد."
+                )
+            lines = [f"بولتن خبری {local['settlement']['name']}؛ {len(events)} رویداد تأییدشده:"]
+            lines.extend(
+                f"{index}. {item['headline']}؛ دسته: {item['category']}؛ زمان ثبت: {item['occurred_at']}."
+                for index, item in enumerate(events, start=1)
             )
-        return (
-            f"Local media for {local['settlement']['name']} is available. "
-            "Local bulletins are generated from recorded simulation events; "
-            "there are currently no verified events to announce."
+            return "\\n".join(lines)
+        if not events:
+            return (
+                f"Local media for {local['settlement']['name']} is available. "
+                "Bulletins use verified simulation events; there are currently no verified events to announce."
+            )
+        lines = [f"{local['settlement']['name']} news bulletin; {len(events)} verified events:"]
+        lines.extend(
+            f"{index}. {item['headline']} (category: {item['category']}; recorded: {item['occurred_at']})."
+            for index, item in enumerate(events, start=1)
         )
+        return "\\n".join(lines)
