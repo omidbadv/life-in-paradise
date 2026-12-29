@@ -54,6 +54,7 @@ The repository is in its foundation and design phase. Paradise is now planned as
 - [National healthcare and aviation policy data](data/world/national_healthcare_aviation.json)
 - [National and local radio and television media network](docs/NATIONAL_AND_LOCAL_MEDIA.md)
 - [National media channel catalogue](data/world/media_network.json)
+- [Accessible indoor building navigation — floors, rooms, step-free routing and audio landmarks](docs/INDOOR_NAVIGATION.md)
 - [Architecture](docs/ARCHITECTURE.md)
 - [Audio and accessibility](docs/AUDIO_ACCESSIBILITY.md)
 - [Development roadmap](docs/ROADMAP.md)
