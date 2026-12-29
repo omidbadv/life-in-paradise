@@ -2,9 +2,9 @@ name: Tests
 
 on:
   push:
-    branches: [main, "media/**"]
+    branches: [main, "expansion/**", "feature/**"]
   pull_request:
-    branches: [main]
+    branches: [main, "expansion/**", "feature/**"]
 
 concurrency:
   group: tests-${{ github.ref }}
@@ -24,5 +24,25 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           python -m pip install -e ".[dev]"
+      - name: Verify wheel build and isolated imports
+        run: |
+          python -m pip wheel --no-deps --no-build-isolation . -w /tmp/lip-dist
+          python -m venv /tmp/lip-venv
+          /tmp/lip-venv/bin/pip install --no-deps /tmp/lip-dist/*.whl
+          (cd /tmp && /tmp/lip-venv/bin/python -c "
+          import life_in_paradise
+          import life_in_paradise.presentation
+          import life_in_paradise.systems
+          import life_in_paradise.world
+          import nation_registry
+          for pkg in [
+              'character_creator', 'country_map', 'creative_arts', 'driving_sim',
+              'economy_banking', 'education_system', 'infrastructure_system',
+              'jobs_sim', 'mission_gen', 'national_sectors', 'nationwide_runtime',
+              'npc_gen', 'sound_gen', 'weather_time',
+          ]:
+              __import__(pkg)
+          print('All 19 packages/modules imported cleanly outside repo root')
+          ")
       - name: Run tests
         run: python -m pytest -q
