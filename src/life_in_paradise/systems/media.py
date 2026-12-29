@@ -208,7 +208,7 @@ class MediaNetwork:
                 f"{index}. {item['headline']}؛ دسته: {item['category']}؛ زمان ثبت: {item['occurred_at']}."
                 for index, item in enumerate(events, start=1)
             )
-            return "\\n".join(lines)
+            return "\n".join(lines)
         if not events:
             return (
                 f"Local media for {local['settlement']['name']} is available. "
@@ -219,4 +219,4 @@ class MediaNetwork:
             f"{index}. {item['headline']} (category: {item['category']}; recorded: {item['occurred_at']})."
             for index, item in enumerate(events, start=1)
         )
-        return "\\n".join(lines)
+        return "\n".join(lines)
