@@ -40,7 +40,8 @@ def test_bulletin_is_local_and_newest_first(media):
     media.record_simulation_event(event("evt-new", "خبر تازه", "09:00"))
     bulletin = media.local_news_notice("city_paradise")
     assert bulletin.index("خبر تازه") < bulletin.index("خبر قدیمی")
-    other_settlement = next(item["id"] for item in media.settlements.values() if item["id"] != "city_paradise")\n    assert media.local_news_events(other_settlement) == []
+    other_settlement = next(item["id"] for item in media.settlements.values() if item["id"] != "city_paradise")
+    assert media.local_news_events(other_settlement) == []
 
 
 def test_unverified_or_unknown_events_are_rejected(media):
