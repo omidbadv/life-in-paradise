@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "world_id": "life_in_paradise_primary_country",
+  "status": "national_planning_design",
+  "coordinate_unit": "km",
+  "data_boundary": {
+    "existing_atlas_is_authoritative": true,
+    "settlement_geometry_status": "planning_anchor_only",
+    "flight_routes_status": "planned_service_corridors_not_live_navigation",
+    "operational_schedule_status": "simulation_generated_from_service_policy"
+  },
+  "healthcare": {
+    "coverage_model": {
+      "major_city": {"facility_type": "general_hospital", "minimum_emergency_service": true, "service_hours": "24/7"},
+      "satellite_city": {"facility_type": "community_health_centre", "minimum_emergency_service": true, "service_hours": "24/7"},
+      "township": {"facility_type": "primary_care_clinic", "minimum_emergency_service": false, "service_hours": "extended"},
+      "village": {"facility_type": "rural_health_post", "minimum_emergency_service": false, "service_hours": "scheduled_and_on_call"},
+      "island": {"facility_type": "island_first_aid_and_telehealth_post", "minimum_emergency_service": false, "service_hours": "on_call"}
+    },
+    "hospital_specialties": [
+      "emergency_medicine", "trauma_and_orthopaedics", "cardiology", "neurology_and_stroke",
+      "oncology", "paediatrics", "maternity_and_neonatal", "general_surgery",
+      "intensive_care", "burns", "infectious_disease", "renal_and_dialysis",
+      "mental_health", "rehabilitation", "diagnostic_imaging", "laboratory",
+      "blood_bank", "pharmacy", "organ_transplant"
+    ],
+    "facility_accessibility": [
+      "step_free_entrance", "accessible_toilets", "audible_wayfinding",
+      "screen_reader_compatible_kiosks", "tactile_signage", "hearing_support",
+      "accessible_patient_transport", "clear_spoken_queue_announcements"
+    ],
+    "referral_policy": {
+      "village_to": "nearest_township_or_satellite_city",
+      "township_to": "nearest_satellite_city_or_major_city",
+      "satellite_city_to": "nearest_major_city",
+      "major_city_to": "regional_or_national_specialist_centre",
+      "use_geographic_estimate_until_road_router_available": true
+    },
+    "capacity_policy": {
+      "general_hospital_beds_per_1000_population": 0.35,
+      "community_health_centre_daily_visits_per_1000_population": 1.8,
+      "clinic_daily_visits_per_1000_population": 2.5,
+      "rural_health_post_daily_visits_per_1000_population": 1.2,
+      "minimum_hospital_beds": 60,
+      "maximum_single_hospital_beds": 1800
+    },
+    "island_health_policy": {
+      "minimum_first_aid_post_per_island": 1,
+      "telemedicine": true,
+      "medical_evacuation_coordination": true,
+      "coastal_rescue_coordination": true
+    }
+  },
+  "insurance": {
+    "currency": "paradise_credit",
+    "plans": [
+      {
+        "id": "public_basic",
+        "name_fa": "بیمه پایه همگانی",
+        "name_en": "Universal Public Basic",
+        "monthly_premium": 0,
+        "annual_limit": 250000,
+        "coverage_percent": {
+          "primary_care": 100, "emergency": 100, "inpatient": 85,
+          "surgery": 80, "diagnostics": 80, "prescription": 65,
+          "dental": 25, "rehabilitation": 60, "air_ambulance": 80
+        },
+        "out_of_network_coverage_percent": 55,
+        "annual_deductible": 0,
+        "family_members_included": true
+      },
+      {
+        "id": "public_plus",
+        "name_fa": "بیمه تکمیلی عمومی",
+        "name_en": "Public Plus",
+        "monthly_premium": 85,
+        "annual_limit": 650000,
+        "coverage_percent": {
+          "primary_care": 100, "emergency": 100, "inpatient": 95,
+          "surgery": 90, "diagnostics": 95, "prescription": 85,
+          "dental": 60, "rehabilitation": 85, "air_ambulance": 95
+        },
+        "out_of_network_coverage_percent": 70,
+        "annual_deductible": 0,
+        "family_members_included": true
+      },
+      {
+        "id": "comprehensive",
+        "name_fa": "بیمه جامع سلامت",
+        "name_en": "Comprehensive Health",
+        "monthly_premium": 190,
+        "annual_limit": 1500000,
+        "coverage_percent": {
+          "primary_care": 100, "emergency": 100, "inpatient": 100,
+          "surgery": 100, "diagnostics": 100, "prescription": 95,
+          "dental": 85, "rehabilitation": 100, "air_ambulance": 100
+        },
+        "out_of_network_coverage_percent": 85,
+        "annual_deductible": 0,
+        "family_members_included": true
+      },
+      {
+        "id": "employer_group",
+        "name_fa": "بیمه گروهی کارفرمایی",
+        "name_en": "Employer Group Health",
+        "monthly_premium": 65,
+        "annual_limit": 900000,
+        "coverage_percent": {
+          "primary_care": 100, "emergency": 100, "inpatient": 90,
+          "surgery": 90, "diagnostics": 90, "prescription": 80,
+          "dental": 50, "rehabilitation": 80, "air_ambulance": 90
+        },
+        "out_of_network_coverage_percent": 65,
+        "annual_deductible": 0,
+        "family_members_included": "optional"
+      },
+      {
+        "id": "visitor_travel",
+        "name_fa": "بیمه درمان مسافرتی",
+        "name_en": "Visitor Travel Medical",
+        "monthly_premium": 0,
+        "annual_limit": 180000,
+        "coverage_percent": {
+          "primary_care": 60, "emergency": 100, "inpatient": 100,
+          "surgery": 90, "diagnostics": 80, "prescription": 60,
+          "dental": 20, "rehabilitation": 40, "air_ambulance": 100
+        },
+        "out_of_network_coverage_percent": 90,
+        "annual_deductible": 100,
+        "family_members_included": false
+      }
+    ],
+    "claim_rules": {
+      "emergency_stabilisation_never_requires_prior_authorisation": true,
+      "air_ambulance_requires_medical_necessity_except_immediate_threat": true,
+      "annual_limit_applies_to_insurer_payment": true,
+      "member_pays_uncovered_balance": true,
+      "network_status_is_provider_specific": true
+    }
+  },
+  "aviation": {
+    "airport_policy": {
+      "one_airport_per_major_city": true,
+      "international_hubs": ["city_paradise", "city_bandare_nilgun"],
+      "provincial_air_hub": "pardis_province_major_city_015",
+      "other_major_city_airports": "regional",
+      "minimum_runway_services": ["tower_or_flight_information", "weather", "rescue_and_fire", "medical_first_response"],
+      "accessibility": ["audible_gate_announcements", "screen_reader_ready_booking", "step_free_terminal", "tactile_wayfinding"]
+    },
+    "airlines": [
+      {"id": "paradise_national", "name_fa": "هواپیمایی ملی پردیس", "name_en": "Paradise National Airways", "role": "national_passenger", "fleet_size": 42},
+      {"id": "lajvard_air", "name_fa": "هواپیمایی لاجورد", "name_en": "Lajvard Air", "role": "international_and_coastal", "fleet_size": 28},
+      {"id": "mehrgan_regional", "name_fa": "هواپیمایی مهرگان", "name_en": "Mehrgan Regional", "role": "regional_passenger", "fleet_size": 36},
+      {"id": "alborz_wings", "name_fa": "بال‌های البرزگان", "name_en": "Alborzgan Wings", "role": "mountain_and_short_haul", "fleet_size": 24},
+      {"id": "pardis_cargo", "name_fa": "باربری هوایی پردیس", "name_en": "Pardis Cargo", "role": "cargo_and_medical_logistics", "fleet_size": 18},
+      {"id": "island_connect", "name_fa": "پیوند جزیره‌ها", "name_en": "Island Connect", "role": "island_and_remote_access", "fleet_size": 16}
+    ],
+    "aircraft_types": [
+      {"id": "narrowbody_jet", "role": "domestic_and_regional", "seats": 180, "cruise_kmh": 820, "range_km": 5200, "fleet_units": 46},
+      {"id": "regional_turboprop", "role": "short_runway_and_regional", "seats": 72, "cruise_kmh": 520, "range_km": 2400, "fleet_units": 38},
+      {"id": "widebody_jet", "role": "international_and_high_demand", "seats": 310, "cruise_kmh": 880, "range_km": 11000, "fleet_units": 14},
+      {"id": "cargo_freighter", "role": "freight_and_medical_logistics", "payload_kg": 38000, "cruise_kmh": 780, "range_km": 6500, "fleet_units": 18},
+      {"id": "air_ambulance_jet", "role": "long_distance_medical_evacuation", "seats": 8, "cruise_kmh": 760, "range_km": 4200, "fleet_units": 8},
+      {"id": "medical_helicopter", "role": "regional_emergency_and_island_rescue", "seats": 2, "cruise_kmh": 230, "range_km": 520, "fleet_units": 96},
+      {"id": "utility_helicopter", "role": "rescue_and_remote_supply", "seats": 8, "cruise_kmh": 210, "range_km": 650, "fleet_units": 36},
+      {"id": "seaplane", "role": "island_and_coastal_access", "seats": 12, "cruise_kmh": 280, "range_km": 900, "fleet_units": 12}
+    ],
+    "route_policy": {
+      "network_model": "multi_hub_and_spoke",
+      "primary_hubs": ["city_paradise", "city_bandare_nilgun", "pardis_province_major_city_015"],
+      "minimum_weekly_frequencies": {"international_hub_pair": 42, "national_trunk": 21, "regional": 7, "island": 4},
+      "flight_time_buffer_minutes": 35,
+      "medical_aircraft_priority": "emergency_dispatch_preempts_non_critical_positioning"
+    },
+    "medical_air": {
+      "major_city_helibase_per_city": true,
+      "hospital_helipad_per_general_hospital": true,
+      "island_rescue_landing_site_per_island": true,
+      "medical_helicopter_range_km": 520,
+      "air_ambulance_jet_range_km": 4200,
+      "dispatch_threshold_km": 80,
+      "night_operations": "only_at_equipped_bases_and_with_weather_clearance"
+    }
+  },
+  "emergency": {
+    "triage_levels": ["minor", "moderate", "urgent", "critical"],
+    "critical_triggers": ["cardiac_arrest", "major_trauma", "stroke", "severe_burn", "respiratory_failure", "obstetric_emergency"],
+    "air_dispatch_rules": {
+      "critical_severity_may_use_air": true,
+      "remote_or_island_location_prefers_air": true,
+      "distance_threshold_km": 80,
+      "weather_and_aircraft_availability_must_be_checked": true,
+      "receiving_hospital_must_confirm_specialty_and_capacity": true
+    },
+    "dispatch_workflow": [
+      "call_received", "location_confirmed", "triage_completed", "unit_selected",
+      "receiving_hospital_confirmed", "dispatch_authorised", "patient_transferred",
+      "hospital_handover", "insurance_claim_opened"
+    ]
+  }
+}
