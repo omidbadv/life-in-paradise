@@ -215,3 +215,11 @@ def test_invalid_language_and_accessibility_filter_types_are_rejected():
 def test_unknown_location_is_reported():
     with pytest.raises(IndoorNavigationError, match="Unknown indoor node"):
         sample_layout().describe_location("missing")
+
+
+
+def test_unknown_layout_schema_version_is_rejected():
+    data = sample_layout().to_dict()
+    data["schema_version"] = 2
+    with pytest.raises(IndoorNavigationError, match="Unsupported indoor layout schema"):
+        IndoorLayout.from_dict(data)
