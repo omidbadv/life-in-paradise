@@ -228,8 +228,7 @@ def _run_media_command(
         for item in channels:
             label = ("رادیو" if item["kind"] == "radio" else "تلویزیون") if language == "fa" else item["kind"].title()
             lines.append(f"{item['name']}؛ شناسه: {item['id']}؛ نوع: {label}؛ موضوع: {item['focus']}" if language == "fa" else f"{item['name']}; ID: {item['id']}; type: {label}; focus: {item['focus']}")
-        return "
-".join(lines), media
+        return "\n".join(lines), media
 
     if action == "local" and len(parts) == 3:
         local = media.local_media(parts[2], language)
@@ -252,8 +251,7 @@ def _run_media_command(
                 lines.append(f"{local['television']['name']}; ID: {local['television']['id']}; {local['television']['focus']}.")
             else:
                 lines.append("No standalone local television station is defined at this tier; a text bulletin relay is provided.")
-        return "
-".join(lines), media
+        return "\n".join(lines), media
 
     if action == "schedule" and len(parts) in {3, 4}:
         time = parts[3] if len(parts) == 4 else clock.time_label
