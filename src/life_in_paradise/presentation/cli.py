@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 from life_in_paradise.simulation.clock import SimulationClock
+from life_in_paradise.systems.media import MediaDataError, MediaNetwork
 from life_in_paradise.systems.national_services import (
     NationalServices,
     NationalServicesError,
@@ -17,7 +18,10 @@ MESSAGES = {
             "health at <settlement-id>، insurance plans، "
             "insurance quote <plan> <service> <amount> [out-of-network] [emergency] "
             "[immediate-threat] [medical-necessity]، "
-            "emergency <settlement-id> <minor|moderate|urgent|critical> [no-fly]، quit"
+            "emergency <settlement-id> <minor|moderate|urgent|critical> [no-fly]، "
+            "media status، media national، media radio، media television، "
+            "media local <settlement-id>، media schedule <channel-id> [HH:MM]، "
+            "media news <settlement-id>، quit"
         ),
         "status": "روز {day}، ساعت {time}",
         "advanced": "زمان جهان جلو رفت. روز {day}، ساعت {time}",
@@ -58,7 +62,10 @@ MESSAGES = {
             "health at <settlement-id>, insurance plans, "
             "insurance quote <plan> <service> <amount> [out-of-network] [emergency] "
             "[immediate-threat] [medical-necessity], "
-            "emergency <settlement-id> <minor|moderate|urgent|critical> [no-fly], quit"
+            "emergency <settlement-id> <minor|moderate|urgent|critical> [no-fly], "
+            "media status, media national, media radio, media television, "
+            "media local <settlement-id>, media schedule <channel-id> [HH:MM], "
+            "media news <settlement-id>, quit"
         ),
         "status": "Day {day}, time {time}",
         "advanced": "World time advanced. Day {day}, time {time}",
@@ -180,11 +187,93 @@ def _run_service_command(parts: list[str], messages: dict[str, str], services: N
     raise NationalServicesError(messages["bad_command"])
 
 
+def _run_media_command(
+    parts: list[str],
+    messages: dict[str, str],
+    language: str,
+    clock: SimulationClock,
+    media: MediaNetwork | None,
+):
+    """Execute a text-only media command and return its output and cached network."""
+    if not parts or parts[0].casefold() != "media":
+        raise MediaDataError(messages["bad_command"])
+    media = media or MediaNetwork(default_repository_root())
+    action = parts[1].casefold() if len(parts) > 1 else ""
+
+    if action == "status" and len(parts) == 2:
+        summary = media.summary()
+        if language == "fa":
+            output = (
+                f"شبکهٔ رسانه‌ای: {summary['national_radio']} رادیوی سراسری، "
+                f"{summary['national_television']} تلویزیون سراسری، "
+                f"{summary['local_radio']} خدمت رادیویی محلی، "
+                f"{summary['local_television']} تلویزیون محلی، "
+                f"{summary['settlements']} سکونتگاه تحت پوشش."
+            )
+        else:
+            output = (
+                f"Media network: {summary['national_radio']} national radio channels, "
+                f"{summary['national_television']} national television channels, "
+                f"{summary['local_radio']} local radio services, "
+                f"{summary['local_television']} local television services, "
+                f"{summary['settlements']} covered settlements."
+            )
+        return output, media
+
+    if action in {"national", "radio", "television"} and len(parts) == 2:
+        kind = None if action == "national" else action
+        channels = media.national_channels(kind, language)
+        heading = "شبکه‌های رسانه‌ای سراسری:" if language == "fa" else "National media channels:"
+        lines = [heading]
+        for item in channels:
+            label = ("رادیو" if item["kind"] == "radio" else "تلویزیون") if language == "fa" else item["kind"].title()
+            lines.append(f"{item['name']}؛ شناسه: {item['id']}؛ نوع: {label}؛ موضوع: {item['focus']}" if language == "fa" else f"{item['name']}; ID: {item['id']}; type: {label}; focus: {item['focus']}")
+        return "
+".join(lines), media
+
+    if action == "local" and len(parts) == 3:
+        local = media.local_media(parts[2], language)
+        settlement = local["settlement"]
+        if language == "fa":
+            lines = [
+                f"رسانه‌های محلی {settlement['name']}؛ نوع سکونتگاه: {settlement['kind']}.",
+                f"{local['radio']['name']}؛ شناسه: {local['radio']['id']}؛ {local['radio']['focus']}.",
+            ]
+            if local["television"]:
+                lines.append(f"{local['television']['name']}؛ شناسه: {local['television']['id']}؛ {local['television']['focus']}.")
+            else:
+                lines.append("تلویزیون محلی مستقل در این رده تعریف نشده است؛ بولتن متنی محلی ارائه می‌شود.")
+        else:
+            lines = [
+                f"Local media for {settlement['name']}; settlement type: {settlement['kind']}.",
+                f"{local['radio']['name']}; ID: {local['radio']['id']}; {local['radio']['focus']}.",
+            ]
+            if local["television"]:
+                lines.append(f"{local['television']['name']}; ID: {local['television']['id']}; {local['television']['focus']}.")
+            else:
+                lines.append("No standalone local television station is defined at this tier; a text bulletin relay is provided.")
+        return "
+".join(lines), media
+
+    if action == "schedule" and len(parts) in {3, 4}:
+        time = parts[3] if len(parts) == 4 else clock.time_label
+        item = media.schedule_at(parts[2], time, language)
+        if language == "fa":
+            return f"جدول پخش {item['channel']}؛ ساعت {item['time']}؛ برنامه: {item['program']}؛ دسته: {item['genre']}.", media
+        return f"Schedule for {item['channel']}; time {item['time']}; programme: {item['program']}; category: {item['genre']}.", media
+
+    if action == "news" and len(parts) == 3:
+        return media.local_news_notice(parts[2], language), media
+
+    raise MediaDataError(messages["bad_command"])
+
+
 def run_cli(language: str = "fa") -> int:
     """Run the accessible text shell; output remains plain and screen-reader friendly."""
     messages = MESSAGES.get(language, MESSAGES["fa"])
     clock = SimulationClock()
     services: NationalServices | None = None
+    media: MediaNetwork | None = None
 
     print(messages["welcome"])
     print(messages["help"])
@@ -223,8 +312,11 @@ def run_cli(language: str = "fa") -> int:
             continue
 
         try:
-            output, services = _run_service_command(parts, messages, services)
-        except (NationalServicesError, ValueError, OSError) as exc:
+            if action == "media":
+                output, media = _run_media_command(parts, messages, language, clock, media)
+            else:
+                output, services = _run_service_command(parts, messages, services)
+        except (NationalServicesError, MediaDataError, ValueError, OSError) as exc:
             print(messages["service_error"].format(message=str(exc)))
             continue
         print(output)
