@@ -198,6 +198,9 @@ class IndoorLayout:
         """Build a validated layout from JSON-compatible data."""
         if not isinstance(data, Mapping):
             raise IndoorNavigationError("Layout data must be a mapping")
+        schema_version = data.get("schema_version", 1)
+        if type(schema_version) is not int or schema_version != 1:
+            raise IndoorNavigationError(f"Unsupported indoor layout schema: {schema_version}")
         return cls(
             building_id=data.get("building_id"),
             name_fa=data.get("name_fa"),
