@@ -8,9 +8,16 @@ from life_in_paradise.systems.media import MediaDataError, MediaNetwork
 ROOT = Path(__file__).resolve().parents[1]
 
 
-@pytest.fixture
-def media():
+@pytest.fixture(scope="module")
+def media_network():
     return MediaNetwork(ROOT)
+
+
+@pytest.fixture
+def media(media_network):
+    media_network._simulation_events.clear()
+    yield media_network
+    media_network._simulation_events.clear()
 
 
 def event(event_id, headline, occurred_at_minute, **overrides):
