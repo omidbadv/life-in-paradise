@@ -34,7 +34,7 @@ Five policy families are defined:
 4. Employer group.
 5. Visitor travel medical.
 
-Claims calculate the insurer share, member share, network/out-of-network rate and remaining annual insurer limit. Emergency stabilisation does not require prior authorisation. Air-ambulance claims require medical necessity except where an immediate threat is represented by the emergency scenario. Policy state and annual usage belong in the future character/save model; this module calculates a claim without mutating a policy.
+Claims calculate the insurer share, member share, network/out-of-network rate, annual deductible and remaining annual insurer limit. Deductibles are applied before the coverage percentage. Emergency stabilisation and immediate-threat scenarios bypass prior authorisation; an air-ambulance claim also bypasses it when medical necessity has been confirmed. The calculator is deterministic and does not mutate a character policy or annual usage ledger.
 
 ## Aviation and airlines
 
@@ -48,6 +48,19 @@ Each major city receives an air-ambulance base. Every generated general or speci
 
 Emergency dispatch uses four triage levels. Critical cases, remote/island cases and long-distance urgent cases can trigger air-ambulance consideration. The receiving hospital must confirm specialty and capacity; dispatch must confirm a unit and weather. If flight is unavailable, the decision model falls back to ground response.
 
+## Game integration and keyboard commands
+
+The `NationalServices` facade loads the healthcare, insurance and aviation networks together and keeps lookup indexes in memory for the running CLI session. The same facade exposes location lookup, local-care/referral lookup, insurance quotes and emergency response recommendations.
+
+Available commands:
+- `health status` — national coverage and service inventory.
+- `health at <settlement-id>` — local facilities and planned referral hospitals.
+- `insurance plans` — list the five policy families.
+- `insurance quote <plan> <service> <amount> [out-of-network] [emergency] [immediate-threat] [medical-necessity]` — calculate insurer/member shares and authorisation state.
+- `emergency <settlement-id> <minor|moderate|urgent|critical> [no-fly]` — recommend ground or air response and a receiving hospital.
+
+Commands accept stable atlas IDs; exact settlement names are also accepted when unique. Ambiguous names are rejected rather than silently selecting the wrong location. Output is plain text, bilingual, keyboard-driven and screen-reader friendly.
+
 ## Accessibility contract
 
 All essential information must be available through concise text and screen-reader-compatible menus. No medical action may depend on a visual map, colour, animation, drag operation or spatial audio alone. Dispatch events must be readable in a persistent event log and optionally spoken. Terminals, hospital wayfinding, queue announcements, booking and patient handover require step-free and audible alternatives.
@@ -57,4 +70,5 @@ All essential information must be available through concise text and screen-read
 - Planning coordinates are not street-network distances.
 - Flight corridors are not certified navigation procedures or live weather/ATC.
 - Airport capacity and fleet counts are design assumptions, not operational forecasts.
-- The next integration stage should connect these pure domain services to the world clock, population/NPC needs, jobs and economy, road routing, transit, save-state persistence, and bilingual keyboard-first command presentation.
+- The current CLI is a game-facing service entry point, not yet a character health record, persistent insurance ledger, staffed hospital simulation or live dispatch system.
+- Next integration stages should connect these services to character health/injury states, NPC population needs, jobs and staffing, road routing, transit, save-state persistence, hospital capacity, pharmacy/laboratory workflows and bilingual audio events.
