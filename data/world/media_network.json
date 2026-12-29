@@ -1,0 +1,329 @@
+{
+  "schema_version": 1,
+  "world_id": "life_in_paradise_primary_country",
+  "status": "text_first_media_simulation",
+  "accessibility": {
+    "output_mode": "plain_text",
+    "speech_owner": "external_screen_reader",
+    "screen_reader": "NVDA",
+    "built_in_tts": false,
+    "built_in_audio_playback": false,
+    "keyboard_only": true
+  },
+  "national_radio": [
+    {
+      "id": "radio_one",
+      "name_fa": "رادیو یک",
+      "name_en": "Radio One",
+      "focus": "عمومی و سراسری",
+      "kind": "radio",
+      "scope": "national",
+      "focus_en": "General national programming"
+    },
+    {
+      "id": "radio_news",
+      "name_fa": "رادیو خبر",
+      "name_en": "News Radio",
+      "focus": "خبر و اطلاع‌رسانی",
+      "kind": "radio",
+      "scope": "national",
+      "focus_en": "News and public information"
+    },
+    {
+      "id": "radio_economy",
+      "name_fa": "رادیو اقتصاد",
+      "name_en": "Economy Radio",
+      "focus": "اقتصاد و کسب‌وکار",
+      "kind": "radio",
+      "scope": "national",
+      "focus_en": "Economics and business"
+    },
+    {
+      "id": "radio_culture",
+      "name_fa": "رادیو فرهنگ",
+      "name_en": "Culture Radio",
+      "focus": "فرهنگ و هنر",
+      "kind": "radio",
+      "scope": "national",
+      "focus_en": "Culture and the arts"
+    },
+    {
+      "id": "radio_youth",
+      "name_fa": "رادیو جوان",
+      "name_en": "Youth Radio",
+      "focus": "جوانان و جامعه",
+      "kind": "radio",
+      "scope": "national",
+      "focus_en": "Youth and society"
+    },
+    {
+      "id": "radio_family",
+      "name_fa": "رادیو خانواده",
+      "name_en": "Family Radio",
+      "focus": "خانواده و زندگی",
+      "kind": "radio",
+      "scope": "national",
+      "focus_en": "Family and everyday life"
+    },
+    {
+      "id": "radio_sport",
+      "name_fa": "رادیو ورزش",
+      "name_en": "Sports Radio",
+      "focus": "ورزش",
+      "kind": "radio",
+      "scope": "national",
+      "focus_en": "Sports"
+    },
+    {
+      "id": "radio_health",
+      "name_fa": "رادیو سلامت",
+      "name_en": "Health Radio",
+      "focus": "سلامت و سبک زندگی",
+      "kind": "radio",
+      "scope": "national",
+      "focus_en": "Health and lifestyle"
+    },
+    {
+      "id": "radio_science",
+      "name_fa": "رادیو دانش",
+      "name_en": "Knowledge Radio",
+      "focus": "علم و فناوری",
+      "kind": "radio",
+      "scope": "national",
+      "focus_en": "Science and technology"
+    },
+    {
+      "id": "radio_travel",
+      "name_fa": "رادیو سفر",
+      "name_en": "Travel Radio",
+      "focus": "گردشگری و راه‌ها",
+      "kind": "radio",
+      "scope": "national",
+      "focus_en": "Tourism and travel information"
+    },
+    {
+      "id": "radio_music",
+      "name_fa": "رادیو موسیقی",
+      "name_en": "Music Radio",
+      "focus": "موسیقی و هنر",
+      "kind": "radio",
+      "scope": "national",
+      "focus_en": "Music and the arts"
+    },
+    {
+      "id": "radio_children",
+      "name_fa": "رادیو کودک",
+      "name_en": "Children's Radio",
+      "focus": "کودک و نوجوان",
+      "kind": "radio",
+      "scope": "national",
+      "focus_en": "Children and teenagers"
+    },
+    {
+      "id": "radio_night",
+      "name_fa": "رادیو شب",
+      "name_en": "Night Radio",
+      "focus": "گفت‌وگوی شبانه",
+      "kind": "radio",
+      "scope": "national",
+      "focus_en": "Late-night conversations"
+    },
+    {
+      "id": "radio_world",
+      "name_fa": "رادیو جهان",
+      "name_en": "World Radio",
+      "focus": "رویدادهای بین‌المللی",
+      "kind": "radio",
+      "scope": "national",
+      "focus_en": "International affairs"
+    }
+  ],
+  "national_television": [
+    {
+      "id": "tv_one",
+      "name_fa": "شبکه یک",
+      "name_en": "Channel One",
+      "focus": "عمومی",
+      "kind": "television",
+      "scope": "national",
+      "focus_en": "General programming"
+    },
+    {
+      "id": "tv_two",
+      "name_fa": "شبکه دو",
+      "name_en": "Channel Two",
+      "focus": "خانواده و اجتماعی",
+      "kind": "television",
+      "scope": "national",
+      "focus_en": "Family and social affairs"
+    },
+    {
+      "id": "tv_three",
+      "name_fa": "شبکه سه",
+      "name_en": "Channel Three",
+      "focus": "سرگرمی و جوانان",
+      "kind": "television",
+      "scope": "national",
+      "focus_en": "Entertainment and youth"
+    },
+    {
+      "id": "tv_four",
+      "name_fa": "شبکه چهار",
+      "name_en": "Channel Four",
+      "focus": "علم و فرهنگ",
+      "kind": "television",
+      "scope": "national",
+      "focus_en": "Science and culture"
+    },
+    {
+      "id": "tv_five",
+      "name_fa": "شبکه پنج",
+      "name_en": "Channel Five",
+      "focus": "اقتصاد و کسب‌وکار",
+      "kind": "television",
+      "scope": "national",
+      "focus_en": "Economics and business"
+    },
+    {
+      "id": "tv_news",
+      "name_fa": "شبکه خبر",
+      "name_en": "News Channel",
+      "focus": "خبر",
+      "kind": "television",
+      "scope": "national",
+      "focus_en": "News"
+    },
+    {
+      "id": "tv_education",
+      "name_fa": "شبکه آموزش",
+      "name_en": "Education Channel",
+      "focus": "آموزش",
+      "kind": "television",
+      "scope": "national",
+      "focus_en": "Education"
+    },
+    {
+      "id": "tv_sport",
+      "name_fa": "شبکه ورزش",
+      "name_en": "Sports Channel",
+      "focus": "ورزش",
+      "kind": "television",
+      "scope": "national",
+      "focus_en": "Sports"
+    },
+    {
+      "id": "tv_documentary",
+      "name_fa": "شبکه مستند",
+      "name_en": "Documentary Channel",
+      "focus": "مستند و طبیعت",
+      "kind": "television",
+      "scope": "national",
+      "focus_en": "Documentaries and nature"
+    },
+    {
+      "id": "tv_cinema",
+      "name_fa": "شبکه فیلم و سریال",
+      "name_en": "Film and Series Channel",
+      "focus": "فیلم و سریال",
+      "kind": "television",
+      "scope": "national",
+      "focus_en": "Films and television series"
+    },
+    {
+      "id": "tv_children",
+      "name_fa": "شبکه کودک",
+      "name_en": "Children's Channel",
+      "focus": "کودک و نوجوان",
+      "kind": "television",
+      "scope": "national",
+      "focus_en": "Children and teenagers"
+    },
+    {
+      "id": "tv_arts",
+      "name_fa": "شبکه هنر",
+      "name_en": "Arts Channel",
+      "focus": "موسیقی و هنر",
+      "kind": "television",
+      "scope": "national",
+      "focus_en": "Music and the arts"
+    },
+    {
+      "id": "tv_tourism",
+      "name_fa": "شبکه گردشگری",
+      "name_en": "Tourism Channel",
+      "focus": "گردشگری",
+      "kind": "television",
+      "scope": "national",
+      "focus_en": "Tourism"
+    },
+    {
+      "id": "tv_world",
+      "name_fa": "شبکه بین‌الملل",
+      "name_en": "International Channel",
+      "focus": "بین‌الملل",
+      "kind": "television",
+      "scope": "national",
+      "focus_en": "International affairs"
+    },
+    {
+      "id": "tv_events",
+      "name_fa": "شبکه رویداد",
+      "name_en": "Events Channel",
+      "focus": "رویدادهای زنده",
+      "kind": "television",
+      "scope": "national",
+      "focus_en": "Live events"
+    }
+  ],
+  "schedule": [
+    {
+      "start": "00:00",
+      "end": "05:59",
+      "program_fa": "برنامه‌های شبانه و بازپخش",
+      "program_en": "Overnight programming and repeats",
+      "genre": "overnight"
+    },
+    {
+      "start": "06:00",
+      "end": "08:59",
+      "program_fa": "صبحگاهی و اخبار",
+      "program_en": "Morning show and news",
+      "genre": "morning"
+    },
+    {
+      "start": "09:00",
+      "end": "11:59",
+      "program_fa": "برنامه‌های تخصصی و magazine",
+      "program_en": "Specialist and magazine programming",
+      "genre": "magazine"
+    },
+    {
+      "start": "12:00",
+      "end": "13:59",
+      "program_fa": "اخبار ظهر و رویدادهای روز",
+      "program_en": "Midday news and daily affairs",
+      "genre": "news"
+    },
+    {
+      "start": "14:00",
+      "end": "17:59",
+      "program_fa": "برنامه‌های موضوعی و سرگرمی",
+      "program_en": "Themed and entertainment programming",
+      "genre": "daytime"
+    },
+    {
+      "start": "18:00",
+      "end": "20:59",
+      "program_fa": "اخبار شبانگاهی و برنامه اصلی",
+      "program_en": "Evening news and prime programming",
+      "genre": "prime"
+    },
+    {
+      "start": "21:00",
+      "end": "23:59",
+      "program_fa": "گفت‌وگو، هنر و برنامه شبانه",
+      "program_en": "Talk, arts and late programming",
+      "genre": "late"
+    }
+  ]
+}
