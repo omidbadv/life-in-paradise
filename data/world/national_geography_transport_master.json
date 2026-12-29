@@ -1,0 +1,812 @@
+{
+  "schema_version": 1,
+  "id": "national_geography_transport_v1",
+  "name": "اطلس طبیعی و شبکه حمل‌ونقل ملی کشور پردیس",
+  "en": "Paradise National Physical Geography and Transport Atlas",
+  "status": "fictional_schematic_game_world_ready",
+  "coordinate_system": {
+    "unit": "km",
+    "projection": "fictional_country_local_cartesian",
+    "x_axis": "east",
+    "y_axis": "north",
+    "north_is_positive_y": true
+  },
+  "design_contract": {
+    "preserve_admin_ids": true,
+    "preserve_pardis_province_source_as_read_only": true,
+    "preserve_existing_atlas_islands": true,
+    "no_state_province_parent_child_relationship": true,
+    "no_state_province_overlap": true,
+    "route_geometry": "deterministic_schematic_game_routes",
+    "engineering_status": "not_a_surveyed_real_world_engineering_alignment",
+    "pardis_province_capital": "city_paradise is an extraterritorial national/provincial capital; the 50 major cities and 16,000 existing dependent settlements are physically inside the separate 780,750 km2 province.",
+    "metropolitan_expansion": "The open 5,300 km2 Paradise city expansion PR is deliberately kept independent. Its active branch is not overwritten."
+  },
+  "landmasses": [
+    {
+      "id": "western_province_landmass",
+      "name": "سرزمین باختری و میانی",
+      "en": "Western and Central Mainland",
+      "administrative_system": "provinces",
+      "territory_ids": "all 500 provinces, including the remote Pardis Province region",
+      "bounds_km": {
+        "min_x": -8500,
+        "max_x": 1810,
+        "min_y": -3000,
+        "max_y": 3000
+      }
+    },
+    {
+      "id": "eastern_state_landmass",
+      "name": "سرزمین ایالت‌های خاوری",
+      "en": "Eastern States Mainland",
+      "administrative_system": "states",
+      "territory_ids": "all 500 independent states",
+      "bounds_km": {
+        "min_x": 2800,
+        "max_x": 9800,
+        "min_y": -3000,
+        "max_y": 3000
+      }
+    }
+  ],
+  "water_bodies": [
+    {
+      "id": "sea_lajvard",
+      "name": "دریای لاجورد",
+      "en": "Lajvard Sea",
+      "type": "sea",
+      "bounds_km": {
+        "min_x": -650,
+        "max_x": 120,
+        "min_y": -650,
+        "max_y": 80
+      },
+      "coastal_anchor_city_ids": [
+        "city_bandare_nilgun"
+      ]
+    },
+    {
+      "id": "sea_miyaneh",
+      "name": "دریای میانگان",
+      "en": "Miyaneh Sea",
+      "type": "intercontinental_sea",
+      "bounds_km": {
+        "min_x": 1810,
+        "max_x": 2800,
+        "min_y": -3000,
+        "max_y": 3000
+      },
+      "separates_landmasses": [
+        "western_province_landmass",
+        "eastern_state_landmass"
+      ]
+    },
+    {
+      "id": "sea_shomalgah",
+      "name": "دریای شمالگان",
+      "en": "Northern Sea",
+      "type": "sea",
+      "bounds_km": {
+        "min_x": -8500,
+        "max_x": 9800,
+        "min_y": 3000,
+        "max_y": 3900
+      }
+    },
+    {
+      "id": "sea_janub",
+      "name": "دریای جنوبی",
+      "en": "Southern Sea",
+      "type": "sea",
+      "bounds_km": {
+        "min_x": -8500,
+        "max_x": 9800,
+        "min_y": -3900,
+        "max_y": -3000
+      }
+    },
+    {
+      "id": "sea_bakhtar",
+      "name": "دریای باختر",
+      "en": "Western Sea",
+      "type": "sea",
+      "bounds_km": {
+        "min_x": -9400,
+        "max_x": -8500,
+        "min_y": -3000,
+        "max_y": 3000
+      }
+    },
+    {
+      "id": "sea_khavar",
+      "name": "دریای خاور",
+      "en": "Eastern Sea",
+      "type": "sea",
+      "bounds_km": {
+        "min_x": 9800,
+        "max_x": 10800,
+        "min_y": -3000,
+        "max_y": 3000
+      }
+    },
+    {
+      "id": "gulf_sadaf",
+      "name": "خلیج صدف",
+      "en": "Sadaf Gulf",
+      "type": "gulf",
+      "bounds_km": {
+        "min_x": -520,
+        "max_x": -170,
+        "min_y": -360,
+        "max_y": -80
+      }
+    },
+    {
+      "id": "strait_setareh",
+      "name": "تنگه ستاره",
+      "en": "Setareh Strait",
+      "type": "strait",
+      "bounds_km": {
+        "min_x": 2100,
+        "max_x": 2500,
+        "min_y": -450,
+        "max_y": 450
+      }
+    }
+  ],
+  "named_mountain_ranges": [
+    {
+      "id": "range_alborz_north",
+      "name": "رشته‌کوه البرز سپید",
+      "en": "Alborz-e Sepid Range",
+      "landmass_id": "western_province_landmass",
+      "terrain_class": "highland"
+    },
+    {
+      "id": "range_sabalan",
+      "name": "رشته‌کوه سبلان",
+      "en": "Sabalan Range",
+      "landmass_id": "western_province_landmass",
+      "terrain_class": "alpine"
+    },
+    {
+      "id": "range_dena",
+      "name": "رشته‌کوه دنا",
+      "en": "Dena Range",
+      "landmass_id": "western_province_landmass",
+      "terrain_class": "alpine"
+    },
+    {
+      "id": "range_zagros",
+      "name": "رشته‌کوه زاگرس میانی",
+      "en": "Central Zagros Range",
+      "landmass_id": "western_province_landmass",
+      "terrain_class": "mountain"
+    },
+    {
+      "id": "range_kavir_edge",
+      "name": "کوهستان حاشیه کویر",
+      "en": "Kavir Rim Mountains",
+      "landmass_id": "western_province_landmass",
+      "terrain_class": "arid_mountain"
+    },
+    {
+      "id": "range_roodbar",
+      "name": "رشته‌کوه رودبار",
+      "en": "Roodbar Range",
+      "landmass_id": "western_province_landmass",
+      "terrain_class": "forest_mountain"
+    },
+    {
+      "id": "range_east_wall",
+      "name": "دیوارکوه خاوری",
+      "en": "Eastern Wall Range",
+      "landmass_id": "western_province_landmass",
+      "terrain_class": "mountain"
+    },
+    {
+      "id": "range_sarvestan",
+      "name": "ارتفاعات سروستان",
+      "en": "Sarvestan Heights",
+      "landmass_id": "western_province_landmass",
+      "terrain_class": "highland"
+    },
+    {
+      "id": "range_state_north",
+      "name": "کوهستان بلندای ایالت‌ها",
+      "en": "States Northern Highlands",
+      "landmass_id": "eastern_state_landmass",
+      "terrain_class": "alpine"
+    },
+    {
+      "id": "range_state_mid",
+      "name": "رشته‌کوه میانی ایالت‌ها",
+      "en": "States Central Range",
+      "landmass_id": "eastern_state_landmass",
+      "terrain_class": "mountain"
+    },
+    {
+      "id": "range_state_east",
+      "name": "کوهستان سپهر خاوری",
+      "en": "Eastern Sepehr Mountains",
+      "landmass_id": "eastern_state_landmass",
+      "terrain_class": "highland"
+    },
+    {
+      "id": "range_state_south",
+      "name": "ارتفاعات جنوب ایالت‌ها",
+      "en": "States Southern Heights",
+      "landmass_id": "eastern_state_landmass",
+      "terrain_class": "arid_mountain"
+    }
+  ],
+  "named_forests": [
+    {
+      "id": "forest_ardalan",
+      "name": "جنگل ارغوان",
+      "en": "Arghavan Forest",
+      "landmass_id": "western_province_landmass"
+    },
+    {
+      "id": "forest_sarv",
+      "name": "جنگل سروستان",
+      "en": "Sarvestan Forest",
+      "landmass_id": "western_province_landmass"
+    },
+    {
+      "id": "forest_sabzrud",
+      "name": "جنگل سبزرود",
+      "en": "Sabzrud Forest",
+      "landmass_id": "western_province_landmass"
+    },
+    {
+      "id": "forest_baran",
+      "name": "جنگل باران‌پوش",
+      "en": "Baranpoosh Forest",
+      "landmass_id": "western_province_landmass"
+    },
+    {
+      "id": "forest_nobahar",
+      "name": "جنگل نوبهار",
+      "en": "Nobahar Forest",
+      "landmass_id": "western_province_landmass"
+    },
+    {
+      "id": "forest_kohsar",
+      "name": "جنگل کوهسار",
+      "en": "Kuhsar Forest",
+      "landmass_id": "western_province_landmass"
+    },
+    {
+      "id": "forest_pardis",
+      "name": "جنگل‌های سردسیر پردیس",
+      "en": "Pardis Cold Forests",
+      "landmass_id": "western_province_landmass"
+    },
+    {
+      "id": "forest_states_north",
+      "name": "جنگل‌های شمال خاوری",
+      "en": "Eastern States Northern Forests",
+      "landmass_id": "eastern_state_landmass"
+    },
+    {
+      "id": "forest_states_river",
+      "name": "جنگل‌های رودگان",
+      "en": "Roodgan Forests",
+      "landmass_id": "eastern_state_landmass"
+    },
+    {
+      "id": "forest_states_south",
+      "name": "بیشه‌زارهای جنوبی ایالت‌ها",
+      "en": "States Southern Woodlands",
+      "landmass_id": "eastern_state_landmass"
+    }
+  ],
+  "named_rivers": [
+    {
+      "id": "river_sepidrud",
+      "name": "رود سپیدرود",
+      "en": "Sepidrud River",
+      "landmass_id": "western_province_landmass",
+      "watercourse_type": "perennial_or_seasonal_by_climate"
+    },
+    {
+      "id": "river_roodbar",
+      "name": "رود رودبار",
+      "en": "Roodbar River",
+      "landmass_id": "western_province_landmass",
+      "watercourse_type": "perennial_or_seasonal_by_climate"
+    },
+    {
+      "id": "river_aban",
+      "name": "رود آبان",
+      "en": "Aban River",
+      "landmass_id": "western_province_landmass",
+      "watercourse_type": "perennial_or_seasonal_by_climate"
+    },
+    {
+      "id": "river_mehr",
+      "name": "رود مهرگان",
+      "en": "Mehrgan River",
+      "landmass_id": "western_province_landmass",
+      "watercourse_type": "perennial_or_seasonal_by_climate"
+    },
+    {
+      "id": "river_nobahar",
+      "name": "رود نوبهار",
+      "en": "Nobahar River",
+      "landmass_id": "western_province_landmass",
+      "watercourse_type": "perennial_or_seasonal_by_climate"
+    },
+    {
+      "id": "river_dasht",
+      "name": "رود دشتان",
+      "en": "Dashtan River",
+      "landmass_id": "western_province_landmass",
+      "watercourse_type": "perennial_or_seasonal_by_climate"
+    },
+    {
+      "id": "river_sarv",
+      "name": "رود سرو",
+      "en": "Sarv River",
+      "landmass_id": "western_province_landmass",
+      "watercourse_type": "perennial_or_seasonal_by_climate"
+    },
+    {
+      "id": "river_kavir",
+      "name": "رود فصلی کویر",
+      "en": "Kavir Seasonal River",
+      "landmass_id": "western_province_landmass",
+      "watercourse_type": "perennial_or_seasonal_by_climate"
+    },
+    {
+      "id": "river_pardis_north",
+      "name": "رود کوهستان پردیس",
+      "en": "Pardis Highland River",
+      "landmass_id": "western_province_landmass",
+      "watercourse_type": "perennial_or_seasonal_by_climate"
+    },
+    {
+      "id": "river_pardis_west",
+      "name": "رودباختر پردیس",
+      "en": "Pardis Western River",
+      "landmass_id": "western_province_landmass",
+      "watercourse_type": "perennial_or_seasonal_by_climate"
+    },
+    {
+      "id": "river_states_01",
+      "name": "رود بزرگ سپهر",
+      "en": "Great Sepehr River",
+      "landmass_id": "eastern_state_landmass",
+      "watercourse_type": "perennial_or_seasonal_by_climate"
+    },
+    {
+      "id": "river_states_02",
+      "name": "رود آذرگان",
+      "en": "Azargan River",
+      "landmass_id": "eastern_state_landmass",
+      "watercourse_type": "perennial_or_seasonal_by_climate"
+    },
+    {
+      "id": "river_states_03",
+      "name": "رود باران",
+      "en": "Baran River",
+      "landmass_id": "eastern_state_landmass",
+      "watercourse_type": "perennial_or_seasonal_by_climate"
+    },
+    {
+      "id": "river_states_04",
+      "name": "رود مهرآب",
+      "en": "Mehrab River",
+      "landmass_id": "eastern_state_landmass",
+      "watercourse_type": "perennial_or_seasonal_by_climate"
+    },
+    {
+      "id": "river_states_05",
+      "name": "رود نیلوفر",
+      "en": "Niloufar River",
+      "landmass_id": "eastern_state_landmass",
+      "watercourse_type": "perennial_or_seasonal_by_climate"
+    },
+    {
+      "id": "river_states_06",
+      "name": "رود هامون",
+      "en": "Hamoon River",
+      "landmass_id": "eastern_state_landmass",
+      "watercourse_type": "perennial_or_seasonal_by_climate"
+    }
+  ],
+  "named_lakes": [
+    {
+      "id": "lake_urmia",
+      "name": "دریاچه ارغوان",
+      "en": "Arghavan Lake",
+      "landmass_id": "western_province_landmass",
+      "water_type": "saline"
+    },
+    {
+      "id": "lake_sabz",
+      "name": "دریاچه سبزینه",
+      "en": "Sabzineh Lake",
+      "landmass_id": "western_province_landmass",
+      "water_type": "freshwater"
+    },
+    {
+      "id": "lake_shabnam",
+      "name": "دریاچه شبنم",
+      "en": "Shabnam Lake",
+      "landmass_id": "western_province_landmass",
+      "water_type": "freshwater"
+    },
+    {
+      "id": "lake_hamoon",
+      "name": "دریاچه هامون",
+      "en": "Hamoon Lake",
+      "landmass_id": "western_province_landmass",
+      "water_type": "seasonal"
+    },
+    {
+      "id": "lake_morvarid",
+      "name": "دریاچه مروارید",
+      "en": "Morvarid Lake",
+      "landmass_id": "western_province_landmass",
+      "water_type": "freshwater"
+    },
+    {
+      "id": "lake_sarv",
+      "name": "دریاچه سرو",
+      "en": "Sarv Lake",
+      "landmass_id": "western_province_landmass",
+      "water_type": "freshwater"
+    },
+    {
+      "id": "lake_pardis_north",
+      "name": "دریاچه کوهستان پردیس",
+      "en": "Pardis Highland Lake",
+      "landmass_id": "western_province_landmass",
+      "water_type": "freshwater"
+    },
+    {
+      "id": "lake_pardis_south",
+      "name": "دریاچه شورآب پردیس",
+      "en": "Pardis Shorab Lake",
+      "landmass_id": "western_province_landmass",
+      "water_type": "saline"
+    },
+    {
+      "id": "lake_states_01",
+      "name": "دریاچه آوید",
+      "en": "Avid Lake",
+      "landmass_id": "eastern_state_landmass",
+      "water_type": "freshwater"
+    },
+    {
+      "id": "lake_states_02",
+      "name": "دریاچه نیلگون",
+      "en": "Nilgun Lake",
+      "landmass_id": "eastern_state_landmass",
+      "water_type": "freshwater"
+    },
+    {
+      "id": "lake_states_03",
+      "name": "دریاچه سپهر",
+      "en": "Sepehr Lake",
+      "landmass_id": "eastern_state_landmass",
+      "water_type": "freshwater"
+    },
+    {
+      "id": "lake_states_04",
+      "name": "دریاچه آذر",
+      "en": "Azar Lake",
+      "landmass_id": "eastern_state_landmass",
+      "water_type": "saline"
+    },
+    {
+      "id": "lake_states_05",
+      "name": "دریاچه باران",
+      "en": "Baran Lake",
+      "landmass_id": "eastern_state_landmass",
+      "water_type": "freshwater"
+    },
+    {
+      "id": "lake_states_06",
+      "name": "دریاچه خورشید",
+      "en": "Khorshid Lake",
+      "landmass_id": "eastern_state_landmass",
+      "water_type": "seasonal"
+    }
+  ],
+  "wetlands": [
+    {
+      "id": "wetland_roodbar",
+      "name": "تالاب رودبار",
+      "en": "Roodbar Wetlands",
+      "landmass_id": "western_province_landmass"
+    },
+    {
+      "id": "wetland_sarv",
+      "name": "تالاب سرو",
+      "en": "Sarv Wetlands",
+      "landmass_id": "western_province_landmass"
+    },
+    {
+      "id": "wetland_pardis_south",
+      "name": "تالاب‌های حوضه جنوبی پردیس",
+      "en": "Pardis Southern Basin Wetlands",
+      "landmass_id": "western_province_landmass"
+    },
+    {
+      "id": "wetland_nilgun",
+      "name": "تالاب ساحلی نیلگون",
+      "en": "Nilgun Coastal Wetlands",
+      "landmass_id": "western_province_landmass"
+    },
+    {
+      "id": "wetland_states_north",
+      "name": "تالاب شمال خاوری",
+      "en": "Eastern States Northern Wetland",
+      "landmass_id": "eastern_state_landmass"
+    },
+    {
+      "id": "wetland_states_south",
+      "name": "تالاب جنوبی ایالت‌ها",
+      "en": "States Southern Wetlands",
+      "landmass_id": "eastern_state_landmass"
+    }
+  ],
+  "extra_islands": [
+    {
+      "id": "island_miyaneh_01",
+      "name": "آذرک",
+      "en": "Azarak",
+      "sea_id": "sea_miyaneh",
+      "x": 2050,
+      "y": -240,
+      "settlement_status": "small_port_or_seasonal_habitation",
+      "new_addition": true
+    },
+    {
+      "id": "island_miyaneh_02",
+      "name": "میان‌دیس",
+      "en": "Miyandis",
+      "sea_id": "sea_miyaneh",
+      "x": 2200,
+      "y": 180,
+      "settlement_status": "small_port_or_seasonal_habitation",
+      "new_addition": true
+    },
+    {
+      "id": "island_miyaneh_03",
+      "name": "سنگاب",
+      "en": "Sangab",
+      "sea_id": "sea_miyaneh",
+      "x": 2380,
+      "y": -130,
+      "settlement_status": "small_port_or_seasonal_habitation",
+      "new_addition": true
+    },
+    {
+      "id": "island_miyaneh_04",
+      "name": "دریامهر",
+      "en": "Daryamehr",
+      "sea_id": "sea_miyaneh",
+      "x": 2540,
+      "y": 240,
+      "settlement_status": "small_port_or_seasonal_habitation",
+      "new_addition": true
+    },
+    {
+      "id": "island_miyaneh_05",
+      "name": "سپیدک",
+      "en": "Sepidak",
+      "sea_id": "sea_miyaneh",
+      "x": 2700,
+      "y": -180,
+      "settlement_status": "small_port_or_seasonal_habitation",
+      "new_addition": true
+    },
+    {
+      "id": "island_lajvard_01",
+      "name": "آبی‌مهر",
+      "en": "Abimehr",
+      "sea_id": "sea_lajvard",
+      "x": -300,
+      "y": -190,
+      "settlement_status": "small_port_or_seasonal_habitation",
+      "new_addition": true
+    },
+    {
+      "id": "island_lajvard_02",
+      "name": "گل‌دریا",
+      "en": "Goldarya",
+      "sea_id": "sea_lajvard",
+      "x": -280,
+      "y": -225,
+      "settlement_status": "small_port_or_seasonal_habitation",
+      "new_addition": true
+    },
+    {
+      "id": "island_lajvard_03",
+      "name": "موج‌آرام",
+      "en": "Mojaram",
+      "sea_id": "sea_lajvard",
+      "x": -245,
+      "y": -250,
+      "settlement_status": "small_port_or_seasonal_habitation",
+      "new_addition": true
+    },
+    {
+      "id": "island_lajvard_04",
+      "name": "ساحل‌ماه",
+      "en": "Sahelmah",
+      "sea_id": "sea_lajvard",
+      "x": -200,
+      "y": -235,
+      "settlement_status": "small_port_or_seasonal_habitation",
+      "new_addition": true
+    },
+    {
+      "id": "island_lajvard_05",
+      "name": "شب‌تاب",
+      "en": "Shabtab",
+      "sea_id": "sea_lajvard",
+      "x": -165,
+      "y": -210,
+      "settlement_status": "small_port_or_seasonal_habitation",
+      "new_addition": true
+    },
+    {
+      "id": "island_north_01",
+      "name": "برفین",
+      "en": "Barfin",
+      "sea_id": "sea_shomalgah",
+      "x": -1800,
+      "y": 3370,
+      "settlement_status": "small_port_or_seasonal_habitation",
+      "new_addition": true
+    },
+    {
+      "id": "island_north_02",
+      "name": "یخ‌سار",
+      "en": "Yakhsar",
+      "sea_id": "sea_shomalgah",
+      "x": 900,
+      "y": 3420,
+      "settlement_status": "small_port_or_seasonal_habitation",
+      "new_addition": true
+    },
+    {
+      "id": "island_north_03",
+      "name": "مه‌دیس",
+      "en": "Mehdis",
+      "sea_id": "sea_shomalgah",
+      "x": 5100,
+      "y": 3500,
+      "settlement_status": "small_port_or_seasonal_habitation",
+      "new_addition": true
+    },
+    {
+      "id": "island_north_04",
+      "name": "سپیدموج",
+      "en": "Sepidmoj",
+      "sea_id": "sea_shomalgah",
+      "x": 7900,
+      "y": 3380,
+      "settlement_status": "small_port_or_seasonal_habitation",
+      "new_addition": true
+    },
+    {
+      "id": "island_south_01",
+      "name": "نخلستان",
+      "en": "Nakhlestan",
+      "sea_id": "sea_janub",
+      "x": -3200,
+      "y": -3370,
+      "settlement_status": "small_port_or_seasonal_habitation",
+      "new_addition": true
+    },
+    {
+      "id": "island_south_02",
+      "name": "مرجانک",
+      "en": "Marjanak",
+      "sea_id": "sea_janub",
+      "x": 600,
+      "y": -3420,
+      "settlement_status": "small_port_or_seasonal_habitation",
+      "new_addition": true
+    },
+    {
+      "id": "island_south_03",
+      "name": "فانوسک",
+      "en": "Fanoosk",
+      "sea_id": "sea_janub",
+      "x": 4200,
+      "y": -3500,
+      "settlement_status": "small_port_or_seasonal_habitation",
+      "new_addition": true
+    },
+    {
+      "id": "island_south_04",
+      "name": "آفتاب‌دیس",
+      "en": "Aftabdis",
+      "sea_id": "sea_janub",
+      "x": 8200,
+      "y": -3380,
+      "settlement_status": "small_port_or_seasonal_habitation",
+      "new_addition": true
+    }
+  ],
+  "transport_policy": {
+    "road_classes": [
+      "national_motorway",
+      "national_highway",
+      "regional_highway",
+      "provincial_connector",
+      "settlement_access_road"
+    ],
+    "rest_service_spacing_km": 70,
+    "roadside_service_minimum": [
+      "fuel_petrol",
+      "fuel_diesel",
+      "cng_or_lpg",
+      "ev_fast_charging",
+      "food_and_drink",
+      "clean_toilets",
+      "first_aid",
+      "police_or_road_patrol",
+      "vehicle_repair_and_tyre_service",
+      "truck_and_bus_parking",
+      "shaded_rest_area",
+      "accessible_toilets",
+      "audio_and_screen_reader_wayfinding"
+    ],
+    "modes": [
+      "walking",
+      "car",
+      "taxi",
+      "motorcycle",
+      "intercity_bus",
+      "electric_bus",
+      "minibus",
+      "intercity_electric_rail",
+      "high_speed_rail",
+      "ferry",
+      "cargo_ship",
+      "domestic_air",
+      "urban_bus",
+      "metro",
+      "tram",
+      "brt",
+      "lrt",
+      "monorail",
+      "cycling",
+      "emergency_services"
+    ],
+    "accessibility": [
+      "step_free_access",
+      "audible_announcements",
+      "tactile_wayfinding",
+      "screen_reader_ready_timetables",
+      "accessible_vehicle_space",
+      "accessible_restrooms"
+    ]
+  },
+  "pardis_geography_contract": {
+    "source_file": "data/world/provinces/pardis_province.json",
+    "city_shards": "data/world/provinces/pardis/cities/city_001.json through city_050.json",
+    "area_km2": 780750,
+    "internal_major_cities": 50,
+    "satellite_cities": 2000,
+    "townships": 3500,
+    "villages": 10500,
+    "zones": [
+      "pardis_northern_highlands",
+      "pardis_central_plateau",
+      "pardis_eastern_industry",
+      "pardis_western_riverlands",
+      "pardis_southern_basin"
+    ],
+    "provincial_capital_is_extraterritorial": true
+  }
+}
