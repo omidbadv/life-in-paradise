@@ -4,7 +4,7 @@
 
 The outdoor street and passenger-routing layers answer how the player reaches a building. This module handles the separate indoor problem: how to move from one entrance, room, service desk, or floor to another after entering it.
 
-The first implementation is a reusable graph engine. It does not claim that real floor plans have already been surveyed or generated, and it is not yet connected to the game CLI.
+The repository now includes a reusable graph engine plus four illustrative sample layouts: a home apartment, a general hospital, a shopping mall, and an office tower. These are game-design examples, not surveyed real-world floor plans, and they are not yet connected to the game CLI or outdoor entrance coordinates.
 
 ## Features
 
@@ -113,6 +113,43 @@ for line in route["narration"]:
     print(line)
 ```
 
+## Built-in sample buildings
+
+Four JSON layouts are included under `data/world/buildings/indoor/`:
+
+| Type | File | Floors | Nodes |
+|---|---|---:|---:|
+| Home | `home_apartment.json` | Ground floor | 8 |
+| Hospital | `general_hospital.json` | Ground, 1, 2 | 18 |
+| Shopping mall | `shopping_mall.json` | Basement 1, ground, 1, 2 | 15 |
+| Office | `office_building.json` | Ground, 1, 2, 3 | 20 |
+
+Each map contains bilingual room and corridor names, directed passages, floor metadata, public/private access flags, and selected auditory landmarks. The layouts are labelled `illustrative_game_layout`; their distances and floor plans are invented for simulation design and are not real-world survey data.
+
+Load a built-in map from the repository root:
+
+```python
+from pathlib import Path
+from life_in_paradise.indoor_navigation import load_builtin_layout
+
+root = Path(__file__).resolve().parents[1]
+hospital = load_builtin_layout(root, "hospital")
+
+route = hospital.find_route(
+    "main_entrance",
+    "laboratory",
+    language="fa",
+    step_free_only=True,
+    public_access_only=True,
+)
+for instruction in route["narration"]:
+    print(instruction)
+```
+
+Supported building types are `home`, `hospital`, `shopping_mall`, and `office`. Use `load_builtin_layouts(root)` to load all four in deterministic order.
+
+The hospital and office examples include staff-only rooms and corridors. Public-only routing will not enter those areas. The hospital, mall, and office include floor-to-floor elevator connections; stair connections are explicitly non-step-free.
+
 ## Route result
 
 `find_route` returns a JSON-compatible dictionary containing:
@@ -144,4 +181,4 @@ Run:
 pytest -q tests/test_indoor_navigation.py
 ```
 
-The tests cover shortest routes, step-free alternatives, public-access restrictions, one-way passages, reverse stair directions, bilingual narration, auditory landmarks, validation, and JSON round-tripping.
+The tests cover shortest routes, step-free alternatives, public-access restrictions, one-way passages, reverse stair directions, bilingual narration, auditory landmarks, validation, JSON round-tripping, and the four built-in layouts. Run both test modules with `pytest -q tests/test_indoor_navigation.py tests/test_indoor_building_catalog.py`.
