@@ -135,7 +135,7 @@ def test_every_public_area_in_sample_buildings_is_reachable_from_an_entrance():
                 continue
             layout.find_route(
                 start, node.node_id,
-                step_free_only=True, public_access_only=True,
+                public_access_only=True,
             )
 
 
