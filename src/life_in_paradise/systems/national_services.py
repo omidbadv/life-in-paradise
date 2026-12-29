@@ -5,6 +5,7 @@ from pathlib import Path
 from typing import Any
 
 from life_in_paradise.systems.aviation import build_national_aviation_network
+from life_in_paradise.systems.clinical_simulation import ClinicalSimulation
 from life_in_paradise.systems.emergency import dispatch_medical_emergency
 from life_in_paradise.systems.healthcare import build_national_healthcare_network
 from life_in_paradise.systems.insurance import calculate_insurance_claim, load_insurance_plans
@@ -22,6 +23,7 @@ class NationalServices:
         self.healthcare = build_national_healthcare_network(self.repository_root)
         self.aviation = build_national_aviation_network(self.repository_root, self.healthcare)
         self.insurance_plans = load_insurance_plans(self.repository_root)
+        self.clinical = ClinicalSimulation(self.repository_root, self.healthcare, self.insurance_plans)
         self.settlements = {item["id"]: item for item in self.healthcare["settlements"]}
         self.islands = {
             item["island_id"]: item

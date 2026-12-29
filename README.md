@@ -50,7 +50,7 @@ The repository is in its foundation and design phase. Paradise is now planned as
 - [Paradise capital facilities design](docs/PARADISE_CAPITAL_FACILITIES.md)
 - [Worldwide social venue design](docs/SETTLEMENT_SOCIAL_VENUES.md)
 - [Paradise comprehensive transport master plan — roads, rail, metro, tram, BRT, buses, minibuses and charging](docs/PARADISE_COMPREHENSIVE_TRANSPORT.md)
-- [National healthcare, health insurance, airlines, airports and medical aviation](docs/NATIONAL_HEALTHCARE_AND_AVIATION.md)
+- [National healthcare, health insurance, airlines, airports, medical aviation and persistent character care](docs/NATIONAL_HEALTHCARE_AND_AVIATION.md)
 - [National healthcare and aviation policy data](data/world/national_healthcare_aviation.json)
 - [Architecture](docs/ARCHITECTURE.md)
 - [Audio and accessibility](docs/AUDIO_ACCESSIBILITY.md)

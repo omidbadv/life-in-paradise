@@ -19,4 +19,8 @@ __all__ = [
     "build_national_aviation_network",
     "EmergencyDispatchError",
     "dispatch_medical_emergency",
+    "ClinicalSimulation",
+    "ClinicalSimulationError",
 ]
+
+from .clinical_simulation import ClinicalSimulation, ClinicalSimulationError

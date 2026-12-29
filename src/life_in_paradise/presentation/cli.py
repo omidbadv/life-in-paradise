@@ -17,7 +17,13 @@ MESSAGES = {
             "health at <settlement-id>، insurance plans، "
             "insurance quote <plan> <service> <amount> [out-of-network] [emergency] "
             "[immediate-threat] [medical-necessity]، "
-            "emergency <settlement-id> <minor|moderate|urgent|critical> [no-fly]، quit"
+            "emergency <settlement-id> <minor|moderate|urgent|critical> [no-fly]، "
+            "patient register <id> <name> <age> <settlement-id> [plan-id]، patient status <id>، patient history <id>، "
+            "injury <patient-id> <minor|moderate|severe|critical> <minute> <description>، "
+            "care appointment <patient-id> <facility-id> <minute> <reason>، care checkin <appointment-id> <minute>، "
+            "care admit <patient-id> <hospital-id> <minute> <diagnosis>، care discharge <patient-id> <minute>، "
+            "care visit <patient-id> <facility-id> <minute> <cost> <diagnosis>، "
+            "care prescribe <patient-id> <facility-id> <medicine> <quantity> <minute>، quit"
         ),
         "status": "روز {day}، ساعت {time}",
         "advanced": "زمان جهان جلو رفت. روز {day}، ساعت {time}",
@@ -50,6 +56,16 @@ MESSAGES = {
             "فاصلهٔ مستقیم برآوردی {distance} کیلومتر. ظرفیت بیمارستان و آماده‌بودن واحد "
             "امدادی باید در شبیه‌سازی تأیید شود."
         ),
+        "clinical_registered": "پروندهٔ {name} با شناسهٔ {patient_id} ثبت شد؛ سلامت {health_points} از ۱۰۰.",
+        "clinical_status": "بیمار {name}؛ سن {age}؛ سلامت {health_points} از ۱۰۰؛ وضعیت {status}؛ بیمه {plan}.",
+        "clinical_history": "سوابق پزشکی {patient_id}:",
+        "clinical_injury": "آسیب ثبت شد؛ شدت {severity}؛ سلامت اکنون {health_points} از ۱۰۰.",
+        "clinical_appointment": "نوبت {appointment_id} برای دقیقهٔ {minute} ثبت شد.",
+        "clinical_checkin": "پذیرش نوبت {appointment_id} انجام شد.",
+        "clinical_admission": "بستری {admission_id} در بیمارستان {hospital_id} ثبت شد.",
+        "clinical_discharge": "بیمار {patient_id} ترخیص شد؛ وضعیت {status}.",
+        "clinical_prescription": "داروی {medicine} به تعداد {quantity} تحویل شد؛ هزینه {cost} اعتبار؛ سهم بیمه {insurer} اعتبار.",
+        "clinical_visit": "ویزیت ثبت شد؛ تشخیص {diagnosis}؛ سهم بیمار {member} اعتبار؛ سهم بیمه {insurer} اعتبار.",
     },
     "en": {
         "welcome": "Welcome to Life in Paradise.",
@@ -58,7 +74,13 @@ MESSAGES = {
             "health at <settlement-id>, insurance plans, "
             "insurance quote <plan> <service> <amount> [out-of-network] [emergency] "
             "[immediate-threat] [medical-necessity], "
-            "emergency <settlement-id> <minor|moderate|urgent|critical> [no-fly], quit"
+            "emergency <settlement-id> <minor|moderate|urgent|critical> [no-fly], "
+            "patient register <id> <name> <age> <settlement-id> [plan-id], patient status <id>, patient history <id>, "
+            "injury <patient-id> <minor|moderate|severe|critical> <minute> <description>, "
+            "care appointment <patient-id> <facility-id> <minute> <reason>, care checkin <appointment-id> <minute>, "
+            "care admit <patient-id> <hospital-id> <minute> <diagnosis>, care discharge <patient-id> <minute>, "
+            "care visit <patient-id> <facility-id> <minute> <cost> <diagnosis>, "
+            "care prescribe <patient-id> <facility-id> <medicine> <quantity> <minute>, quit"
         ),
         "status": "Day {day}, time {time}",
         "advanced": "World time advanced. Day {day}, time {time}",
@@ -91,6 +113,16 @@ MESSAGES = {
             "estimated straight-line distance {distance} km. Hospital capacity and unit "
             "availability must be confirmed in the simulation."
         ),
+        "clinical_registered": "Patient {name} ({patient_id}) registered; health {health_points}/100.",
+        "clinical_status": "Patient {name}; age {age}; health {health_points}/100; status {status}; insurance {plan}.",
+        "clinical_history": "Medical history for {patient_id}:",
+        "clinical_injury": "Injury recorded; severity {severity}; health now {health_points}/100.",
+        "clinical_appointment": "Appointment {appointment_id} booked for minute {minute}.",
+        "clinical_checkin": "Appointment {appointment_id} checked in.",
+        "clinical_admission": "Admission {admission_id} recorded at hospital {hospital_id}.",
+        "clinical_discharge": "Patient {patient_id} discharged; status {status}.",
+        "clinical_prescription": "Dispensed {quantity} of {medicine}; cost {cost} credits; insurer share {insurer} credits.",
+        "clinical_visit": "Visit recorded; diagnosis {diagnosis}; member share {member} credits; insurer share {insurer} credits.",
     },
 }
 
@@ -176,6 +208,59 @@ def _run_service_command(parts: list[str], messages: dict[str, str], services: N
             hospital=result["receiving_hospital_name"],
             distance=result["estimated_straight_line_distance_km"],
         ), services
+
+
+    if action == "patient" and len(parts) >= 3:
+        services = services or _service_system()
+        if parts[1].casefold() == "register" and len(parts) in {6, 7}:
+            patient = services.clinical.register_patient(
+                parts[2], parts[3], int(parts[4]), parts[5],
+                parts[6] if len(parts) == 7 else "public_basic",
+            )
+            return messages["clinical_registered"].format(**patient), services
+        if parts[1].casefold() == "status" and len(parts) == 3:
+            patient = services.clinical.patient_status(parts[2])
+            return messages["clinical_status"].format(
+                name=patient["name"], age=patient["age_years"],
+                health_points=patient["health_points"], status=patient["status"],
+                plan=patient["insurance_plan_id"]), services
+        if parts[1].casefold() == "history" and len(parts) == 3:
+            history = services.clinical.patient_history(parts[2])
+            lines = [messages["clinical_history"].format(patient_id=parts[2])]
+            for event in history:
+                detail = event.get("description", event.get("diagnosis", event.get("medicine_name", "")))
+                lines.append(f'{event.get("event_type", "record")}; minute {event.get("minute", "unknown")}; {detail}')
+            return "\\n".join(lines), services
+
+    if action == "injury" and len(parts) >= 5:
+        services = services or _service_system()
+        event = services.clinical.apply_injury(
+            parts[1], parts[2], " ".join(parts[4:]), minute=int(parts[3]))
+        return messages["clinical_injury"].format(
+            severity=event["severity"], health_points=event["health_points_after"]), services
+
+    if action == "care" and len(parts) >= 3:
+        services = services or _service_system()
+        sub = parts[1].casefold()
+        if sub == "appointment" and len(parts) >= 6:
+            item = services.clinical.book_appointment(parts[2], parts[3], int(parts[4]), " ".join(parts[5:]))
+            return messages["clinical_appointment"].format(appointment_id=item["appointment_id"], minute=item["appointment_minute"]), services
+        if sub == "checkin" and len(parts) == 4:
+            item = services.clinical.check_in(parts[2], minute=int(parts[3]))
+            return messages["clinical_checkin"].format(appointment_id=item["appointment_id"]), services
+        if sub == "admit" and len(parts) >= 6:
+            item = services.clinical.admit_patient(parts[2], parts[3], " ".join(parts[5:]), minute=int(parts[4]))
+            return messages["clinical_admission"].format(admission_id=item["admission_id"], hospital_id=item["hospital_id"]), services
+        if sub == "discharge" and len(parts) == 4:
+            services.clinical.discharge_patient(parts[2], minute=int(parts[3]))
+            patient = services.clinical.patient_status(parts[2])
+            return messages["clinical_discharge"].format(patient_id=parts[2], status=patient["status"]), services
+        if sub == "visit" and len(parts) >= 7:
+            item = services.clinical.record_visit(parts[2], parts[3], " ".join(parts[6:]), minute=int(parts[4]), gross_cost=float(parts[5]))
+            return messages["clinical_visit"].format(diagnosis=item["diagnosis"], member=item["claim"]["member_payment"], insurer=item["claim"]["insurer_payment"]), services
+        if sub == "prescribe" and len(parts) == 7:
+            item = services.clinical.dispense_medication(parts[2], parts[3], parts[4], int(parts[5]), minute=int(parts[6]))
+            return messages["clinical_prescription"].format(medicine=item["medicine_name"], quantity=item["quantity"], cost=item["gross_cost"], insurer=item["claim"]["insurer_payment"]), services
 
     raise NationalServicesError(messages["bad_command"])
 
