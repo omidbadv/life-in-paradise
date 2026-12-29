@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 from typing import Any
 
@@ -24,22 +25,24 @@ def _load_json(path: Path) -> dict[str, Any]:
 
 
 def _minute_of_day(value: str) -> int:
-    try:
-        hour_text, minute_text = value.split(":", 1)
-        hour, minute = int(hour_text), int(minute_text)
-    except (AttributeError, TypeError, ValueError) as exc:
-        raise MediaDataError("Time must use 24-hour HH:MM format") from exc
-    if not 0 <= hour <= 23 or not 0 <= minute <= 59:
-        raise MediaDataError("Time must use 24-hour HH:MM format")
+    if not isinstance(value, str) or re.fullmatch(r"(?:[01][0-9]|2[0-3]):[0-5][0-9]", value) is None:
+        raise MediaDataError("Time must use zero-padded 24-hour HH:MM format")
+    hour, minute = (int(part) for part in value.split(":"))
     return hour * 60 + minute
 
 
 class MediaNetwork:
     """Expose national channels and verified local simulation news as plain text."""
 
+    VALID_CATEGORIES = {
+        "public_service", "transport", "health", "emergency", "culture",
+        "sport", "economy", "weather", "community",
+    }
+
     def __init__(self, repository_root: str | Path) -> None:
         self.repository_root = Path(repository_root).expanduser().resolve()
         self.catalogue = _load_json(self.repository_root / "data/world/media_network.json")
+        self._validate_catalogue()
         self.settlements = {
             item["id"]: item
             for item in load_national_settlements(self.repository_root)
@@ -51,9 +54,54 @@ class MediaNetwork:
                 + self.catalogue["national_television"]
             )
         }
-        self._simulation_events: dict[str, dict[str, str]] = {}
+        self._simulation_events: dict[str, dict[str, Any]] = {}
         if len(self.channels) != len(self.catalogue["national_radio"]) + len(self.catalogue["national_television"]):
             raise MediaDataError("National channel IDs must be unique")
+
+    def _validate_catalogue(self) -> None:
+        """Reject incomplete channel records and gaps or overlaps in the daily schedule."""
+        radio = self.catalogue.get("national_radio")
+        television = self.catalogue.get("national_television")
+        schedule = self.catalogue.get("schedule")
+        if not isinstance(radio, list) or not isinstance(television, list) or not isinstance(schedule, list):
+            raise MediaDataError("Media catalogue must contain radio, television and schedule lists")
+        if not radio or not television or not schedule:
+            raise MediaDataError("Media catalogue lists cannot be empty")
+
+        seen_ids: set[str] = set()
+        for expected_kind, collection in (("radio", radio), ("television", television)):
+            for channel in collection:
+                required = ("id", "name_fa", "name_en", "focus", "focus_en", "kind", "scope")
+                if not isinstance(channel, dict) or any(
+                    not isinstance(channel.get(key), str) or not channel[key].strip()
+                    for key in required
+                ):
+                    raise MediaDataError(f"Invalid {expected_kind} channel record in media catalogue")
+                if channel["kind"] != expected_kind or channel["scope"] != "national":
+                    raise MediaDataError(f"Invalid type or scope for channel {channel['id']}")
+                if channel["id"] in seen_ids:
+                    raise MediaDataError(f"Duplicate national channel ID: {channel['id']}")
+                seen_ids.add(channel["id"])
+
+        expected_start = 0
+        for slot in schedule:
+            if not isinstance(slot, dict) or any(
+                not isinstance(slot.get(key), str) or not slot[key].strip()
+                for key in ("start", "end", "program_fa", "program_en", "genre")
+            ):
+                raise MediaDataError("Invalid programme slot in media catalogue")
+            start = _minute_of_day(slot["start"])
+            end = _minute_of_day(slot["end"])
+            if start != expected_start or end < start:
+                raise MediaDataError("Programme schedule contains a gap, overlap or reversed interval")
+            expected_start = end + 1
+        if expected_start != 1440:
+            raise MediaDataError("Programme schedule must cover the complete 24-hour day")
+
+    @staticmethod
+    def _validate_language(language: str) -> None:
+        if language not in {"fa", "en"}:
+            raise MediaDataError("Language must be 'fa' or 'en'")
 
     def summary(self) -> dict[str, int]:
         """Return counts without materialising a second local-station registry."""
@@ -72,6 +120,7 @@ class MediaNetwork:
 
     def national_channels(self, kind: str | None = None, language: str = "fa") -> list[dict[str, str]]:
         """List national channels, optionally filtered by radio or television."""
+        self._validate_language(language)
         if kind not in {None, "radio", "television"}:
             raise MediaDataError("Channel type must be radio or television")
         result = [
@@ -84,13 +133,16 @@ class MediaNetwork:
                 "id": item["id"],
                 "name": item[name_key],
                 "kind": item["kind"],
-                "focus": item.get("focus" if language == "fa" else "focus_en", item["focus"]),
+                "focus": item["focus" if language == "fa" else "focus_en"],
             }
             for item in result
         ]
 
     def local_media(self, settlement_reference: str, language: str = "fa") -> dict[str, Any]:
         """Return local media appropriate to a mapped settlement's hierarchy."""
+        self._validate_language(language)
+        if not isinstance(settlement_reference, str) or not settlement_reference.strip():
+            raise MediaDataError("Settlement reference must be a non-empty ID or name")
         key = settlement_reference.strip()
         settlement = self.settlements.get(key)
         if settlement is None:
@@ -134,6 +186,7 @@ class MediaNetwork:
 
     def schedule_at(self, channel_id: str, time: str, language: str = "fa") -> dict[str, str]:
         """Resolve the current scheduled programme for a national channel."""
+        self._validate_language(language)
         channel = self.channels.get(channel_id)
         if channel is None:
             raise MediaDataError(f"Unknown national channel: {channel_id}")
@@ -149,31 +202,51 @@ class MediaNetwork:
         raise MediaDataError(f"No programme slot covers {time}")
 
     def record_simulation_event(self, event: dict[str, Any]) -> None:
-        """Ingest a verified world event for newsroom use.
+        """Ingest a verified event using the simulation clock's elapsed-minute value.
 
         Required fields: event_id, settlement_id, category, headline_fa,
-        headline_en, occurred_at. The simulation event producer must set
-        verified=True; unverified events are deliberately rejected.
+        headline_en, occurred_at_minute. The trusted simulation producer must
+        set verified=True. The minute value is absolute within the current save,
+        so ordering remains correct across in-world day boundaries.
         """
         if not isinstance(event, dict):
             raise MediaDataError("Simulation event must be a dictionary")
-        required = ("event_id", "settlement_id", "category", "headline_fa", "headline_en", "occurred_at")
-        missing = [key for key in required if not isinstance(event.get(key), str) or not event[key].strip()]
+        text_fields = ("event_id", "settlement_id", "category", "headline_fa", "headline_en")
+        missing = [
+            key for key in text_fields
+            if not isinstance(event.get(key), str) or not event[key].strip()
+        ]
         if missing:
             raise MediaDataError(f"Simulation event is missing required fields: {', '.join(missing)}")
+        occurred_at_minute = event.get("occurred_at_minute")
+        if isinstance(occurred_at_minute, bool) or not isinstance(occurred_at_minute, int) or occurred_at_minute < 0:
+            raise MediaDataError("occurred_at_minute must be a non-negative integer")
         if event.get("verified") is not True:
             raise MediaDataError("Only verified simulation events can enter a news bulletin")
-        if event["settlement_id"] not in self.settlements:
-            raise MediaDataError(f"Unknown event settlement: {event['settlement_id']}")
-        if event["category"].strip() not in {"public_service", "transport", "health", "emergency", "culture", "sport", "economy", "weather", "community"}:
-            raise MediaDataError(f"Unsupported simulation event category: {event['category']}")
-        self._simulation_events[event["event_id"].strip()] = {
-            key: event[key].strip() if isinstance(event[key], str) else event[key]
-            for key in required
+
+        event_id = event["event_id"].strip()
+        settlement_id = event["settlement_id"].strip()
+        category = event["category"].strip()
+        if settlement_id not in self.settlements:
+            raise MediaDataError(f"Unknown event settlement: {settlement_id}")
+        if category not in self.VALID_CATEGORIES:
+            raise MediaDataError(f"Unsupported simulation event category: {category}")
+        existing = self._simulation_events.get(event_id)
+        if existing is not None and existing["settlement_id"] != settlement_id:
+            raise MediaDataError("An existing event ID cannot be reassigned to another settlement")
+
+        self._simulation_events[event_id] = {
+            "event_id": event_id,
+            "settlement_id": settlement_id,
+            "category": category,
+            "headline_fa": event["headline_fa"].strip(),
+            "headline_en": event["headline_en"].strip(),
+            "occurred_at_minute": occurred_at_minute,
         }
 
-    def local_news_events(self, settlement_reference: str, language: str = "fa") -> list[dict[str, str]]:
+    def local_news_events(self, settlement_reference: str, language: str = "fa") -> list[dict[str, Any]]:
         """Return verified event headlines for one settlement, newest first."""
+        self._validate_language(language)
         local = self.local_media(settlement_reference, language)
         settlement_id = local["settlement"]["id"]
         headline_key = "headline_fa" if language == "fa" else "headline_en"
@@ -181,19 +254,28 @@ class MediaNetwork:
             event for event in self._simulation_events.values()
             if event["settlement_id"] == settlement_id
         ]
-        events.sort(key=lambda item: (item["occurred_at"], item["event_id"]), reverse=True)
-        return [
-            {
+        events.sort(
+            key=lambda item: (item["occurred_at_minute"], item["event_id"]),
+            reverse=True,
+        )
+        results: list[dict[str, Any]] = []
+        for event in events:
+            day = event["occurred_at_minute"] // 1440 + 1
+            hour, minute = divmod(event["occurred_at_minute"] % 1440, 60)
+            time = f"{hour:02d}:{minute:02d}"
+            occurred_at = f"روز {day}، ساعت {time}" if language == "fa" else f"Day {day}, {time}"
+            results.append({
                 "event_id": event["event_id"],
                 "category": event["category"],
                 "headline": event[headline_key],
-                "occurred_at": event["occurred_at"],
-            }
-            for event in events
-        ]
+                "occurred_at": occurred_at,
+                "occurred_at_minute": event["occurred_at_minute"],
+            })
+        return results
 
     def local_news_notice(self, settlement_reference: str, language: str = "fa") -> str:
         """Render a local bulletin from verified events without inventing news."""
+        self._validate_language(language)
         local = self.local_media(settlement_reference, language)
         events = self.local_news_events(settlement_reference, language)
         if language == "fa":
