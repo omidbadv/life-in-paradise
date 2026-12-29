@@ -54,6 +54,7 @@ The repository is in its foundation and design phase. Paradise is now planned as
 - [National healthcare and aviation policy data](data/world/national_healthcare_aviation.json)
 - [National and local radio and television media network](docs/NATIONAL_AND_LOCAL_MEDIA.md)
 - [National media channel catalogue](data/world/media_network.json)
+- [Accessible indoor building navigation — sample layouts for home, hospital, mall and office](docs/INDOOR_NAVIGATION.md)
 - [Architecture](docs/ARCHITECTURE.md)
 - [Audio and accessibility](docs/AUDIO_ACCESSIBILITY.md)
 - [Development roadmap](docs/ROADMAP.md)
@@ -78,6 +79,8 @@ The healthcare, insurance, airline and emergency systems are exposed through one
 No license has been selected yet. Until a license is added, all rights are reserved by the repository owner.
 
 The Python world package provides a sharded local-street loader and a unified metropolitan street graph with mode-aware shortest-path routing. See `src/life_in_paradise/world/`.
+
+The indoor-navigation package includes an accessible shortest-path engine and four illustrative sample floor layouts (home, hospital, shopping mall, and office). These are game-design examples rather than surveyed floor plans; they are loaded with `load_builtin_layout()` and support step-free and public-access route filters. See [Indoor Building Navigation](docs/INDOOR_NAVIGATION.md).
 
 The multimodal network loader connects all 722 rail/BRT stations and 20 ferry piers to the walkable street graph, adds transfers between nearby stations, and models metro, tram, BRT, commuter rail, and vapur service edges.
 
