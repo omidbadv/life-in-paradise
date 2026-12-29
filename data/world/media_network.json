@@ -17,7 +17,8 @@
       "name_en": "Radio One",
       "focus": "عمومی و سراسری",
       "kind": "radio",
-      "scope": "national"
+      "scope": "national",
+      "focus_en": "General national programming"
     },
     {
       "id": "radio_news",
@@ -25,7 +26,8 @@
       "name_en": "News Radio",
       "focus": "خبر و اطلاع‌رسانی",
       "kind": "radio",
-      "scope": "national"
+      "scope": "national",
+      "focus_en": "News and public information"
     },
     {
       "id": "radio_economy",
@@ -33,7 +35,8 @@
       "name_en": "Economy Radio",
       "focus": "اقتصاد و کسب‌وکار",
       "kind": "radio",
-      "scope": "national"
+      "scope": "national",
+      "focus_en": "Economics and business"
     },
     {
       "id": "radio_culture",
@@ -41,7 +44,8 @@
       "name_en": "Culture Radio",
       "focus": "فرهنگ و هنر",
       "kind": "radio",
-      "scope": "national"
+      "scope": "national",
+      "focus_en": "Culture and the arts"
     },
     {
       "id": "radio_youth",
@@ -49,7 +53,8 @@
       "name_en": "Youth Radio",
       "focus": "جوانان و جامعه",
       "kind": "radio",
-      "scope": "national"
+      "scope": "national",
+      "focus_en": "Youth and society"
     },
     {
       "id": "radio_family",
@@ -57,7 +62,8 @@
       "name_en": "Family Radio",
       "focus": "خانواده و زندگی",
       "kind": "radio",
-      "scope": "national"
+      "scope": "national",
+      "focus_en": "Family and everyday life"
     },
     {
       "id": "radio_sport",
@@ -65,7 +71,8 @@
       "name_en": "Sports Radio",
       "focus": "ورزش",
       "kind": "radio",
-      "scope": "national"
+      "scope": "national",
+      "focus_en": "Sports"
     },
     {
       "id": "radio_health",
@@ -73,7 +80,8 @@
       "name_en": "Health Radio",
       "focus": "سلامت و سبک زندگی",
       "kind": "radio",
-      "scope": "national"
+      "scope": "national",
+      "focus_en": "Health and lifestyle"
     },
     {
       "id": "radio_science",
@@ -81,7 +89,8 @@
       "name_en": "Knowledge Radio",
       "focus": "علم و فناوری",
       "kind": "radio",
-      "scope": "national"
+      "scope": "national",
+      "focus_en": "Science and technology"
     },
     {
       "id": "radio_travel",
@@ -89,7 +98,8 @@
       "name_en": "Travel Radio",
       "focus": "گردشگری و راه‌ها",
       "kind": "radio",
-      "scope": "national"
+      "scope": "national",
+      "focus_en": "Tourism and travel information"
     },
     {
       "id": "radio_music",
@@ -97,7 +107,8 @@
       "name_en": "Music Radio",
       "focus": "موسیقی و هنر",
       "kind": "radio",
-      "scope": "national"
+      "scope": "national",
+      "focus_en": "Music and the arts"
     },
     {
       "id": "radio_children",
@@ -105,7 +116,8 @@
       "name_en": "Children's Radio",
       "focus": "کودک و نوجوان",
       "kind": "radio",
-      "scope": "national"
+      "scope": "national",
+      "focus_en": "Children and teenagers"
     },
     {
       "id": "radio_night",
@@ -113,7 +125,8 @@
       "name_en": "Night Radio",
       "focus": "گفت‌وگوی شبانه",
       "kind": "radio",
-      "scope": "national"
+      "scope": "national",
+      "focus_en": "Late-night conversations"
     },
     {
       "id": "radio_world",
@@ -121,7 +134,8 @@
       "name_en": "World Radio",
       "focus": "رویدادهای بین‌المللی",
       "kind": "radio",
-      "scope": "national"
+      "scope": "national",
+      "focus_en": "International affairs"
     }
   ],
   "national_television": [
@@ -131,7 +145,8 @@
       "name_en": "Channel One",
       "focus": "عمومی",
       "kind": "television",
-      "scope": "national"
+      "scope": "national",
+      "focus_en": "General programming"
     },
     {
       "id": "tv_two",
@@ -139,7 +154,8 @@
       "name_en": "Channel Two",
       "focus": "خانواده و اجتماعی",
       "kind": "television",
-      "scope": "national"
+      "scope": "national",
+      "focus_en": "Family and social affairs"
     },
     {
       "id": "tv_three",
@@ -147,7 +163,8 @@
       "name_en": "Channel Three",
       "focus": "سرگرمی و جوانان",
       "kind": "television",
-      "scope": "national"
+      "scope": "national",
+      "focus_en": "Entertainment and youth"
     },
     {
       "id": "tv_four",
@@ -155,7 +172,8 @@
       "name_en": "Channel Four",
       "focus": "علم و فرهنگ",
       "kind": "television",
-      "scope": "national"
+      "scope": "national",
+      "focus_en": "Science and culture"
     },
     {
       "id": "tv_five",
@@ -163,7 +181,8 @@
       "name_en": "Channel Five",
       "focus": "اقتصاد و کسب‌وکار",
       "kind": "television",
-      "scope": "national"
+      "scope": "national",
+      "focus_en": "Economics and business"
     },
     {
       "id": "tv_news",
@@ -171,7 +190,8 @@
       "name_en": "News Channel",
       "focus": "خبر",
       "kind": "television",
-      "scope": "national"
+      "scope": "national",
+      "focus_en": "News"
     },
     {
       "id": "tv_education",
@@ -179,7 +199,8 @@
       "name_en": "Education Channel",
       "focus": "آموزش",
       "kind": "television",
-      "scope": "national"
+      "scope": "national",
+      "focus_en": "Education"
     },
     {
       "id": "tv_sport",
@@ -187,7 +208,8 @@
       "name_en": "Sports Channel",
       "focus": "ورزش",
       "kind": "television",
-      "scope": "national"
+      "scope": "national",
+      "focus_en": "Sports"
     },
     {
       "id": "tv_documentary",
@@ -195,7 +217,8 @@
       "name_en": "Documentary Channel",
       "focus": "مستند و طبیعت",
       "kind": "television",
-      "scope": "national"
+      "scope": "national",
+      "focus_en": "Documentaries and nature"
     },
     {
       "id": "tv_cinema",
@@ -203,7 +226,8 @@
       "name_en": "Film and Series Channel",
       "focus": "فیلم و سریال",
       "kind": "television",
-      "scope": "national"
+      "scope": "national",
+      "focus_en": "Films and television series"
     },
     {
       "id": "tv_children",
@@ -211,7 +235,8 @@
       "name_en": "Children's Channel",
       "focus": "کودک و نوجوان",
       "kind": "television",
-      "scope": "national"
+      "scope": "national",
+      "focus_en": "Children and teenagers"
     },
     {
       "id": "tv_arts",
@@ -219,7 +244,8 @@
       "name_en": "Arts Channel",
       "focus": "موسیقی و هنر",
       "kind": "television",
-      "scope": "national"
+      "scope": "national",
+      "focus_en": "Music and the arts"
     },
     {
       "id": "tv_tourism",
@@ -227,7 +253,8 @@
       "name_en": "Tourism Channel",
       "focus": "گردشگری",
       "kind": "television",
-      "scope": "national"
+      "scope": "national",
+      "focus_en": "Tourism"
     },
     {
       "id": "tv_world",
@@ -235,7 +262,8 @@
       "name_en": "International Channel",
       "focus": "بین‌الملل",
       "kind": "television",
-      "scope": "national"
+      "scope": "national",
+      "focus_en": "International affairs"
     },
     {
       "id": "tv_events",
@@ -243,7 +271,8 @@
       "name_en": "Events Channel",
       "focus": "رویدادهای زنده",
       "kind": "television",
-      "scope": "national"
+      "scope": "national",
+      "focus_en": "Live events"
     }
   ],
   "schedule": [
