@@ -1,6 +1,12 @@
 """Keyboard-first, bilingual command shell for the Life in Paradise simulation."""
 from __future__ import annotations
 
+from life_in_paradise.indoor_navigation import (
+    IndoorSession,
+    IndoorSessionError,
+    load_builtin_layout,
+    load_builtin_layouts,
+)
 from life_in_paradise.simulation.clock import SimulationClock
 from life_in_paradise.systems.media import MediaDataError, MediaNetwork
 from life_in_paradise.systems.national_services import (
@@ -19,6 +25,8 @@ MESSAGES = {
             "insurance quote <plan> <service> <amount> [out-of-network] [emergency] "
             "[immediate-threat] [medical-necessity]، "
             "emergency <settlement-id> <minor|moderate|urgent|critical> [no-fly]، "
+            "indoor list، indoor enter <home|hospital|shopping_mall|office> [entrance-id]، "
+            "indoor look، indoor go <node-id>، indoor open <node-id>، indoor close <node-id>، indoor exit، "
             "patient register <id> <name> <age> <settlement-id> [plan-id]، patient status <id>، patient history <id>، "
             "injury <patient-id> <minor|moderate|severe|critical> <minute> <description>، "
             "care appointment <patient-id> <facility-id> <minute> <reason>، care checkin <appointment-id> <minute>، "
@@ -80,6 +88,8 @@ MESSAGES = {
             "insurance quote <plan> <service> <amount> [out-of-network] [emergency] "
             "[immediate-threat] [medical-necessity], "
             "emergency <settlement-id> <minor|moderate|urgent|critical> [no-fly], "
+            "indoor list, indoor enter <home|hospital|shopping_mall|office> [entrance-id], "
+            "indoor look, indoor go <node-id>, indoor open <node-id>, indoor close <node-id>, indoor exit, "
             "patient register <id> <name> <age> <settlement-id> [plan-id], patient status <id>, patient history <id>, "
             "injury <patient-id> <minor|moderate|severe|critical> <minute> <description>, "
             "care appointment <patient-id> <facility-id> <minute> <reason>, care checkin <appointment-id> <minute>, "
@@ -137,6 +147,107 @@ MESSAGES = {
 
 def _service_system() -> NationalServices:
     return NationalServices(default_repository_root())
+
+
+
+def _run_indoor_command(
+    parts: list[str],
+    messages: dict[str, str],
+    language: str,
+    session: IndoorSession | None,
+):
+    """Execute a bilingual, text-only indoor exploration command."""
+    if len(parts) < 2:
+        raise IndoorSessionError("Use indoor list, enter, look, go, open, close, or exit")
+    action = parts[1].casefold()
+
+    if action == "list" and len(parts) == 2:
+        layouts = load_builtin_layouts(default_repository_root())
+        heading = "ساختمان‌های نمونه:" if language == "fa" else "Built-in sample buildings:"
+        lines = [heading]
+        for building_type, layout in layouts.items():
+            name = layout.name_fa if language == "fa" else layout.name_en
+            lines.append(f"{building_type}: {name}; {len(layout.nodes)} locations")
+        return "\\n".join(lines), session
+
+    if action == "enter" and len(parts) in {3, 4}:
+        if session is not None and not session.exited:
+            raise IndoorSessionError("Exit the current building before entering another")
+        layout = load_builtin_layout(default_repository_root(), parts[2].casefold())
+        session = IndoorSession(
+            layout,
+            parts[3] if len(parts) == 4 else None,
+            language=language,
+        )
+        view = session.look()
+        prefix = (
+            f"وارد {view['building_name']} شدید."
+            if language == "fa"
+            else f"You entered {view['building_name']}."
+        )
+        return prefix + "\\n" + view["location"], session
+
+    if action == "exit" and len(parts) == 2:
+        if session is None:
+            raise IndoorSessionError("You are not inside a building")
+        result = session.exit()
+        message = (
+            f"از {result['building_name']} خارج شدید؛ ورودی: {result['entrance_name']}."
+            if language == "fa"
+            else f"You left {result['building_name']} through {result['entrance_name']}."
+        )
+        return message, None
+
+    if session is None:
+        raise IndoorSessionError("Enter a building first with indoor enter <building-type>")
+
+    if action == "look" and len(parts) == 2:
+        view = session.look()
+        lines = [view["location"]]
+        lines.append("مسیرهای نزدیک:" if language == "fa" else "Nearby passages:")
+        if not view["nearby"]:
+            lines.append("مسیر عمومی مجاوری نیست." if language == "fa" else "No nearby public passage.")
+        for item in view["nearby"]:
+            if language == "fa":
+                state = "؛ در بسته" if item["door_closed"] else "؛ در باز" if item["action"] == "door" else ""
+                lines.append(f"{item['name']}؛ شناسه {item['node_id']}{state}؛ {item['distance_m']:g} متر")
+            else:
+                state = "; door closed" if item["door_closed"] else "; door open" if item["action"] == "door" else ""
+                lines.append(f"{item['name']}; ID {item['node_id']}{state}; {item['distance_m']:g} m")
+        return "\\n".join(lines), session
+
+    if action == "go" and len(parts) == 3:
+        route = session.go_to(parts[2])
+        distance = (
+            f"مسافت مسیر: {route['total_distance_m']:g} متر."
+            if language == "fa"
+            else f"Route distance: {route['total_distance_m']:g} metres."
+        )
+        return "\\n".join(route["narration"] + [distance]), session
+
+    if action in {"open", "close"} and len(parts) == 3:
+        result = (
+            session.open_door(parts[2])
+            if action == "open"
+            else session.close_door(parts[2])
+        )
+        if language == "fa":
+            state = "باز" if result["is_open"] else "بسته"
+            if result["changed"]:
+                message = f"درِ {result['name']} {state} شد."
+            else:
+                message = f"درِ {result['name']} از قبل {state} بود."
+        else:
+            state = "open" if result["is_open"] else "closed"
+            if result["changed"]:
+                message = f"The doorway to {result['name']} is now {state}."
+            else:
+                message = f"The doorway to {result['name']} was already {state}."
+        return message, session
+
+    raise IndoorSessionError(
+        "Use indoor list, enter, look, go, open, close, or exit with the required arguments"
+    )
 
 
 def _run_service_command(parts: list[str], messages: dict[str, str], services: NationalServices | None):
@@ -359,6 +470,7 @@ def run_cli(language: str = "fa") -> int:
     clock = SimulationClock()
     services: NationalServices | None = None
     media: MediaNetwork | None = None
+    indoor_session: IndoorSession | None = None
 
     print(messages["welcome"])
     print(messages["help"])
@@ -397,7 +509,11 @@ def run_cli(language: str = "fa") -> int:
             continue
 
         try:
-            if action == "media":
+            if action == "indoor":
+                output, indoor_session = _run_indoor_command(
+                    parts, messages, language, indoor_session
+                )
+            elif action == "media":
                 output, media = _run_media_command(parts, messages, language, clock, media)
             else:
                 output, services = _run_service_command(parts, messages, services)
