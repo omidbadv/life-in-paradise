@@ -45,3 +45,22 @@ def test_schedule_is_deterministic_and_validates_time(media):
 def test_local_news_does_not_fabricate_events(media):
     notice = media.local_news_notice("city_paradise")
     assert "خبر تأییدشده‌ای" in notice
+
+
+def test_english_channel_catalogue_has_translated_focus(media):
+    channels = media.national_channels("radio", "en")
+    assert all(item["focus"] and item["focus"].isascii() for item in channels)
+    assert next(item for item in channels if item["id"] == "radio_news")["focus"] == "News and public information"
+
+
+def test_schedule_requires_zero_padded_hhmm(media):
+    for invalid_time in ("7:30", "07:3", "7:3", "24:00", "12:60", "0730"):
+        with pytest.raises(MediaDataError):
+            media.schedule_at("radio_news", invalid_time)
+
+
+def test_invalid_language_and_empty_settlement_reference_are_reported(media):
+    with pytest.raises(MediaDataError):
+        media.national_channels(language="fr")
+    with pytest.raises(MediaDataError):
+        media.local_media("")
