@@ -136,10 +136,16 @@ class IndoorLayout:
         name_en: str,
         nodes: Iterable[IndoorNode | Mapping[str, Any]],
         connections: Iterable[IndoorConnection | Mapping[str, Any]],
+        building_type: str | None = None,
     ) -> None:
         self.building_id = _text(building_id, "building_id")
         self.name_fa = _text(name_fa, "name_fa")
         self.name_en = _text(name_en, "name_en")
+        self.building_type = (
+            _text(building_type, "building_type")
+            if building_type is not None
+            else None
+        )
 
         self.nodes: dict[str, IndoorNode] = {}
         for value in nodes:
@@ -207,6 +213,7 @@ class IndoorLayout:
             name_en=data.get("name_en"),
             nodes=data.get("nodes", []),
             connections=data.get("connections", []),
+            building_type=data.get("building_type"),
         )
 
     def to_dict(self) -> dict[str, Any]:
@@ -216,6 +223,7 @@ class IndoorLayout:
             "building_id": self.building_id,
             "name_fa": self.name_fa,
             "name_en": self.name_en,
+            "building_type": self.building_type,
             "nodes": [asdict(node) for node in self.nodes.values()],
             "connections": [asdict(connection) for connection in self.connections],
         }
