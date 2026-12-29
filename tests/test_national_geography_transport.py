@@ -185,6 +185,10 @@ def test_roadside_service_spacing_is_never_more_than_70_km(national_network):
     roads = {road["id"]: road for road in national_network["roads"]}
     assert national_network["summary"]["maximum_roadside_service_spacing_km"] == 70
     assert len(national_network["fuel_stations"]) == len(national_network["roadside_facilities"])
+    eligible_classes = {"national_motorway", "national_highway", "regional_highway", "strategic_remote_corridor"}
+    for road in roads.values():
+        if road["road_class"] in eligible_classes and road["distance_km"] > 70:
+            assert road["id"] in by_road
     for road_id, chainages in by_road.items():
         distance = roads[road_id]["distance_km"]
         positions = [0.0, *sorted(chainages), distance]

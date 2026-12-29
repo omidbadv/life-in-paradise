@@ -985,7 +985,7 @@ def load_national_geography_and_transport(repository_root: str | Path) -> dict[s
     spacing = float(config["transport_policy"]["rest_service_spacing_km"])
     for road in roads:
         distance = float(road["distance_km"])
-        if distance < spacing * 1.01 or road["road_class"] not in {
+        if distance <= spacing or road["road_class"] not in {
             "national_motorway", "national_highway", "regional_highway", "strategic_remote_corridor"
         }:
             continue
