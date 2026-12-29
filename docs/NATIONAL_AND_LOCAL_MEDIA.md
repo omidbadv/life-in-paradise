@@ -39,4 +39,8 @@ Local news notices do not invent breaking events. `MediaNetwork.record_simulatio
 - `media local <settlement-id>`
 - `media schedule <national-channel-id> [HH:MM]`
 - `media news <settlement-id>`
-\n\n## Event ingestion contract\n\nA simulation producer can pass a dictionary to `MediaNetwork.record_simulation_event()` with these fields: `event_id`, `settlement_id`, `category`, `headline_fa`, `headline_en`, `occurred_at`, and `verified`. Supported categories are `public_service`, `transport`, `health`, `emergency`, `culture`, `sport`, `economy`, `weather`, and `community`. Event IDs are stable upsert keys. This boundary is deliberately strict so draft, unverified or geographically invalid events never become public news.\n
+
+
+## Event ingestion contract
+
+A simulation producer can pass a dictionary to `MediaNetwork.record_simulation_event()` with these fields: `event_id`, `settlement_id`, `category`, `headline_fa`, `headline_en`, `occurred_at`, and `verified`. Supported categories are `public_service`, `transport`, `health`, `emergency`, `culture`, `sport`, `economy`, `weather`, and `community`. Event IDs are stable upsert keys. This boundary is deliberately strict so draft, unverified or geographically invalid events never become public news.
