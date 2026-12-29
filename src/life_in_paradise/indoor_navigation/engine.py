@@ -408,6 +408,7 @@ class IndoorLayout:
 
         return {
             "building_id": self.building_id,
+            "building_type": self.building_type,
             "building_name": self.name_fa if language == "fa" else self.name_en,
             "start_node": start_node,
             "destination_node": destination_node,
