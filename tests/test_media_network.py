@@ -1,3 +1,4 @@
+from copy import deepcopy
 from pathlib import Path
 
 import pytest
@@ -64,3 +65,11 @@ def test_invalid_language_and_empty_settlement_reference_are_reported(media):
         media.national_channels(language="fr")
     with pytest.raises(MediaDataError):
         media.local_media("")
+
+
+def test_catalogue_rejects_gaps_in_daily_schedule(media):
+    candidate = MediaNetwork.__new__(MediaNetwork)
+    candidate.catalogue = deepcopy(media.catalogue)
+    candidate.catalogue["schedule"][1]["start"] = "06:01"
+    with pytest.raises(MediaDataError):
+        candidate._validate_catalogue()
