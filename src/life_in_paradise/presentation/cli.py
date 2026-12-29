@@ -268,7 +268,8 @@ def _run_media_command(
 
 def run_cli(language: str = "fa") -> int:
     """Run the accessible text shell; output remains plain and screen-reader friendly."""
-    messages = MESSAGES.get(language, MESSAGES["fa"])
+    language = language if language in MESSAGES else "fa"
+    messages = MESSAGES[language]
     clock = SimulationClock()
     services: NationalServices | None = None
     media: MediaNetwork | None = None
