@@ -1,0 +1,47 @@
+from pathlib import Path
+
+import pytest
+
+from life_in_paradise.systems.media import MediaDataError, MediaNetwork
+
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+@pytest.fixture(scope="module")
+def media():
+    return MediaNetwork(ROOT)
+
+
+def test_national_catalogue_has_radio_and_television(media):
+    summary = media.summary()
+    assert summary["national_radio"] == 14
+    assert summary["national_television"] == 15
+    assert len(media.national_channels("radio")) == 14
+    assert len(media.national_channels("television")) == 15
+
+
+def test_local_media_is_scaled_to_settlement_type(media):
+    city = media.local_media("city_paradise")
+    assert city["radio"]["id"].startswith("local_radio_")
+    assert city["television"]["id"].startswith("local_tv_")
+
+    village = next(item for item in media.settlements.values() if item["kind"] == "village")
+    local = media.local_media(village["id"])
+    assert local["radio"]
+    assert local["television"] is None
+    assert local["service_model"] == "village_bulletin_relay"
+
+
+def test_schedule_is_deterministic_and_validates_time(media):
+    result = media.schedule_at("radio_news", "07:30")
+    assert result["program"] == "صبحگاهی و اخبار"
+    with pytest.raises(MediaDataError):
+        media.schedule_at("unknown-channel", "07:30")
+    with pytest.raises(MediaDataError):
+        media.schedule_at("radio_news", "25:00")
+
+
+def test_local_news_does_not_fabricate_events(media):
+    notice = media.local_news_notice("city_paradise")
+    assert "خبر تأییدشده‌ای" in notice
