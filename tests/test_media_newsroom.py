@@ -33,6 +33,7 @@ def test_verified_events_appear_in_local_bulletin(media):
     assert "ایستگاه تازه مترو افتتاح شد" in bulletin
     assert "1 رویداد تأییدشده" in bulletin
     assert "روز 1، ساعت 08:30" in bulletin
+    assert "دسته: خدمات عمومی" in bulletin
     assert "\n" in bulletin
 
 
