@@ -53,7 +53,7 @@ def test_cli_reports_bad_service_command_without_crashing(monkeypatch, capsys):
         def care_at(self, _location):
             raise NationalServicesError("Unknown location")
 
-    monkeypatch.setattr(cli, "_service_system", FakeServices)
+    monkeypatch.setattr(cli, "_service_system", lambda: FakeServices())
     commands = iter(["health at unknown-place", "quit"])
     monkeypatch.setattr("builtins.input", lambda _: next(commands))
 
