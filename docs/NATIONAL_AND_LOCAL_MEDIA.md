@@ -28,7 +28,7 @@ A later audio implementation may consume the same channel and programme data, bu
 
 National channels use a deterministic programme schedule based on the simulation's in-world time. The schedule is descriptive catalogue data, not a claim that audio/video streams exist.
 
-Local news notices do not invent breaking events. They state when no verified simulation event is available. Event-driven bulletins can be added when the world event bus is integrated.
+Local news notices do not invent breaking events. `MediaNetwork.record_simulation_event()` accepts verified event records from simulation systems. Each record must include a stable event ID, canonical settlement ID, supported category, Persian and English headlines, an in-world occurrence label, and `verified=True`. Unverified or unknown-location events are rejected. Re-ingesting an event ID updates its story instead of duplicating it. `local_news_events()` and `local_news_notice()` return only stories for the requested settlement, newest first. The current adapter is an in-memory ingestion boundary; the world event bus is not yet connected, so producers must explicitly pass their verified event records into this method.
 
 ## CLI
 
@@ -39,3 +39,4 @@ Local news notices do not invent breaking events. They state when no verified si
 - `media local <settlement-id>`
 - `media schedule <national-channel-id> [HH:MM]`
 - `media news <settlement-id>`
+\n\n## Event ingestion contract\n\nA simulation producer can pass a dictionary to `MediaNetwork.record_simulation_event()` with these fields: `event_id`, `settlement_id`, `category`, `headline_fa`, `headline_en`, `occurred_at`, and `verified`. Supported categories are `public_service`, `transport`, `health`, `emergency`, `culture`, `sport`, `economy`, `weather`, and `community`. Event IDs are stable upsert keys. This boundary is deliberately strict so draft, unverified or geographically invalid events never become public news.\n
