@@ -4,7 +4,7 @@
 
 The outdoor street and passenger-routing layers answer how the player reaches a building. This module handles the separate indoor problem: how to move from one entrance, room, service desk, or floor to another after entering it.
 
-The repository now includes a reusable graph engine plus four illustrative sample layouts: a home apartment, a general hospital, a shopping mall, and an office tower. These are game-design examples, not surveyed real-world floor plans, and they are not yet connected to the game CLI or outdoor entrance coordinates.
+The repository includes a reusable graph engine, four illustrative sample layouts (home, hospital, shopping mall, and office), and an interactive indoor session used by the game CLI. The layouts are game-design examples, not surveyed real-world floor plans. Their outdoor street-junction anchors are not yet assigned, so the current enter/exit commands manage the indoor session boundary without moving the player on the exterior street graph.
 
 ## Features
 
@@ -150,6 +150,27 @@ Supported building types are `home`, `hospital`, `shopping_mall`, and `office`. 
 
 The hospital and office examples include staff-only rooms and corridors. Public-only routing will not enter those areas. The hospital, mall, and office include floor-to-floor elevator connections; stair connections are explicitly non-step-free.
 
+## Interactive game commands
+
+The main keyboard-first CLI supports these commands in both Persian and English:
+
+```text
+indoor list
+indoor enter home
+indoor enter hospital
+indoor enter shopping_mall west_entrance
+indoor enter office
+indoor look
+indoor go laboratory
+indoor open clinic_hall
+indoor close clinic_hall
+indoor exit
+```
+
+`indoor list` lists the four sample building types. `indoor enter` starts a session at a public entrance; buildings with more than one entrance require an explicit entrance ID. `indoor look` describes the current place and nearby public passages. `indoor go <node-id>` finds a route and moves the player to that node, using public-access routing by default. `indoor open <node-id>` and `indoor close <node-id>` interact only with a doorway adjacent to the player. Doors start open; closing one removes that passage from route calculations until it is reopened. `indoor exit` is allowed only while standing at a public entrance. Output is plain text with bilingual route narration and no visual-only controls.
+
+The session is in-memory for the current CLI run. Door states are reset when the player starts a new building session.
+
 ## Route result
 
 `find_route` returns a JSON-compatible dictionary containing:
@@ -171,7 +192,7 @@ The returned instructions are text. A future speech adapter can speak them witho
 
 The engine rejects duplicate node IDs, missing connection endpoints, invalid actions, self-connections, invalid distances, invalid language options, and invalid accessibility filters. It reports an error when no route satisfies the requested constraints.
 
-This first stage uses abstract graph distances; it does not infer geometry, compass bearings, door states, room occupancy, or real-time crowd conditions. Building layouts must be supplied by a future content layer. Outdoor-to-indoor entrances, doors that open or lock, NPC movement, and CLI commands are follow-on tasks.
+This stage uses abstract graph distances and interactive, in-memory door states. It does not infer surveyed geometry, compass bearings, room occupancy, or real-time crowd conditions. The sample buildings do not yet contain verified links to outdoor street-junction IDs; do not invent those links from their fictional names. The next integration stage should instantiate buildings at concrete city facilities, resolve each facility to an exterior street-graph anchor, and then connect that anchor to the building's entrance node. NPC movement and persistent door state are also future work.
 
 ## Tests
 
@@ -181,4 +202,4 @@ Run:
 pytest -q tests/test_indoor_navigation.py
 ```
 
-The tests cover shortest routes, step-free alternatives, public-access restrictions, one-way passages, reverse stair directions, bilingual narration, auditory landmarks, validation, JSON round-tripping, and the four built-in layouts. Run both test modules with `pytest -q tests/test_indoor_navigation.py tests/test_indoor_building_catalog.py`.
+The tests cover shortest routes, step-free alternatives, public-access restrictions, one-way passages, reverse stair directions, bilingual narration, auditory landmarks, validation, JSON round-tripping, built-in layouts, player sessions, door state, CLI entry/movement/exit, and packaging. Run the focused suite with `pytest -q tests/test_indoor_navigation.py tests/test_indoor_building_catalog.py tests/test_indoor_session.py tests/test_indoor_cli.py`.
