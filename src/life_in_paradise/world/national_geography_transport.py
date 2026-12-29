@@ -373,6 +373,182 @@ def build_settlement_access_route(
     }
 
 
+def _locality_position(
+    parent: dict[str, Any],
+    seed: str,
+    minimum_radius_km: float,
+    maximum_radius_km: float,
+    polygon: list[list[float]] | None,
+) -> dict[str, float]:
+    origin = _coords(parent)
+    value = _stable_int(seed)
+    start_angle = (value % 1_000_000) / 1_000_000 * math.tau
+    spread = max(0.0, maximum_radius_km - minimum_radius_km)
+    for attempt in range(80):
+        angle = start_angle + attempt * 2.399963229728653
+        fraction = ((_stable_int(f"{seed}:{attempt}") % 1_000_000) / 1_000_000)
+        radius = minimum_radius_km + spread * fraction
+        x = origin["x"] + math.cos(angle) * radius
+        y = origin["y"] + math.sin(angle) * radius
+        if polygon is None or _inside_polygon(x, y, polygon):
+            return {"x": round(x, 3), "y": round(y, 3)}
+    if polygon:
+        min_x = min(point[0] for point in polygon)
+        max_x = max(point[0] for point in polygon)
+        min_y = min(point[1] for point in polygon)
+        max_y = max(point[1] for point in polygon)
+        target_radius = (minimum_radius_km + maximum_radius_km) / 2
+        best_point = None
+        best_score = math.inf
+        for x_index in range(1, 41):
+            x = min_x + (max_x - min_x) * x_index / 41
+            for y_index in range(1, 41):
+                y = min_y + (max_y - min_y) * y_index / 41
+                if not _inside_polygon(x, y, polygon):
+                    continue
+                distance = math.hypot(x - origin["x"], y - origin["y"])
+                if distance < 0.5:
+                    continue
+                score = abs(distance - target_radius)
+                if score < best_score:
+                    best_score = score
+                    best_point = {"x": round(x, 3), "y": round(y, 3)}
+        if best_point is not None:
+            return best_point
+    return {"x": round(origin["x"], 3), "y": round(origin["y"], 3)}
+
+
+def expand_territory_settlement_hierarchy(
+    city: dict[str, Any],
+    territory_polygon: list[list[float]] | None = None,
+) -> dict[str, Any]:
+    """Generate nested satellite cities, townships and villages with realistic scale bands.
+
+    This is an on-demand generator for the 499 new provinces and 500 states. The
+    existing 50-city Pardis Province is intentionally served by its source shards.
+    Stable source IDs are retained; children are nested satellite-city -> township
+    -> village and receive deterministic kilometre coordinates, population and area.
+    """
+    base = expand_metropolitan_localities(city)
+    satellites = [dict(row) for row in base["small_cities"]]
+    townships = [dict(row) for row in base["satellite_townships"]]
+    villages = [dict(row) for row in base["villages"]]
+    if not satellites and (townships or villages):
+        raise NationalGeographyTransportError("A generated township/village hierarchy needs at least one satellite city")
+
+    major_population = max(10_000, int(city.get("population_target", 100_000) or 100_000))
+    major_area = max(10.0, float(city.get("urban_area_km2", 50.0) or 50.0))
+    major_radius = math.sqrt(major_area / math.pi)
+    parent_territory_id = city.get("territory_id") or city.get("province_id") or city.get("state_id")
+    base_name = city.get("name", city["id"])
+    base_en = city.get("en", base_name)
+
+    for index, settlement in enumerate(satellites, start=1):
+        seed = _stable_int(settlement["id"])
+        point = _locality_position(
+            city,
+            settlement["id"],
+            max(8.0, major_radius * 1.6),
+            max(18.0, major_radius * 4.0, float(city.get("locality_radius_km", 2.5)) * 5.0),
+            territory_polygon,
+        )
+        population = max(5_000, min(90_000, int(major_population * (0.02 + (seed % 35_000) / 1_000_000))))
+        settlement.update({
+            "name": f"شهر اقماری {base_name} {index:02d}",
+            "en": f"Satellite City {base_en} {index:02d}",
+            "type": "satellite_city",
+            "settlement_type": "satellite_city",
+            "parent_major_city_id": city["id"],
+            "parent_territory_id": parent_territory_id,
+            "population_target": population,
+            "area_km2": round(8.0 + (seed % 4_800) / 100.0, 2),
+            "population_band": "small_city",
+            "centroid_km": point,
+            "x": point["x"],
+            "y": point["y"],
+            "primary_access": ["regional_road", "intercity_bus", "minibus"],
+            "geometry_status": "deterministic_on_demand_settlement_anchor",
+        })
+
+    satellite_by_id = {row["id"]: row for row in satellites}
+    for index, settlement in enumerate(townships, start=1):
+        parent = satellites[(index - 1) % len(satellites)]
+        seed = _stable_int(settlement["id"])
+        parent_area = float(parent["area_km2"])
+        radius = math.sqrt(parent_area / math.pi)
+        point = _locality_position(
+            parent,
+            settlement["id"],
+            1.5,
+            max(4.0, radius * 2.0),
+            territory_polygon,
+        )
+        population = max(800, min(12_000, int(parent["population_target"] / 8) + seed % 3_000))
+        settlement.update({
+            "name": f"شهرک {parent['name']} {index:02d}",
+            "en": f"Township {parent['en']} {index:02d}",
+            "type": "township",
+            "settlement_type": "township",
+            "parent_major_city_id": city["id"],
+            "parent_satellite_city_id": parent["id"],
+            "parent_territory_id": parent_territory_id,
+            "population_target": population,
+            "area_km2": round(0.8 + (seed % 45) / 10.0, 2),
+            "centroid_km": point,
+            "x": point["x"],
+            "y": point["y"],
+            "primary_access": ["provincial_connector", "minibus", "demand_responsive_bus"],
+            "geometry_status": "deterministic_on_demand_settlement_anchor",
+        })
+
+    township_by_id = {row["id"]: row for row in townships}
+    for index, settlement in enumerate(villages, start=1):
+        parent = townships[(index - 1) % len(townships)]
+        satellite = satellite_by_id[parent["parent_satellite_city_id"]]
+        seed = _stable_int(settlement["id"])
+        point = _locality_position(parent, settlement["id"], 0.4, 2.8, territory_polygon)
+        population = max(100, min(2_500, int(parent["population_target"] / 6) + seed % 500))
+        settlement.update({
+            "name": f"روستای {parent['name']} {index:02d}",
+            "en": f"Village {parent['en']} {index:02d}",
+            "type": "village",
+            "settlement_type": "rural_village",
+            "parent_major_city_id": city["id"],
+            "parent_satellite_city_id": satellite["id"],
+            "parent_township_id": parent["id"],
+            "parent_territory_id": parent_territory_id,
+            "population_target": population,
+            "area_km2": round(0.1 + (seed % 120) / 100.0, 2),
+            "centroid_km": point,
+            "x": point["x"],
+            "y": point["y"],
+            "primary_access": ["rural_access_road", "demand_responsive_minibus"],
+            "geometry_status": "deterministic_on_demand_settlement_anchor",
+        })
+
+    access_edges = []
+    for settlement in satellites:
+        access_edges.append(build_settlement_access_route(settlement, city))
+    for settlement in townships:
+        access_edges.append(build_settlement_access_route(settlement, satellite_by_id[settlement["parent_satellite_city_id"]]))
+    for settlement in villages:
+        access_edges.append(build_settlement_access_route(settlement, township_by_id[settlement["parent_township_id"]]))
+
+    return {
+        "parent_major_city_id": city["id"],
+        "satellite_cities": satellites,
+        "townships": townships,
+        "villages": villages,
+        "access_edges": access_edges,
+        "counts": {
+            "satellite_cities": len(satellites),
+            "townships": len(townships),
+            "villages": len(villages),
+            "access_edges": len(access_edges),
+        },
+    }
+
+
 def _urban_transit_profile(city: dict[str, Any]) -> dict[str, Any]:
     population = int(city.get("population_target", 0) or 0)
     area = float(city.get("urban_area_km2", city.get("area_km2", 10)) or 10)
@@ -602,7 +778,9 @@ def load_national_geography_and_transport(repository_root: str | Path) -> dict[s
             "major_city_ids": [city["id"] for city in physical_cities],
             "major_city_count": len(physical_cities),
             "terrain_profile": terrain,
-            "local_geographic_features": _local_geographic_features(territory, hub, polygon, terrain),
+            "local_geographic_features": _local_geographic_features(
+                {**territory, "landmass_id": landmass_id}, hub, polygon, terrain
+            ),
             "cities": physical_cities,
             "is_extraterritorial_capital_seat": False,
         }
@@ -640,6 +818,8 @@ def load_national_geography_and_transport(repository_root: str | Path) -> dict[s
             "y": float(row["y"]),
             "population_target": int(row.get("population_target", 0) or 0),
             "urban_area_km2": float(row.get("urban_area_km2", row.get("area_km2", 10)) or 10),
+            "locality_profile": dict(row.get("locality_profile", {})),
+            "locality_radius_km": float(row.get("locality_radius_km", 2.5) or 2.5),
             "territory_id": row.get("territory_id"),
             "landmass_id": row.get("landmass_id"),
             "is_national_capital": city_id == "city_paradise",
@@ -1077,14 +1257,28 @@ def load_national_geography_and_transport(repository_root: str | Path) -> dict[s
         "fuel_stations": fuel_stations,
         "roadside_facilities": roadside_facilities,
         "pardis_capital_separation": pardis_capital_check,
+        "settlement_generation_policy": {
+            "non_pardis_small_cities_are_satellite_cities": True,
+            "satellite_city_population_range": [5000, 90000],
+            "satellite_city_area_km2_range": [8, 55.99],
+            "township_population_range": [800, 12000],
+            "township_area_km2_range": [0.8, 5.2],
+            "village_population_range": [100, 2500],
+            "village_area_km2_range": [0.1, 1.29],
+            "parent_chain": ["major_city", "satellite_city", "township", "village"],
+            "generation_mode": "deterministic_on_demand",
+        },
         "summary": {
             "province_count": len(admin["provinces"]),
             "state_count": len(admin["states"]),
             "territory_count": len(territory_profiles),
             "major_city_count": len(city_nodes),
             "small_city_count": admin["totals"]["small_cities"],
+            "on_demand_satellite_city_count": admin["totals"]["small_cities"],
             "township_count": admin["totals"]["townships"],
+            "on_demand_township_count": admin["totals"]["townships"] - 3500,
             "village_count": admin["totals"]["villages"],
+            "on_demand_village_count": admin["totals"]["villages"] - 10500 - 50,
             "roads_count": len(roads),
             "road_graph_land_components": road_component_count,
             "intercity_bus_service_count": len(intercity_bus_services),
@@ -1132,4 +1326,5 @@ __all__ = [
     "build_city_gateways",
     "build_settlement_access_route",
     "expand_metropolitan_localities",
+    "expand_territory_settlement_hierarchy",
 ]

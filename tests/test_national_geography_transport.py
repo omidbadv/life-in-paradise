@@ -10,6 +10,7 @@ from life_in_paradise.world.national_geography_transport import (
     NationalGeographyTransportError,
     build_city_gateways,
     build_settlement_access_route,
+    expand_territory_settlement_hierarchy,
     load_national_geography_and_transport,
 )
 from life_in_paradise.world.national_admin_map import expand_metropolitan_localities
@@ -45,8 +46,11 @@ def test_national_administrative_and_settlement_scale_is_preserved(national_netw
     assert summary["pardis_village_count"] == 10500
     assert summary["pardis_settlement_access_edge_count"] == 16000
     assert summary["small_city_count"] == national_network["administrative_map"]["totals"]["small_cities"]
+    assert summary["on_demand_satellite_city_count"] == 67885
     assert summary["township_count"] == national_network["administrative_map"]["totals"]["townships"]
+    assert summary["on_demand_township_count"] == 67884
     assert summary["village_count"] == national_network["administrative_map"]["totals"]["villages"]
+    assert summary["on_demand_village_count"] == 186690
 
 
 def test_all_territories_have_positioned_landscape_profiles(national_network):
@@ -198,3 +202,56 @@ def test_roadside_service_spacing_is_never_more_than_70_km(national_network):
         station = national_network["fuel_stations"][0]
         assert {"petrol", "diesel", "cng_or_lpg"} <= set(station["fuel_types"])
         assert station["ev_fast_charging"] is True
+
+
+
+def test_non_pardis_settlements_are_generated_as_a_nested_sized_hierarchy(national_network):
+    selected = None
+    for territory in national_network["territories"]:
+        for city in territory["cities"]:
+            if city.get("locality_profile"):
+                selected = (territory, city)
+                break
+        if selected:
+            break
+    assert selected is not None
+    territory, city = selected
+    hierarchy = expand_territory_settlement_hierarchy(city, territory["polygon_km"])
+    assert hierarchy["counts"]["satellite_cities"] == city["locality_profile"]["small_cities"]
+    assert hierarchy["counts"]["townships"] == city["locality_profile"]["satellite_townships"]
+    assert hierarchy["counts"]["villages"] == city["locality_profile"]["villages"]
+    assert hierarchy["counts"]["access_edges"] == (
+        hierarchy["counts"]["satellite_cities"]
+        + hierarchy["counts"]["townships"]
+        + hierarchy["counts"]["villages"]
+    )
+    satellite_ids = {row["id"] for row in hierarchy["satellite_cities"]}
+    township_by_id = {row["id"]: row for row in hierarchy["townships"]}
+    all_ids = [
+        row["id"]
+        for group in ("satellite_cities", "townships", "villages")
+        for row in hierarchy[group]
+    ]
+    assert len(all_ids) == len(set(all_ids))
+    for settlement in hierarchy["satellite_cities"]:
+        assert settlement["parent_major_city_id"] == city["id"]
+        assert 5000 <= settlement["population_target"] <= 90000
+        assert 8 <= settlement["area_km2"] <= 55.99
+    for settlement in hierarchy["townships"]:
+        assert settlement["parent_satellite_city_id"] in satellite_ids
+        assert settlement["parent_major_city_id"] == city["id"]
+        assert 800 <= settlement["population_target"] <= 12000
+        assert 0.8 <= settlement["area_km2"] <= 5.2
+    for settlement in hierarchy["villages"]:
+        parent = township_by_id[settlement["parent_township_id"]]
+        assert parent["parent_satellite_city_id"] == settlement["parent_satellite_city_id"]
+        assert settlement["parent_satellite_city_id"] in satellite_ids
+        assert 100 <= settlement["population_target"] <= 2500
+        assert 0.1 <= settlement["area_km2"] <= 1.29
+    for edge in hierarchy["access_edges"]:
+        assert edge["settlement_entry"]["id"].startswith("gate_")
+        assert edge["edge_type"] == "settlement_access_road"
+    for group in ("satellite_cities", "townships", "villages"):
+        for settlement in hierarchy[group]:
+            x, y = settlement["centroid_km"]["x"], settlement["centroid_km"]["y"]
+            assert _inside(x, y, territory["polygon_km"])
