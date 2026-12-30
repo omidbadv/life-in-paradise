@@ -78,9 +78,10 @@ class FacilityAccessPoint:
     building_number_in_frontage_range: bool
     position_method: str
     placement_quality: str
+    local_coordinate_system: str
+    core_x_km: float
+    core_y_km: float
     coordinate_system: str
-    x_km: float
-    y_km: float
     metropolitan_x_km: float
     metropolitan_y_km: float
     segment_id: str
@@ -269,9 +270,10 @@ def _resolve_one_facility(
         building_number_in_frontage_range=number_matches,
         position_method=position_method,
         placement_quality="schematic_estimate_not_surveyed",
+        local_coordinate_system="paradise_street_graph_local_km",
+        core_x_km=x_km,
+        core_y_km=y_km,
         coordinate_system="paradise_metropolitan_street_graph_km",
-        x_km=x_km,
-        y_km=y_km,
         metropolitan_x_km=metropolitan_x,
         metropolitan_y_km=metropolitan_y,
         segment_id=segment_id,
