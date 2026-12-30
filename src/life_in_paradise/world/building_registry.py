@@ -10,13 +10,11 @@ from __future__ import annotations
 
 from collections import Counter
 from dataclasses import asdict, dataclass
-import json
 from pathlib import Path
 from typing import Any, Iterable, Mapping
 
 from .capital_facilities import load_paradise_capital_facilities
 from .facility_access import (
-    FacilityAccessError,
     FacilityAccessPoint,
     connect_facility_access_to_network,
     load_paradise_facility_access_points,
@@ -504,7 +502,6 @@ def _generated_access_point(
         number_to = frontage.get("to_number")
         source_coordinate_system = "paradise_street_graph_local_km"
         position_method = "generated_central_facility_frontage_midpoint_schematic"
-        segment_source = "central_core"
     else:
         block = local_blocks.get(block_id)
         if block is None:
@@ -540,7 +537,6 @@ def _generated_access_point(
         number_to = None
         source_coordinate_system = "paradise_metropolitan_street_graph_km"
         position_method = "generated_local_facility_frontage_midpoint_schematic"
-        segment_source = "local_streets"
 
     segment_id = _required_text(road.get("id"), f"{facility_id}.frontage_segment.id")
     from_id = _required_text(road.get("from"), f"{segment_id}.from")
