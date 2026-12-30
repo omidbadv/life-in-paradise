@@ -48,6 +48,7 @@ The repository is in its foundation and design phase. Paradise is now planned as
 - [Paradise multimodal transport master plan](data/world/cities/paradise_transport_masterplan.json)
 - [Paradise street graph data — 50 central neighbourhoods](data/world/cities/paradise_street_graph.json)
 - [Paradise destinations — 1,000 legacy central places](data/world/cities/paradise_places.json)
+- [Paradise facility-to-street access and schematic frontage routing](docs/FACILITY_BUILDING_ACCESS.md)
 - [Paradise capital facilities — 16,939 new facilities across 158 categories, preserving all 48 municipal districts and 50 central neighbourhoods](data/world/cities/paradise_capital_facilities.json)
 - [Worldwide social venues and settlement rules](data/world/settlement_social_venues.json)
 - [Paradise capital facilities design](docs/PARADISE_CAPITAL_FACILITIES.md)
