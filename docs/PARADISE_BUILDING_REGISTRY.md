@@ -9,6 +9,7 @@ The registry provides one stable lookup layer over the preserved central-place c
 - 17,939 total facility records across all 48 municipal districts.
 
 A record is not automatically assumed to be a walk-in building. Parks and civic squares are marked as open spaces, bus stops and taxi stands as transit nodes, and utility/depot facilities as infrastructure sites. Actual buildings receive a stable building ID.
+Legacy residential apartments are classified as private residential buildings by default; a source-level `public_access` value, when present, overrides that default. This keeps residential access separate from public visitor access.
 
 ## Python API
 
