@@ -4,7 +4,7 @@
 
 The outdoor street and passenger-routing layers answer how the player reaches a building. This module handles the separate indoor problem: how to move from one entrance, room, service desk, or floor to another after entering it.
 
-The repository includes a reusable graph engine, four illustrative sample layouts (home, hospital, shopping mall, and office), and an interactive indoor session used by the game CLI. The layouts are game-design examples, not surveyed real-world floor plans. Their outdoor street-junction anchors are not yet assigned, so the current enter/exit commands manage the indoor session boundary without moving the player on the exterior street graph.
+The repository includes a reusable graph engine, four illustrative sample layouts (home, hospital, shopping mall, and office), and an interactive indoor session used by the game CLI. The layouts are game-design examples, not surveyed real-world floor plans. A separate facility-access layer now resolves the 1,000 legacy central places to schematic street-frontage route anchors. The CLI does not yet hand off automatically from a reached frontage anchor into the corresponding indoor session; see [Facility-to-street access](FACILITY_BUILDING_ACCESS.md).
 
 ## Features
 
@@ -192,7 +192,7 @@ The returned instructions are text. A future speech adapter can speak them witho
 
 The engine rejects duplicate node IDs, missing connection endpoints, invalid actions, self-connections, invalid distances, invalid language options, and invalid accessibility filters. It reports an error when no route satisfies the requested constraints.
 
-This stage uses abstract graph distances and interactive, in-memory door states. It does not infer surveyed geometry, compass bearings, room occupancy, or real-time crowd conditions. The sample buildings do not yet contain verified links to outdoor street-junction IDs; do not invent those links from their fictional names. The next integration stage should instantiate buildings at concrete city facilities, resolve each facility to an exterior street-graph anchor, and then connect that anchor to the building's entrance node. NPC movement and persistent door state are also future work.
+This stage uses abstract indoor graph distances and interactive, in-memory door states. The facility-access layer can route the player to a schematic street-frontage anchor for each of the 1,000 legacy central places, but the anchor is not a surveyed doorway and does not yet open the indoor map automatically. The source POI coordinates are block centroids; frontage placement is interpolated from the address range when possible and falls back to the frontage midpoint when the legacy number does not match. Compass-bearing geometry, real building footprints, exact door placement, NPC movement, and persistent door state remain future work.
 
 ## Tests
 
