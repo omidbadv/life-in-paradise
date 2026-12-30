@@ -15,6 +15,7 @@ from .building_registry import (
     find_paradise_route_to_building,
     load_paradise_building_registry,
 )
+from .building_visit import BuildingVisitSession, BuildingVisitSessionError
 from .street_network import RouteNotFoundError, find_shortest_path, load_paradise_street_network
 from .multimodal_network import load_paradise_multimodal_network
 from .periphery import MetropolitanPeripheryDataError, load_paradise_metropolitan_periphery, load_paradise_metropolitan_periphery_network
@@ -35,6 +36,7 @@ __all__ = [
     "connect_facility_access_to_network", "find_paradise_route_to_facility",
     "load_paradise_facility_access_points", "resolve_paradise_facility_access_point",
     "BuildingRecord", "BuildingRegistry", "BuildingRegistryError",
+    "BuildingVisitSession", "BuildingVisitSessionError",
     "find_paradise_route_to_building", "load_paradise_building_registry",
     "load_paradise_local_street_network", "load_paradise_street_network",
     "load_paradise_multimodal_network", "MetropolitanPeripheryDataError",
