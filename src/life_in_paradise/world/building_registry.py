@@ -42,6 +42,7 @@ _GROUP_TO_FUNCTIONAL_TYPE = {
     "urban_utilities_environment": "utilities_environment",
     "tourism_and_social_support": "hospitality_social_support",
     "nightlife_and_social_life": "nightlife_social",
+    "residential": "residential",
 }
 
 _LEGACY_CATEGORY_GROUP = {
@@ -73,6 +74,7 @@ _LEGACY_CATEGORY_GROUP = {
     "transit": "mobility_and_logistics",
     "hotel": "tourism_and_social_support",
     "social_service": "tourism_and_social_support",
+    "residential": "residential",
 }
 
 _OPEN_SPACE_CATEGORIES = {
@@ -387,7 +389,7 @@ def _legacy_record(
         building_number=access.building_number,
         postal_code=access.postal_code,
         operating_profile=str(facility.get("operating_profile") or "unspecified"),
-        public_access=facility.get("public_access", True) is True,
+        public_access=facility.get("public_access", category != "residential") is True,
         step_free_entrance_design=access.step_free_entrance_design,
         accessible_restroom_design=access_design.get("accessible_restroom") is True,
         tactile_wayfinding_design=access_design.get("tactile_wayfinding") in {"planned", True},
