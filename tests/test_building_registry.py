@@ -82,6 +82,15 @@ def test_generated_local_and_central_facilities_use_their_own_street_graph_layer
     }
 
 
+def test_residential_buildings_are_private_assets_not_public_facilities(registry):
+    home = registry.search(category="residential", limit=1)[0]
+
+    assert home.asset_kind == "building"
+    assert home.functional_type == "residential"
+    assert home.indoor_template_type == "home"
+    assert home.public_access is False
+
+
 def test_registry_does_not_misclassify_parks_or_transit_stops_as_buildings(registry):
     park = registry.search(category="public_park", limit=1)[0]
     bus_stop = registry.search(category="city_bus_stop", limit=1)[0]
