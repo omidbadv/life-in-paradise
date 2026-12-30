@@ -10,7 +10,7 @@ from life_in_paradise.world.facility_access import (
     load_paradise_facility_access_points,
     resolve_paradise_facility_access_point,
 )
-from life_in_paradise.world.street_network import find_shortest_path
+from life_in_paradise.world.street_network import RouteNotFoundError, find_shortest_path
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -35,8 +35,8 @@ def test_address_range_interpolation_creates_a_frontage_anchor_and_transforms_co
     assert point.position_method == "address_range_interpolation_schematic"
     assert point.segment_id == "paradise_rs_h_001"
     assert point.fraction_along_segment == 0
-    assert point.x_km == 0
-    assert point.y_km == 0
+    assert point.core_x_km == 0
+    assert point.core_y_km == 0
     assert point.metropolitan_x_km == pytest.approx(-11.3)
     assert point.metropolitan_y_km == pytest.approx(0)
 
@@ -49,8 +49,8 @@ def test_inconsistent_legacy_building_number_uses_a_labelled_frontage_midpoint_f
     assert point.building_number_in_frontage_range is False
     assert point.position_method == "frontage_midpoint_fallback_schematic"
     assert point.segment_id == "paradise_rs_h_022"
-    assert point.x_km == pytest.approx(3.3)
-    assert point.y_km == pytest.approx(0.5)
+    assert point.core_x_km == pytest.approx(3.3)
+    assert point.core_y_km == pytest.approx(0.5)
     assert point.metropolitan_x_km == pytest.approx(-8.0)
     assert point.metropolitan_y_km == pytest.approx(0.5)
 
@@ -111,7 +111,7 @@ def test_one_way_frontage_segment_keeps_its_original_direction():
 
     forward = find_shortest_path(connected, point.segment_from_node, point.route_node_id)
     assert forward["distance_km"] == pytest.approx(0.25)
-    with pytest.raises(Exception, match="No route"):
+    with pytest.raises(RouteNotFoundError, match="No route"):
         find_shortest_path(connected, point.segment_to_node, point.route_node_id)
 
 
