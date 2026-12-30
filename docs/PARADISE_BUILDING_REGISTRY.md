@@ -110,6 +110,16 @@ All other categories retain `indoor_template_type=None` and `indoor_template_sta
 
 The current templates remain illustrative game layouts, not surveyed interior plans. Registry membership does not by itself instantiate a building interior or start an indoor session.
 
+## Street-to-interior visits
+
+Buildings with a supported template can be connected to the indoor session engine through `BuildingVisitSession`, exported from `life_in_paradise.world`.
+
+The bridge requires a completed outdoor route before entry. The outdoor movement controller plans and traverses the route; it must call `complete_outdoor_route(route)` only after reaching the destination's route node. The bridge then loads the assigned home, hospital, shopping-mall, or office sample, replaces its template identity with the selected registry record's building identity, and starts an indoor session.
+
+Public buildings allow visitor entry. Private residences require an explicit `authorized=True` decision from the ownership/access-control system. Non-building sites and buildings without an assigned template cannot be entered through this API.
+
+On exit, the player is returned to the same schematic street-access node used for entry. The current model does not yet represent multiple independently surveyed exterior doors, save-game restoration, or actual surveyed indoor geometry. See [Indoor Building Navigation](INDOOR_NAVIGATION.md#street-to-interior-visit-bridge) for the API example and lifecycle.
+
 ## Data and accuracy boundaries
 
 - The 1,000 legacy POIs and 16,939 generated facilities retain their original source IDs.
