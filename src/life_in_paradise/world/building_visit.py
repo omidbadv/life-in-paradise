@@ -6,6 +6,7 @@ does not pretend that a frontage anchor is a surveyed physical doorway.
 """
 from __future__ import annotations
 
+from copy import deepcopy
 from pathlib import Path
 from typing import Any, Mapping
 
@@ -121,7 +122,7 @@ class BuildingVisitSession:
             network=self.network,
         )
         self._pending_record = record
-        self._pending_route = route
+        self._pending_route = deepcopy(route)
         self._arrived_record = None
         return route
 
