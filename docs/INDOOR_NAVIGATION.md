@@ -192,7 +192,7 @@ The returned instructions are text. A future speech adapter can speak them witho
 
 `BuildingVisitSession` connects a registered building to an indoor session without inventing a physical door location. It uses the record's assigned template, actual building/facility identity, access policy, and schematic street-access node.
 
-The outdoor movement controller remains responsible for moving the player along the route. `plan_route_to()` only computes a route; call `complete_outdoor_route()` from the movement-complete event after the player has reached the route's final node. Calling it early, for another destination, or from a different starting node is rejected.
+The outdoor movement controller remains responsible for moving the player along the route. `plan_route_to()` only computes a route; call `complete_outdoor_route(route, arrived_at_node_id=current_street_node_id)` from the movement-complete event, passing the street node ID reported by the movement controller. The bridge verifies that this reported ID is the planned building anchor. Calling it early, for another destination, or from a different starting node is rejected.
 
 ```python
 from pathlib import Path
@@ -219,8 +219,8 @@ visit = BuildingVisitSession(
 
 route = visit.plan_route_to(hospital.facility_id, mode="walk")
 # Pass route["node_ids"] to the outdoor movement controller.
-# Only after it confirms arrival at the final node:
-visit.complete_outdoor_route(route)
+# In the movement-complete callback, use the node ID reported by the mover:
+visit.complete_outdoor_route(route, arrived_at_node_id=route["node_ids"][-1])
 
 entry = visit.enter()
 print(entry["access_notice_fa"])
