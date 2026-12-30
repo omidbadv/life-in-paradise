@@ -1,0 +1,330 @@
+{
+  "schema_version": 1,
+  "building_id": "paradise_business_tower",
+  "building_type": "office",
+  "name_fa": "برج اداری پارادایس",
+  "name_en": "Paradise Business Tower",
+  "layout_status": "illustrative_game_layout",
+  "description_fa": "نمونه آموزشی برج اداری چهارطبقه با بخش‌های عمومی، اداری و خصوصی.",
+  "description_en": "Illustrative four-floor office tower with public, staff, and restricted areas.",
+  "nodes": [
+    {
+      "node_id": "main_entrance",
+      "name_fa": "ورودی اصلی",
+      "name_en": "Main entrance",
+      "floor": 0,
+      "kind": "entrance",
+      "public_access": true,
+      "auditory_landmark_fa": "صدای چرخش در ورودی",
+      "auditory_landmark_en": "Main entrance door movement"
+    },
+    {
+      "node_id": "lobby",
+      "name_fa": "لابی برج",
+      "name_en": "Tower lobby",
+      "floor": 0,
+      "kind": "lobby",
+      "public_access": true
+    },
+    {
+      "node_id": "reception",
+      "name_fa": "پذیرش",
+      "name_en": "Reception",
+      "floor": 0,
+      "kind": "service_desk",
+      "public_access": true,
+      "auditory_landmark_fa": "صدای زنگ پذیرش",
+      "auditory_landmark_en": "Reception bell"
+    },
+    {
+      "node_id": "security",
+      "name_fa": "گیت کنترل ورود",
+      "name_en": "Access control gate",
+      "floor": 0,
+      "kind": "security_checkpoint",
+      "public_access": true
+    },
+    {
+      "node_id": "elevator_ground",
+      "name_fa": "لابی آسانسور همکف",
+      "name_en": "Ground-floor elevator lobby",
+      "floor": 0,
+      "kind": "elevator",
+      "public_access": true
+    },
+    {
+      "node_id": "stairs_ground",
+      "name_fa": "راه‌پله همکف",
+      "name_en": "Ground-floor stairwell",
+      "floor": 0,
+      "kind": "stairwell",
+      "public_access": true
+    },
+    {
+      "node_id": "elevator_first",
+      "name_fa": "لابی آسانسور طبقه اول",
+      "name_en": "First-floor elevator lobby",
+      "floor": 1,
+      "kind": "elevator",
+      "public_access": true
+    },
+    {
+      "node_id": "visitor_corridor",
+      "name_fa": "راهروی مراجعان",
+      "name_en": "Visitor corridor",
+      "floor": 1,
+      "kind": "corridor",
+      "public_access": true
+    },
+    {
+      "node_id": "meeting_room",
+      "name_fa": "اتاق جلسات عمومی",
+      "name_en": "Visitor meeting room",
+      "floor": 1,
+      "kind": "meeting_room",
+      "public_access": true
+    },
+    {
+      "node_id": "open_office",
+      "name_fa": "فضای کار کارکنان",
+      "name_en": "Staff workspace",
+      "floor": 1,
+      "kind": "workspace",
+      "public_access": false
+    },
+    {
+      "node_id": "stairs_first",
+      "name_fa": "راه‌پله طبقه اول",
+      "name_en": "First-floor stairwell",
+      "floor": 1,
+      "kind": "stairwell",
+      "public_access": true
+    },
+    {
+      "node_id": "elevator_second",
+      "name_fa": "لابی آسانسور طبقه دوم",
+      "name_en": "Second-floor elevator lobby",
+      "floor": 2,
+      "kind": "elevator",
+      "public_access": true
+    },
+    {
+      "node_id": "hr_corridor",
+      "name_fa": "راهروی منابع انسانی",
+      "name_en": "Human resources corridor",
+      "floor": 2,
+      "kind": "restricted_corridor",
+      "public_access": false
+    },
+    {
+      "node_id": "hr_office",
+      "name_fa": "دفتر منابع انسانی",
+      "name_en": "Human resources office",
+      "floor": 2,
+      "kind": "office",
+      "public_access": false
+    },
+    {
+      "node_id": "finance_office",
+      "name_fa": "دفتر امور مالی",
+      "name_en": "Finance office",
+      "floor": 2,
+      "kind": "office",
+      "public_access": false
+    },
+    {
+      "node_id": "stairs_second",
+      "name_fa": "راه‌پله طبقه دوم",
+      "name_en": "Second-floor stairwell",
+      "floor": 2,
+      "kind": "stairwell",
+      "public_access": true
+    },
+    {
+      "node_id": "elevator_third",
+      "name_fa": "لابی آسانسور طبقه سوم",
+      "name_en": "Third-floor elevator lobby",
+      "floor": 3,
+      "kind": "elevator",
+      "public_access": true
+    },
+    {
+      "node_id": "executive_corridor",
+      "name_fa": "راهروی مدیریت",
+      "name_en": "Executive corridor",
+      "floor": 3,
+      "kind": "restricted_corridor",
+      "public_access": false
+    },
+    {
+      "node_id": "director_office",
+      "name_fa": "دفتر مدیرعامل",
+      "name_en": "Chief executive office",
+      "floor": 3,
+      "kind": "office",
+      "public_access": false
+    },
+    {
+      "node_id": "stairs_third",
+      "name_fa": "راه‌پله طبقه سوم",
+      "name_en": "Third-floor stairwell",
+      "floor": 3,
+      "kind": "stairwell",
+      "public_access": true
+    }
+  ],
+  "connections": [
+    {
+      "from_node": "main_entrance",
+      "to_node": "lobby",
+      "distance_m": 4,
+      "action": "door",
+      "step_free": true,
+      "bidirectional": true
+    },
+    {
+      "from_node": "lobby",
+      "to_node": "reception",
+      "distance_m": 3,
+      "action": "walk",
+      "step_free": true,
+      "bidirectional": true
+    },
+    {
+      "from_node": "reception",
+      "to_node": "security",
+      "distance_m": 4,
+      "action": "continue",
+      "step_free": true,
+      "bidirectional": true
+    },
+    {
+      "from_node": "security",
+      "to_node": "elevator_ground",
+      "distance_m": 5,
+      "action": "walk",
+      "step_free": true,
+      "bidirectional": true
+    },
+    {
+      "from_node": "lobby",
+      "to_node": "stairs_ground",
+      "distance_m": 6,
+      "action": "walk",
+      "step_free": true,
+      "bidirectional": true
+    },
+    {
+      "from_node": "elevator_ground",
+      "to_node": "elevator_first",
+      "distance_m": 8,
+      "action": "elevator",
+      "step_free": true,
+      "bidirectional": true
+    },
+    {
+      "from_node": "elevator_first",
+      "to_node": "visitor_corridor",
+      "distance_m": 3,
+      "action": "continue",
+      "step_free": true,
+      "bidirectional": true
+    },
+    {
+      "from_node": "visitor_corridor",
+      "to_node": "meeting_room",
+      "distance_m": 5,
+      "action": "door",
+      "step_free": true,
+      "bidirectional": true
+    },
+    {
+      "from_node": "visitor_corridor",
+      "to_node": "open_office",
+      "distance_m": 6,
+      "action": "door",
+      "step_free": true,
+      "bidirectional": true
+    },
+    {
+      "from_node": "stairs_ground",
+      "to_node": "stairs_first",
+      "distance_m": 8,
+      "action": "stairs_up",
+      "step_free": false,
+      "bidirectional": true
+    },
+    {
+      "from_node": "elevator_first",
+      "to_node": "elevator_second",
+      "distance_m": 8,
+      "action": "elevator",
+      "step_free": true,
+      "bidirectional": true
+    },
+    {
+      "from_node": "elevator_second",
+      "to_node": "hr_corridor",
+      "distance_m": 4,
+      "action": "door",
+      "step_free": true,
+      "bidirectional": true
+    },
+    {
+      "from_node": "hr_corridor",
+      "to_node": "hr_office",
+      "distance_m": 3,
+      "action": "door",
+      "step_free": true,
+      "bidirectional": true
+    },
+    {
+      "from_node": "hr_corridor",
+      "to_node": "finance_office",
+      "distance_m": 5,
+      "action": "door",
+      "step_free": true,
+      "bidirectional": true
+    },
+    {
+      "from_node": "stairs_first",
+      "to_node": "stairs_second",
+      "distance_m": 8,
+      "action": "stairs_up",
+      "step_free": false,
+      "bidirectional": true
+    },
+    {
+      "from_node": "elevator_second",
+      "to_node": "elevator_third",
+      "distance_m": 8,
+      "action": "elevator",
+      "step_free": true,
+      "bidirectional": true
+    },
+    {
+      "from_node": "elevator_third",
+      "to_node": "executive_corridor",
+      "distance_m": 4,
+      "action": "door",
+      "step_free": true,
+      "bidirectional": true
+    },
+    {
+      "from_node": "executive_corridor",
+      "to_node": "director_office",
+      "distance_m": 4,
+      "action": "door",
+      "step_free": true,
+      "bidirectional": true
+    },
+    {
+      "from_node": "stairs_second",
+      "to_node": "stairs_third",
+      "distance_m": 8,
+      "action": "stairs_up",
+      "step_free": false,
+      "bidirectional": true
+    }
+  ]
+}
