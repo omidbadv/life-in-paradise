@@ -126,8 +126,13 @@ class BuildingVisitSession:
         self._arrived_record = None
         return route
 
-    def complete_outdoor_route(self, route: Mapping[str, Any]) -> dict[str, Any]:
-        """Confirm that the outdoor controller completed the last planned route."""
+    def complete_outdoor_route(
+        self,
+        route: Mapping[str, Any],
+        *,
+        arrived_at_node_id: str,
+    ) -> dict[str, Any]:
+        """Confirm the movement controller reports arrival at the planned anchor."""
         self._ensure_outside()
         record = self._pending_record
         expected = self._pending_route
@@ -135,6 +140,8 @@ class BuildingVisitSession:
             raise BuildingVisitSessionError("Plan an outdoor route before confirming arrival")
         if not isinstance(route, Mapping):
             raise BuildingVisitSessionError("route must be a mapping returned by plan_route_to")
+        if not isinstance(arrived_at_node_id, str) or not arrived_at_node_id.strip():
+            raise BuildingVisitSessionError("arrived_at_node_id must be a non-empty string")
 
         node_ids = route.get("node_ids")
         destination = route.get("destination")
@@ -154,6 +161,8 @@ class BuildingVisitSession:
             raise BuildingVisitSessionError("The completed route does not start at the player's current street node")
         if node_ids[-1] != record.route_node_id:
             raise BuildingVisitSessionError("The completed route does not end at this building's access anchor")
+        if arrived_at_node_id.strip() != record.route_node_id:
+            raise BuildingVisitSessionError("The movement controller has not reported arrival at this building's access anchor")
 
         self.current_exterior_node_id = record.route_node_id
         self._arrived_record = record
