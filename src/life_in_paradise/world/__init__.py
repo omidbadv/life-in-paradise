@@ -1,5 +1,13 @@
 """Geographic data and loaders for Life in Paradise."""
 from .local_streets import LocalStreetDataError, load_paradise_local_street_network
+from .facility_access import (
+    FacilityAccessError,
+    FacilityAccessPoint,
+    connect_facility_access_to_network,
+    find_paradise_route_to_facility,
+    load_paradise_facility_access_points,
+    resolve_paradise_facility_access_point,
+)
 from .street_network import RouteNotFoundError, find_shortest_path, load_paradise_street_network
 from .multimodal_network import load_paradise_multimodal_network
 from .periphery import MetropolitanPeripheryDataError, load_paradise_metropolitan_periphery, load_paradise_metropolitan_periphery_network
@@ -16,6 +24,9 @@ from .paradise_5300_transit_geometry import Paradise5300TransitGeometryError, lo
 
 __all__ = [
     "LocalStreetDataError", "RouteNotFoundError", "find_shortest_path",
+    "FacilityAccessError", "FacilityAccessPoint",
+    "connect_facility_access_to_network", "find_paradise_route_to_facility",
+    "load_paradise_facility_access_points", "resolve_paradise_facility_access_point",
     "load_paradise_local_street_network", "load_paradise_street_network",
     "load_paradise_multimodal_network", "MetropolitanPeripheryDataError",
     "load_paradise_metropolitan_periphery", "load_paradise_metropolitan_periphery_network",
