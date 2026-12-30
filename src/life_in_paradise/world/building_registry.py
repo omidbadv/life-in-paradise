@@ -8,6 +8,7 @@ described as walk-in buildings.
 """
 from __future__ import annotations
 
+import json
 from collections import Counter
 from dataclasses import asdict, dataclass
 from pathlib import Path
