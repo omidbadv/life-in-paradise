@@ -158,6 +158,15 @@ def test_completed_route_must_match_pending_destination_and_path(registry, netwo
     assert confirmed["facility_id"] == first.facility_id
 
 
+def test_pending_route_is_protected_from_caller_mutation(registry, network):
+    record = _public_hospital(registry)
+    visit, route = _visit_for(record, registry, network)
+
+    route["node_ids"][-2] = "tampered-intermediate-node"
+    with pytest.raises(BuildingVisitSessionError, match="does not match"):
+        visit.complete_outdoor_route(route)
+
+
 def test_door_state_and_snapshot_survive_the_indoor_visit(registry, network):
     record = _public_hospital(registry)
     visit, route = _visit_for(record, registry, network)
