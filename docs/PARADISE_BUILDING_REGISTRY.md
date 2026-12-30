@@ -114,7 +114,7 @@ The current templates remain illustrative game layouts, not surveyed interior pl
 
 Buildings with a supported template can be connected to the indoor session engine through `BuildingVisitSession`, exported from `life_in_paradise.world`.
 
-The bridge requires a completed outdoor route before entry. The outdoor movement controller plans and traverses the route; it must call `complete_outdoor_route(route)` only after reaching the destination's route node. The bridge then loads the assigned home, hospital, shopping-mall, or office sample, replaces its template identity with the selected registry record's building identity, and starts an indoor session.
+The bridge requires a completed outdoor route before entry. The outdoor movement controller plans and traverses the route; it must call `complete_outdoor_route(route, arrived_at_node_id=current_street_node_id)` only after reaching the destination's route node, passing the current node ID reported by the movement controller. The bridge then loads the assigned home, hospital, shopping-mall, or office sample, replaces its template identity with the selected registry record's building identity, and starts an indoor session.
 
 Public buildings allow visitor entry. Private residences require an explicit `authorized=True` decision from the ownership/access-control system. Non-building sites and buildings without an assigned template cannot be entered through this API.
 
