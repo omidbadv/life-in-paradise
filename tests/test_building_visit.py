@@ -54,7 +54,7 @@ def test_outdoor_arrival_must_be_confirmed_before_entering(registry, network):
     with pytest.raises(BuildingVisitSessionError, match="confirm the completed route"):
         visit.enter()
 
-    arrival = visit.complete_outdoor_route(route)
+    arrival = visit.complete_outdoor_route(route, arrived_at_node_id=record.route_node_id)
 
     assert arrival["facility_id"] == record.facility_id
     assert arrival["exterior_node_id"] == record.route_node_id
@@ -62,10 +62,27 @@ def test_outdoor_arrival_must_be_confirmed_before_entering(registry, network):
     assert visit.current_exterior_node_id == record.route_node_id
 
 
+def test_movement_controller_must_report_the_exact_arrival_anchor(registry, network):
+    record = _public_hospital(registry)
+    visit, route = _visit_for(record, registry, network)
+
+    with pytest.raises(BuildingVisitSessionError, match="has not reported arrival"):
+        visit.complete_outdoor_route(
+            route,
+            arrived_at_node_id=route["node_ids"][0],
+        )
+
+    arrival = visit.complete_outdoor_route(
+        route,
+        arrived_at_node_id=record.route_node_id,
+    )
+    assert arrival["exterior_node_id"] == record.route_node_id
+
+
 def test_public_building_visit_uses_real_record_identity_and_returns_to_same_anchor(registry, network):
     record = _public_hospital(registry)
     visit, route = _visit_for(record, registry, network)
-    visit.complete_outdoor_route(route)
+    visit.complete_outdoor_route(route, arrived_at_node_id=record.route_node_id)
 
     entered = visit.enter()
 
@@ -106,7 +123,7 @@ def test_private_residential_building_requires_explicit_authorization(registry, 
         and not record.public_access
     )
     visit, route = _visit_for(home, registry, network)
-    visit.complete_outdoor_route(route)
+    visit.complete_outdoor_route(route, arrived_at_node_id=record.route_node_id)
 
     with pytest.raises(BuildingVisitSessionError, match="is private"):
         visit.enter()
@@ -152,9 +169,9 @@ def test_completed_route_must_match_pending_destination_and_path(registry, netwo
     wrong_route["destination"] = dict(route["destination"])
     wrong_route["destination"]["facility_id"] = second.facility_id
     with pytest.raises(BuildingVisitSessionError, match="does not match"):
-        visit.complete_outdoor_route(wrong_route)
+        visit.complete_outdoor_route(wrong_route, arrived_at_node_id=first.route_node_id)
 
-    confirmed = visit.complete_outdoor_route(route)
+    confirmed = visit.complete_outdoor_route(route, arrived_at_node_id=record.route_node_id)
     assert confirmed["facility_id"] == first.facility_id
 
 
@@ -164,13 +181,13 @@ def test_pending_route_is_protected_from_caller_mutation(registry, network):
 
     route["node_ids"][-2] = "tampered-intermediate-node"
     with pytest.raises(BuildingVisitSessionError, match="does not match"):
-        visit.complete_outdoor_route(route)
+        visit.complete_outdoor_route(route, arrived_at_node_id=record.route_node_id)
 
 
 def test_door_state_and_snapshot_survive_the_indoor_visit(registry, network):
     record = _public_hospital(registry)
     visit, route = _visit_for(record, registry, network)
-    visit.complete_outdoor_route(route)
+    visit.complete_outdoor_route(route, arrived_at_node_id=record.route_node_id)
     visit.enter()
 
     closed = visit.close_door("vestibule")
