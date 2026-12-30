@@ -113,8 +113,14 @@ class FacilityAccessPoint:
         return f"facility_access_{self.facility_id}"
 
     def to_dict(self) -> dict[str, Any]:
-        """Return a JSON-compatible representation, including the route node ID."""
-        return {**asdict(self), "route_node_id": self.route_node_id}
+        """Return a JSON-compatible representation, including stable compatibility keys."""
+        return {
+            **asdict(self),
+            "local_coordinate_system": self.source_coordinate_system,
+            "core_x_km": self.source_x_km,
+            "core_y_km": self.source_y_km,
+            "route_node_id": self.route_node_id,
+        }
 
 
 def _resolve_one_facility(
