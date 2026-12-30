@@ -30,6 +30,9 @@ def test_registry_combines_legacy_and_generated_catalogues_without_losing_record
         "legacy_core_places": 1000,
     }
     assert summary["municipal_district_count"] == 48
+    assert summary["building_count"] == len(registry.buildings)
+    assert summary["site_count"] == len(registry.sites)
+    assert summary["building_count"] + summary["site_count"] == 17939
     assert len({item.facility_id for item in registry}) == 17939
     assert len({item.record_id for item in registry}) == 17939
 
@@ -143,6 +146,7 @@ def test_registry_routes_to_local_and_central_generated_facilities(registry):
             record.route_access.segment_from_node,
             record.facility_id,
             registry=registry,
+            network=network,
         )
         assert routed["nodes"][-1]["id"] == record.route_node_id
         assert route["node_ids"][-1] == record.route_node_id
