@@ -245,6 +245,16 @@ class BuildingRegistry:
     def __iter__(self):
         return iter(self.records)
 
+    @property
+    def buildings(self) -> tuple[BuildingRecord, ...]:
+        """Return only records whose asset kind is an actual building."""
+        return tuple(item for item in self.records if item.asset_kind == "building")
+
+    @property
+    def sites(self) -> tuple[BuildingRecord, ...]:
+        """Return open spaces, transit nodes, and infrastructure sites."""
+        return tuple(item for item in self.records if item.asset_kind != "building")
+
     def get(self, identifier: str) -> BuildingRecord:
         """Look up by source facility ID or generated registry record ID."""
         key = _required_text(identifier, "identifier")
@@ -320,6 +330,8 @@ class BuildingRegistry:
         districts = {item.municipal_district_id for item in self.records}
         return {
             "total_records": len(self.records),
+            "building_count": sum(1 for item in self.records if item.asset_kind == "building"),
+            "site_count": sum(1 for item in self.records if item.asset_kind != "building"),
             "source_catalogs": dict(sorted(sources.items())),
             "asset_kinds": dict(sorted(assets.items())),
             "indoor_templates": dict(sorted(templates.items())),
@@ -741,11 +753,16 @@ def find_paradise_route_to_building(
     *,
     mode: str | list[str] = "walk",
     registry: BuildingRegistry | None = None,
+    network: Mapping[str, Any] | None = None,
 ) -> dict[str, Any]:
-    """Route to the street-frontage anchor of a registered building or site."""
+    """Route to the street-frontage anchor of a registered building or site.
+
+    Loaded registries and road graphs can be supplied by a game session to avoid
+    repeatedly rebuilding large static catalogues and networks.
+    """
     current_registry = registry or load_paradise_building_registry(repository_root)
     record = current_registry.get(building_or_facility_id)
-    network = load_paradise_street_network(repository_root)
+    network = network or load_paradise_street_network(repository_root)
     routed_network = connect_facility_access_to_network(network, record.route_access)
     route = find_shortest_path(
         routed_network,
