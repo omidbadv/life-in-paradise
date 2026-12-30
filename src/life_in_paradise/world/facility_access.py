@@ -73,17 +73,32 @@ class FacilityAccessPoint:
     building_number: int
     postal_code: str
     frontage_side: str
-    frontage_number_from: int
-    frontage_number_to: int
+    frontage_number_from: int | None
+    frontage_number_to: int | None
     building_number_in_frontage_range: bool
     position_method: str
     placement_quality: str
-    local_coordinate_system: str
-    core_x_km: float
-    core_y_km: float
+    source_coordinate_system: str
+    source_x_km: float
+    source_y_km: float
     coordinate_system: str
     metropolitan_x_km: float
     metropolitan_y_km: float
+
+    @property
+    def local_coordinate_system(self) -> str:
+        """Compatibility alias for the coordinate frame of source_x/source_y."""
+        return self.source_coordinate_system
+
+    @property
+    def core_x_km(self) -> float:
+        """Compatibility alias retained for the original central-core resolver."""
+        return self.source_x_km
+
+    @property
+    def core_y_km(self) -> float:
+        """Compatibility alias retained for the original central-core resolver."""
+        return self.source_y_km
     segment_id: str
     segment_from_node: str
     segment_to_node: str
@@ -98,8 +113,14 @@ class FacilityAccessPoint:
         return f"facility_access_{self.facility_id}"
 
     def to_dict(self) -> dict[str, Any]:
-        """Return a JSON-compatible representation, including the route node ID."""
-        return {**asdict(self), "route_node_id": self.route_node_id}
+        """Return a JSON-compatible representation, including stable compatibility keys."""
+        return {
+            **asdict(self),
+            "local_coordinate_system": self.source_coordinate_system,
+            "core_x_km": self.source_x_km,
+            "core_y_km": self.source_y_km,
+            "route_node_id": self.route_node_id,
+        }
 
 
 def _resolve_one_facility(
@@ -270,9 +291,9 @@ def _resolve_one_facility(
         building_number_in_frontage_range=number_matches,
         position_method=position_method,
         placement_quality="schematic_estimate_not_surveyed",
-        local_coordinate_system="paradise_street_graph_local_km",
-        core_x_km=x_km,
-        core_y_km=y_km,
+        source_coordinate_system="paradise_street_graph_local_km",
+        source_x_km=x_km,
+        source_y_km=y_km,
         coordinate_system="paradise_metropolitan_street_graph_km",
         metropolitan_x_km=metropolitan_x,
         metropolitan_y_km=metropolitan_y,
