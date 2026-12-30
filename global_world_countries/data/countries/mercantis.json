@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "country_id": "mercantis",
+  "official_name": {"en": "Mercantis Free State", "fa": "ایالت آزاد مرکانتیس"},
+  "common_name": {"en": "Mercantis", "fa": "مرکانتیس"},
+  "capital_city_id": "port_mercantis",
+  "flag": {
+    "colors": ["navy", "gold", "ivory"],
+    "layout": "quartered",
+    "symbol": "twin_anchors",
+    "description": {
+      "en": "Navy and ivory quarters divided by a gold cross with twin anchors.",
+      "fa": "چهارخانه سرمه‌ای و عاجی با صلیب طلایی و دو لنگر."
+    }
+  },
+  "population": 11500000,
+  "area_km2": "9500.00",
+  "governance": "city_state_trade_confederation",
+  "administrative_structure": "4_free_port_districts",
+  "national_calendar": "gregorian",
+  "timezone_offset_minutes": 480,
+  "iana_timezone": "Asia/Mercantis",
+  "hemisphere": "northern",
+  "development_index": 0.94,
+  "quality_of_life_index": 0.89,
+  "infrastructure_index": 0.96,
+  "foreign_relations": {
+    "paradise": "strategic_partner",
+    "ferrumia": "trade_partner",
+    "aetheria": "trade_partner",
+    "velora": "financial_alliance"
+  },
+  "borders": ["paradise", "ferrumia"],
+  "geographic_tags": ["coastal", "peninsula", "urban"],
+  "natural_regions": ["Deepwater Strait"],
+  "islands": ["Harbor Spire Isle"],
+  "holidays": [
+    {
+      "holiday_id": "mercantis_charter_day",
+      "name": {"en": "Free Port Charter Day", "fa": "روز منشور بندر آزاد"},
+      "month": 8,
+      "day": 9,
+      "calendar": "gregorian",
+      "is_public": true
+    }
+  ],
+  "divisions": [
+    {
+      "division_id": "mer_central_strait",
+      "name": {"en": "Central Strait District", "fa": "منطقه تنگه مرکزی"},
+      "division_type": "district_province",
+      "counties": ["Dockside County"],
+      "towns": ["Quaytown"],
+      "villages": []
+    }
+  ],
+  "cities": [
+    {
+      "city_id": "port_mercantis",
+      "name": {"en": "Port Mercantis", "fa": "بندر مرکانتیس"},
+      "city_types": ["capital", "port", "commercial_hub", "megacity"],
+      "population": 9800000,
+      "province_id": "mer_central_strait",
+      "timezone_offset_minutes": 480,
+      "iana_timezone": "Asia/Mercantis",
+      "latitude": 1.35,
+      "longitude": 103.82,
+      "local_transit": ["automated_metro", "express_ferry", "sky_bus"],
+      "municipal_services": ["customs_authority", "smart_emergency_grid"],
+      "cultural_centers": ["Maritime Exchange Museum"],
+      "recreation_centers": ["Bayfront Gardens"],
+      "local_jobs": ["customs_broker", "supply_chain_director", "maritime_lawyer"],
+      "working_hours_start": 9,
+      "working_hours_end": 18,
+      "is_capital": true,
+      "districts": [
+        {
+          "district_id": "mer_exchange_hub",
+          "name": {"en": "Exchange Hub", "fa": "قطب تبادل"},
+          "district_type": "commercial",
+          "neighborhoods": ["Ledger Tower", "Pier Nine"],
+          "local_jobs": ["trade_analyst", "port_scheduler"],
+          "municipal_services": ["arbitration_court"],
+          "cultural_centers": ["Lantern Arcade"]
+        }
+      ]
+    }
+  ],
+  "economy": {
+    "archetype": "trade",
+    "currency_code": "MRC",
+    "fx_to_usd": "0.75",
+    "gdp_billions_usd": "760.00",
+    "cost_of_living_index": "132.00",
+    "average_monthly_salary_local": "6400.00",
+    "average_monthly_salary_usd": "4800.00",
+    "average_housing_price_usd": "620000.00",
+    "average_service_cost_usd": "72.00",
+    "job_availability_index": 0.92,
+    "education_capacity_index": 0.91,
+    "healthcare_capacity_index": 0.93,
+    "population_density_per_km2": "1210.53",
+    "major_industries": ["container_shipping", "commodities_trading", "fintech"],
+    "natural_resources": ["deepwater_harbor"],
+    "exports": ["re_exports", "logistics_software", "refining_services"],
+    "imports": ["food", "freshwater", "raw_materials"]
+  },
+  "culture": {
+    "official_languages": ["en", "mrc"],
+    "regional_languages": ["canton_trade"],
+    "dialects": {"mrc": ["Dockside Pidgin", "Exchange Standard"]},
+    "first_names": ["Mei", "David", "Arjun", "Elena", "Hao"],
+    "last_names": ["Tan", "Lim", "Patel", "Chen", "Ong"],
+    "social_etiquette": ["Exchange business cards with both hands", "Be concise", "Respect queue discipline"],
+    "cuisine": ["pepper_crab_noodles", "steamed_dumplings", "spiced_tea"],
+    "music_styles": ["harbor_jazz", "electronic_lounge"],
+    "architectural_styles": ["glass_biophilic_tower", "shophouse_arcade"],
+    "festivals": ["New Trade Year", "Night Market Lights"],
+    "npc_modifiers": {"hospitality": 1.00, "formality": 0.80, "punctuality": 0.96},
+    "public_culture_summary": {
+      "en": "Fast-paced, multilingual maritime hub driven by efficiency, trust, and global commerce.",
+      "fa": "قطب دریایی چندزبانه و پرشتاب که بر پایه کارآمدی، اعتماد و تجارت جهانی استوار است."
+    }
+  }
+}

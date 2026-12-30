@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "country_id": "aetheria",
+  "official_name": {"en": "Aetheria Technate", "fa": "تکنات آتریا"},
+  "common_name": {"en": "Aetheria", "fa": "آتریا"},
+  "capital_city_id": "novacircuit",
+  "flag": {
+    "colors": ["indigo", "cyan", "white"],
+    "layout": "chevron",
+    "symbol": "hex_lattice",
+    "description": {
+      "en": "Deep indigo field with a crisp cyan chevron and hexagonal lattice emblem.",
+      "fa": "زمینه نیلی تیره با شوران فیروزه‌ای و نشان شش‌ضلعی."
+    }
+  },
+  "population": 42000000,
+  "area_km2": "210000.00",
+  "governance": "technocratic_constitutional_republic",
+  "administrative_structure": "9_innovation_corridors",
+  "national_calendar": "gregorian",
+  "timezone_offset_minutes": 540,
+  "iana_timezone": "Asia/Aetheria",
+  "hemisphere": "northern",
+  "development_index": 0.96,
+  "quality_of_life_index": 0.91,
+  "infrastructure_index": 0.98,
+  "foreign_relations": {
+    "paradise": "research_partner",
+    "mercantis": "trade_partner",
+    "velora": "ally"
+  },
+  "borders": ["velora"],
+  "geographic_tags": ["coastal", "mountainous", "high_tech"],
+  "natural_regions": ["Silicon Ridge", "Cloud Peak"],
+  "islands": ["Prism Isle"],
+  "holidays": [
+    {
+      "holiday_id": "aetheria_science_day",
+      "name": {"en": "Science & Discovery Day", "fa": "روز علم و اکتشاف"},
+      "month": 11,
+      "day": 10,
+      "calendar": "gregorian",
+      "is_public": true
+    }
+  ],
+  "divisions": [
+    {
+      "division_id": "aet_core_corridor",
+      "name": {"en": "Core Corridor Province", "fa": "استان کریدور مرکزی"},
+      "division_type": "corridor",
+      "counties": ["Photon County"],
+      "towns": ["Vectoria"],
+      "villages": ["Pine Labs"]
+    }
+  ],
+  "cities": [
+    {
+      "city_id": "novacircuit",
+      "name": {"en": "Novacircuit", "fa": "نواسرکت"},
+      "city_types": ["capital", "megacity", "university", "commercial_hub"],
+      "population": 14100000,
+      "province_id": "aet_core_corridor",
+      "timezone_offset_minutes": 540,
+      "iana_timezone": "Asia/Aetheria",
+      "latitude": 37.56,
+      "longitude": 126.97,
+      "local_transit": ["maglev", "smart_subway", "autonomous_pod"],
+      "municipal_services": ["telemedicine_grid", "open_research_library"],
+      "cultural_centers": ["Future Arts Dome"],
+      "recreation_centers": ["LED River Park"],
+      "local_jobs": ["ai_architect", "chip_designer", "biotech_lead", "ux_researcher"],
+      "working_hours_start": 10,
+      "working_hours_end": 19,
+      "is_capital": true,
+      "districts": [
+        {
+          "district_id": "aet_silicon_basin",
+          "name": {"en": "Silicon Basin", "fa": "حوضه سیلیکون"},
+          "district_type": "technology",
+          "neighborhoods": ["Quantum Row", "Node Plaza"],
+          "local_jobs": ["systems_engineer", "quantum_physicist"],
+          "municipal_services": ["cyber_response_hub"],
+          "cultural_centers": ["Maker Museum"]
+        }
+      ]
+    }
+  ],
+  "economy": {
+    "archetype": "technology",
+    "currency_code": "AET",
+    "fx_to_usd": "1.10",
+    "gdp_billions_usd": "2480.00",
+    "cost_of_living_index": "124.50",
+    "average_monthly_salary_local": "4700.00",
+    "average_monthly_salary_usd": "5170.00",
+    "average_housing_price_usd": "510000.00",
+    "average_service_cost_usd": "68.00",
+    "job_availability_index": 0.90,
+    "education_capacity_index": 0.97,
+    "healthcare_capacity_index": 0.95,
+    "population_density_per_km2": "200.00",
+    "major_industries": ["semiconductors", "robotics", "ai_systems", "biotech"],
+    "natural_resources": ["silica_deposits", "geothermal_energy"],
+    "exports": ["microchips", "autonomous_systems", "cloud_platforms"],
+    "imports": ["raw_minerals", "luxury_goods", "produce"]
+  },
+  "culture": {
+    "official_languages": ["aet", "en"],
+    "regional_languages": ["northern_tech"],
+    "dialects": {"aet": ["Metro Aetheric", "Campus Register"]},
+    "first_names": ["Minho", "Yuna", "Kenji", "Sora", "Hana"],
+    "last_names": ["Park", "Sato", "Takahashi", "Choi", "Watanabe"],
+    "social_etiquette": ["Respect digital quiet zones", "Acknowledge collaborators", "Keep schedules transparent"],
+    "cuisine": ["ramen_broth_bowls", "fermented_greens", "matcha_pastries"],
+    "music_styles": ["ambient_synth", "neo_classical_strings"],
+    "architectural_styles": ["minimalist_glass", "kinetic_facade"],
+    "festivals": ["Drone Light Equinox", "Open Robotics Week"],
+    "npc_modifiers": {"hospitality": 1.02, "formality": 0.85, "punctuality": 0.95},
+    "public_culture_summary": {
+      "en": "Research-driven society blending precision engineering, digital accessibility, and minimalist aesthetics.",
+      "fa": "جامعه‌ای پژوهش‌محور که مهندسی دقیق، دسترس‌پذیری دیجیتال و زیبایی‌شناسی مینیمال را در هم می‌آمیزد."
+    }
+  }
+}

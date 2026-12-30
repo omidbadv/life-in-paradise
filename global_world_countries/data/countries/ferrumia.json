@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "country_id": "ferrumia",
+  "official_name": {"en": "Ferrumia Republic", "fa": "جمهوری فرومیا"},
+  "common_name": {"en": "Ferrumia", "fa": "فرومیا"},
+  "capital_city_id": "ironvale",
+  "flag": {
+    "colors": ["charcoal", "crimson", "silver"],
+    "layout": "vertical_tricolor",
+    "symbol": "anvil_gear",
+    "description": {
+      "en": "Charcoal, crimson, and silver vertical stripes bearing an anvil-and-gear crest.",
+      "fa": "نوارهای عمودی زغالی، زرشکی و نقره‌ای با نشان سندان و چرخ‌دنده."
+    }
+  },
+  "population": 54000000,
+  "area_km2": "610000.00",
+  "governance": "unitary_industrial_republic",
+  "administrative_structure": "12_regions_90_counties",
+  "national_calendar": "gregorian",
+  "timezone_offset_minutes": 60,
+  "iana_timezone": "Europe/Ferrumia",
+  "hemisphere": "northern",
+  "development_index": 0.85,
+  "quality_of_life_index": 0.78,
+  "infrastructure_index": 0.93,
+  "foreign_relations": {
+    "paradise": "trade_partner",
+    "mercantis": "trade_partner",
+    "zaristan": "neutral"
+  },
+  "borders": ["paradise", "mercantis"],
+  "geographic_tags": ["mountainous", "continental"],
+  "natural_regions": ["North Iron Range", "Smelter Valley"],
+  "islands": [],
+  "holidays": [
+    {
+      "holiday_id": "ferrumia_foundry_day",
+      "name": {"en": "Foundry & Labor Day", "fa": "روز صنعت و کارگر"},
+      "month": 5,
+      "day": 1,
+      "calendar": "gregorian",
+      "is_public": true
+    }
+  ],
+  "divisions": [
+    {
+      "division_id": "fer_north_belt",
+      "name": {"en": "North Belt Province", "fa": "استان کمربند شمالی"},
+      "division_type": "province",
+      "counties": ["Foundry County", "Railgate County"],
+      "towns": ["Cinderfield", "Steelbrook"],
+      "villages": ["Coalbridge"]
+    }
+  ],
+  "cities": [
+    {
+      "city_id": "ironvale",
+      "name": {"en": "Ironvale", "fa": "آیرون‌ویل"},
+      "city_types": ["capital", "industrial", "megacity"],
+      "population": 6200000,
+      "province_id": "fer_north_belt",
+      "timezone_offset_minutes": 60,
+      "iana_timezone": "Europe/Ferrumia",
+      "latitude": 50.11,
+      "longitude": 8.68,
+      "local_transit": ["heavy_rail", "metro", "freight_ring"],
+      "municipal_services": ["occupational_hospital", "transit_command"],
+      "cultural_centers": ["Museum of Metallurgy"],
+      "recreation_centers": ["Foundry Canal Park"],
+      "local_jobs": ["mechanical_engineer", "plant_supervisor", "logistics_manager"],
+      "working_hours_start": 8,
+      "working_hours_end": 16,
+      "is_capital": true,
+      "districts": [
+        {
+          "district_id": "fer_forge_district",
+          "name": {"en": "Forge District", "fa": "منطقه کوره"},
+          "district_type": "industrial",
+          "neighborhoods": ["Brickyard", "Hammer Lane"],
+          "local_jobs": ["welder", "robotics_tech"],
+          "municipal_services": ["emergency_depot"],
+          "cultural_centers": ["Guild Hall"]
+        }
+      ]
+    }
+  ],
+  "economy": {
+    "archetype": "industrial",
+    "currency_code": "FRM",
+    "fx_to_usd": "0.92",
+    "gdp_billions_usd": "1680.00",
+    "cost_of_living_index": "92.50",
+    "average_monthly_salary_local": "3450.00",
+    "average_monthly_salary_usd": "3174.00",
+    "average_housing_price_usd": "210000.00",
+    "average_service_cost_usd": "42.00",
+    "job_availability_index": 0.87,
+    "education_capacity_index": 0.82,
+    "healthcare_capacity_index": 0.80,
+    "population_density_per_km2": "88.52",
+    "major_industries": ["heavy_steel", "rail_manufacturing", "automation"],
+    "natural_resources": ["iron_ore", "bauxite", "coal"],
+    "exports": ["locomotives", "machine_tools", "alloy_steel"],
+    "imports": ["grain", "consumer_electronics"]
+  },
+  "culture": {
+    "official_languages": ["frd", "en"],
+    "regional_languages": ["valic"],
+    "dialects": {"frd": ["Northern Foundry", "Canal Speech"]},
+    "first_names": ["Lukas", "Hanna", "Viktor", "Greta", "Tomas"],
+    "last_names": ["Keller", "Bauer", "Vogel", "Richter"],
+    "social_etiquette": ["Arrive five minutes early", "Firm handshake", "Direct feedback valued"],
+    "cuisine": ["smoked_rye_bread", "hearty_barley_stew", "roast_potato_pie"],
+    "music_styles": ["brass_percussion", "industrial_synth"],
+    "architectural_styles": ["brick_functionalism", "steel_arch"],
+    "festivals": ["Autumn Rail Parade", "Midwinter Forge Fire"],
+    "npc_modifiers": {"hospitality": 0.95, "formality": 0.72, "punctuality": 0.94},
+    "public_culture_summary": {
+      "en": "Pragmatic, craft-proud society centered on precision engineering and guild heritage.",
+      "fa": "جامعه‌ای عمل‌گرا و صنعت‌دوست با تمرکز بر مهندسی دقیق و میراث صنفی."
+    }
+  }
+}

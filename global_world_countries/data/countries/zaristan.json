@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "country_id": "zaristan",
+  "official_name": {"en": "Zaristan Highland Republic", "fa": "جمهوری کوهستانی زرستان"},
+  "common_name": {"en": "Zaristan", "fa": "زرستان"},
+  "capital_city_id": "shahabad",
+  "flag": {
+    "colors": ["turquoise", "saffron_gold", "ruby"],
+    "layout": "horizontal_tricolor",
+    "symbol": "cypress_star",
+    "description": {
+      "en": "Turquoise, saffron gold, and ruby bands centered with a stylized cypress star.",
+      "fa": "نوارهای فیروزه‌ای، طلایی زعفرانی و یاقوتی با نشان سرو و ستاره."
+    }
+  },
+  "population": 36000000,
+  "area_km2": "920000.00",
+  "governance": "presidential_republic",
+  "administrative_structure": "18_highland_provinces",
+  "national_calendar": "solar_hijri",
+  "timezone_offset_minutes": 270,
+  "iana_timezone": "Asia/Zaristan",
+  "hemisphere": "northern",
+  "development_index": 0.72,
+  "quality_of_life_index": 0.71,
+  "infrastructure_index": 0.70,
+  "foreign_relations": {
+    "paradise": "neighbor_friendly",
+    "ferrumia": "neutral"
+  },
+  "borders": ["paradise"],
+  "geographic_tags": ["mountainous", "landlocked", "plateau"],
+  "natural_regions": ["Zagrosian Ridge", "Amber Steppe"],
+  "islands": [],
+  "holidays": [
+    {
+      "holiday_id": "zaristan_nowruz",
+      "name": {"en": "Nowruz Spring Festival", "fa": "جشن نوروز"},
+      "month": 3,
+      "day": 21,
+      "calendar": "solar_hijri",
+      "is_public": true
+    }
+  ],
+  "divisions": [
+    {
+      "division_id": "zar_shah_province",
+      "name": {"en": "Shahabad Province", "fa": "استان شاه‌آباد"},
+      "division_type": "province",
+      "counties": ["Silkpass County", "Ruby Valley County"],
+      "towns": ["Kermandeh"],
+      "villages": ["Cheshmehsar"]
+    }
+  ],
+  "cities": [
+    {
+      "city_id": "shahabad",
+      "name": {"en": "Shahabad", "fa": "شاه‌آباد"},
+      "city_types": ["capital", "medium", "tourism", "university"],
+      "population": 3100000,
+      "province_id": "zar_shah_province",
+      "timezone_offset_minutes": 270,
+      "iana_timezone": "Asia/Zaristan",
+      "latitude": 36.29,
+      "longitude": 59.60,
+      "local_transit": ["metro", "brt", "shared_taxi"],
+      "municipal_services": ["bazaar_health_post", "central_hospital"],
+      "cultural_centers": ["House of Poetry", "Turquoise Tile Gallery"],
+      "recreation_centers": ["Cedar Garden"],
+      "local_jobs": ["carpet_designer", "metallurgist", "historian", "pharmacist"],
+      "working_hours_start": 8,
+      "working_hours_end": 16,
+      "is_capital": true,
+      "districts": [
+        {
+          "district_id": "zar_grand_bazaar",
+          "name": {"en": "Grand Bazaar", "fa": "بازار بزرگ"},
+          "district_type": "commercial",
+          "neighborhoods": ["Spice Alley", "Copper Dome"],
+          "local_jobs": ["merchant", "artisan"],
+          "municipal_services": ["guild_office"],
+          "cultural_centers": ["Traditional Tea House"]
+        }
+      ]
+    }
+  ],
+  "economy": {
+    "archetype": "mixed",
+    "currency_code": "ZRS",
+    "fx_to_usd": "0.12",
+    "gdp_billions_usd": "310.00",
+    "cost_of_living_index": "48.00",
+    "average_monthly_salary_local": "9200.00",
+    "average_monthly_salary_usd": "1104.00",
+    "average_housing_price_usd": "74000.00",
+    "average_service_cost_usd": "16.00",
+    "job_availability_index": 0.68,
+    "education_capacity_index": 0.74,
+    "healthcare_capacity_index": 0.72,
+    "population_density_per_km2": "39.13",
+    "major_industries": ["carpets_textiles", "mining", "orchard_agriculture"],
+    "natural_resources": ["turquoise", "saffron_valleys", "natural_gas"],
+    "exports": ["saffron", "handwoven_carpets", "pistachios", "copper"],
+    "imports": ["medical_devices", "machinery"]
+  },
+  "culture": {
+    "official_languages": ["fa"],
+    "regional_languages": ["dari_highland", "gilaki_north"],
+    "dialects": {"fa": ["Highland Persian", "Bazaar Idiom"]},
+    "first_names": ["Reza", "Maryam", "Farhad", "Shirin", "Sina", "Parisa"],
+    "last_names": ["Ahmadi", "Rostami", "Shirazi", "Karimi", "Naderi"],
+    "social_etiquette": ["Taarof hospitality courtesy", "Serve tea with sweets", "Honor poetic proverbs"],
+    "cuisine": ["saffron_kebab", "walnut_pomegranate_stew", "pistachio_gaz"],
+    "music_styles": ["setar_radif", "highland_daf"],
+    "architectural_styles": ["muqarnas_vault", "courtyard_fountain"],
+    "festivals": ["Nowruz", "Yalda Night", "Autumn Pomegranate Fair"],
+    "npc_modifiers": {"hospitality": 1.35, "formality": 0.76, "punctuality": 0.60},
+    "public_culture_summary": {
+      "en": "Storied highland nation celebrated for poetry, tilework, bazaars, and legendary hospitality.",
+      "fa": "کشور کهن و کوهستانی با شعر، کاشی‌کاری، بازارهای سنتی و مهمان‌نوازی پرآوازه."
+    }
+  }
+}

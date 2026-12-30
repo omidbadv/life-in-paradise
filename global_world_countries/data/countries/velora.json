@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "country_id": "velora",
+  "official_name": {"en": "Velora Service Union", "fa": "اتحادیه خدماتی ولورا"},
+  "common_name": {"en": "Velora", "fa": "ولورا"},
+  "capital_city_id": "clearwater",
+  "flag": {
+    "colors": ["royal_blue", "white", "lavender"],
+    "layout": "horizontal_bicolor_with_canton",
+    "symbol": "olive_scales",
+    "description": {
+      "en": "Royal blue and white horizontal bands with balanced lavender scales in the canton.",
+      "fa": "نوارهای افقی آبی سلطنتی و سفید با نشان ترازوی یاسی."
+    }
+  },
+  "population": 19500000,
+  "area_km2": "142000.00",
+  "governance": "federal_service_democracy",
+  "administrative_structure": "10_cantons",
+  "national_calendar": "gregorian",
+  "timezone_offset_minutes": 0,
+  "iana_timezone": "Europe/Velora",
+  "hemisphere": "northern",
+  "development_index": 0.93,
+  "quality_of_life_index": 0.94,
+  "infrastructure_index": 0.92,
+  "foreign_relations": {
+    "aetheria": "ally",
+    "mercantis": "financial_alliance",
+    "solaris": "visa_free",
+    "verdania": "trade_partner"
+  },
+  "borders": ["aetheria"],
+  "geographic_tags": ["mountainous", "lake_basin", "landlocked"],
+  "natural_regions": ["Clear Lake Valley", "Alpine Terrace"],
+  "islands": [],
+  "holidays": [
+    {
+      "holiday_id": "velora_harmony_day",
+      "name": {"en": "Civic Harmony Day", "fa": "روز هماهنگی مدنی"},
+      "month": 6,
+      "day": 21,
+      "calendar": "gregorian",
+      "is_public": true
+    }
+  ],
+  "divisions": [
+    {
+      "division_id": "vel_clear_canton",
+      "name": {"en": "Clearwater Canton", "fa": "کانتون آب‌زلال"},
+      "division_type": "canton",
+      "counties": ["Lakeview County"],
+      "towns": ["Birchfield"],
+      "villages": ["Ferncrest"]
+    }
+  ],
+  "cities": [
+    {
+      "city_id": "clearwater",
+      "name": {"en": "Clearwater", "fa": "کلیرواتر"},
+      "city_types": ["capital", "commercial_hub", "university", "medium"],
+      "population": 2400000,
+      "province_id": "vel_clear_canton",
+      "timezone_offset_minutes": 0,
+      "iana_timezone": "Europe/Velora",
+      "latitude": 47.37,
+      "longitude": 8.54,
+      "local_transit": ["tram_network", "electric_bus", "lake_boat"],
+      "municipal_services": ["universal_healthcare", "mental_wellness_center", "civic_mediation"],
+      "cultural_centers": ["Chamber Symphony Hall"],
+      "recreation_centers": ["Lakeside Meadow"],
+      "local_jobs": ["financial_advisor", "surgeon", "university_dean", "accessibility_consultant"],
+      "working_hours_start": 9,
+      "working_hours_end": 17,
+      "is_capital": true,
+      "districts": [
+        {
+          "district_id": "vel_old_bank_quarter",
+          "name": {"en": "Old Bank Quarter", "fa": "محله بانک قدیم"},
+          "district_type": "services",
+          "neighborhoods": ["Vault Lane", "Clocktower Square"],
+          "local_jobs": ["actuary", "legal_counsel"],
+          "municipal_services": ["ombudsman_office"],
+          "cultural_centers": ["Civic Archive"]
+        }
+      ]
+    }
+  ],
+  "economy": {
+    "archetype": "services",
+    "currency_code": "VLR",
+    "fx_to_usd": "1.18",
+    "gdp_billions_usd": "1090.00",
+    "cost_of_living_index": "138.00",
+    "average_monthly_salary_local": "4400.00",
+    "average_monthly_salary_usd": "5192.00",
+    "average_housing_price_usd": "680000.00",
+    "average_service_cost_usd": "85.00",
+    "job_availability_index": 0.89,
+    "education_capacity_index": 0.95,
+    "healthcare_capacity_index": 0.98,
+    "population_density_per_km2": "137.32",
+    "major_industries": ["banking", "specialized_healthcare", "higher_education", "consulting"],
+    "natural_resources": ["hydroelectric_rivers"],
+    "exports": ["financial_services", "medical_research", "insurance"],
+    "imports": ["energy_equipment", "specialty_food"]
+  },
+  "culture": {
+    "official_languages": ["en", "vel", "fa"],
+    "regional_languages": ["alpine_romansch"],
+    "dialects": {"vel": ["Highland Veloric", "Lakeside Veloric"]},
+    "first_names": ["Lina", "Martin", "Elise", "Jonas", "Tessa"],
+    "last_names": ["Weber", "Hofmann", "Keller", "Berg"],
+    "social_etiquette": ["Value privacy", "Use formal titles initially", "Punctuality expected"],
+    "cuisine": ["alpine_cheese_fondue", "sourdough_tarts", "herbal_infusions"],
+    "music_styles": ["chamber_classical", "mountain_choral"],
+    "architectural_styles": ["alpine_timber_stone", "civic_neoclassical"],
+    "festivals": ["Midsummer Lake Concert", "Autumn Book Fair"],
+    "npc_modifiers": {"hospitality": 0.98, "formality": 0.88, "punctuality": 0.97},
+    "public_culture_summary": {
+      "en": "High-trust union anchored by healthcare excellence, education, and quiet civic harmony.",
+      "fa": "اتحادیه‌ای با اعتماد عمومی بالا که بر سلامت ممتاز، آموزش و آرامش مدنی استوار است."
+    }
+  }
+}

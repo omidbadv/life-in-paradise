@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "country_id": "paradise",
+  "official_name": {"en": "Paradise Federation", "fa": "فدراسیون بهشت"},
+  "common_name": {"en": "Paradise", "fa": "بهشت"},
+  "capital_city_id": "paradise_capital",
+  "flag": {
+    "colors": ["emerald", "gold", "sky_blue"],
+    "layout": "horizontal_tricolor",
+    "symbol": "seven_ray_sun_over_wave",
+    "description": {
+      "en": "Emerald, gold, and sky blue bands with a seven-ray sun emblem over a wave.",
+      "fa": "نوارهای زمردی، طلایی و آبی آسمانی با نشان خورشید هفت‌پر بر فراز موج."
+    }
+  },
+  "population": 148000000,
+  "area_km2": "2450000.00",
+  "governance": "federal_parliamentary_republic",
+  "administrative_structure": "500_provinces_and_500_states_federation",
+  "national_calendar": "paradise_solar",
+  "timezone_offset_minutes": 210,
+  "iana_timezone": "Asia/Paradise",
+  "hemisphere": "northern",
+  "development_index": 0.89,
+  "quality_of_life_index": 0.87,
+  "infrastructure_index": 0.90,
+  "foreign_relations": {
+    "ferrumia": "trade_partner",
+    "verdania": "ally",
+    "mercantis": "strategic_partner",
+    "aetheria": "research_partner",
+    "zaristan": "neighbor_friendly"
+  },
+  "borders": ["ferrumia", "mercantis", "zaristan"],
+  "geographic_tags": ["coastal", "mountainous", "continental"],
+  "natural_regions": ["Golden Coastline", "Cedar Highlands", "Emerald Basin"],
+  "islands": ["Dawn Isle", "Pearl Atoll"],
+  "scale_metadata": {
+    "province_count": 500,
+    "state_count": 500,
+    "deterministic_seed": 2026,
+    "province_prefix": "PRV",
+    "state_prefix": "STT",
+    "featured_province_id": "paradise_province"
+  },
+  "holidays": [
+    {
+      "holiday_id": "paradise_spring_day",
+      "name": {"en": "Spring Renewal Day", "fa": "روز نوسازی بهار"},
+      "month": 3,
+      "day": 21,
+      "calendar": "paradise_solar",
+      "is_public": true
+    },
+    {
+      "holiday_id": "paradise_federation_day",
+      "name": {"en": "Federation Unity Day", "fa": "روز همبستگی فدراسیون"},
+      "month": 10,
+      "day": 14,
+      "calendar": "gregorian",
+      "is_public": true
+    }
+  ],
+  "divisions": [
+    {
+      "division_id": "paradise_province",
+      "name": {"en": "Paradise Province", "fa": "استان بهشت"},
+      "division_type": "province",
+      "counties": ["Sunharbor County", "Gardenvale County"],
+      "towns": ["Greenbrook", "Olive Ridge"],
+      "villages": ["Saffron Hollow", "Breeze Meadow"]
+    }
+  ],
+  "cities": [
+    {
+      "city_id": "paradise_capital",
+      "name": {"en": "New Horizon", "fa": "افق نو"},
+      "city_types": ["capital", "megacity", "commercial_hub", "university"],
+      "population": 12400000,
+      "province_id": "paradise_province",
+      "timezone_offset_minutes": 210,
+      "iana_timezone": "Asia/Paradise",
+      "latitude": 35.68,
+      "longitude": 51.39,
+      "local_transit": ["metro", "brt", "commuter_rail", "electric_tram"],
+      "municipal_services": ["universal_clinic_network", "central_library", "public_safety"],
+      "cultural_centers": ["Grand Pavilion", "National Heritage Museum"],
+      "recreation_centers": ["Emerald Park", "Skyline Promenade"],
+      "local_jobs": ["software_engineer", "urban_planner", "professor", "civil_servant"],
+      "working_hours_start": 9,
+      "working_hours_end": 17,
+      "is_capital": true,
+      "districts": [
+        {
+          "district_id": "par_civic_core",
+          "name": {"en": "Civic Core", "fa": "مرکز مدنی"},
+          "district_type": "administrative",
+          "neighborhoods": ["Founders Square", "Rose Terrace"],
+          "local_jobs": ["policy_analyst", "diplomat"],
+          "municipal_services": ["city_hall", "central_registry"],
+          "cultural_centers": ["Parliament Archive"]
+        },
+        {
+          "district_id": "par_university_quarter",
+          "name": {"en": "University Quarter", "fa": "محله دانشگاه"},
+          "district_type": "academic",
+          "neighborhoods": ["Lantern Walk", "Botanical Gate"],
+          "local_jobs": ["researcher", "lecturer"],
+          "municipal_services": ["student_health_hub"],
+          "cultural_centers": ["Observatory Hall"]
+        }
+      ]
+    },
+    {
+      "city_id": "sunharbor",
+      "name": {"en": "Sunharbor", "fa": "بندر آفتاب"},
+      "city_types": ["port", "tourism", "medium"],
+      "population": 890000,
+      "province_id": "paradise_province",
+      "timezone_offset_minutes": 210,
+      "iana_timezone": "Asia/Paradise",
+      "latitude": 29.61,
+      "longitude": 52.53,
+      "local_transit": ["harbor_ferry", "tram", "bus"],
+      "municipal_services": ["maritime_clinic", "coast_guard"],
+      "cultural_centers": ["Harbor Amphitheater"],
+      "recreation_centers": ["Golden Pier", "Coral Beach"],
+      "local_jobs": ["port_dispatcher", "hotel_manager", "chef"],
+      "working_hours_start": 8,
+      "working_hours_end": 16,
+      "is_capital": false,
+      "districts": [
+        {
+          "district_id": "sun_old_wharf",
+          "name": {"en": "Old Wharf", "fa": "اسکله قدیم"},
+          "district_type": "maritime",
+          "neighborhoods": ["Anchor Row", "Spice Market"],
+          "local_jobs": ["shipping_clerk", "tour_guide"],
+          "municipal_services": ["customs_office"],
+          "cultural_centers": ["Sea Folklore House"]
+        }
+      ]
+    }
+  ],
+  "economy": {
+    "archetype": "mixed",
+    "currency_code": "PRD",
+    "fx_to_usd": "1.25",
+    "gdp_billions_usd": "2150.00",
+    "cost_of_living_index": "100.00",
+    "average_monthly_salary_local": "2800.00",
+    "average_monthly_salary_usd": "3500.00",
+    "average_housing_price_usd": "245000.00",
+    "average_service_cost_usd": "45.00",
+    "job_availability_index": 0.84,
+    "education_capacity_index": 0.88,
+    "healthcare_capacity_index": 0.86,
+    "population_density_per_km2": "60.41",
+    "major_industries": ["clean_energy", "software", "agriculture", "manufacturing"],
+    "natural_resources": ["solar_corridors", "copper", "arable_plains"],
+    "exports": ["industrial_machinery", "software_services", "citrus"],
+    "imports": ["semiconductors", "rare_metals"]
+  },
+  "culture": {
+    "official_languages": ["en", "fa"],
+    "regional_languages": ["paradic"],
+    "dialects": {"fa": ["Highland Persian", "Harbor Persian"], "en": ["Federation Standard"]},
+    "first_names": ["Omid", "Sara", "Kian", "Nadia", "Darius", "Layla"],
+    "last_names": ["Moradi", "Farhadi", "Sorensen", "Kiani", "Haddad"],
+    "social_etiquette": ["Offer tea to guests", "Greet elders first", "Respect quiet transit hours"],
+    "cuisine": ["saffron_herb_rice", "grilled_sea_bass", "pomegranate_stew"],
+    "music_styles": ["garden_lute_fusion", "coastal_acoustic"],
+    "architectural_styles": ["courtyard_modernism", "terracotta_arcade"],
+    "festivals": ["Spring Lantern Night", "Harvest Promenade"],
+    "npc_modifiers": {"hospitality": 1.15, "formality": 0.65, "punctuality": 0.78},
+    "public_culture_summary": {
+      "en": "Welcoming federal society balancing garden-city tradition with contemporary civic life.",
+      "fa": "جامعه‌ای فدرال و مهمان‌نواز که سنت باغ‌شهر را با زندگی مدرن شهری پیوند می‌دهد."
+    }
+  }
+}

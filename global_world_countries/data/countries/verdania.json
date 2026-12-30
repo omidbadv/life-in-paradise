@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "country_id": "verdania",
+  "official_name": {"en": "Verdania Commonwealth", "fa": "کشورهای مشترک‌المنافع وردانیا"},
+  "common_name": {"en": "Verdania", "fa": "وردانیا"},
+  "capital_city_id": "greenfield",
+  "flag": {
+    "colors": ["forest_green", "wheat_gold", "white"],
+    "layout": "diagonal_triband",
+    "symbol": "wheat_sheaf",
+    "description": {
+      "en": "Forest green, wheat gold, and white bands with a golden sheaf of wheat.",
+      "fa": "نوارهای سبز جنگلی، طلایی گندم و سفید با خوشه گندم طلایی."
+    }
+  },
+  "population": 31000000,
+  "area_km2": "1180000.00",
+  "governance": "parliamentary_commonwealth",
+  "administrative_structure": "8_agrarian_provinces",
+  "national_calendar": "gregorian",
+  "timezone_offset_minutes": -180,
+  "iana_timezone": "America/Verdania",
+  "hemisphere": "southern",
+  "development_index": 0.76,
+  "quality_of_life_index": 0.81,
+  "infrastructure_index": 0.74,
+  "foreign_relations": {
+    "paradise": "ally",
+    "solaris": "trade_partner",
+    "velora": "trade_partner"
+  },
+  "borders": ["solaris"],
+  "geographic_tags": ["plains", "coastal", "river_basin"],
+  "natural_regions": ["Southern Pampas", "Emerald River Delta"],
+  "islands": ["Clover Cay"],
+  "holidays": [
+    {
+      "holiday_id": "verdania_harvest_day",
+      "name": {"en": "Great Harvest Festival", "fa": "جشن بزرگ برداشت"},
+      "month": 4,
+      "day": 18,
+      "calendar": "gregorian",
+      "is_public": true
+    }
+  ],
+  "divisions": [
+    {
+      "division_id": "ver_heartland",
+      "name": {"en": "Heartland Province", "fa": "استان قلب سبز"},
+      "division_type": "province",
+      "counties": ["Meadow County", "Riverbend County"],
+      "towns": ["Oakhaven", "Barleyford"],
+      "villages": ["Sunmill", "Cloverfield"]
+    }
+  ],
+  "cities": [
+    {
+      "city_id": "greenfield",
+      "name": {"en": "Greenfield", "fa": "گرین‌فیلد"},
+      "city_types": ["capital", "medium", "university"],
+      "population": 1450000,
+      "province_id": "ver_heartland",
+      "timezone_offset_minutes": -180,
+      "iana_timezone": "America/Verdania",
+      "latitude": -34.60,
+      "longitude": -58.38,
+      "local_transit": ["regional_bus", "bike_lanes", "light_rail"],
+      "municipal_services": ["agri_extension_center", "public_hospital"],
+      "cultural_centers": ["Botanical Conservatory"],
+      "recreation_centers": ["Willow Commons"],
+      "local_jobs": ["agronomist", "dairy_specialist", "veterinarian", "teacher"],
+      "working_hours_start": 8,
+      "working_hours_end": 16,
+      "is_capital": true,
+      "districts": [
+        {
+          "district_id": "ver_market_ward",
+          "name": {"en": "Market Ward", "fa": "محله بازار"},
+          "district_type": "commercial",
+          "neighborhoods": ["Orchard Row", "Grain Square"],
+          "local_jobs": ["produce_broker", "baker"],
+          "municipal_services": ["food_safety_lab"],
+          "cultural_centers": ["Folk Music Shed"]
+        }
+      ]
+    }
+  ],
+  "economy": {
+    "archetype": "agricultural",
+    "currency_code": "VRD",
+    "fx_to_usd": "0.55",
+    "gdp_billions_usd": "490.00",
+    "cost_of_living_index": "64.00",
+    "average_monthly_salary_local": "2900.00",
+    "average_monthly_salary_usd": "1595.00",
+    "average_housing_price_usd": "98000.00",
+    "average_service_cost_usd": "22.00",
+    "job_availability_index": 0.72,
+    "education_capacity_index": 0.75,
+    "healthcare_capacity_index": 0.73,
+    "population_density_per_km2": "26.27",
+    "major_industries": ["grain_farming", "organic_dairy", "agri_biotech"],
+    "natural_resources": ["fertile_loam", "freshwater_aquifers", "timber"],
+    "exports": ["wheat", "wool", "olive_oil", "beef"],
+    "imports": ["tractors", "pharmaceuticals", "electronics"]
+  },
+  "culture": {
+    "official_languages": ["vrd", "en"],
+    "regional_languages": ["delta_creole"],
+    "dialects": {"vrd": ["Highland Verdic", "Plains Verdic"]},
+    "first_names": ["Mateo", "Sofia", "Clara", "Rafael", "Ines"],
+    "last_names": ["Silva", "Campos", "Ribeiro", "Mendes"],
+    "social_etiquette": ["Share fresh bread", "Unhurried greetings", "Respect land stewardship"],
+    "cuisine": ["herb_flatbread", "roasted_root_platter", "honey_oat_cake"],
+    "music_styles": ["acoustic_guitar_ballad", "harvest_fiddle"],
+    "architectural_styles": ["timber_veranda", "stone_barn_revival"],
+    "festivals": ["Southern Solstice Market", "River Lantern Fair"],
+    "npc_modifiers": {"hospitality": 1.25, "formality": 0.45, "punctuality": 0.65},
+    "public_culture_summary": {
+      "en": "Warm southern agrarian commonwealth celebrated for open hospitality and seasonal feasts.",
+      "fa": "کشوری کشاورزی در نیمکره جنوبی که با مهمان‌نوازی گرم و جشن‌های فصلی شناخته می‌شود."
+    }
+  }
+}

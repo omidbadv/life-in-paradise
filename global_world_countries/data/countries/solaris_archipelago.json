@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "country_id": "solaris",
+  "official_name": {"en": "Solaris Archipelago", "fa": "مجمع‌الجزایر سولاریس"},
+  "common_name": {"en": "Solaris", "fa": "سولاریس"},
+  "capital_city_id": "azure_bay",
+  "flag": {
+    "colors": ["turquoise", "coral", "sun_yellow"],
+    "layout": "wave_tricolor",
+    "symbol": "compass_rose",
+    "description": {
+      "en": "Turquoise, coral, and sun yellow waves framing a golden compass rose.",
+      "fa": "موج‌های فیروزه‌ای، مرجانی و زرد آفتابی پیرامون قطب‌نمای طلایی."
+    }
+  },
+  "population": 4200000,
+  "area_km2": "28000.00",
+  "governance": "maritime_republic",
+  "administrative_structure": "6_island_councils",
+  "national_calendar": "gregorian",
+  "timezone_offset_minutes": -120,
+  "iana_timezone": "Atlantic/Solaris",
+  "hemisphere": "southern",
+  "development_index": 0.80,
+  "quality_of_life_index": 0.86,
+  "infrastructure_index": 0.79,
+  "foreign_relations": {
+    "verdania": "trade_partner",
+    "paradise": "friendly",
+    "velora": "visa_free"
+  },
+  "borders": ["verdania"],
+  "geographic_tags": ["island", "coastal", "tropical"],
+  "natural_regions": ["Lagoon Chain", "Volcanic Caldera"],
+  "islands": ["Azure Atoll", "Coral Crown", "Lantern Reef"],
+  "holidays": [
+    {
+      "holiday_id": "solaris_sea_day",
+      "name": {"en": "Day of the Calm Sea", "fa": "روز دریای آرام"},
+      "month": 1,
+      "day": 25,
+      "calendar": "gregorian",
+      "is_public": true
+    }
+  ],
+  "divisions": [
+    {
+      "division_id": "sol_azure_isle",
+      "name": {"en": "Azure Island Council", "fa": "شورای جزیره لاجوردی"},
+      "division_type": "island_province",
+      "counties": ["Lagoon County"],
+      "towns": ["Sandcrest", "Seabreeze"],
+      "villages": ["Palm Cove"]
+    }
+  ],
+  "cities": [
+    {
+      "city_id": "azure_bay",
+      "name": {"en": "Azure Bay", "fa": "خلیج لاجوردی"},
+      "city_types": ["capital", "tourism", "port", "small"],
+      "population": 380000,
+      "province_id": "sol_azure_isle",
+      "timezone_offset_minutes": -120,
+      "iana_timezone": "Atlantic/Solaris",
+      "latitude": -18.14,
+      "longitude": -39.25,
+      "local_transit": ["electric_shuttle", "catamaran_ferry", "scooter_lanes"],
+      "municipal_services": ["marine_rescue", "traveler_clinic"],
+      "cultural_centers": ["Reef Art Pavilion"],
+      "recreation_centers": ["Starfish Beach", "Sunset Boardwalk"],
+      "local_jobs": ["dive_instructor", "resort_concierge", "marine_biologist"],
+      "working_hours_start": 9,
+      "working_hours_end": 17,
+      "is_capital": true,
+      "districts": [
+        {
+          "district_id": "sol_lagoon_walk",
+          "name": {"en": "Lagoon Walk", "fa": "گذرگاه تالاب"},
+          "district_type": "tourism",
+          "neighborhoods": ["Coral Pier", "Breeze Villas"],
+          "local_jobs": ["barista", "yacht_skipper"],
+          "municipal_services": ["visitor_desk"],
+          "cultural_centers": ["Shell Music Courtyard"]
+        }
+      ]
+    }
+  ],
+  "economy": {
+    "archetype": "tourism",
+    "currency_code": "SLR",
+    "fx_to_usd": "0.80",
+    "gdp_billions_usd": "118.00",
+    "cost_of_living_index": "88.00",
+    "average_monthly_salary_local": "2650.00",
+    "average_monthly_salary_usd": "2120.00",
+    "average_housing_price_usd": "295000.00",
+    "average_service_cost_usd": "52.00",
+    "job_availability_index": 0.78,
+    "education_capacity_index": 0.71,
+    "healthcare_capacity_index": 0.77,
+    "population_density_per_km2": "150.00",
+    "major_industries": ["eco_tourism", "hospitality", "marine_conservation"],
+    "natural_resources": ["coral_reefs", "geothermal_springs", "fisheries"],
+    "exports": ["hospitality_services", "artisanal_salt", "pearl_crafts"],
+    "imports": ["fuel", "construction_steel", "grain"]
+  },
+  "culture": {
+    "official_languages": ["en", "sol"],
+    "regional_languages": ["reef_dialect"],
+    "dialects": {"sol": ["North Atoll", "Outer Reef"]},
+    "first_names": ["Kai", "Mila", "Tano", "Nora", "Lio"],
+    "last_names": ["Marino", "Coralis", "Vega", "Sands"],
+    "social_etiquette": ["Remove sandals indoors", "Protect reef trails", "Warm smile greetings"],
+    "cuisine": ["coconut_lime_fish", "mango_rice", "grilled_plantains"],
+    "music_styles": ["steel_drum_chill", "ocean_choral"],
+    "architectural_styles": ["breeze_pavilion", "coral_lime_plaster"],
+    "festivals": ["Coral Regatta", "Full Moon Drum Circle"],
+    "npc_modifiers": {"hospitality": 1.30, "formality": 0.35, "punctuality": 0.55},
+    "public_culture_summary": {
+      "en": "Relaxed island nation devoted to ocean conservation, coastal arts, and warm hospitality.",
+      "fa": "کشوری جزیره‌ای و آرام با تمرکز بر حفاظت از دریا، هنرهای ساحلی و مهمان‌نوازی گرم."
+    }
+  }
+}
