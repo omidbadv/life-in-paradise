@@ -143,7 +143,6 @@ class BuildingVisitSession:
             raise BuildingVisitSessionError("The completed route has no destination record")
 
         expected_nodes = expected.get("node_ids")
-        expected_destination = expected.get("destination")
         if (
             list(node_ids) != list(expected_nodes or [])
             or destination.get("facility_id") != record.facility_id
