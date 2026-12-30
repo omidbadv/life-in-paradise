@@ -3,7 +3,7 @@ from dataclasses import replace
 
 import pytest
 
-from life_in_paradise.world.facility_access import (
+from life_in_paradise.world import (
     FacilityAccessError,
     connect_facility_access_to_network,
     find_paradise_route_to_facility,
@@ -21,6 +21,8 @@ def test_all_legacy_central_facilities_resolve_to_one_existing_frontage_segment(
 
     assert len(points) == 1000
     assert len({point.facility_id for point in points}) == 1000
+    assert sum(point.building_number_in_frontage_range for point in points) == 290
+    assert sum(not point.building_number_in_frontage_range for point in points) == 710
     assert all(point.segment_id.startswith("paradise_rs_") for point in points)
     assert all(point.placement_quality == "schematic_estimate_not_surveyed" for point in points)
     assert all(point.coordinate_system == "paradise_metropolitan_street_graph_km" for point in points)
