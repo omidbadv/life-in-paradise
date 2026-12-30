@@ -538,22 +538,6 @@ def _generated_access_point(
         raise BuildingRegistryError(f"{segment_id} has a non-positive length")
     if from_id not in metropolitan_nodes or to_id not in metropolitan_nodes:
         raise BuildingRegistryError(f"{segment_id} is absent from the unified metropolitan graph")
-    network_edge = next(
-        (edge for edge in (facility.get("_network_edges") or []) if edge.get("id") == segment_id),
-        None,
-    )
-    # Check the source road against the unified graph's stable endpoint IDs.
-    if network_edge is not None and (
-        network_edge.get("from") != from_id or network_edge.get("to") != to_id
-    ):
-        raise BuildingRegistryError(f"{segment_id} endpoint data conflicts with the unified graph")
-
-    unified_length = float(
-        next(
-            (edge["length_km"] for edge in facility.get("_network_edges", []) if edge.get("id") == segment_id),
-            segment_length,
-        )
-    )
     fraction = 0.5
     design = facility.get("accessibility")
     if not isinstance(design, Mapping):
@@ -576,16 +560,16 @@ def _generated_access_point(
         building_number_in_frontage_range=False,
         position_method=position_method,
         placement_quality="schematic_estimate_not_surveyed",
-        local_coordinate_system=source_coordinate_system,
-        core_x_km=source_x,
-        core_y_km=source_y,
+        source_coordinate_system=source_coordinate_system,
+        source_x_km=source_x,
+        source_y_km=source_y,
         coordinate_system="paradise_metropolitan_street_graph_km",
         metropolitan_x_km=metropolitan_x,
         metropolitan_y_km=metropolitan_y,
         segment_id=segment_id,
         segment_from_node=from_id,
         segment_to_node=to_id,
-        segment_length_km=unified_length,
+        segment_length_km=segment_length,
         fraction_along_segment=fraction,
         step_free_entrance_design=design.get("step_free_entrance") is True,
         accessibility_status="design_requirement_not_a_physical_audit",
