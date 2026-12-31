@@ -1,0 +1,137 @@
+"""Package 03: healthcare_network — Complete Healthcare Network & Hospital Simulation.
+
+Administrative, scheduling, logistics, staffing, capacity, and finance simulation only.
+Strictly no real medical diagnosis, clinical dosing, or treatment advice.
+"""
+
+from .core import (
+    SCHEMA_VERSION,
+    DEFAULT_IS_BLIND,
+    CharacterAccessibilityProfile,
+    HealthcareNetworkError,
+    CapacityExceededError,
+    InsufficientBudgetError,
+    InsufficientStockError,
+    InvalidTransitionError,
+    money,
+    money_to_str,
+    compute_delta,
+    apply_delta,
+    dumps_state,
+    loads_state,
+)
+from .i18n import (
+    SUPPORTED_LOCALES,
+    ScreenReaderAnnouncement,
+    get_direction,
+    translate,
+    department_label,
+    announce_turn_queue,
+    announce_department_location,
+    announce_admission_status,
+    announce_service_cost,
+    announce_alert,
+)
+from .infrastructure import (
+    MinistryOfHealth,
+    ProvincialHealthcareNetwork,
+    CityPopulationRecord,
+    QualityStandard,
+    InspectionReport,
+)
+from .facilities import FacilityType, HealthcareFacility
+from .departments import DepartmentType, HospitalDepartment, build_standard_hospital_departments
+from .staff import StaffRole, ShiftType, HealthcareStaffMember
+from .resources import (
+    ResourceCategory,
+    EquipmentStatus,
+    TicketStatus,
+    Supplier,
+    SupplyContract,
+    EquipmentItem,
+    PurchaseRequest,
+    MaintenanceTicket,
+    ResourceManager,
+)
+from .admissions import (
+    AdmissionStatus,
+    InsurancePolicy,
+    PatientProfile,
+    Appointment,
+    LoggedServiceItem,
+    VisitDossier,
+    AdmissionSystem,
+)
+from .operations import ReferralRecord, CoordinationTask, OperationsManager
+from .careers import (
+    ROLE_REQUIRED_DEGREES,
+    JobOpening,
+    EmploymentContract,
+    CareerManager,
+)
+from .sample_hospital import HealthcareWorld, build_sample_hospital
+
+__all__ = [
+    "SCHEMA_VERSION",
+    "DEFAULT_IS_BLIND",
+    "CharacterAccessibilityProfile",
+    "HealthcareNetworkError",
+    "CapacityExceededError",
+    "InsufficientBudgetError",
+    "InsufficientStockError",
+    "InvalidTransitionError",
+    "money",
+    "money_to_str",
+    "compute_delta",
+    "apply_delta",
+    "dumps_state",
+    "loads_state",
+    "SUPPORTED_LOCALES",
+    "ScreenReaderAnnouncement",
+    "get_direction",
+    "translate",
+    "department_label",
+    "announce_turn_queue",
+    "announce_department_location",
+    "announce_admission_status",
+    "announce_service_cost",
+    "announce_alert",
+    "MinistryOfHealth",
+    "ProvincialHealthcareNetwork",
+    "CityPopulationRecord",
+    "QualityStandard",
+    "InspectionReport",
+    "FacilityType",
+    "HealthcareFacility",
+    "DepartmentType",
+    "HospitalDepartment",
+    "build_standard_hospital_departments",
+    "StaffRole",
+    "ShiftType",
+    "HealthcareStaffMember",
+    "ResourceCategory",
+    "EquipmentStatus",
+    "TicketStatus",
+    "Supplier",
+    "SupplyContract",
+    "EquipmentItem",
+    "PurchaseRequest",
+    "MaintenanceTicket",
+    "ResourceManager",
+    "AdmissionStatus",
+    "InsurancePolicy",
+    "PatientProfile",
+    "Appointment",
+    "LoggedServiceItem",
+    "VisitDossier",
+    "AdmissionSystem",
+    "ReferralRecord",
+    "CoordinationTask",
+    "OperationsManager",
+    "ROLE_REQUIRED_DEGREES",
+    "JobOpening",
+    "EmploymentContract",
+    "CareerManager",
+    "HealthcareWorld",
+    "build_sample_hospital",
+]
