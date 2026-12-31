@@ -123,7 +123,7 @@ def test_private_residential_building_requires_explicit_authorization(registry, 
         and not record.public_access
     )
     visit, route = _visit_for(home, registry, network)
-    visit.complete_outdoor_route(route, arrived_at_node_id=record.route_node_id)
+    visit.complete_outdoor_route(route, arrived_at_node_id=home.route_node_id)
 
     with pytest.raises(BuildingVisitSessionError, match="is private"):
         visit.enter()
@@ -171,7 +171,7 @@ def test_completed_route_must_match_pending_destination_and_path(registry, netwo
     with pytest.raises(BuildingVisitSessionError, match="does not match"):
         visit.complete_outdoor_route(wrong_route, arrived_at_node_id=first.route_node_id)
 
-    confirmed = visit.complete_outdoor_route(route, arrived_at_node_id=record.route_node_id)
+    confirmed = visit.complete_outdoor_route(route, arrived_at_node_id=first.route_node_id)
     assert confirmed["facility_id"] == first.facility_id
 
 
