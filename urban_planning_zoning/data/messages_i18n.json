@@ -1,0 +1,36 @@
+{
+  "en": {
+    "app_title": "Life in Paradise — Urban Planning & Zoning CLI",
+    "menu_prompt": "Select option: [1] Parcel details  [2] Search land for sale  [3] Check plan compliance  [4] Submit building permit  [5] Switch language (fa/en)  [0] Exit",
+    "enter_choice": "Choice: ",
+    "enter_parcel_id": "Parcel ID: ",
+    "parcel_not_found": "Parcel not found.",
+    "no_land_for_sale": "No parcels currently listed for sale.",
+    "for_sale_header": "Purchasable land listings:",
+    "plan_compliant": "Plan complies with all zoning regulations.",
+    "plan_non_compliant": "Plan has zoning violations.",
+    "permit_submitted": "Permit request submitted.",
+    "permit_approved": "Permit approved.",
+    "permit_needs_revision": "Permit requires revision.",
+    "permit_rejected": "Permit rejected.",
+    "invalid_choice": "Invalid choice. Please enter a number from the menu.",
+    "goodbye": "Exiting Urban Planning & Zoning CLI."
+  },
+  "fa": {
+    "app_title": "زندگی در پردیس — سامانه خط فرمان شهرسازی و پهنه‌بندی",
+    "menu_prompt": "گزینه را انتخاب کنید: [1] جزئیات پلاک  [2] جست‌وجوی زمین فروشی  [3] بررسی انطباق نقشه  [4] ثبت درخواست پروانه ساخت  [5] تغییر زبان (fa/en)  [0] خروج",
+    "enter_choice": "انتخاب: ",
+    "enter_parcel_id": "شناسه پلاک: ",
+    "parcel_not_found": "پلاک یافت نشد.",
+    "no_land_for_sale": "در حال حاضر هیچ زمینی برای فروش ثبت نشده است.",
+    "for_sale_header": "فهرست زمین‌های قابل خرید:",
+    "plan_compliant": "نقشه با تمام ضوابط پهنه‌بندی منطبق است.",
+    "plan_non_compliant": "نقشه دارای تخلف ضوابط پهنه‌بندی است.",
+    "permit_submitted": "درخواست پروانه ثبت شد.",
+    "permit_approved": "پروانه تأیید شد.",
+    "permit_needs_revision": "پروانه نیازمند اصلاح است.",
+    "permit_rejected": "پروانه رد شد.",
+    "invalid_choice": "انتخاب نامعتبر است. لطفاً یکی از شماره‌های منو را وارد کنید.",
+    "goodbye": "خروج از سامانه شهرسازی و پهنه‌بندی."
+  }
+}
