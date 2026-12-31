@@ -4,7 +4,7 @@
 
 The outdoor street and passenger-routing layers answer how the player reaches a building. This module handles the separate indoor problem: how to move from one entrance, room, service desk, or floor to another after entering it.
 
-The repository includes a reusable graph engine, four illustrative sample layouts (home, hospital, shopping mall, and office), and an interactive indoor session used by the game CLI. The layouts are game-design examples, not surveyed real-world floor plans. A separate facility-access layer now resolves the 1,000 legacy central places to schematic street-frontage route anchors. The CLI does not yet hand off automatically from a reached frontage anchor into the corresponding indoor session; see [Facility-to-street access](FACILITY_BUILDING_ACCESS.md).
+The repository includes a reusable graph engine, four illustrative sample layouts (home, hospital, shopping mall, and office), and an interactive indoor session used by the game CLI. The layouts are game-design examples, not surveyed real-world floor plans. The `BuildingVisitSession` API bridges a completed outdoor route to the matching indoor template and restores the same street anchor after exit. The CLI's existing sample-layout commands remain a standalone demo until the outdoor player-movement controller is wired to this bridge. See [Facility-to-street access](FACILITY_BUILDING_ACCESS.md) and the integration section below.
 
 ## Features
 
@@ -187,6 +187,57 @@ The session is in-memory for the current CLI run. Door states are reset when the
 Each route step contains source and destination IDs/names, destination floor, distance, action, step-free status, instruction, and destination auditory landmark.
 
 The returned instructions are text. A future speech adapter can speak them without changing the navigation engine.
+
+## Street-to-interior visit bridge
+
+`BuildingVisitSession` connects a registered building to an indoor session without inventing a physical door location. It uses the record's assigned template, actual building/facility identity, access policy, and schematic street-access node.
+
+The outdoor movement controller remains responsible for moving the player along the route. `plan_route_to()` only computes a route; call `complete_outdoor_route(route, arrived_at_node_id=current_street_node_id)` from the movement-complete event, passing the street node ID reported by the movement controller. The bridge verifies that this reported ID is the planned building anchor. Calling it early, for another destination, or from a different starting node is rejected.
+
+```python
+from pathlib import Path
+
+from life_in_paradise.world import (
+    BuildingVisitSession,
+    load_paradise_building_registry,
+)
+
+root = Path(__file__).resolve().parents[1]
+registry = load_paradise_building_registry(root)
+hospital = registry.search(
+    category="general_hospital",
+    public_only=True,
+    limit=1,
+)[0]
+
+visit = BuildingVisitSession(
+    root,
+    starting_street_node_id="paradise_hub_01",
+    language="fa",
+    registry=registry,
+)
+
+route = visit.plan_route_to(hospital.facility_id, mode="walk")
+# Pass route["node_ids"] to the outdoor movement controller.
+# In the movement-complete callback, use the node ID reported by the mover:
+visit.complete_outdoor_route(route, arrived_at_node_id=route["node_ids"][-1])
+
+entry = visit.enter()
+print(entry["access_notice_fa"])
+print(visit.look()["location"])
+for instruction in visit.go_to("laboratory")["narration"]:
+    print(instruction)
+
+visit.go_to("main_entrance")
+exit_result = visit.exit()
+print(exit_result["exterior_node_id"])
+```
+
+For private residential records, the ownership/permission system must explicitly call `enter(authorized=True)`. Public facilities can be entered without that override. Parks, transit nodes, infrastructure sites, and buildings without an assigned template are rejected by this interior-visit API.
+
+The bridge exposes `look()`, `go_to()`, `open_door()`, `close_door()`, `exit()`, and `snapshot()`. The snapshot is JSON-compatible and records the current interior node and closed doors, but it does not yet persist or restore a save game. The current data model has one schematic exterior anchor per record, so the player must return to the same indoor entrance used for entry before exiting to the street.
+
+The exterior anchor remains labelled `schematic_estimate_not_surveyed`. It is not a measured entrance, surveyed footprint, or guarantee that the named building physically exists. The four interior maps are reusable illustrative game templates, not the actual floor plans of every registered record.
 
 ## Validation and limitations
 
